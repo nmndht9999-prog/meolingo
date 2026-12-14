@@ -380,14 +380,14 @@ final class DemoRecordingTests: XCTestCase {
         log("DEMO|SWIPE|\(now)|\(up ? "up" : "down")")
         let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: up ? 0.75 : 0.3))
         let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: up ? 0.3 : 0.75))
-        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .slow, thenHoldFor: 0.1)
+        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 0.1)
     }
 
     private func closeSheet() {
         log("DEMO|SWIPE|\(now)|sheet")
         let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.2))
         let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.98))
-        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .fast, thenHoldFor: 0.05)
+        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .fast, thenHoldForDuration: 0.05)
         pause(0.8)
     }
 
