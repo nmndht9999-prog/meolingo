@@ -14,7 +14,7 @@ enum AudioSessionHelper {
 /// Pronunciation for words and sentences.
 ///
 /// Words and example sentences from the lessons play natural recordings bundled in `Audio/`
-/// (Kokoro female voices, US and UK, made by `data/tools/make_audio.py`). Anything else, such as a
+/// (Kokoro female US voice, made by `data/tools/make_audio.py`). Anything else, such as a
 /// card the learner added, falls back to the built-in iOS voice.
 final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AVAudioPlayerDelegate {
     static let shared = Speaker()
@@ -36,9 +36,9 @@ final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AV
         synthesizer.delegate = self
     }
 
-    func speak(_ text: String, accent: String = "en-US", slow: Bool = false) {
+    func speak(_ text: String, slow: Bool = false) {
         stop()
-        if let url = recording(for: text, accent: accent), let audio = try? AVAudioPlayer(contentsOf: url) {
+        if let url = recording(for: text), let audio = try? AVAudioPlayer(contentsOf: url) {
             audio.delegate = self
             audio.enableRate = true
             audio.rate = slow ? 0.7 : 1.0
@@ -51,7 +51,7 @@ final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AV
             player = nil
         }
         let utterance = AVSpeechUtterance(string: text)
-        utterance.voice = AVSpeechSynthesisVoice(language: accent) ?? AVSpeechSynthesisVoice(language: "en-US")
+        utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
         utterance.rate = slow ? 0.3 : 0.45
         synthesizer.speak(utterance)
     }
@@ -62,11 +62,10 @@ final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AV
         if synthesizer.isSpeaking { synthesizer.stopSpeaking(at: .immediate) }
     }
 
-    private func recording(for text: String, accent: String) -> URL? {
+    private func recording(for text: String) -> URL? {
         let key = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard let id = recordings[key] else { return nil }
-        let prefix = accent == "en-GB" ? "uk" : "us"
-        return Bundle.main.url(forResource: "\(prefix)-\(id)", withExtension: "m4a", subdirectory: "Audio")
+        return Bundle.main.url(forResource: "us-\(id)", withExtension: "m4a", subdirectory: "Audio")
     }
 
     private func setSpeaking(_ value: Bool) {

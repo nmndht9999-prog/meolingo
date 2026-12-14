@@ -13,7 +13,7 @@ sau đó cài lên iPhone từ Windows bằng Sideloadly và Apple ID miễn ph�
 | `EnglishApp/Resources/content.json` | Nội dung bài học (tạo từ `data/content/*.txt`) |
 | `data/content/a1-*.txt` | Nội dung A1 viết tay (900 từ, 27 chủ đề, 114 bài): phiên âm, nghĩa, ví dụ |
 | `data/tools/build_content.py` | Kiểm tra từ với danh sách Oxford rồi xuất `content.json` |
-| `EnglishApp/Resources/Audio/` | Giọng đọc thu sẵn (giọng nữ Mỹ `us-*` và Anh `uk-*`) cho mọi từ và câu ví dụ |
+| `EnglishApp/Resources/Audio/` | Giọng đọc thu sẵn (giọng nữ Mỹ `us-*`) cho mọi từ và câu ví dụ |
 | `data/tools/make_audio.py` | Tạo giọng đọc thu sẵn bằng Kokoro (miễn phí, chạy trên máy) |
 | `EnglishAppUITests/`, `.github/workflows/record-demo.yml` | UI test tự bấm qua app trên iPhone ảo và quay màn hình để làm video giới thiệu |
 | `design/` | Bản thiết kế giao diện (HTML + ảnh PNG) |

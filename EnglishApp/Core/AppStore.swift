@@ -83,7 +83,7 @@ final class AppStore: ObservableObject {
     }
 
     func speak(_ text: String, slow: Bool? = nil) {
-        Speaker.shared.speak(text, accent: progress.settings.accent, slow: slow ?? progress.settings.slowSpeech)
+        Speaker.shared.speak(text, slow: slow ?? progress.settings.slowSpeech)
     }
 
     func updateSettings(_ change: (inout AppSettings) -> Void) {

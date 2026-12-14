@@ -134,10 +134,7 @@ struct LessonSheet: View {
             }
         case .dictation:
             optionRow("Tốc độ") { speedPicker }
-            optionRow("Giọng") { accentPicker }
-        case .speaking:
-            optionRow("Giọng mẫu") { accentPicker }
-        case .practice:
+        case .speaking, .practice:
             EmptyView()
         }
     }
@@ -148,16 +145,6 @@ struct LessonSheet: View {
             set: { value in store.updateSettings { $0.slowSpeech = value } })) {
             Text("Chậm").tag(true)
             Text("Thường").tag(false)
-        }
-        .pickerStyle(.segmented)
-    }
-
-    private var accentPicker: some View {
-        Picker("Giọng", selection: Binding(
-            get: { store.progress.settings.accent },
-            set: { value in store.updateSettings { $0.accent = value } })) {
-            Text("Mỹ").tag("en-US")
-            Text("Anh").tag("en-GB")
         }
         .pickerStyle(.segmented)
     }

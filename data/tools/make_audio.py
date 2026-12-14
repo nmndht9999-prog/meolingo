@@ -1,4 +1,4 @@
-"""Make the bundled pronunciation audio: every word and example sentence, US and UK female voices.
+"""Make the bundled pronunciation audio: every word and example sentence, US female voice.
 
 Uses Kokoro (open-source TTS, runs on this computer). Needs a Python with kokoro-onnx and soundfile,
 plus the model files (kokoro-v1.0.onnx, voices-v1.0.bin) and ffmpeg on PATH:
@@ -22,7 +22,6 @@ OUT = ROOT / "EnglishApp" / "Resources" / "Audio"
 
 VOICES = {
     "us": ("af_heart", "en-us"),  # American English, female
-    "uk": ("bf_emma", "en-gb"),   # British English, female
 }
 
 
