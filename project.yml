@@ -6,7 +6,11 @@ targets:
   EnglishApp:
     type: application
     platform: iOS
-    sources: [EnglishApp]
+    sources:
+      - path: EnglishApp
+        excludes: ["Resources/Audio", "Resources/Audio/**"]
+      - path: EnglishApp/Resources/Audio
+        type: folder
     scheme:
       testTargets: [EnglishAppUITests]
     settings:

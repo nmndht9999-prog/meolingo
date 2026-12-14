@@ -13,6 +13,9 @@ sau đó cài lên iPhone từ Windows bằng Sideloadly và Apple ID miễn ph�
 | `EnglishApp/Resources/content.json` | Nội dung bài học (tạo từ `data/content/*.txt`) |
 | `data/content/a1-*.txt` | Nội dung A1 viết tay (900 từ, 27 chủ đề, 114 bài): phiên âm, nghĩa, ví dụ |
 | `data/tools/build_content.py` | Kiểm tra từ với danh sách Oxford rồi xuất `content.json` |
+| `EnglishApp/Resources/Audio/` | Giọng đọc thu sẵn (giọng nữ Mỹ `us-*` và Anh `uk-*`) cho mọi từ và câu ví dụ |
+| `data/tools/make_audio.py` | Tạo giọng đọc thu sẵn bằng Kokoro (miễn phí, chạy trên máy) |
+| `EnglishAppUITests/`, `.github/workflows/record-demo.yml` | UI test tự bấm qua app trên iPhone ảo và quay màn hình để làm video giới thiệu |
 | `design/` | Bản thiết kế giao diện (HTML + ảnh PNG) |
 | `.github/workflows/build-ipa.yml` | Quy trình build ra `EnglishApp.ipa` (chưa ký) |
 
@@ -25,6 +28,14 @@ python -P data/tools/build_content.py
 ```
 
 Script báo lỗi nếu từ không có trong Oxford 3000/5000 hoặc cao hơn trình độ đang dạy.
+
+Sau đó tạo giọng đọc cho các từ và câu mới (file đã có thì giữ nguyên):
+
+```powershell
+C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --models C:/Users/Soobi/.venvs/kokoro/models
+```
+
+Cần Python có `kokoro-onnx` và `soundfile`, hai file mô hình Kokoro (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) và ffmpeg. Từ hoặc câu chưa có file thu sẵn (ví dụ thẻ người dùng tự thêm) sẽ đọc bằng giọng iPhone.
 
 ## 1. Đưa code lên GitHub (làm một lần)
 

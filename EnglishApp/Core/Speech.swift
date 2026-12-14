@@ -11,12 +11,25 @@ enum AudioSessionHelper {
     }
 }
 
-/// Text-to-speech for words and sentences (built-in iOS voices, US or UK accent).
-final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
+/// Pronunciation for words and sentences.
+///
+/// Words and example sentences from the lessons play natural recordings bundled in `Audio/`
+/// (Kokoro female voices, US and UK, made by `data/tools/make_audio.py`). Anything else, such as a
+/// card the learner added, falls back to the built-in iOS voice.
+final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AVAudioPlayerDelegate {
     static let shared = Speaker()
 
     @Published private(set) var isSpeaking = false
     private let synthesizer = AVSpeechSynthesizer()
+    private var player: AVAudioPlayer?
+
+    /// Text -> recording id, from `Audio/index.json`.
+    private lazy var recordings: [String: String] = {
+        guard let url = Bundle.main.url(forResource: "index", withExtension: "json", subdirectory: "Audio"),
+              let data = try? Data(contentsOf: url),
+              let map = try? JSONDecoder().decode([String: String].self, from: data) else { return [:] }
+        return map
+    }()
 
     override init() {
         super.init()
@@ -24,23 +37,56 @@ final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
     }
 
     func speak(_ text: String, accent: String = "en-US", slow: Bool = false) {
-        if synthesizer.isSpeaking { synthesizer.stopSpeaking(at: .immediate) }
+        stop()
+        if let url = recording(for: text, accent: accent), let audio = try? AVAudioPlayer(contentsOf: url) {
+            audio.delegate = self
+            audio.enableRate = true
+            audio.rate = slow ? 0.7 : 1.0
+            audio.prepareToPlay()
+            player = audio
+            if audio.play() {
+                setSpeaking(true)
+                return
+            }
+            player = nil
+        }
         let utterance = AVSpeechUtterance(string: text)
         utterance.voice = AVSpeechSynthesisVoice(language: accent) ?? AVSpeechSynthesisVoice(language: "en-US")
         utterance.rate = slow ? 0.3 : 0.45
         synthesizer.speak(utterance)
     }
 
+    private func stop() {
+        if let player = player, player.isPlaying { player.stop() }
+        player = nil
+        if synthesizer.isSpeaking { synthesizer.stopSpeaking(at: .immediate) }
+    }
+
+    private func recording(for text: String, accent: String) -> URL? {
+        let key = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard let id = recordings[key] else { return nil }
+        let prefix = accent == "en-GB" ? "uk" : "us"
+        return Bundle.main.url(forResource: "\(prefix)-\(id)", withExtension: "m4a", subdirectory: "Audio")
+    }
+
+    private func setSpeaking(_ value: Bool) {
+        DispatchQueue.main.async { self.isSpeaking = value }
+    }
+
+    func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
+        setSpeaking(false)
+    }
+
     func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didStart utterance: AVSpeechUtterance) {
-        DispatchQueue.main.async { self.isSpeaking = true }
+        setSpeaking(true)
     }
 
     func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
-        DispatchQueue.main.async { self.isSpeaking = false }
+        setSpeaking(false)
     }
 
     func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
-        DispatchQueue.main.async { self.isSpeaking = false }
+        setSpeaking(false)
     }
 }
 
