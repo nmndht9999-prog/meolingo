@@ -397,11 +397,11 @@ final class DemoRecordingTests: XCTestCase {
     }
 
     private func handleToast(wait: TimeInterval = 1.2) {
-        let alert = app.alerts.firstMatch
-        guard alert.waitForExistence(timeout: wait) else { return }
+        let ok = app.buttons["toast-ok"]
+        guard ok.waitForExistence(timeout: wait) else { return }
         mark("toast")
         pause(3)
-        tap(alert.buttons.firstMatch, "toast-ok")
+        tap(ok, "toast-ok")
         pause(0.8)
     }
 

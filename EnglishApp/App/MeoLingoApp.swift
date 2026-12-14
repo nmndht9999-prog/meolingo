@@ -37,8 +37,6 @@ struct RootView: View {
                 .tag(2)
         }
         .tint(Theme.blue700)
-        .alert(item: $store.toast) { toast in
-            Alert(title: Text(toast.title), message: Text(toast.message), dismissButton: .default(Text("Tuyệt!")))
-        }
+        .onAppear { ToastWindow.shared.install(store: store) }
     }
 }
