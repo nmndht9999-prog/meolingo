@@ -1,0 +1,353 @@
+import SwiftUI
+
+/// End-of-level test: 10 vocabulary + 10 listening + 10 speaking questions, no answers shown until the end.
+/// Passing (≥ 80%) unlocks the next level.
+struct LevelTestView: View {
+    @EnvironmentObject var store: AppStore
+    @Environment(\.dismiss) private var dismiss
+    let level: LevelInfo
+
+    private enum Item {
+        case quiz(QuizQuestion)
+        case speak(Word)
+
+        var word: Word {
+            switch self {
+            case .quiz(let q): return q.word
+            case .speak(let w): return w
+            }
+        }
+    }
+
+    private enum Phase { case intro, running, result }
+
+    static let passPercent = 80
+
+    @StateObject private var checker = PronunciationChecker()
+    @State private var phase: Phase = .intro
+    @State private var items: [Item] = []
+    @State private var index = 0
+    @State private var picked: String?
+    @State private var correct = 0
+    @State private var wrongWords: [Word] = []
+    @State private var spokenScore: Int?
+    @State private var speakTries = 0
+
+    private var percent: Int { items.isEmpty ? 0 : correct * 100 / items.count }
+    private var passed: Bool { percent >= Self.passPercent }
+
+    var body: some View {
+        ZStack {
+            Theme.bg.ignoresSafeArea()
+            switch phase {
+            case .intro: intro
+            case .running: running
+            case .result: result
+            }
+        }
+        .onDisappear { checker.cancel() }
+    }
+
+    // MARK: Intro
+
+    private var intro: some View {
+        VStack(spacing: 16) {
+            HStack {
+                Spacer()
+                Button { dismiss() } label: {
+                    Image(systemName: "xmark")
+                        .font(.system(size: 15, weight: .bold))
+                        .foregroundColor(Theme.muted)
+                        .frame(width: 36, height: 36)
+                        .background(Circle().fill(Color.white))
+                }
+            }
+            Spacer()
+            Text(level.code)
+                .font(.system(size: 34, weight: .black))
+                .foregroundColor(.white)
+                .frame(width: 90, height: 90)
+                .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(level.tint))
+            Text("Bài kiểm tra \(level.code)")
+                .font(.system(size: 28, weight: .heavy))
+                .foregroundColor(Theme.ink)
+            Text("Đạt từ \(Self.passPercent)% để mở trình độ tiếp theo.")
+                .font(.system(size: 15))
+                .foregroundColor(Theme.muted)
+            VStack(spacing: 0) {
+                introRow("📖", "10 câu từ vựng", "Chọn nghĩa, chọn từ, điền từ")
+                Divider().padding(.leading, 56)
+                introRow("🎧", "10 câu nghe", "Nghe rồi chọn từ đúng")
+                Divider().padding(.leading, 56)
+                introRow("🎤", "10 câu nói", "Đọc to từ, đạt 90% là đúng")
+            }
+            .cardStyle()
+            Text("Đáp án chỉ hiện ở cuối bài. Làm lại bao nhiêu lần cũng được.")
+                .font(.system(size: 13))
+                .foregroundColor(Theme.muted)
+                .multilineTextAlignment(.center)
+            Spacer()
+            Button("Bắt đầu") { start() }
+                .buttonStyle(ChunkyButtonStyle.orange)
+        }
+        .padding(20)
+    }
+
+    private func introRow(_ icon: String, _ title: String, _ subtitle: String) -> some View {
+        HStack(spacing: 12) {
+            Text(icon).font(.system(size: 24)).frame(width: 32)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(title).font(.system(size: 15, weight: .heavy)).foregroundColor(Theme.ink)
+                Text(subtitle).font(.system(size: 12.5)).foregroundColor(Theme.muted)
+            }
+            Spacer()
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 11)
+    }
+
+    private func start() {
+        checker.requestAuthorization { ok in
+            build(speaking: ok)
+            phase = .running
+        }
+    }
+
+    private func build(speaking: Bool) {
+        let pool = store.words(level: level.code)
+        var unique: [Word] = []
+        for w in pool.shuffled() where !unique.contains(where: { $0.en.lowercased() == w.en.lowercased() }) {
+            unique.append(w)
+        }
+        let picks = Array(unique.prefix(30))
+        let vocab = Array(picks.prefix(10))
+        let listen = Array(picks.dropFirst(10).prefix(10))
+        let speak = Array(picks.dropFirst(20).prefix(10))
+        var list: [Item] = QuizBuilder.make(words: vocab, pool: pool, kinds: [.meaning, .word, .fill]).map { Item.quiz($0) }
+        list += QuizBuilder.make(words: listen, pool: pool, kinds: [.listen]).map { Item.quiz($0) }
+        if speaking {
+            list += speak.map { Item.speak($0) }
+        } else {
+            // Without microphone permission the speaking part becomes listening questions.
+            list += QuizBuilder.make(words: speak, pool: pool, kinds: [.listen]).map { Item.quiz($0) }
+        }
+        items = list
+        index = 0
+        correct = 0
+        wrongWords = []
+        picked = nil
+        resetSpeak()
+        speakIfListening()
+    }
+
+    // MARK: Running
+
+    private var section: String {
+        guard items.indices.contains(index) else { return "" }
+        switch items[index] {
+        case .speak: return "PHẦN NÓI"
+        case .quiz(let q): return q.kind == .listen ? "PHẦN NGHE" : "PHẦN TỪ VỰNG"
+        }
+    }
+
+    @ViewBuilder
+    private var running: some View {
+        if items.indices.contains(index) {
+            VStack(spacing: 18) {
+                SessionTopBar(progress: Double(index) / Double(items.count), label: "\(index + 1)/\(items.count)") {
+                    checker.cancel()
+                    dismiss()
+                }
+                Text("\(section) · KIỂM TRA \(level.code)")
+                    .font(.system(size: 12.5, weight: .heavy))
+                    .tracking(1)
+                    .foregroundColor(Theme.orange700)
+                switch items[index] {
+                case .quiz(let q): quizView(q)
+                case .speak(let w): speakView(w)
+                }
+            }
+            .id(index)
+        }
+    }
+
+    private func quizView(_ q: QuizQuestion) -> some View {
+        VStack(spacing: 18) {
+            QuestionPrompt(question: q)
+            Spacer(minLength: 0)
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
+                ForEach(q.options, id: \.self) { option in
+                    OptionButton(text: option, state: option == picked ? .selected : .normal, fontSize: q.kind == .meaning ? 17 : 20) {
+                        picked = option
+                    }
+                }
+            }
+            .padding(.horizontal, 20)
+            Spacer(minLength: 0)
+            Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
+                record(picked == q.answer, word: q.word)
+            }
+            .buttonStyle(ChunkyButtonStyle.blue.enabled(picked != nil))
+            .disabled(picked == nil)
+            .padding(.horizontal, 20)
+            .padding(.bottom, 20)
+        }
+    }
+
+    private func speakView(_ word: Word) -> some View {
+        let listening = checker.phase == .listening
+        return VStack(spacing: 16) {
+            Text("Đọc to từ này")
+                .font(.system(size: 22, weight: .heavy))
+                .foregroundColor(Theme.ink)
+            VStack(spacing: 6) {
+                Text(word.en).font(.system(size: 38, weight: .heavy)).foregroundColor(Theme.ink)
+                if !word.ipa.isEmpty {
+                    Text(word.ipa).font(.system(size: 18)).foregroundColor(Theme.muted)
+                }
+                Text(word.vi).font(.system(size: 14.5, weight: .semibold)).foregroundColor(Theme.muted)
+            }
+            .padding(.vertical, 20)
+            .frame(maxWidth: .infinity)
+            .cardStyle(radius: 26)
+            .padding(.horizontal, 20)
+            if listening {
+                Waveform(level: checker.level).frame(height: 60).padding(.horizontal, 40)
+            } else if spokenScore != nil {
+                Label("Đã ghi âm", systemImage: "checkmark.circle.fill")
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundColor(Theme.green700)
+            }
+            Spacer(minLength: 0)
+            Button {
+                if listening {
+                    checker.stop()
+                } else {
+                    speakTries += 1
+                    checker.listen(for: word.en) { score, _ in
+                        spokenScore = max(spokenScore ?? 0, score)
+                    }
+                }
+            } label: {
+                Image(systemName: listening ? "stop.fill" : "mic.fill")
+                    .font(.system(size: 34, weight: .bold))
+                    .foregroundColor(.white)
+                    .frame(width: 86, height: 86)
+                    .background(Circle().fill(listening ? Theme.red500 : Theme.green500))
+                    .background(Circle().fill(listening ? Color(hex: "B3292E") : Theme.green700).offset(y: 5))
+            }
+            .buttonStyle(.plain)
+            .disabled(!listening && speakTries >= 2)
+            Text(speakTries >= 2 ? "Đã hết 2 lần ghi âm" : "Chạm để nói · tối đa 2 lần")
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundColor(Theme.muted)
+            Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
+                checker.cancel()
+                record((spokenScore ?? 0) >= SpeakingView.passMark, word: word)
+            }
+            .buttonStyle(ChunkyButtonStyle.blue.enabled(spokenScore != nil && !listening))
+            .disabled(spokenScore == nil || listening)
+            .padding(.horizontal, 20)
+            .padding(.bottom, 20)
+        }
+    }
+
+    private func record(_ ok: Bool, word: Word) {
+        if ok { correct += 1 } else { wrongWords.append(word) }
+        picked = nil
+        resetSpeak()
+        if index + 1 < items.count {
+            index += 1
+            speakIfListening()
+        } else {
+            store.recordLevelTest(level.code, passed: passed)
+            for w in wrongWords { store.markForReview(w.id) }
+            phase = .result
+        }
+    }
+
+    private func resetSpeak() {
+        spokenScore = nil
+        speakTries = 0
+    }
+
+    private func speakIfListening() {
+        guard items.indices.contains(index), case .quiz(let q) = items[index], q.kind == .listen else { return }
+        let text = q.word.en
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { store.speak(text, slow: false) }
+    }
+
+    // MARK: Result
+
+    private var result: some View {
+        let next = store.nextLevel(after: level.code)
+        return ScrollView {
+            VStack(spacing: 14) {
+                Image("Mascot")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 130)
+                    .padding(.top, 30)
+                Text(passed ? "Chúc mừng! 🎉" : "Chưa đạt lần này")
+                    .font(.system(size: 28, weight: .heavy))
+                    .foregroundColor(Theme.ink)
+                ZStack {
+                    ProgressRing(value: Double(percent) / 100, color: passed ? Theme.green500 : Theme.orange500, lineWidth: 12)
+                    VStack(spacing: 0) {
+                        Text("\(percent)%").font(.system(size: 28, weight: .heavy))
+                        Text("\(correct)/\(items.count) câu").font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.muted)
+                    }
+                    .foregroundColor(passed ? Theme.green700 : Theme.orange700)
+                }
+                .frame(width: 130, height: 130)
+                if passed {
+                    if let next = next {
+                        HStack(spacing: 12) {
+                            Text(next.code)
+                                .font(.system(size: 17, weight: .black))
+                                .foregroundColor(.white)
+                                .frame(width: 48, height: 48)
+                                .background(RoundedRectangle(cornerRadius: 15).fill(next.tint))
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Đã mở khoá \(next.code) · \(next.name)")
+                                    .font(.system(size: 16, weight: .heavy))
+                                    .foregroundColor(Theme.ink)
+                                Text(store.topics(level: next.code).isEmpty ? "Nội dung \(next.code) đang được soạn, sẽ có trong bản cập nhật." : "\(next.oxfordWords) từ mới đang chờ bạn")
+                                    .font(.system(size: 12.5))
+                                    .foregroundColor(Theme.muted)
+                            }
+                            Spacer()
+                        }
+                        .padding(14)
+                        .cardStyle(Theme.green50, border: Color(hex: "BCEBCF"))
+                    }
+                    Text("Bạn nhận huy hiệu Trình độ \(level.code) 🏅")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundColor(Theme.muted)
+                } else {
+                    Text("Cần đạt \(Self.passPercent)%. Các từ làm sai đã vào danh sách ôn — ôn lại rồi thử lần nữa nhé!")
+                        .font(.system(size: 14.5))
+                        .foregroundColor(Theme.muted)
+                        .multilineTextAlignment(.center)
+                }
+                if !wrongWords.isEmpty {
+                    SectionHeader(title: "Từ cần ôn", note: "\(wrongWords.count) từ")
+                    ForEach(wrongWords) { w in WordRow(word: w) }
+                }
+                Button(passed ? "Tuyệt vời!" : "Về ôn tập") { dismiss() }
+                    .buttonStyle(passed ? ChunkyButtonStyle.green : ChunkyButtonStyle.blue)
+                    .padding(.top, 8)
+                if !passed {
+                    Button("Làm lại ngay") {
+                        build(speaking: checker.authorized == true)
+                        phase = .running
+                    }
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundColor(Theme.blue700)
+                }
+            }
+            .padding(.horizontal, 20)
+            .padding(.bottom, 30)
+        }
+    }
+}

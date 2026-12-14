@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MeoLingo – App icon preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "SF Pro Text", "Segoe UI", system-ui, sans-serif; background: #DCE6F3; width: 980px; padding: 36px 40px; color: #0F1B2D; }
+  .stage { display: flex; gap: 56px; align-items: center; justify-content: center; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .caption { font-size: 15px; font-weight: 600; color: #3A4A63; }
+  .big { width: 340px; height: 340px; border-radius: 76px; overflow: hidden; box-shadow: 0 24px 50px rgba(15,27,45,.28); }
+  .big img, .ic img { width: 100%; height: 100%; display: block; }
+  .sizes { display: flex; gap: 22px; align-items: flex-end; margin-top: 18px; }
+  .sizes div { overflow: hidden; box-shadow: 0 6px 14px rgba(15,27,45,.2); }
+  .sizes img { width: 100%; height: 100%; display: block; }
+  .phone { background: #10151D; padding: 12px; border-radius: 60px; box-shadow: 0 24px 50px rgba(15,27,45,.25); }
+  .screen { width: 393px; height: 852px; border-radius: 48px; overflow: hidden; position: relative;
+            background: radial-gradient(120% 70% at 20% 10%, #FFD9B8 0%, transparent 60%), radial-gradient(110% 80% at 90% 90%, #8EC5FF 0%, transparent 60%), linear-gradient(160deg, #F7C8D9, #B9C8F5 60%, #7FA8EE); }
+  .status { position: absolute; top: 0; left: 0; right: 0; height: 54px; display: flex; justify-content: space-between; align-items: center; padding: 6px 34px 0 46px; font-weight: 600; font-size: 16px; color: #fff; }
+  .island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 124px; height: 36px; background: #000; border-radius: 20px; }
+  .battery { width: 26px; height: 12px; border: 1.5px solid currentColor; border-radius: 4px; padding: 1.5px; }
+  .battery i { display: block; height: 100%; width: 80%; background: currentColor; border-radius: 2px; }
+  .widget { position: absolute; top: 70px; left: 24px; right: 24px; height: 160px; border-radius: 26px; background: rgba(255,255,255,.35); backdrop-filter: blur(10px); }
+  .grid { position: absolute; top: 258px; left: 24px; right: 24px; display: grid; grid-template-columns: repeat(4, 64px); justify-content: space-between; row-gap: 26px; }
+  .app { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .ic { width: 64px; height: 64px; border-radius: 15px; overflow: hidden; display: grid; place-items: center; box-shadow: 0 3px 8px rgba(15,27,45,.15); }
+  .ph { background: rgba(255,255,255,.55); }
+  .ph i { width: 26px; height: 26px; border-radius: 7px; background: rgba(15,27,45,.12); }
+  .app span { font-size: 11.5px; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.35); white-space: nowrap; }
+  .app.me span { font-weight: 600; }
+  .dock { position: absolute; left: 14px; right: 14px; bottom: 22px; height: 92px; border-radius: 32px; background: rgba(255,255,255,.35); display: flex; justify-content: space-around; align-items: center; padding: 0 12px; }
+  .homebar { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 134px; height: 5px; border-radius: 3px; background: #fff; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="col">
+    <div class="caption">Icon app (1024×1024, iOS tự bo góc)</div>
+    <div class="big"><img src="../EnglishApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png"></div>
+    <div class="sizes">
+      <div style="width:120px;height:120px;border-radius:27px"><img src="../EnglishApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png"></div>
+      <div style="width:80px;height:80px;border-radius:18px"><img src="../EnglishApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png"></div>
+      <div style="width:40px;height:40px;border-radius:9px"><img src="../EnglishApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png"></div>
+    </div>
+    <div class="caption" style="font-weight:500;font-size:13px;margin-top:4px">Màn hình chính · Cài đặt · Thông báo</div>
+  </div>
+  <div class="col">
+    <div class="caption">Trên màn hình chính iPhone</div>
+    <div class="phone"><div class="screen">
+      <div class="status"><span>9:41</span><div class="island"></div><div class="battery"><i></i></div></div>
+      <div class="widget"></div>
+      <div class="grid" id="grid"></div>
+      <div class="dock"><div class="ic ph"><i></i></div><div class="ic ph"><i></i></div><div class="ic ph"><i></i></div><div class="ic ph"><i></i></div></div>
+      <div class="homebar"></div>
+    </div></div>
+  </div>
+</div>
+<script>
+  const cells = [];
+  for (let k = 0; k < 16; k++) {
+    if (k === 5) cells.push('<div class="app me"><div class="ic"><img src="../EnglishApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png"></div><span>MeoLingo</span></div>');
+    else cells.push('<div class="app"><div class="ic ph"><i></i></div><span>&nbsp;</span></div>');
+  }
+  document.getElementById('grid').innerHTML = cells.join('');
+</script>
+</body>
+</html>

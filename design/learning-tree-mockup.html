@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MeoLingo – Learning Tree mockup</title>
+<style>
+  :root {
+    --blue-900: #0B3D91; --blue-700: #1259C3; --blue-500: #2F80ED; --blue-50: #EEF5FF;
+    --green-700: #15964C; --green-500: #22B35E; --green-50: #E9F8EF;
+    --ink: #0F1B2D; --muted: #6B7A90; --line: #E6EDF7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "SF Pro Text", "Segoe UI", system-ui, sans-serif; background: #DCE6F3; padding: 36px 40px 40px; width: 980px; color: var(--ink); }
+  .stage { display: flex; gap: 66px; justify-content: center; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .caption { font-size: 15px; font-weight: 600; color: #3A4A63; }
+  .phone { background: #10151D; padding: 12px; border-radius: 60px; box-shadow: 0 24px 50px rgba(15,27,45,.25); }
+  .screen { width: 393px; height: 852px; border-radius: 48px; overflow: hidden; background: #fff; position: relative; }
+  .scroll { position: absolute; left: 0; right: 0; top: 0; }
+
+  .status { position: absolute; top: 0; left: 0; right: 0; height: 54px; background: #fff; z-index: 5;
+            display: flex; justify-content: space-between; align-items: center; padding: 6px 34px 0 46px; font-weight: 600; font-size: 16px; }
+  .island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 124px; height: 36px; background: #000; border-radius: 20px; }
+  .sys { display: flex; gap: 6px; align-items: center; }
+  .battery { width: 26px; height: 12px; border: 1.5px solid var(--ink); border-radius: 4px; padding: 1.5px; }
+  .battery i { display: block; height: 100%; width: 80%; background: var(--ink); border-radius: 2px; }
+
+  .nav { position: absolute; top: 54px; left: 0; right: 0; height: 44px; background: #fff; z-index: 5; display: flex; align-items: center; justify-content: center; }
+  .nav .back { position: absolute; left: 10px; display: flex; align-items: center; color: var(--blue-700); font-size: 17px; font-weight: 500; }
+  .nav .title { font-size: 17px; font-weight: 700; }
+  .nav .help { position: absolute; right: 18px; color: var(--blue-700); }
+
+  .content { padding: 108px 20px 22px; }
+
+  /* Hero */
+  .hero { height: 330px; border-radius: 28px; position: relative; overflow: hidden;
+          background: linear-gradient(180deg, #CFE7FF 0%, #EAF5FF 62%, #F6FBFF 100%); }
+  .hero .sun { position: absolute; right: 34px; top: 30px; width: 54px; height: 54px; border-radius: 50%; background: #FFD45C; box-shadow: 0 0 0 12px rgba(255,212,92,.25); }
+  .cloud { position: absolute; background: #fff; border-radius: 30px; opacity: .9; }
+  .cloud::before, .cloud::after { content: ""; position: absolute; background: #fff; border-radius: 50%; }
+  .c1 { width: 70px; height: 22px; left: 30px; top: 74px; } .c1::before { width: 32px; height: 32px; left: 12px; top: -16px; } .c1::after { width: 24px; height: 24px; left: 34px; top: -10px; }
+  .c2 { width: 54px; height: 18px; left: 236px; top: 112px; opacity: .7; } .c2::before { width: 26px; height: 26px; left: 10px; top: -13px; } .c2::after { width: 18px; height: 18px; left: 28px; top: -8px; }
+  .hill { position: absolute; left: -40px; right: -40px; bottom: -150px; height: 250px; border-radius: 50%; background: linear-gradient(180deg, #9ADB8A, #6FC46A); }
+  .hero .tree-big { position: absolute; left: 50%; bottom: 62px; transform: translateX(-50%); width: 210px; height: 210px; }
+  .chip { position: absolute; left: 16px; top: 16px; display: flex; align-items: center; gap: 5px; background: #fff; color: #E8730C; font-weight: 800; font-size: 14px; padding: 7px 12px; border-radius: 999px; box-shadow: 0 4px 12px rgba(15,27,45,.08); }
+  .hero .label { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; color: #fff; }
+  .hero .label b { display: block; font-size: 26px; font-weight: 800; letter-spacing: -.4px; text-shadow: 0 2px 8px rgba(21,100,40,.35); }
+  .hero .label span { font-size: 14px; font-weight: 600; opacity: .95; }
+
+  /* Cards */
+  .card { border-radius: 22px; padding: 16px; margin-top: 14px; }
+  .progress { background: var(--green-50); }
+  .row { display: flex; align-items: center; gap: 12px; }
+  .stage-ico { width: 46px; height: 46px; border-radius: 14px; background: #fff; display: grid; place-items: center; flex: none; }
+  .stage-ico svg { width: 38px; height: 38px; }
+  .progress .mid { flex: 1; }
+  .progress b { display: block; font-size: 16px; font-weight: 800; }
+  .progress small { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .gbar { height: 10px; border-radius: 10px; background: #CDEFD9; margin-top: 10px; overflow: hidden; }
+  .gbar i { display: block; height: 100%; width: 62%; border-radius: 10px; background: linear-gradient(90deg, #2CC56F, #15964C); }
+  .locked { opacity: .55; }
+
+  .today { background: var(--blue-50); border: 1px solid #DCE9FB; }
+  .today .drop { width: 46px; height: 46px; border-radius: 14px; background: #fff; display: grid; place-items: center; flex: none; color: var(--blue-500); }
+  .today b { display: block; font-size: 16px; font-weight: 800; }
+  .today small { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .btn { margin-top: 14px; height: 46px; border-radius: 15px; background: linear-gradient(145deg, var(--blue-700), #3D8EF5); color: #fff; font-weight: 800; font-size: 16px;
+         display: flex; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 8px 18px rgba(18,89,195,.25); }
+
+  .sec { display: flex; justify-content: space-between; align-items: baseline; margin: 24px 2px 10px; }
+  .sec b { font-size: 19px; font-weight: 800; letter-spacing: -.3px; }
+  .sec span { font-size: 13px; color: var(--muted); font-weight: 600; }
+
+  .week { display: flex; justify-content: space-between; padding: 14px 12px; border: 1px solid var(--line); border-radius: 22px; }
+  .day { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--muted); }
+  .day i { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-style: normal; }
+  .day.done i { background: var(--green-500); color: #fff; }
+  .day.today i { border: 2px dashed var(--blue-500); color: var(--blue-500); }
+  .day.today { color: var(--blue-700); }
+  .day.future i { background: #F1F4F9; }
+
+  .freeze { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 22px; background: #FFF6E8; margin-top: 12px; }
+  .freeze .can { font-size: 26px; }
+  .freeze b { display: block; font-size: 15px; font-weight: 800; }
+  .freeze small { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .freeze .qty { margin-left: auto; font-weight: 800; color: #E8730C; font-size: 18px; }
+
+  .stages { border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
+  .st { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-top: 1px solid var(--line); }
+  .st:first-child { border-top: 0; }
+  .st .stage-ico { background: #F4F8FD; }
+  .st .t { flex: 1; }
+  .st .t b { display: block; font-size: 15px; font-weight: 800; }
+  .st .t small { display: block; font-size: 12.5px; color: var(--muted); margin-top: 1px; }
+  .st .tag { font-size: 12px; font-weight: 800; padding: 4px 9px; border-radius: 999px; }
+  .tag.ok { background: var(--green-50); color: var(--green-700); }
+  .tag.now { background: var(--green-500); color: #fff; }
+  .tag.lock { background: #F1F4F9; color: #98A5B8; }
+  .st.current { background: #F3FBF6; }
+
+  .tabbar { position: absolute; left: 0; right: 0; bottom: 0; height: 86px; background: #fff; border-top: 1px solid var(--line);
+            display: flex; justify-content: space-around; padding-top: 9px; z-index: 5; }
+  .tab { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; color: #98A5B8; width: 110px; }
+  .tab.active { color: var(--blue-700); }
+  .homebar { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 134px; height: 5px; border-radius: 3px; background: #111; z-index: 6; }
+  svg.i { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  svg.s { width: 18px; height: 18px; }
+</style>
+</head>
+<body>
+
+<template id="app">
+  <div class="status"><span>9:41</span><div class="island"></div>
+    <div class="sys"><svg class="i s" viewBox="0 0 24 24" style="stroke-width:2.4"><path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8"/></svg><div class="battery"><i></i></div></div>
+  </div>
+  <div class="nav">
+    <div class="back"><svg class="i" viewBox="0 0 24 24" style="stroke-width:2.4"><path d="m15 5-7 7 7 7"/></svg>Home</div>
+    <div class="title">Learning Tree</div>
+    <svg class="i help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.6 9.2a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.6"/><path d="M12 17.2h.01"/></svg>
+  </div>
+
+  <div class="scroll"><div class="content">
+    <!-- Cây hiện tại -->
+    <div class="hero">
+      <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
+      <div class="hill"></div>
+      <div class="tree-big" data-stage="2"></div>
+      <div class="chip"><svg class="i s" viewBox="0 0 24 24" style="fill:#F59E0B;stroke:#E8730C"><path d="M12 22c4 0 7-2.7 7-6.8 0-3.2-2-5.6-3.6-7.2-.4 1.6-1.4 2.8-2.6 3.3.3-3.4-1.3-6.6-4.3-9.3.2 3.6-3.5 6.4-3.5 11.2C5 19.3 8 22 12 22z"/></svg>12 ngày liên tiếp</div>
+      <div class="label"><b>Cây non</b><span>Giai đoạn 2/5</span></div>
+    </div>
+
+    <!-- Tiến độ lên giai đoạn tiếp -->
+    <div class="card progress">
+      <div class="row">
+        <div class="stage-ico" data-stage="2"></div>
+        <div class="mid"><b>Còn 3 ngày lên Cây nhỏ</b><small>Ngày 12 / 15</small></div>
+        <div class="stage-ico locked" data-stage="3"></div>
+      </div>
+      <div class="gbar"><i></i></div>
+    </div>
+
+    <!-- Hôm nay -->
+    <div class="card today">
+      <div class="row">
+        <div class="drop"><svg class="i" viewBox="0 0 24 24" style="fill:rgba(47,128,237,.15)"><path d="M12 2.5S5 10 5 14.5a7 7 0 0 0 14 0C19 10 12 2.5 12 2.5z"/></svg></div>
+        <div><b>Hôm nay cây chưa được tưới</b><small>Học 1 bài hoặc ôn 10 thẻ để giữ chuỗi</small></div>
+      </div>
+      <div class="btn"><svg class="i s" viewBox="0 0 24 24" style="fill:currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>Tưới cây ngay</div>
+    </div>
+
+    <!-- Tuần này -->
+    <div class="sec"><b>Tuần này</b><span>5/7 ngày</span></div>
+    <div class="week">
+      <div class="day done"><i>✓</i>T2</div>
+      <div class="day done"><i>✓</i>T3</div>
+      <div class="day done"><i>✓</i>T4</div>
+      <div class="day done"><i>✓</i>T5</div>
+      <div class="day done"><i>✓</i>T6</div>
+      <div class="day today"><i>💧</i>Hôm nay</div>
+      <div class="day future"><i></i>CN</div>
+    </div>
+    <div class="freeze">
+      <div class="can">🪣</div>
+      <div><b>Bình tưới dự phòng</b><small>Tự giữ chuỗi nếu bạn lỡ 1 ngày</small></div>
+      <div class="qty">×1</div>
+    </div>
+
+    <!-- Các giai đoạn -->
+    <div class="sec"><b>Các giai đoạn</b><span>Phần thưởng mỗi mốc</span></div>
+    <div class="stages">
+      <div class="st"><div class="stage-ico" data-stage="1"></div><div class="t"><b>Hạt mầm</b><small>Ngày 1 · Huy hiệu Khởi đầu</small></div><span class="tag ok">Đã đạt</span></div>
+      <div class="st current"><div class="stage-ico" data-stage="2"></div><div class="t"><b>Cây non</b><small>Ngày 7 · Mở Mini Game mới</small></div><span class="tag now">Đang nuôi</span></div>
+      <div class="st"><div class="stage-ico locked" data-stage="3"></div><div class="t"><b>Cây nhỏ</b><small>Ngày 15 · +1 Bình tưới</small></div><span class="tag lock">🔒</span></div>
+      <div class="st"><div class="stage-ico locked" data-stage="4"></div><div class="t"><b>Cây lớn</b><small>Ngày 30 · Giao diện màu mới</small></div><span class="tag lock">🔒</span></div>
+      <div class="st"><div class="stage-ico locked" data-stage="5"></div><div class="t"><b>Cây ra quả</b><small>Ngày 60 · Huy hiệu Vàng</small></div><span class="tag lock">🔒</span></div>
+    </div>
+  </div></div>
+
+  <div class="tabbar">
+    <div class="tab active"><svg class="i" viewBox="0 0 24 24" style="fill:currentColor;fill-opacity:.15"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</div>
+    <div class="tab"><svg class="i" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Learning Path</div>
+    <div class="tab"><svg class="i" viewBox="0 0 24 24"><rect x="7" y="2.5" width="13" height="17" rx="2.5"/><path d="M4 6.5v12A2.5 2.5 0 0 0 6.5 21H15"/></svg>Thẻ từ</div>
+  </div>
+  <div class="homebar"></div>
+</template>
+
+<div class="stage">
+  <div class="col"><div class="caption">Bấm vào Learning Tree</div><div class="phone"><div class="screen" id="s1"></div></div></div>
+  <div class="col"><div class="caption">Lướt xuống cuối</div><div class="phone"><div class="screen" id="s2"></div></div></div>
+</div>
+
+<script>
+  // Vẽ cây theo 5 giai đoạn (viewBox 200x200, gốc ở đáy)
+  const leaf = (x, y, rx, ry, rot, c) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" fill="${c}"/>`;
+  const soil = `<ellipse cx="100" cy="186" rx="46" ry="10" fill="#8A5A3B"/><ellipse cx="100" cy="183" rx="40" ry="7" fill="#A8714B"/>`;
+  const trunk = (top, w) => `<path d="M${100 - w} 184 C${100 - w * .6} 150 ${100 - w * .4} ${top + 30} 100 ${top} C${100 + w * .4} ${top + 30} ${100 + w * .6} 150 ${100 + w} 184 Z" fill="#8B5E3C"/>`;
+  const canopy = (cy, r, dark, light) => `
+    <circle cx="${100 - r * .62}" cy="${cy + r * .18}" r="${r * .62}" fill="${dark}"/>
+    <circle cx="${100 + r * .62}" cy="${cy + r * .18}" r="${r * .62}" fill="${dark}"/>
+    <circle cx="100" cy="${cy - r * .2}" r="${r * .78}" fill="${light}"/>
+    <circle cx="${100 - r * .3}" cy="${cy - r * .35}" r="${r * .3}" fill="#7BDC8F" opacity=".7"/>`;
+  const STAGES = {
+    1: soil + `<path d="M100 182 C100 172 100 166 100 160" stroke="#3E9B4F" stroke-width="5" stroke-linecap="round" fill="none"/>`
+         + leaf(88, 156, 13, 7, -25, '#3DBE6A') + leaf(112, 156, 13, 7, 25, '#2FA55A'),
+    2: soil + `<path d="M100 182 C99 150 97 128 101 96" stroke="#3E9B4F" stroke-width="6" stroke-linecap="round" fill="none"/>`
+         + leaf(80, 150, 20, 9, -28, '#2FA55A') + leaf(121, 136, 21, 9, 26, '#3DBE6A')
+         + leaf(83, 116, 18, 8, -32, '#3DBE6A') + leaf(117, 104, 17, 8, 30, '#2FA55A') + leaf(101, 88, 10, 15, 0, '#4FD27C'),
+    3: soil + trunk(110, 9) + canopy(92, 44, '#2FA55A', '#3DBE6A'),
+    4: soil + trunk(100, 14) + canopy(78, 66, '#23914D', '#33B25F'),
+    5: soil + trunk(100, 14) + canopy(78, 66, '#23914D', '#33B25F')
+         + [[62,78],[96,52],[134,70],[118,104],[78,110],[146,96]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="7" fill="#FF6B4A"/><circle cx="${x - 2}" cy="${y - 2}" r="2" fill="#FFC2B3"/>`).join(''),
+  };
+  const svgFor = n => `<svg viewBox="0 0 200 200" width="100%" height="100%">${STAGES[n]}</svg>`;
+
+  const tpl = document.getElementById('app');
+  for (const id of ['s1', 's2']) {
+    const el = document.getElementById(id);
+    el.appendChild(tpl.content.cloneNode(true));
+    el.querySelectorAll('[data-stage]').forEach(n => n.innerHTML = svgFor(n.dataset.stage));
+  }
+  const scroll = document.querySelector('#s2 .scroll');
+  scroll.style.transform = `translateY(${-(scroll.scrollHeight - (852 - 86))}px)`;
+</script>
+</body>
+</html>

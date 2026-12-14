@@ -1,0 +1,26 @@
+name: EnglishApp
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  EnglishApp:
+    type: application
+    platform: iOS
+    sources: [EnglishApp]
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishapp.learn
+        PRODUCT_NAME: EnglishApp
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "MeoLingo"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "MeoLingo cần micro để nghe bạn phát âm và chấm điểm Luyện nói."
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "MeoLingo nhận dạng giọng nói ngay trên máy để chấm điểm phát âm của bạn."
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

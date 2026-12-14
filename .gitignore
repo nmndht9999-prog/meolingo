@@ -1,0 +1,11 @@
+# Sinh tự động bởi XcodeGen / Xcode
+*.xcodeproj/
+build/
+DerivedData/
+Payload/
+*.ipa
+.DS_Store
+xcuserdata/
+
+# File PDF gốc của Oxford: chỉ dùng để tạo data/oxford-words.json, không đưa lên GitHub
+data/oxford-source/

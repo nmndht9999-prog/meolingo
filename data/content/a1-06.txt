@@ -1,0 +1,95 @@
+# MeoLingo – nội dung A1: miêu tả, mức độ & tần suất
+@level A1
+
+@topic describing | Describing Things | Miêu tả sự vật | 📏 | 14A3B8
+@lesson Big and small | To và nhỏ
+big | /bɪɡ/ | adj. | to, lớn | They live in a big house. | Họ sống trong một ngôi nhà to. | 🐘
+small | /smɑːl/ | adj. | nhỏ | I have a small bag. | Tôi có một cái túi nhỏ. | 🐭
+long | /lɑːŋ/ | adj. | dài | It is a long way to school. | Đường đến trường rất dài. | 🛣️
+high | /haɪ/ | adj. | cao (vật, độ cao) | The mountain is very high. | Ngọn núi rất cao. | 🏔️
+little | /ˈlɪt̬.əl/ | adj., det. | nhỏ bé; một chút | I have a little sister. | Tôi có một em gái nhỏ. | 🐣
+new | /nuː/ | adj. | mới | I need new shoes. | Tôi cần giày mới. | 🆕
+modern | /ˈmɑː.dɚn/ | adj. | hiện đại | It is a modern building. | Đó là một tòa nhà hiện đại. | 🏙️
+@lesson Easy or difficult? | Dễ hay khó?
+cheap | /tʃiːp/ | adj. | rẻ | This T-shirt is very cheap. | Chiếc áo phông này rất rẻ. | 🏷️
+expensive | /ɪkˈspen.sɪv/ | adj. | đắt | The hotel is too expensive. | Khách sạn quá đắt. | 💸
+easy | /ˈiː.zi/ | adj. | dễ | The test was easy. | Bài kiểm tra dễ. | 😎
+difficult | /ˈdɪf.ə.kəlt/ | adj. | khó | English grammar can be difficult. | Ngữ pháp tiếng Anh có thể khó. | 🧗
+fast | /fæst/ | adj., adv. | nhanh (tốc độ) | He runs very fast. | Anh ấy chạy rất nhanh. | 🏎️
+slow | /sloʊ/ | adj. | chậm | The bus is slow today. | Hôm nay xe buýt chạy chậm. | 🐢
+quick | /kwɪk/ | adj. | nhanh chóng (trong ít thời gian) | Can I ask a quick question? | Tôi hỏi nhanh một câu được không? | ⚡
+@lesson Hot and cold | Nóng và lạnh
+hot | /hɑːt/ | adj. | nóng | The soup is very hot. | Súp rất nóng. | 🔥
+cold | /koʊld/ | adj., n. | lạnh; cảm lạnh | It is cold today. | Hôm nay trời lạnh. | 🥶
+warm | /wɔːrm/ | adj. | ấm | Wear a warm coat. | Mặc áo khoác ấm vào. | 🧣
+cool | /kuːl/ | adj. | mát; ngầu | It is cool in the evening. | Buổi tối trời mát. | 😎
+full | /fʊl/ | adj. | đầy; no | The bus is full. | Xe buýt đã đầy. | 🈵
+free | /friː/ | adj. | rảnh; miễn phí; tự do | Are you free tomorrow? | Mai bạn có rảnh không? | 🆓
+dirty | /ˈdɝː.t̬i/ | adj. | bẩn | My shoes are dirty. | Giày tôi bẩn. | 🧽
+dangerous | /ˈdeɪn.dʒɚ.əs/ | adj. | nguy hiểm | This road is dangerous at night. | Con đường này nguy hiểm vào ban đêm. | ⚠️
+hard | /hɑːrd/ | adj., adv. | khó; cứng; chăm chỉ | She works very hard. | Cô ấy làm việc rất chăm chỉ. | 🪨
+@lesson Right or wrong? | Đúng hay sai?
+right | /raɪt/ | adj., n. | đúng; bên phải | You are right. | Bạn nói đúng. | ✔️
+wrong | /rɑːŋ/ | adj. | sai | That answer is wrong. | Câu trả lời đó sai. | ✖️
+correct | /kəˈrekt/ | adj., v. | chính xác; sửa lỗi | All your answers are correct. | Tất cả câu trả lời của bạn đều chính xác. | ✅
+true | /truː/ | adj. | đúng sự thật | Is it true? | Điều đó có thật không? | 💯
+false | /fɑːls/ | adj. | sai, không đúng sự thật | Read and choose true or false. | Đọc và chọn đúng hay sai. | 🚫
+same | /seɪm/ | adj. | giống nhau, cùng | We are in the same class. | Chúng tôi học cùng lớp. | 👯
+different | /ˈdɪf.ɚ.ənt/ | adj. | khác biệt, khác nhau | My two sisters are very different. | Hai chị em tôi rất khác nhau. | 🔀
+similar | /ˈsɪm.ə.lɚ/ | adj. | tương tự | Our bags are similar. | Túi của chúng tôi giống nhau. | 🟰
+difference | /ˈdɪf.ɚ.əns/ | n. | sự khác nhau | What is the difference between them? | Chúng khác nhau ở điểm nào? | ↔️
+@lesson Important things | Điều quan trọng
+important | /ɪmˈpɔːr.tənt/ | adj. | quan trọng | Family is important to me. | Gia đình rất quan trọng với tôi. | ❗
+possible | /ˈpɑː.sə.bəl/ | adj. | có thể | Is it possible to go by train? | Có thể đi bằng tàu không? | 🔓
+real | /riːl/ | adj. | thật | Is that a real diamond? | Đó có phải kim cương thật không? | 💎
+useful | /ˈjuːs.fəl/ | adj. | hữu ích | This app is very useful. | Ứng dụng này rất hữu ích. | 🛠️
+main | /meɪn/ | adj. | chính | This is the main road. | Đây là đường chính. | 🎯
+common | /ˈkɑː.mən/ | adj. | phổ biến, thông thường | Nguyen is a common name. | Nguyễn là một họ phổ biến. | 👥
+local | /ˈloʊ.kəl/ | adj. | (thuộc) địa phương | We buy food at the local market. | Chúng tôi mua đồ ăn ở chợ địa phương. | 📍
+natural | /ˈnætʃ.ɚ.əl/ | adj. | tự nhiên | I like natural colours. | Tôi thích màu sắc tự nhiên. | 🍃
+large | /lɑːrdʒ/ | adj. | rộng, lớn (kích cỡ) | A large coffee, please. | Cho tôi một cà phê cỡ lớn. | 🥤
+@lesson Rich and poor | Giàu và nghèo
+rich | /rɪtʃ/ | adj. | giàu | He wants to be rich. | Anh ấy muốn giàu có. | 💰
+poor | /pʊr/ | adj. | nghèo; tội nghiệp | They help poor families. | Họ giúp đỡ các gia đình nghèo. | 🥺
+extra | /ˈek.strə/ | adj. | thêm, phụ | Can I have an extra pillow? | Tôi xin thêm một cái gối được không? | ➕
+final | /ˈfaɪ.nəl/ | adj., n. | cuối cùng; trận chung kết | This is the final question. | Đây là câu hỏi cuối cùng. | 🏁
+personal | /ˈpɝː.sən.əl/ | adj. | cá nhân | This is my personal phone. | Đây là điện thoại cá nhân của tôi. | 🔐
+positive | /ˈpɑː.zə.t̬ɪv/ | adj. | tích cực; khẳng định | Try to be positive. | Hãy cố gắng tích cực lên. | ➕
+negative | /ˈneɡ.ə.t̬ɪv/ | adj. | tiêu cực; phủ định | Write the negative form of the verb. | Viết dạng phủ định của động từ. | ➖
+quiet | /ˈkwaɪ.ət/ | adj. | yên tĩnh | The library is quiet. | Thư viện yên tĩnh. | 🤫
+@lesson Best and last | Nhất và cuối
+best | /best/ | adj. | tốt nhất, giỏi nhất | She is my best friend. | Cô ấy là bạn thân nhất của tôi. | 🏆
+better | /ˈbet̬.ɚ/ | adj. | tốt hơn | I feel better today. | Hôm nay tôi thấy khỏe hơn. | 📈
+last | /læst/ | det., adj. | cuối cùng; trước (vừa qua) | I saw him last week. | Tôi gặp anh ấy tuần trước. | 🔚
+next | /nekst/ | adj., adv. | tiếp theo; sau | See you next week. | Hẹn gặp tuần sau. | ⏩
+favourite | /ˈfeɪ.vɚ.ɪt/ | adj., n. | yêu thích nhất | What is your favourite food? | Món ăn bạn thích nhất là gì? | ⭐
+friendly | /ˈfrend.li/ | adj. | thân thiện | The people here are very friendly. | Người ở đây rất thân thiện. | 🤗
+
+@topic how-often | How Often & How Much | Tần suất & mức độ | ⏱️ | 7C4DEB
+@lesson Always or never? | Luôn luôn hay không bao giờ?
+always | /ˈɑːl.weɪz/ | adv. | luôn luôn | I always drink milk in the morning. | Buổi sáng tôi luôn uống sữa. | 🔁
+usually | /ˈjuː.ʒu.ə.li/ | adv. | thường thường | I usually walk to work. | Tôi thường đi bộ đi làm. | 🚶
+often | /ˈɑːf.ən/ | adv. | thường xuyên | Do you often go to the cinema? | Bạn có hay đi xem phim không? | 🔂
+sometimes | /ˈsʌm.taɪmz/ | adv. | thỉnh thoảng | Sometimes I cook dinner. | Thỉnh thoảng tôi nấu bữa tối. | 🎲
+never | /ˈnev.ɚ/ | adv. | không bao giờ | I never eat meat. | Tôi không bao giờ ăn thịt. | 🚫
+ever | /ˈev.ɚ/ | adv. | đã từng, bao giờ | Have you ever been to Japan? | Bạn đã bao giờ đến Nhật chưa? | ❔
+again | /əˈɡen/ | adv. | lại, lần nữa | Please say it again. | Làm ơn nói lại lần nữa. | 🔄
+also | /ˈɑːl.soʊ/ | adv. | cũng | She also plays the piano. | Cô ấy cũng chơi piano. | ➕
+@lesson Very and really | Rất và thật sự
+very | /ˈver.i/ | adv. | rất | It is very hot today. | Hôm nay rất nóng. | 🔝
+really | /ˈriː.ə.li/ | adv. | thật sự | I really like your dress. | Tôi thật sự thích chiếc váy của bạn. | 💖
+quite | /kwaɪt/ | adv. | khá | The test was quite easy. | Bài kiểm tra khá dễ. | 👌
+too | /tuː/ | adv. | quá; cũng | This bag is too heavy. | Cái túi này nặng quá. | 🏋️
+just | /dʒʌst/ | adv. | vừa mới; chỉ | I just got home. | Tôi vừa về đến nhà. | ⏱️
+only | /ˈoʊn.li/ | adv., adj. | chỉ; duy nhất | I have only one pen. | Tôi chỉ có một cây bút. | ☝️
+still | /stɪl/ | adv. | vẫn còn | Are you still at work? | Bạn vẫn còn ở chỗ làm à? | ⏸️
+even | /ˈiː.vən/ | adv. | thậm chí | He works even on Sunday. | Anh ấy làm việc thậm chí cả Chủ nhật. | ‼️
+@lesson Maybe, probably | Có lẽ, chắc là
+probably | /ˈprɑː.bə.bli/ | adv. | có lẽ, chắc là | It will probably rain tomorrow. | Mai chắc là trời sẽ mưa. | 🌦️
+maybe | /ˈmeɪ.bi/ | adv. | có thể, có lẽ | Maybe we can meet on Friday. | Có lẽ mình gặp nhau thứ Sáu được. | 🤷
+quickly | /ˈkwɪk.li/ | adv. | một cách nhanh chóng | Come here quickly! | Lại đây nhanh lên! | 💨
+however | /haʊˈev.ɚ/ | adv. | tuy nhiên | It was cold. However, we went out. | Trời lạnh. Tuy nhiên, chúng tôi vẫn ra ngoài. | ↩️
+else | /els/ | adv. | khác, nữa | What else do you need? | Bạn còn cần gì nữa không? | ➕
+enough | /ɪˈnʌf/ | det., adv. | đủ | We have enough food. | Chúng ta có đủ đồ ăn. | ✅
+sure | /ʃʊr/ | adj. | chắc chắn | Are you sure? | Bạn có chắc không? | 👍
+ready | /ˈred.i/ | adj. | sẵn sàng | Dinner is ready! | Bữa tối xong rồi! | 🍽️

@@ -1,0 +1,105 @@
+# MeoLingo – nội dung A1: trường lớp, học tiếng Anh
+@level A1
+
+@topic school | School & Study | Trường lớp & học tập | 🎒 | 2F80ED
+@lesson At school | Ở trường
+class | /klæs/ | n. | lớp học; giờ học | Our class has thirty students. | Lớp chúng tôi có ba mươi học sinh. | 🧑‍🏫
+classroom | /ˈklæs.ruːm/ | n. | phòng học | The classroom is on the second floor. | Phòng học ở tầng hai. | 🏫
+college | /ˈkɑː.lɪdʒ/ | n. | trường cao đẳng | My brother is at college. | Anh tôi đang học cao đẳng. | 🎓
+university | /ˌjuː.nəˈvɝː.sə.t̬i/ | n. | trường đại học | She studies at a university in Hanoi. | Cô ấy học đại học ở Hà Nội. | 🏛️
+student | /ˈstuː.dənt/ | n. | học sinh, sinh viên | He is a good student. | Cậu ấy là học sinh giỏi. | 🧑‍🎓
+teacher | /ˈtiː.tʃɚ/ | n. | giáo viên | Our teacher is very kind. | Cô giáo chúng tôi rất hiền. | 👩‍🏫
+teach | /tiːtʃ/ | v. | dạy | My mum teaches maths. | Mẹ tôi dạy toán. | 📐
+learn | /lɝːn/ | v. | học (để biết) | I want to learn English. | Tôi muốn học tiếng Anh. | 🧠
+@lesson Subjects and exams | Môn học và kỳ thi
+study | /ˈstʌd.i/ | v., n. | học, nghiên cứu | I study for two hours every evening. | Tối nào tôi cũng học hai tiếng. | 📖
+lesson | /ˈles.ən/ | n. | bài học, buổi học | The lesson starts at eight. | Buổi học bắt đầu lúc tám giờ. | 📝
+exam | /ɪɡˈzæm/ | n. | kỳ thi | I have an exam tomorrow. | Mai tôi có bài thi. | 📄
+test | /test/ | n., v. | bài kiểm tra | We have a spelling test on Friday. | Thứ Sáu chúng tôi kiểm tra chính tả. | ✍️
+course | /kɔːrs/ | n. | khóa học | I am taking an English course. | Tôi đang học một khóa tiếng Anh. | 🗂️
+subject | /ˈsʌb.dʒekt/ | n. | môn học; chủ đề | My favourite subject is music. | Môn học tôi thích nhất là âm nhạc. | 📚
+science | /ˈsaɪ.əns/ | n. | khoa học | We do experiments in science class. | Chúng tôi làm thí nghiệm trong giờ khoa học. | 🔬
+history | /ˈhɪs.t̬ɚ.i/ | n. | lịch sử | I love history lessons. | Tôi rất thích giờ lịch sử. | 🏺
+@lesson Learning well | Học tốt
+geography | /dʒiˈɑː.ɡrə.fi/ | n. | địa lý | In geography we learn about countries. | Trong giờ địa lý chúng tôi học về các nước. | 🌐
+art | /ɑːrt/ | n. | nghệ thuật; môn mỹ thuật | She is good at art. | Cô ấy giỏi mỹ thuật. | 🖼️
+dictionary | /ˈdɪk.ʃə.ner.i/ | n. | từ điển | Look up the word in a dictionary. | Tra từ đó trong từ điển. | 📕
+language | /ˈlæŋ.ɡwɪdʒ/ | n. | ngôn ngữ | How many languages do you speak? | Bạn nói được mấy ngôn ngữ? | 🗣️
+mistake | /mɪˈsteɪk/ | n. | lỗi, sai lầm | Everyone makes mistakes. | Ai cũng mắc lỗi. | 🙈
+practise | /ˈpræk.tɪs/ | v. | luyện tập (động từ) | I practise English every day. | Ngày nào tôi cũng luyện tiếng Anh. | 🔁
+practice | /ˈpræk.tɪs/ | n. | sự luyện tập (danh từ) | Speaking needs a lot of practice. | Nói cần luyện tập nhiều. | 🎯
+skill | /skɪl/ | n. | kỹ năng | Listening is an important skill. | Nghe là một kỹ năng quan trọng. | 🛠️
+@lesson On my desk | Trên bàn học
+desk | /desk/ | n. | bàn học, bàn làm việc | My books are on the desk. | Sách của tôi ở trên bàn. | 🪑
+pen | /pen/ | n. | bút mực | Can I borrow your pen? | Cho tôi mượn bút được không? | 🖊️
+pencil | /ˈpen.səl/ | n. | bút chì | Write your name in pencil. | Viết tên bằng bút chì nhé. | ✏️
+paper | /ˈpeɪ.pɚ/ | n. | giấy | I need a piece of paper. | Tôi cần một tờ giấy. | 📃
+book | /bʊk/ | n. | quyển sách | I am reading a good book. | Tôi đang đọc một quyển sách hay. | 📘
+letter | /ˈlet̬.ɚ/ | n. | lá thư; chữ cái | A is the first letter. | A là chữ cái đầu tiên. | ✉️
+page | /peɪdʒ/ | n. | trang | Open your books at page ten. | Mở sách trang mười. | 📄
+list | /lɪst/ | n. | danh sách | I made a shopping list. | Tôi đã viết danh sách đồ cần mua. | 📋
+
+@topic english | Learning English | Học tiếng Anh | 📝 | 14A3B8
+@lesson Words and sentences | Từ và câu
+word | /wɝːd/ | n. | từ (vựng) | What does this word mean? | Từ này nghĩa là gì? | 🔤
+sentence | /ˈsen.təns/ | n. | câu | Write a sentence with this word. | Viết một câu với từ này. | 🧾
+spell | /spel/ | v. | đánh vần | How do you spell your name? | Tên bạn đánh vần thế nào? | 🔡
+spelling | /ˈspel.ɪŋ/ | n. | chính tả | Check your spelling. | Kiểm tra chính tả nhé. | 🅰️
+paragraph | /ˈper.ə.ɡræf/ | n. | đoạn văn | Read the first paragraph. | Đọc đoạn văn đầu tiên. | 📑
+phrase | /freɪz/ | n. | cụm từ | Learn these useful phrases. | Học những cụm từ hữu ích này. | 💬
+text | /tekst/ | n., v. | văn bản; tin nhắn | Read the text and answer the questions. | Đọc văn bản và trả lời câu hỏi. | 📜
+meaning | /ˈmiː.nɪŋ/ | n. | nghĩa | What is the meaning of this word? | Nghĩa của từ này là gì? | 🔎
+@lesson Reading a text | Đọc bài
+article | /ˈɑːr.t̬ɪ.kəl/ | n. | bài báo | I read an article about food. | Tôi đọc một bài báo về ẩm thực. | 📰
+title | /ˈtaɪ.t̬əl/ | n. | tiêu đề | What is the title of the book? | Tiêu đề cuốn sách là gì? | 🏷️
+topic | /ˈtɑː.pɪk/ | n. | chủ đề | Today's topic is the family. | Chủ đề hôm nay là gia đình. | 🗂️
+section | /ˈsek.ʃən/ | n. | phần, mục | Read section two. | Đọc phần hai. | 📂
+statement | /ˈsteɪt.mənt/ | n. | câu phát biểu | Is this statement true or false? | Câu này đúng hay sai? | 🗒️
+dialogue | /ˈdaɪ.ə.lɑːɡ/ | n. | đoạn hội thoại | Listen to the dialogue. | Nghe đoạn hội thoại. | 🎧
+conversation | /ˌkɑːn.vɚˈseɪ.ʃən/ | n. | cuộc trò chuyện | We had a long conversation. | Chúng tôi đã trò chuyện rất lâu. | 🗣️
+detail | /ˈdiː.teɪl/ | n. | chi tiết | Tell me more details. | Kể thêm chi tiết cho tôi nghe. | 🔍
+@lesson Understanding | Hiểu bài
+mean | /miːn/ | v. | có nghĩa là | What does "cat" mean? | "Cat" nghĩa là gì? | ❓
+explain | /ɪkˈspleɪn/ | v. | giải thích | Can you explain it again? | Bạn giải thích lại được không? | 🧑‍🏫
+understand | /ˌʌn.dɚˈstænd/ | v. | hiểu | I don't understand. | Tôi không hiểu. | 💡
+describe | /dɪˈskraɪb/ | v. | miêu tả | Describe your best friend. | Hãy miêu tả bạn thân của bạn. | 🖌️
+description | /dɪˈskrɪp.ʃən/ | n. | sự miêu tả, bài miêu tả | Write a short description of your room. | Viết một đoạn miêu tả ngắn về phòng bạn. | 📝
+discuss | /dɪˈskʌs/ | v. | thảo luận | Discuss the question with your partner. | Thảo luận câu hỏi với bạn cùng nhóm. | 👥
+example | /ɪɡˈzæm.pəl/ | n. | ví dụ | Can you give me an example? | Bạn cho tôi một ví dụ được không? | 💡
+information | /ˌɪn.fɚˈmeɪ.ʃən/ | n. | thông tin | I need more information. | Tôi cần thêm thông tin. | ℹ️
+@lesson Notes and results | Ghi chú và kết quả
+note | /noʊt/ | n. | ghi chú; mảnh giấy nhắn | I left a note on the table. | Tôi để lại mảnh giấy nhắn trên bàn. | 🗒️
+repeat | /rɪˈpiːt/ | v. | lặp lại, nhắc lại | Listen and repeat. | Nghe và nhắc lại. | 🔂
+chart | /tʃɑːrt/ | n. | biểu đồ, bảng | Look at the chart on page five. | Nhìn biểu đồ ở trang năm. | 📊
+fact | /fækt/ | n. | sự thật, dữ kiện | Here are some facts about elephants. | Đây là vài sự thật về loài voi. | 📌
+form | /fɔːrm/ | n. | mẫu đơn; dạng | Please fill in this form. | Vui lòng điền vào mẫu đơn này. | 🧾
+result | /rɪˈzʌlt/ | n. | kết quả | I got my test result today. | Hôm nay tôi nhận kết quả kiểm tra. | 📈
+read | /riːd/ | v. | đọc | I read the news every morning. | Sáng nào tôi cũng đọc tin tức. | 👓
+reading | /ˈriː.dɪŋ/ | n. | việc đọc; bài đọc | Reading is my hobby. | Đọc sách là sở thích của tôi. | 📚
+@lesson Speaking and writing | Nói và viết
+write | /raɪt/ | v. | viết | Write your answer here. | Viết câu trả lời vào đây. | ✍️
+writing | /ˈraɪ.t̬ɪŋ/ | n. | việc viết; bài viết | Her writing is very clear. | Chữ viết của cô ấy rất rõ ràng. | 🖋️
+reader | /ˈriː.dɚ/ | n. | người đọc | He is a fast reader. | Anh ấy đọc rất nhanh. | 🧑‍💻
+writer | /ˈraɪ.t̬ɚ/ | n. | nhà văn, người viết | My favourite writer is Nguyen Nhat Anh. | Nhà văn tôi thích nhất là Nguyễn Nhật Ánh. | ✒️
+speak | /spiːk/ | v. | nói (một ngôn ngữ), phát biểu | Do you speak English? | Bạn có nói tiếng Anh không? | 🗣️
+talk | /tɑːk/ | v. | nói chuyện | We talk on the phone every day. | Ngày nào chúng tôi cũng nói chuyện điện thoại. | 📞
+say | /seɪ/ | v. | nói (ra lời) | What did you say? | Bạn vừa nói gì? | 💬
+tell | /tel/ | v. | kể, bảo | Tell me about your family. | Kể cho tôi về gia đình bạn. | 🗨️
+@lesson Checking your work | Kiểm tra bài
+remember | /rɪˈmem.bɚ/ | v. | nhớ | I can't remember his name. | Tôi không nhớ tên anh ấy. | 🧠
+forget | /fɚˈɡet/ | v. | quên | Don't forget your homework. | Đừng quên bài tập về nhà. | 🫥
+check | /tʃek/ | v. | kiểm tra | Check your answers again. | Kiểm tra lại câu trả lời nhé. | ☑️
+choose | /tʃuːz/ | v. | chọn | Choose the correct answer. | Chọn câu trả lời đúng. | 👉
+compare | /kəmˈper/ | v. | so sánh | Compare your answers with a partner. | So sánh câu trả lời với bạn cùng nhóm. | ⚖️
+complete | /kəmˈpliːt/ | v., adj. | hoàn thành; đầy đủ | Complete the sentences. | Hoàn thành các câu sau. | 🏁
+improve | /ɪmˈpruːv/ | v. | cải thiện | I want to improve my English. | Tôi muốn cải thiện tiếng Anh. | 📈
+success | /səkˈses/ | n. | sự thành công | Hard work brings success. | Chăm chỉ mang lại thành công. | 🏆
+@lesson Problems and reasons | Vấn đề và lý do
+problem | /ˈprɑː.bləm/ | n. | vấn đề | No problem! | Không thành vấn đề! | 🧩
+reason | /ˈriː.zən/ | n. | lý do | Tell me the reason. | Nói cho tôi lý do. | ❔
+advice | /ədˈvaɪs/ | n. | lời khuyên | Can you give me some advice? | Bạn cho tôi vài lời khuyên được không? | 🧭
+situation | /ˌsɪtʃ.uˈeɪ.ʃən/ | n. | tình huống | What do you say in this situation? | Bạn nói gì trong tình huống này? | 🎬
+rule | /ruːl/ | n. | quy tắc, luật lệ | Learn the grammar rule. | Học quy tắc ngữ pháp. | 📏
+point | /pɔɪnt/ | n., v. | điểm; ý; chỉ tay | You get one point for each answer. | Mỗi câu trả lời được một điểm. | 👉
+part | /pɑːrt/ | n. | phần | Listen to part one. | Nghe phần một. | 🧩
+piece | /piːs/ | n. | mảnh, miếng | Can I have a piece of cake? | Cho tôi một miếng bánh được không? | 🍰

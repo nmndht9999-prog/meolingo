@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MeoLingo – Mini Game mockup</title>
+<style>
+  :root {
+    --blue-700: #1259C3; --blue-500: #2F80ED; --blue-50: #EEF5FF;
+    --green-700: #15964C; --green-500: #22B35E; --green-50: #E9F8EF;
+    --purple-900: #4B23B5; --purple-700: #6D3FE0; --purple-500: #8B5CF6; --purple-50: #F2EDFF;
+    --orange-700: #D96A00; --red-500: #EF5350; --red-50: #FDECEC;
+    --ink: #0F1B2D; --muted: #6B7A90; --line: #E6EDF7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "SF Pro Text", "Segoe UI", system-ui, sans-serif; background: #DCE6F3; padding: 36px 40px 40px; width: 1440px; color: var(--ink); }
+  .stage { display: flex; gap: 48px; justify-content: center; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .caption { font-size: 15px; font-weight: 600; color: #3A4A63; }
+  .phone { background: #10151D; padding: 12px; border-radius: 60px; box-shadow: 0 24px 50px rgba(15,27,45,.25); }
+  .screen { width: 393px; height: 852px; border-radius: 48px; overflow: hidden; background: #F8F7FE; position: relative; }
+  .status { position: absolute; top: 0; left: 0; right: 0; height: 54px; z-index: 6; display: flex; justify-content: space-between; align-items: center; padding: 6px 34px 0 46px; font-weight: 600; font-size: 16px; }
+  .island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 124px; height: 36px; background: #000; border-radius: 20px; }
+  .sys { display: flex; gap: 6px; align-items: center; }
+  .battery { width: 26px; height: 12px; border: 1.5px solid var(--ink); border-radius: 4px; padding: 1.5px; }
+  .battery i { display: block; height: 100%; width: 80%; background: var(--ink); border-radius: 2px; }
+  .homebar { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 134px; height: 5px; border-radius: 3px; background: #111; z-index: 10; }
+  svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  svg.s { width: 18px; height: 18px; }
+
+  /* ---------- Hub ---------- */
+  .nav { position: absolute; top: 54px; left: 0; right: 0; height: 46px; display: flex; align-items: center; }
+  .nav .back { margin-left: 10px; color: var(--blue-700); display: flex; align-items: center; font-size: 17px; }
+  .nav .title { position: absolute; left: 0; right: 0; text-align: center; font-size: 17px; font-weight: 700; }
+  .wrap { position: absolute; top: 104px; left: 20px; right: 20px; }
+  .daily { border-radius: 26px; padding: 18px; color: #fff; position: relative; overflow: hidden;
+           background: linear-gradient(145deg, var(--purple-900), var(--purple-700) 55%, #A47BFF); box-shadow: 0 14px 28px rgba(109,63,224,.30); }
+  .daily::before { content: ""; position: absolute; width: 170px; height: 170px; border-radius: 50%; right: -50px; top: -70px; background: rgba(255,255,255,.10); }
+  .daily small { font-size: 12px; font-weight: 800; letter-spacing: 1px; opacity: .85; }
+  .daily b { display: block; font-size: 22px; font-weight: 800; margin-top: 4px; letter-spacing: -.3px; }
+  .daily p { font-size: 13.5px; opacity: .9; margin-top: 4px; }
+  .daily .row { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; position: relative; z-index: 1; }
+  .daily .timer { font-size: 13px; font-weight: 700; background: rgba(255,255,255,.16); padding: 6px 10px; border-radius: 999px; }
+  .daily .play { background: #fff; color: var(--purple-700); font-weight: 800; font-size: 15px; padding: 10px 18px; border-radius: 14px; display: flex; align-items: center; gap: 6px; }
+  .daily .big { position: absolute; right: 18px; top: 14px; font-size: 44px; z-index: 1; }
+  .sec { display: flex; justify-content: space-between; align-items: baseline; margin: 20px 2px 10px; }
+  .sec b { font-size: 19px; font-weight: 800; }
+  .sec span { font-size: 13px; color: var(--muted); font-weight: 600; }
+  .games { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .g { border-radius: 22px; padding: 14px; height: 176px; position: relative; display: flex; flex-direction: column; overflow: hidden; }
+  .g .art { width: 56px; height: 56px; border-radius: 18px; display: grid; place-items: center; font-size: 30px; background: rgba(255,255,255,.7); }
+  .g b { font-size: 16.5px; font-weight: 800; margin-top: 12px; }
+  .g p { font-size: 12.5px; color: #44536A; margin-top: 2px; line-height: 1.35; }
+  .g .best { margin-top: auto; font-size: 12px; font-weight: 800; display: flex; align-items: center; gap: 4px; }
+  .g.lock { background: #F1F3F8 !important; } .g.lock .art { filter: grayscale(1); opacity: .5; } .g.lock b, .g.lock p { color: #8A97AA; }
+  .lk { position: absolute; top: 14px; right: 14px; color: #9AA7B8; }
+  .tabbar { position: absolute; left: 0; right: 0; bottom: 0; height: 86px; background: #fff; border-top: 1px solid var(--line); display: flex; justify-content: space-around; padding-top: 9px; z-index: 7; }
+  .tab { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; color: #98A5B8; width: 110px; }
+  .tab.active { color: var(--blue-700); } .tab svg.i { width: 26px; height: 26px; }
+
+  /* ---------- Game common ---------- */
+  .gtop { position: absolute; top: 60px; left: 18px; right: 18px; display: flex; align-items: center; justify-content: space-between; }
+  .x { width: 36px; height: 36px; border-radius: 50%; background: #fff; display: grid; place-items: center; color: var(--muted); box-shadow: 0 2px 8px rgba(15,27,45,.06); }
+  .hud { display: flex; gap: 8px; }
+  .hp { display: flex; align-items: center; gap: 5px; background: #fff; border-radius: 999px; padding: 7px 12px; font-weight: 800; font-size: 14px; box-shadow: 0 2px 8px rgba(15,27,45,.06); }
+  .gname { position: absolute; top: 112px; left: 0; right: 0; text-align: center; }
+  .gname small { font-size: 12.5px; font-weight: 800; letter-spacing: 1px; color: var(--purple-700); }
+  .gname b { display: block; font-size: 15px; color: var(--muted); font-weight: 600; margin-top: 4px; }
+  .tbar { position: absolute; top: 166px; left: 20px; right: 20px; height: 10px; border-radius: 10px; background: #E6E1F7; overflow: hidden; }
+  .tbar i { display: block; height: 100%; border-radius: 10px; background: linear-gradient(90deg, #FFB443, #F08A0C); }
+
+  /* Match pairs */
+  .pairs { position: absolute; top: 196px; left: 20px; right: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .t { height: 66px; border-radius: 18px; background: #fff; display: grid; place-items: center; font-size: 17px; font-weight: 800; border: 2px solid #E8E4F6;
+       box-shadow: 0 4px 0 #E2DCF5; text-align: center; padding: 0 8px; }
+  .t.vi { font-weight: 700; color: #3A4A63; font-size: 16px; }
+  .t.sel { border-color: var(--blue-500); background: var(--blue-50); color: var(--blue-700); box-shadow: 0 4px 0 #BFD8F8; }
+  .t.done { background: var(--green-50); border-color: #BDE8CD; color: #7FB894; box-shadow: none; opacity: .7; }
+  .t.bad { background: var(--red-50); border-color: #F6B8B7; color: #D93A37; box-shadow: 0 4px 0 #F6C3C2; transform: rotate(-2deg); }
+  .combo { position: absolute; top: 682px; left: 0; right: 0; text-align: center; }
+  .combo span { display: inline-flex; align-items: center; gap: 6px; background: linear-gradient(145deg, #FFB443, #F08A0C); color: #fff; font-weight: 800; padding: 9px 16px; border-radius: 999px; box-shadow: 0 6px 14px rgba(240,138,12,.3); }
+  .gfoot { position: absolute; bottom: 44px; left: 20px; right: 20px; text-align: center; font-size: 13px; color: var(--muted); font-weight: 600; }
+
+  /* Unscramble */
+  .clue { position: absolute; top: 196px; left: 20px; right: 20px; background: #fff; border-radius: 26px; padding: 20px; text-align: center; box-shadow: 0 12px 28px rgba(109,63,224,.10); }
+  .clue .em { font-size: 56px; }
+  .clue .vi { font-size: 22px; font-weight: 800; margin-top: 6px; }
+  .clue .hintline { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .clue .spk { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; color: var(--purple-700); background: var(--purple-50); font-weight: 800; font-size: 13.5px; padding: 8px 12px; border-radius: 12px; }
+  .slots { position: absolute; top: 470px; left: 0; right: 0; display: flex; justify-content: center; gap: 5px; }
+  .slot { width: 33px; height: 44px; border-radius: 11px; display: grid; place-items: center; font-size: 22px; font-weight: 800; }
+  .slot.f { background: var(--purple-700); color: #fff; box-shadow: 0 4px 0 var(--purple-900); }
+  .slot.e { background: #fff; border: 2px dashed #CFC5EE; }
+  .letters { position: absolute; top: 560px; left: 30px; right: 30px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .l { width: 54px; height: 58px; border-radius: 16px; background: #fff; display: grid; place-items: center; font-size: 24px; font-weight: 800; color: var(--purple-900);
+       border: 2px solid #E8E4F6; box-shadow: 0 5px 0 #DCD3F3; }
+  .l.used { background: #EEEAF8; color: transparent; box-shadow: none; border-color: #EEEAF8; }
+  .tools { position: absolute; bottom: 44px; left: 20px; right: 20px; display: flex; gap: 10px; }
+  .tool { flex: 1; height: 50px; border-radius: 16px; display: flex; align-items: center; justify-content: center; gap: 6px; font-weight: 800; font-size: 15px; background: #fff; color: #5A6A82; border: 2px solid var(--line); }
+  .tool.p { background: linear-gradient(145deg, var(--purple-700), var(--purple-500)); color: #fff; border: 0; box-shadow: 0 5px 0 var(--purple-900); flex: 1.3; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="col"><div class="caption">1 · Sảnh Mini Game</div><div class="phone"><div class="screen" id="a"></div></div></div>
+  <div class="col"><div class="caption">2 · Ghép đôi: nối từ với nghĩa</div><div class="phone"><div class="screen" id="b"></div></div></div>
+  <div class="col"><div class="caption">3 · Xếp chữ: sắp chữ cái thành từ</div><div class="phone"><div class="screen" id="c"></div></div></div>
+</div>
+
+<script>
+  const I = {
+    play: '<path d="M7 4.5v15l12-7.5z" fill="currentColor"/>', lock: '<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    x: '<path d="M6 6l12 12M18 6 6 18"/>', back: '<path d="m15 5-7 7 7 7"/>',
+    vol: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+    bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',
+    shuffle: '<path d="M16 4h4v4M4 20 20 4M20 16v4h-4M15 15l5 5M4 4l5 5"/>', undo: '<path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/>',
+  };
+  const svg = (k, c = 'i') => `<svg class="${c}" viewBox="0 0 24 24">${I[k]}</svg>`;
+  const status = `<div class="status"><span>9:41</span><div class="island"></div>
+      <div class="sys"><svg class="i s" viewBox="0 0 24 24" style="stroke-width:2.4"><path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8"/></svg><div class="battery"><i></i></div></div></div><div class="homebar"></div>`;
+  const HEART = '<svg class="i s" viewBox="0 0 24 24" style="fill:#EF5350;stroke:#EF5350"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
+  const STAR = '<svg class="i s" viewBox="0 0 24 24" style="fill:#FFC83D;stroke:#E09A00"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>';
+  const CLOCK = '<svg class="i s" viewBox="0 0 24 24" style="color:#F08A0C"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>';
+
+  /* 1 — hub */
+  const game = (bg, art, name, desc, best, lock) => `<div class="g ${lock ? 'lock' : ''}" style="background:${bg}">
+      ${lock ? `<span class="lk">${svg('lock', 'i s')}</span>` : ''}<div class="art">${art}</div><b>${name}</b><p>${desc}</p>
+      <div class="best">${lock ? `<span style="color:#8A97AA">🔒 ${lock}</span>` : `${STAR}<span>Kỷ lục: ${best}</span>`}</div></div>`;
+  document.getElementById('a').innerHTML = status + `
+    <div class="nav"><div class="back">${svg('back')}Home</div><div class="title">Mini Game</div></div>
+    <div class="wrap">
+      <div class="daily"><div class="big">🏆</div><small>THỬ THÁCH HÔM NAY</small><b>Ghép đôi siêu tốc</b><p>Ghép 12 cặp từ trong 60 giây<br>Dùng từ bạn đã học trong tuần</p>
+        <div class="row"><span class="timer">⏳ Còn 8 giờ</span><span class="play">${svg('play', 'i s')}Chơi ngay</span></div></div>
+      <div class="sec"><b>Trò chơi</b><span>Dùng 186 từ của bạn</span></div>
+      <div class="games">
+        ${game('#EEF5FF', '🧩', 'Ghép đôi', 'Nối từ tiếng Anh với nghĩa', '24 cặp')}
+        ${game('#FFF3E3', '🔤', 'Xếp chữ', 'Sắp chữ cái thành từ đúng', '18 từ')}
+        ${game('#E9F8EF', '🎧', 'Nghe & chọn', 'Nghe từ, chọn hình đúng', '15/15')}
+        ${game('#F2EDFF', '⚡', 'Đúng hay Sai', 'Lướt nhanh trong 60 giây', '', 'Mở ở Cây nhỏ')}
+      </div>
+    </div>
+    <div class="tabbar">
+      <div class="tab active"><svg class="i" viewBox="0 0 24 24" style="fill:currentColor;fill-opacity:.15"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</div>
+      <div class="tab"><svg class="i" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Learning Path</div>
+      <div class="tab"><svg class="i" viewBox="0 0 24 24"><rect x="7" y="2.5" width="13" height="17" rx="2.5"/><path d="M4 6.5v12A2.5 2.5 0 0 0 6.5 21H15"/></svg>Thẻ từ</div>
+    </div>`;
+
+  /* 2 — match pairs */
+  const T = (txt, cls = '') => `<div class="t ${cls}">${txt}</div>`;
+  document.getElementById('b').innerHTML = status + `
+    <div class="gtop"><div class="x">${svg('x', 'i s')}</div>
+      <div class="hud"><span class="hp">${CLOCK}0:42</span><span class="hp">${STAR}120</span></div></div>
+    <div class="gname"><small>GHÉP ĐÔI</small><b>Chạm 1 từ rồi chạm nghĩa của nó</b></div>
+    <div class="tbar"><i style="width:70%"></i></div>
+    <div class="pairs">
+      ${T('breakfast', 'done')}${T('bữa sáng', 'vi done')}
+      ${T('commute', 'sel')}${T('thức dậy', 'vi bad')}
+      ${T('wake up')}${T('đi làm, đi học', 'vi')}
+      ${T('quarter', 'done')}${T('15 phút', 'vi done')}
+      ${T('nap')}${T('giấc ngủ ngắn', 'vi')}
+      ${T('brush')}${T('chải (răng)', 'vi')}
+    </div>
+    <div class="combo"><span>🔥 Combo x3 · +30 điểm</span></div>
+    <div class="gfoot">Ghép sai trừ 3 giây · Còn 4/6 cặp</div>`;
+
+  /* 3 — unscramble */
+  const word = 'BREAKFAST', filled = 5;
+  const order = ['T', 'A', 'S', 'F', 'R', 'K', 'B', 'E', 'A'];
+  const used = [false, false, false, false, true, true, true, true, true]; // B R E A K already placed
+  document.getElementById('c').innerHTML = status + `
+    <div class="gtop"><div class="x">${svg('x', 'i s')}</div>
+      <div class="hud"><span class="hp">${HEART}${HEART}${HEART}</span><span class="hp">${STAR}80</span></div></div>
+    <div class="gname"><small>XẾP CHỮ · TỪ 5/10</small><b>Sắp các chữ cái thành từ đúng</b></div>
+    <div class="tbar" style="background:#E6E1F7"><i style="width:50%;background:linear-gradient(90deg,#A47BFF,#6D3FE0)"></i></div>
+    <div class="clue"><div class="em">🍳</div><div class="vi">bữa sáng</div><div class="hintline">Danh từ · 9 chữ cái</div>
+      <span class="spk">${svg('vol', 'i s')}Nghe phát âm</span></div>
+    <div class="slots">${[...word].map((ch, i) => i < filled ? `<div class="slot f">${ch}</div>` : `<div class="slot e"></div>`).join('')}</div>
+    <div class="letters">${order.map((ch, i) => `<div class="l ${used[i] ? 'used' : ''}">${ch}</div>`).join('')}</div>
+    <div class="tools"><div class="tool">${svg('undo', 'i s')}Xóa</div><div class="tool">${svg('shuffle', 'i s')}Trộn</div><div class="tool p">${svg('bulb', 'i s')}Gợi ý (2)</div></div>`;
+</script>
+</body>
+</html>

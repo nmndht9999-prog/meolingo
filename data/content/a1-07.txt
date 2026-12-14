@@ -1,0 +1,133 @@
+# MeoLingo – nội dung A1: thị trấn, thiên nhiên, du lịch
+@level A1
+
+@topic town | Around Town | Quanh thành phố | 🏙️ | 2F80ED
+@lesson City and town | Thành phố và thị trấn
+city | /ˈsɪt̬.i/ | n. | thành phố | Hanoi is a big city. | Hà Nội là một thành phố lớn. | 🌆
+town | /taʊn/ | n. | thị trấn | I grew up in a small town. | Tôi lớn lên ở một thị trấn nhỏ. | 🏘️
+village | /ˈvɪl.ɪdʒ/ | n. | ngôi làng | My grandma lives in a village. | Bà tôi sống ở một ngôi làng. | 🛖
+street | /striːt/ | n. | con phố | The street is full of shops. | Con phố đầy cửa hàng. | 🛍️
+road | /roʊd/ | n. | con đường | Be careful when you cross the road. | Cẩn thận khi qua đường nhé. | 🛣️
+centre | /ˈsen.t̬ɚ/ | n. | trung tâm | The hotel is in the city centre. | Khách sạn ở trung tâm thành phố. | 🎯
+traffic | /ˈtræf.ɪk/ | n. | giao thông, xe cộ | There is a lot of traffic today. | Hôm nay đường đông xe. | 🚦
+police | /pəˈliːs/ | n. | cảnh sát | Call the police! | Gọi cảnh sát đi! | 👮
+@lesson Places to go | Những nơi để đến
+bank | /bæŋk/ | n. | ngân hàng | I need to go to the bank. | Tôi cần đến ngân hàng. | 🏦
+cafe | /kæfˈeɪ/ | n. | quán cà phê | Let's meet at the cafe. | Mình gặp nhau ở quán cà phê nhé. | ☕
+cinema | /ˈsɪn.ə.mə/ | n. | rạp chiếu phim | We went to the cinema last night. | Tối qua chúng tôi đi rạp chiếu phim. | 🎬
+museum | /mjuːˈziː.əm/ | n. | bảo tàng | The museum is open every day. | Bảo tàng mở cửa hằng ngày. | 🏛️
+library | /ˈlaɪ.brer.i/ | n. | thư viện | I borrow books from the library. | Tôi mượn sách ở thư viện. | 📚
+hotel | /hoʊˈtel/ | n. | khách sạn | Our hotel is near the beach. | Khách sạn của chúng tôi gần biển. | 🏨
+theatre | /ˈθiː.ə.t̬ɚ/ | n. | nhà hát | We saw a play at the theatre. | Chúng tôi xem một vở kịch ở nhà hát. | 🎭
+supermarket | /ˈsuː.pɚˌmɑːr.kɪt/ | n. | siêu thị | I buy milk at the supermarket. | Tôi mua sữa ở siêu thị. | 🛒
+@lesson More places | Thêm địa điểm
+market | /ˈmɑːr.kɪt/ | n. | chợ | The market opens at six in the morning. | Chợ mở cửa lúc sáu giờ sáng. | 🧺
+shop | /ʃɑːp/ | n., v. | cửa hàng; mua sắm | There is a shoe shop near my house. | Gần nhà tôi có một cửa hàng giày. | 🏪
+club | /klʌb/ | n. | câu lạc bộ | I joined a chess club. | Tôi tham gia câu lạc bộ cờ vua. | ♟️
+gym | /dʒɪm/ | n. | phòng tập thể dục | I go to the gym after work. | Tôi đến phòng gym sau giờ làm. | 🏋️
+pool | /puːl/ | n. | hồ bơi | The hotel has a big pool. | Khách sạn có hồ bơi lớn. | 🏊
+park | /pɑːrk/ | n. | công viên | Children play in the park. | Trẻ con chơi trong công viên. | 🌳
+station | /ˈsteɪ.ʃən/ | n. | nhà ga, trạm | The train station is near here. | Ga tàu ở gần đây. | 🚉
+building | /ˈbɪl.dɪŋ/ | n. | tòa nhà | That building has fifty floors. | Tòa nhà kia có năm mươi tầng. | 🏢
+@lesson North, south, east, west | Các hướng
+north | /nɔːrθ/ | n., adj. | phía bắc | Sapa is in the north of Vietnam. | Sa Pa ở phía bắc Việt Nam. | ⬆️
+south | /saʊθ/ | n., adj. | phía nam | It is warm in the south. | Miền nam trời ấm áp. | ⬇️
+east | /iːst/ | n., adj. | phía đông | The sun comes up in the east. | Mặt trời mọc ở phía đông. | ➡️
+west | /west/ | n., adj. | phía tây | The sun goes down in the west. | Mặt trời lặn ở phía tây. | ⬅️
+map | /mæp/ | n. | bản đồ | Can you show me on the map? | Bạn chỉ cho tôi trên bản đồ được không? | 🗺️
+address | /ˈæd.res/ | n. | địa chỉ | What is your address? | Địa chỉ của bạn là gì? | 🏠
+capital | /ˈkæp.ə.t̬əl/ | n. | thủ đô; chữ in hoa | Hanoi is the capital of Vietnam. | Hà Nội là thủ đô của Việt Nam. | 🏛️
+country | /ˈkʌn.tri/ | n. | đất nước; nông thôn | Which country are you from? | Bạn đến từ nước nào? | 🌏
+@lesson The world | Thế giới
+world | /wɝːld/ | n. | thế giới | I want to travel around the world. | Tôi muốn du lịch vòng quanh thế giới. | 🌍
+area | /ˈer.i.ə/ | n. | khu vực | This area is very quiet. | Khu vực này rất yên tĩnh. | 📍
+place | /pleɪs/ | n. | nơi, chỗ | This is a nice place to live. | Đây là một nơi tốt để sống. | 📌
+space | /speɪs/ | n. | không gian; chỗ trống; vũ trụ | There is no space in my bag. | Túi tôi hết chỗ rồi. | 🚀
+land | /lænd/ | n., v. | đất liền; hạ cánh | The plane will land at five. | Máy bay sẽ hạ cánh lúc năm giờ. | 🛬
+
+@topic home-life | Home Life | Cuộc sống ở nhà | 🏡 | D9468A
+@lesson At home | Ở nhà
+flat | /flæt/ | n. | căn hộ (cách nói Anh-Anh) | We live in a flat on the tenth floor. | Chúng tôi sống ở căn hộ tầng mười. | 🏢
+bath | /bæθ/ | n. | bồn tắm; việc tắm bồn | The baby has a bath every evening. | Tối nào em bé cũng được tắm. | 🛁
+toilet | /ˈtɔɪ.lət/ | n. | nhà vệ sinh | Where is the toilet, please? | Xin hỏi nhà vệ sinh ở đâu? | 🚻
+downstairs | /ˌdaʊnˈsterz/ | adv. | ở tầng dưới | The kitchen is downstairs. | Bếp ở tầng dưới. | ⬇️
+upstairs | /ʌpˈsterz/ | adv. | ở tầng trên | My bedroom is upstairs. | Phòng ngủ của tôi ở tầng trên. | ⬆️
+night | /naɪt/ | n. | đêm, buổi tối | I read before bed every night. | Tối nào tôi cũng đọc sách trước khi ngủ. | 🌃
+routine | /ruːˈtiːn/ | n. | thói quen hằng ngày | My morning routine is very simple. | Thói quen buổi sáng của tôi rất đơn giản. | 🔁
+break | /breɪk/ | n., v. | giờ nghỉ; làm vỡ | Let's take a break. | Mình nghỉ giải lao chút nhé. | ☕
+
+@topic nature | Nature & Animals | Thiên nhiên & con vật | 🌿 | 22B35E
+@lesson The weather | Thời tiết
+weather | /ˈweð.ɚ/ | n. | thời tiết | The weather is nice today. | Hôm nay thời tiết đẹp. | 🌤️
+rain | /reɪn/ | n., v. | mưa | Take an umbrella. It may rain. | Mang ô theo nhé. Trời có thể mưa. | 🌧️
+snow | /snoʊ/ | n., v. | tuyết | The children play in the snow. | Bọn trẻ chơi trong tuyết. | ❄️
+sun | /sʌn/ | n. | mặt trời | The sun is very hot today. | Hôm nay mặt trời rất gắt. | ☀️
+sunny | /ˈsʌn.i/ | adj. | nắng | It is a sunny day. | Hôm nay trời nắng. | 🌞
+ice | /aɪs/ | n. | nước đá, băng | Do you want ice in your drink? | Bạn có muốn cho đá vào đồ uống không? | 🧊
+air | /er/ | n. | không khí | The air in the mountains is clean. | Không khí trên núi trong lành. | 🌬️
+fire | /faɪr/ | n. | lửa; đám cháy | We sat around the fire. | Chúng tôi ngồi quanh đống lửa. | 🔥
+@lesson Sea and mountains | Biển và núi
+beach | /biːtʃ/ | n. | bãi biển | Let's go to the beach. | Mình đi biển đi. | 🏖️
+sea | /siː/ | n. | biển | The sea is blue and calm. | Biển xanh và lặng. | 🌊
+river | /ˈrɪv.ɚ/ | n. | dòng sông | The Red River goes through Hanoi. | Sông Hồng chảy qua Hà Nội. | 🏞️
+mountain | /ˈmaʊn.tən/ | n. | ngọn núi | We climbed a mountain. | Chúng tôi đã leo một ngọn núi. | ⛰️
+island | /ˈaɪ.lənd/ | n. | hòn đảo | Phu Quoc is a beautiful island. | Phú Quốc là một hòn đảo đẹp. | 🏝️
+tree | /triː/ | n. | cái cây | There is a big tree in our garden. | Trong vườn nhà tôi có một cái cây to. | 🌳
+flower | /ˈflaʊ.ɚ/ | n. | bông hoa | She gave me a flower. | Cô ấy tặng tôi một bông hoa. | 🌼
+plant | /plænt/ | n., v. | cây (trồng); trồng | Water the plant every day. | Tưới cây mỗi ngày nhé. | 🪴
+@lesson Animals | Con vật
+animal | /ˈæn.ɪ.məl/ | n. | con vật, động vật | What is your favourite animal? | Con vật bạn thích nhất là gì? | 🐾
+bird | /bɝːd/ | n. | con chim | A bird is singing in the tree. | Một con chim đang hót trên cây. | 🐦
+cat | /kæt/ | n. | con mèo | The cat is sleeping on the sofa. | Con mèo đang ngủ trên ghế sofa. | 🐱
+dog | /dɑːɡ/ | n. | con chó | I walk my dog every evening. | Tối nào tôi cũng dắt chó đi dạo. | 🐶
+cow | /kaʊ/ | n. | con bò | The cow gives us milk. | Con bò cho chúng ta sữa. | 🐄
+horse | /hɔːrs/ | n. | con ngựa | Can you ride a horse? | Bạn có biết cưỡi ngựa không? | 🐴
+pig | /pɪɡ/ | n. | con lợn | The farmer has ten pigs. | Bác nông dân có mười con lợn. | 🐖
+sheep | /ʃiːp/ | n. | con cừu | The sheep are eating grass. | Đàn cừu đang ăn cỏ. | 🐑
+@lesson Wild animals and farms | Thú hoang và nông trại
+elephant | /ˈel.ə.fənt/ | n. | con voi | An elephant is a very big animal. | Voi là con vật rất to. | 🐘
+lion | /ˈlaɪ.ən/ | n. | con sư tử | The lion is sleeping in the sun. | Con sư tử đang ngủ dưới nắng. | 🦁
+snake | /sneɪk/ | n. | con rắn | I am afraid of snakes. | Tôi sợ rắn. | 🐍
+mouse | /maʊs/ | n. | con chuột; chuột máy tính | A mouse ran into the kitchen. | Một con chuột chạy vào bếp. | 🐭
+farm | /fɑːrm/ | n. | nông trại | My uncle works on a farm. | Chú tôi làm việc ở nông trại. | 🚜
+farmer | /ˈfɑːr.mɚ/ | n. | nông dân | The farmer grows rice. | Người nông dân trồng lúa. | 👨‍🌾
+grow | /ɡroʊ/ | v. | lớn lên; trồng | Children grow very fast. | Trẻ con lớn rất nhanh. | 🌱
+star | /stɑːr/ | n. | ngôi sao | I can see a star in the sky. | Tôi thấy một ngôi sao trên trời. | ⭐
+
+@topic travel | Travel | Du lịch | ✈️ | F08A0C
+@lesson Going on holiday | Đi nghỉ
+travel | /ˈtræv.əl/ | v., n. | đi du lịch, đi lại | I love to travel. | Tôi thích đi du lịch. | 🧳
+trip | /trɪp/ | n. | chuyến đi (ngắn) | We took a trip to Ha Long Bay. | Chúng tôi làm một chuyến đi Vịnh Hạ Long. | 🚐
+journey | /ˈdʒɝː.ni/ | n. | hành trình | The journey takes three hours. | Hành trình mất ba tiếng. | 🛤️
+holiday | /ˈhɑː.lə.deɪ/ | n. | kỳ nghỉ; ngày lễ | Where did you go on holiday? | Kỳ nghỉ bạn đã đi đâu? | 🏝️
+tourist | /ˈtʊr.ɪst/ | n. | khách du lịch | Many tourists visit Hoi An. | Nhiều khách du lịch đến Hội An. | 📸
+visitor | /ˈvɪz.ɪ.t̬ɚ/ | n. | khách tham quan, khách đến thăm | The museum has many visitors. | Bảo tàng có nhiều khách tham quan. | 🚶
+passport | /ˈpæs.pɔːrt/ | n. | hộ chiếu | Don't forget your passport. | Đừng quên hộ chiếu nhé. | 🛂
+@lesson By car, by plane | Đi ô tô, đi máy bay
+car | /kɑːr/ | n. | ô tô | My dad drives a red car. | Bố tôi lái một chiếc ô tô màu đỏ. | 🚗
+taxi | /ˈtæk.si/ | n. | xe taxi | Let's take a taxi. | Mình đi taxi đi. | 🚕
+boat | /boʊt/ | n. | con thuyền | We went to the island by boat. | Chúng tôi ra đảo bằng thuyền. | ⛵
+plane | /pleɪn/ | n. | máy bay | The plane leaves at nine. | Máy bay cất cánh lúc chín giờ. | ✈️
+flight | /flaɪt/ | n. | chuyến bay | Our flight is two hours late. | Chuyến bay của chúng tôi trễ hai tiếng. | 🛫
+airport | /ˈer.pɔːrt/ | n. | sân bay | I will meet you at the airport. | Tôi sẽ đón bạn ở sân bay. | 🛄
+ticket | /ˈtɪk.ɪt/ | n. | vé | I bought two tickets for the train. | Tôi đã mua hai vé tàu. | 🎫
+bicycle | /ˈbaɪ.sɪ.kəl/ | n. | xe đạp | She goes to school by bicycle. | Cô ấy đi học bằng xe đạp. | 🚲
+@lesson On the road | Trên đường
+bike | /baɪk/ | n. | xe đạp; xe máy (nói tắt) | I ride my bike to work. | Tôi đạp xe đi làm. | 🚴
+ride | /raɪd/ | v. | đi (xe), cưỡi | Can you ride a motorbike? | Bạn biết đi xe máy không? | 🏍️
+driver | /ˈdraɪ.vɚ/ | n. | tài xế, người lái xe | The bus driver is very friendly. | Bác tài xe buýt rất thân thiện. | 🧑‍✈️
+kilometre | /kɪˈlɑː.mə.t̬ɚ/ | n. | ki-lô-mét | The beach is five kilometres away. | Bãi biển cách đây năm cây số. | 📏
+metre | /ˈmiː.t̬ɚ/ | n. | mét | The pool is fifty metres long. | Hồ bơi dài năm mươi mét. | 📐
+mile | /maɪl/ | n. | dặm (khoảng 1,6 km) | The town is ten miles from here. | Thị trấn cách đây mười dặm. | 🛣️
+far | /fɑːr/ | adj., adv. | xa | Is the station far from here? | Nhà ga có xa đây không? | 🔭
+arrive | /əˈraɪv/ | v. | đến nơi | We arrive in Hue at six. | Chúng tôi đến Huế lúc sáu giờ. | 🏁
+@lesson Coming and going | Đi và về
+leave | /liːv/ | v. | rời đi; để lại | The bus leaves in ten minutes. | Mười phút nữa xe buýt rời bến. | 🚪
+stay | /steɪ/ | v., n. | ở lại; lưu trú | We stayed at a small hotel. | Chúng tôi ở một khách sạn nhỏ. | 🛏️
+return | /rɪˈtɝːn/ | v., n. | quay lại; trả lại | I will return next month. | Tháng sau tôi sẽ quay lại. | 🔙
+wait | /weɪt/ | v. | chờ, đợi | Please wait here. | Vui lòng đợi ở đây. | ⏳
+miss | /mɪs/ | v. | lỡ; nhớ (ai đó) | Hurry, or we will miss the train! | Nhanh lên, không là lỡ tàu đấy! | 😩
+fly | /flaɪ/ | v. | bay; đi máy bay | We fly to Da Nang tomorrow. | Mai chúng tôi bay ra Đà Nẵng. | 🕊️
+way | /weɪ/ | n. | đường đi; cách | Can you tell me the way to the station? | Bạn chỉ giúp tôi đường đến nhà ga? | 🧭
+carry | /ˈker.i/ | v. | mang, xách | Can you carry this bag for me? | Bạn xách giúp tôi cái túi này được không? | 🎒
+vacation | /veɪˈkeɪ.ʃən/ | n. | kỳ nghỉ (tiếng Mỹ) | We are on vacation in Thailand. | Chúng tôi đang đi nghỉ ở Thái Lan. | 🌴

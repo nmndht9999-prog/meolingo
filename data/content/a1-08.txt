@@ -1,0 +1,79 @@
+# MeoLingo – nội dung A1: món ăn, mua sắm, quần áo
+@level A1
+
+@topic meals | Fruit & Meals | Trái cây & bữa ăn | 🍲 | E5484D
+@lesson Fruit and vegetables | Trái cây và rau củ
+fruit | /fruːt/ | n. | trái cây | I eat fruit every day. | Ngày nào tôi cũng ăn trái cây. | 🍇
+apple | /ˈæp.əl/ | n. | quả táo | An apple a day is good for you. | Mỗi ngày một quả táo rất tốt cho bạn. | 🍎
+banana | /bəˈnæn.ə/ | n. | quả chuối | Monkeys love bananas. | Khỉ rất thích chuối. | 🍌
+carrot | /ˈker.ət/ | n. | củ cà rốt | Rabbits eat carrots. | Thỏ ăn cà rốt. | 🥕
+onion | /ˈʌn.jən/ | n. | củ hành | Cut the onion into small pieces. | Thái hành thành miếng nhỏ. | 🧅
+potato | /pəˈteɪ.t̬oʊ/ | n. | khoai tây | I like fried potatoes. | Tôi thích khoai tây chiên. | 🥔
+tomato | /təˈmeɪ.t̬oʊ/ | n. | cà chua | Put a tomato in the salad. | Cho một quả cà chua vào món salad. | 🍅
+pepper | /ˈpep.ɚ/ | n. | hạt tiêu; ớt chuông | Add salt and pepper. | Thêm muối và hạt tiêu. | 🌶️
+@lesson What's for lunch? | Trưa nay ăn gì?
+lunch | /lʌntʃ/ | n. | bữa trưa | We have lunch at twelve. | Chúng tôi ăn trưa lúc mười hai giờ. | 🍱
+meal | /miːl/ | n. | bữa ăn | Breakfast is the most important meal. | Bữa sáng là bữa ăn quan trọng nhất. | 🍽️
+dish | /dɪʃ/ | n. | món ăn; cái đĩa | Pho is a famous Vietnamese dish. | Phở là món ăn Việt Nam nổi tiếng. | 🍜
+salad | /ˈsæl.əd/ | n. | món salad, rau trộn | I want a chicken salad. | Tôi muốn một đĩa salad gà. | 🥗
+sandwich | /ˈsæn.wɪtʃ/ | n. | bánh mì kẹp | She made a cheese sandwich. | Cô ấy làm một chiếc bánh mì kẹp phô mai. | 🥪
+soup | /suːp/ | n. | món súp, canh | This soup is too salty. | Canh này mặn quá. | 🥣
+pizza | /ˈpiːt.sə/ | n. | bánh pizza | Let's order a pizza. | Mình gọi pizza đi. | 🍕
+cooking | /ˈkʊk.ɪŋ/ | n. | việc nấu ăn; món nấu | My mother's cooking is the best. | Món mẹ tôi nấu là ngon nhất. | 👩‍🍳
+@lesson Sweet and salty | Ngọt và mặn
+cake | /keɪk/ | n. | bánh ngọt | We made a cake for her birthday. | Chúng tôi làm bánh cho sinh nhật cô ấy. | 🎂
+chocolate | /ˈtʃɑːk.lət/ | n. | sô-cô-la | Children love chocolate. | Trẻ con thích sô-cô-la. | 🍫
+ice cream | /ˌaɪs ˈkriːm/ | n. | kem (ăn) | Do you want some ice cream? | Bạn có muốn ăn kem không? | 🍨
+butter | /ˈbʌt̬.ɚ/ | n. | bơ (từ sữa) | I put butter on my bread. | Tôi phết bơ lên bánh mì. | 🧈
+cheese | /tʃiːz/ | n. | phô mai | Mice love cheese. | Chuột rất thích phô mai. | 🧀
+sugar | /ˈʃʊɡ.ɚ/ | n. | đường | No sugar in my coffee, please. | Cà phê của tôi đừng cho đường nhé. | 🍬
+salt | /sɑːlt/ | n. | muối | Pass me the salt, please. | Đưa giúp tôi lọ muối. | 🧂
+@lesson At the restaurant | Ở nhà hàng
+waiter | /ˈweɪ.t̬ɚ/ | n. | người phục vụ bàn | The waiter brought our food. | Người phục vụ mang đồ ăn ra cho chúng tôi. | 🤵
+beer | /bɪr/ | n. | bia | My dad drinks beer with his friends. | Bố tôi uống bia với bạn. | 🍺
+wine | /waɪn/ | n. | rượu vang | A glass of red wine, please. | Cho tôi một ly vang đỏ. | 🍷
+bottle | /ˈbɑː.t̬əl/ | n. | cái chai | I drink a bottle of water every day. | Mỗi ngày tôi uống một chai nước. | 🍾
+glass | /ɡlæs/ | n. | cái ly; thủy tinh | Can I have a glass of milk? | Cho tôi một ly sữa được không? | 🥛
+prepare | /prɪˈper/ | v. | chuẩn bị | I prepare dinner every evening. | Tối nào tôi cũng chuẩn bị bữa tối. | 🔪
+cut | /kʌt/ | v. | cắt | Cut the cake into eight pieces. | Cắt bánh thành tám miếng. | ✂️
+fill | /fɪl/ | v. | làm đầy, đổ đầy | Fill the bottle with water. | Đổ đầy nước vào chai. | 🫗
+
+@topic shopping | Shopping & Money | Mua sắm & tiền bạc | 🛍️ | 7C4DEB
+@lesson Money | Tiền
+money | /ˈmʌn.i/ | n. | tiền | I don't have much money. | Tôi không có nhiều tiền. | 💰
+dollar | /ˈdɑː.lɚ/ | n. | đô la | It costs ten dollars. | Nó giá mười đô la. | 💵
+euro | /ˈjʊr.oʊ/ | n. | đồng euro | The ticket is twenty euros. | Vé giá hai mươi euro. | 💶
+pound | /paʊnd/ | n. | đồng bảng Anh; pao (cân) | This book costs five pounds. | Cuốn sách này giá năm bảng. | 💷
+cent | /sent/ | n. | xu (1/100 đô la) | A pen costs ninety cents. | Một cây bút giá chín mươi xu. | 🪙
+price | /praɪs/ | n. | giá | The price is too high. | Giá cao quá. | 🏷️
+cost | /kɑːst/ | v., n. | có giá; chi phí | How much does it cost? | Cái này giá bao nhiêu? | 💲
+pay | /peɪ/ | v. | trả tiền | Can I pay by card? | Tôi trả bằng thẻ được không? | 💳
+@lesson Going shopping | Đi mua sắm
+buy | /baɪ/ | v. | mua | I want to buy a new phone. | Tôi muốn mua điện thoại mới. | 🛒
+sell | /sel/ | v. | bán | They sell fruit at the market. | Họ bán trái cây ở chợ. | 🧑‍🌾
+shopping | /ˈʃɑː.pɪŋ/ | n. | việc mua sắm | I go shopping on Saturday. | Tôi đi mua sắm vào thứ Bảy. | 🛍️
+customer | /ˈkʌs.tə.mɚ/ | n. | khách hàng | The shop has many customers. | Cửa hàng có nhiều khách. | 🧑‍💼
+bag | /bæɡ/ | n. | cái túi | Do you need a bag? | Bạn có cần túi không? | 👜
+box | /bɑːks/ | n. | cái hộp | Put the toys in the box. | Cất đồ chơi vào hộp nhé. | 📦
+card | /kɑːrd/ | n. | thẻ; tấm thiệp | I sent her a birthday card. | Tôi gửi cô ấy một tấm thiệp sinh nhật. | 💳
+product | /ˈprɑː.dʌkt/ | n. | sản phẩm | This shop sells local products. | Cửa hàng này bán sản phẩm địa phương. | 🧴
+
+@topic clothes | Clothes | Quần áo | 👗 | D9468A
+@lesson What to wear | Mặc gì đây
+coat | /koʊt/ | n. | áo khoác dài | Put on your coat. It's cold. | Mặc áo khoác vào. Trời lạnh đấy. | 🧥
+dress | /dres/ | n. | váy liền | She wore a blue dress. | Cô ấy mặc một chiếc váy xanh. | 👗
+hat | /hæt/ | n. | cái mũ | Wear a hat in the sun. | Đội mũ khi đi nắng nhé. | 👒
+jacket | /ˈdʒæk.ɪt/ | n. | áo khoác ngắn | I like your leather jacket. | Tôi thích áo khoác da của bạn. | 🧥
+jeans | /dʒiːnz/ | n. | quần bò, quần jeans | He always wears jeans. | Anh ấy lúc nào cũng mặc quần jeans. | 👖
+shirt | /ʃɝːt/ | n. | áo sơ mi | He wears a white shirt to work. | Anh ấy mặc áo sơ mi trắng đi làm. | 👔
+shoe | /ʃuː/ | n. | chiếc giày | These shoes are too small. | Đôi giày này chật quá. | 👟
+skirt | /skɝːt/ | n. | chân váy | She has a long black skirt. | Cô ấy có một chiếc chân váy đen dài. | 🩱
+@lesson More clothes | Thêm quần áo
+sweater | /ˈswet̬.ɚ/ | n. | áo len | My grandma made this sweater. | Bà tôi đan chiếc áo len này. | 🧶
+T-shirt | /ˈtiː.ʃɝːt/ | n. | áo phông | I wear a T-shirt in summer. | Mùa hè tôi mặc áo phông. | 👕
+trousers | /ˈtraʊ.zɚz/ | n. | quần dài | These trousers are too long. | Cái quần này dài quá. | 👖
+boot | /buːt/ | n. | giày bốt, ủng | Wear your boots in the rain. | Đi ủng khi trời mưa nhé. | 🥾
+umbrella | /ʌmˈbrel.ə/ | n. | cái ô | Don't forget your umbrella. | Đừng quên ô nhé. | ☂️
+wear | /wer/ | v. | mặc, đội, đeo | What will you wear to the party? | Bạn sẽ mặc gì đi tiệc? | 🪞
+pair | /per/ | n. | đôi, cặp | I bought a pair of shoes. | Tôi đã mua một đôi giày. | 🧦
+style | /staɪl/ | n. | phong cách, kiểu | I like her style. | Tôi thích phong cách của cô ấy. | 💅

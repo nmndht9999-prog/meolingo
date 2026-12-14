@@ -1,0 +1,145 @@
+# MeoLingo – nội dung A1: chào hỏi, con số, thời gian, màu sắc
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level A1
+
+@topic hello | Hello! | Chào hỏi | 👋 | 14A3B8
+@lesson Saying hello | Chào nhau
+hello | /həˈloʊ/ | exclam. | xin chào | Hello, my name is Lan. | Xin chào, tên tôi là Lan. | 👋
+hi | /haɪ/ | exclam. | chào (thân mật) | Hi, how are you? | Chào, bạn khỏe không? | 🙋
+hey | /heɪ/ | exclam. | này, ê (gọi ai đó) | Hey, wait for me! | Này, đợi tôi với! | 📣
+goodbye | /ˌɡʊdˈbaɪ/ | exclam. | tạm biệt | Goodbye, see you tomorrow. | Tạm biệt, mai gặp lại nhé. | 🫡
+bye | /baɪ/ | exclam. | bai bai, tạm biệt (thân mật) | Bye, Mum! | Con chào mẹ nhé! | 👋
+welcome | /ˈwel.kəm/ | exclam., adj. | chào mừng | Welcome to our home! | Chào mừng đến nhà chúng tôi! | 🤗
+name | /neɪm/ | n. | tên | What is your name? | Tên bạn là gì? | 📛
+nice | /naɪs/ | adj. | dễ chịu, tốt, đẹp | Nice to meet you. | Rất vui được gặp bạn. | 😊
+@lesson Polite words | Lời lịch sự
+please | /pliːz/ | exclam. | làm ơn, vui lòng | A cup of tea, please. | Cho tôi một tách trà nhé. | 🙏
+thank | /θæŋk/ | v. | cảm ơn (động từ) | Thank you for your help. | Cảm ơn bạn đã giúp. | 💐
+thanks | /θæŋks/ | exclam. | cảm ơn (thân mật) | Thanks a lot! | Cảm ơn nhiều nhé! | 👍
+sorry | /ˈsɑːr.i/ | adj. | xin lỗi; tiếc | Sorry, I am late. | Xin lỗi, tôi đến muộn. | 😔
+yes | /jes/ | exclam. | vâng, có | Yes, I like it. | Vâng, tôi thích nó. | ✅
+no | /noʊ/ | exclam., det. | không (câu trả lời); không có | No, thank you. | Không, cảm ơn. | ❌
+OK | /ˌoʊˈkeɪ/ | exclam., adj. | được, ổn | Is it OK to sit here? | Ngồi đây có được không? | 👌
+yeah | /jeə/ | exclam. | ừ, ờ (thân mật) | Yeah, that sounds good. | Ừ, nghe hay đấy. | 🙂
+@lesson Asking questions | Hỏi và đáp
+ask | /æsk/ | v. | hỏi | Can I ask a question? | Tôi hỏi một câu được không? | 🙋‍♀️
+answer | /ˈæn.sɚ/ | n., v. | câu trả lời; trả lời | I know the answer. | Tôi biết câu trả lời. | 💬
+question | /ˈkwes.tʃən/ | n. | câu hỏi | That is a good question. | Đó là một câu hỏi hay. | ❓
+introduce | /ˌɪn.trəˈduːs/ | v. | giới thiệu | Let me introduce my friend Nam. | Để tôi giới thiệu bạn tôi, Nam. | 🤝
+oh | /oʊ/ | exclam. | ồ, ôi | Oh, I forgot my keys! | Ôi, tôi quên chìa khóa rồi! | 😮
+dear | /dɪr/ | adj. | thân mến (đầu thư) | Dear Anna, thank you for the letter. | Anna thân mến, cảm ơn lá thư của bạn. | 💌
+well | /wel/ | adv., adj. | tốt, giỏi; khỏe | She speaks English very well. | Cô ấy nói tiếng Anh rất giỏi. | 🌟
+fine | /faɪn/ | adj. | ổn, khỏe | I am fine, thanks. | Tôi khỏe, cảm ơn. | 😌
+
+@topic numbers | Numbers | Con số | 🔢 | F08A0C
+@lesson One to eight | Một đến tám
+one | /wʌn/ | number | số một | I have one brother. | Tôi có một anh trai. | 1️⃣
+two | /tuː/ | number | số hai | We have two cats. | Chúng tôi có hai con mèo. | 2️⃣
+three | /θriː/ | number | số ba | The shop opens at three. | Cửa hàng mở lúc ba giờ. | 3️⃣
+four | /fɔːr/ | number | số bốn | A car has four wheels. | Ô tô có bốn bánh. | 4️⃣
+five | /faɪv/ | number | số năm | I have five fingers on each hand. | Mỗi bàn tay tôi có năm ngón. | 5️⃣
+six | /sɪks/ | number | số sáu | She gets up at six. | Cô ấy dậy lúc sáu giờ. | 6️⃣
+seven | /ˈsev.ən/ | number | số bảy | There are seven days in a week. | Một tuần có bảy ngày. | 7️⃣
+eight | /eɪt/ | number | số tám | A spider has eight legs. | Con nhện có tám chân. | 8️⃣
+@lesson Nine to sixteen | Chín đến mười sáu
+nine | /naɪn/ | number | số chín | School starts at nine. | Trường học bắt đầu lúc chín giờ. | 9️⃣
+ten | /ten/ | number | số mười | I can count to ten in English. | Tôi đếm được đến mười bằng tiếng Anh. | 🔟
+eleven | /ɪˈlev.ən/ | number | số mười một | A football team has eleven players. | Một đội bóng đá có mười một cầu thủ. | ⚽
+twelve | /twelv/ | number | số mười hai | There are twelve months in a year. | Một năm có mười hai tháng. | 🕛
+thirteen | /θɝːˈtiːn/ | number | số mười ba | My brother is thirteen. | Em trai tôi mười ba tuổi. | 👦
+fourteen | /ˌfɔːrˈtiːn/ | number | số mười bốn | The class has fourteen students. | Lớp có mười bốn học sinh. | 🧑‍🎓
+fifteen | /ˌfɪfˈtiːn/ | number | số mười lăm | The bus comes in fifteen minutes. | Mười lăm phút nữa xe buýt đến. | 🚌
+sixteen | /ˌsɪkˈstiːn/ | number | số mười sáu | She is sixteen years old. | Cô ấy mười sáu tuổi. | 🎂
+@lesson Seventeen to sixty | Mười bảy đến sáu mươi
+seventeen | /ˌsev.ənˈtiːn/ | number | số mười bảy | He is seventeen and still at school. | Cậu ấy mười bảy tuổi và vẫn đi học. | 🎒
+eighteen | /ˌeɪˈtiːn/ | number | số mười tám | You can drive at eighteen. | Bạn được lái xe khi mười tám tuổi. | 🚗
+nineteen | /ˌnaɪnˈtiːn/ | number | số mười chín | My sister is nineteen. | Chị tôi mười chín tuổi. | 👧
+twenty | /ˈtwen.t̬i/ | number | số hai mươi | I have twenty books. | Tôi có hai mươi cuốn sách. | 📚
+thirty | /ˈθɝː.t̬i/ | number | số ba mươi | April has thirty days. | Tháng Tư có ba mươi ngày. | 📆
+forty | /ˈfɔːr.t̬i/ | number | số bốn mươi | My dad is forty. | Bố tôi bốn mươi tuổi. | 👨
+fifty | /ˈfɪf.ti/ | number | số năm mươi | It costs fifty dollars. | Nó giá năm mươi đô la. | 💵
+sixty | /ˈsɪk.sti/ | number | số sáu mươi | There are sixty minutes in an hour. | Một giờ có sáu mươi phút. | ⏱️
+@lesson Big numbers | Số lớn
+seventy | /ˈsev.ən.t̬i/ | number | số bảy mươi | My grandma is seventy. | Bà tôi bảy mươi tuổi. | 👵
+eighty | /ˈeɪ.t̬i/ | number | số tám mươi | The train goes eighty kilometres an hour. | Tàu chạy tám mươi cây số một giờ. | 🚆
+ninety | /ˈnaɪn.t̬i/ | number | số chín mươi | I got ninety on the test. | Tôi được chín mươi điểm bài kiểm tra. | 💯
+hundred | /ˈhʌn.drəd/ | number | một trăm | There are a hundred people here. | Ở đây có một trăm người. | 💯
+thousand | /ˈθaʊ.zənd/ | number | một nghìn | The city has a thousand years of history. | Thành phố có một nghìn năm lịch sử. | 🏯
+million | /ˈmɪl.jən/ | number | một triệu | A million people live in this city. | Một triệu người sống ở thành phố này. | 🌆
+number | /ˈnʌm.bɚ/ | n. | số; con số | What is your phone number? | Số điện thoại của bạn là gì? | 🔢
+half | /hæf/ | n., det. | một nửa | I ate half of the cake. | Tôi ăn một nửa cái bánh. | 🌗
+@lesson First, second, third | Thứ tự & số lần
+first | /fɝːst/ | number, adv. | thứ nhất; đầu tiên | This is my first day at work. | Đây là ngày làm việc đầu tiên của tôi. | 🥇
+second | /ˈsek.ənd/ | number | thứ hai (số thứ tự) | She came second in the race. | Cô ấy về nhì trong cuộc đua. | 🥈
+third | /θɝːd/ | number | thứ ba (số thứ tự) | We live on the third floor. | Chúng tôi sống ở tầng ba. | 🥉
+fourth | /fɔːrθ/ | number | thứ tư (số thứ tự) | It is his fourth birthday. | Đó là sinh nhật lần thứ tư của bé. | 4️⃣
+fifth | /fɪfθ/ | number | thứ năm (số thứ tự) | Our room is on the fifth floor. | Phòng chúng tôi ở tầng năm. | 5️⃣
+once | /wʌns/ | adv. | một lần | I go swimming once a week. | Tôi đi bơi mỗi tuần một lần. | ☝️
+twice | /twaɪs/ | adv. | hai lần | I call my mum twice a week. | Tôi gọi cho mẹ hai lần một tuần. | ✌️
+quarter | /ˈkwɔːr.t̬ɚ/ | n. | một phần tư; 15 phút | It is a quarter past ten. | Bây giờ là mười giờ mười lăm. | 🕥
+
+@topic time-calendar | Time & Calendar | Thời gian & lịch | 📅 | 7C4DEB
+@lesson Days of the week | Các ngày trong tuần
+Monday | /ˈmʌn.deɪ/ | n. | thứ Hai | I go back to work on Monday. | Tôi đi làm lại vào thứ Hai. | 📅
+Tuesday | /ˈtuːz.deɪ/ | n. | thứ Ba | We have English on Tuesday. | Chúng tôi học tiếng Anh vào thứ Ba. | 📘
+Wednesday | /ˈwenz.deɪ/ | n. | thứ Tư | The shop is closed on Wednesday. | Cửa hàng đóng cửa vào thứ Tư. | 🔒
+Thursday | /ˈθɝːz.deɪ/ | n. | thứ Năm | I play football every Thursday. | Thứ Năm nào tôi cũng đá bóng. | ⚽
+Friday | /ˈfraɪ.deɪ/ | n. | thứ Sáu | Friday is my favourite day. | Thứ Sáu là ngày tôi thích nhất. | 🎉
+Saturday | /ˈsæt̬.ɚ.deɪ/ | n. | thứ Bảy | On Saturday we go to the park. | Thứ Bảy chúng tôi đi công viên. | 🌳
+Sunday | /ˈsʌn.deɪ/ | n. | Chủ nhật | I sleep late on Sunday. | Chủ nhật tôi ngủ dậy muộn. | 😴
+weekend | /ˈwiːk.end/ | n. | cuối tuần | What do you do at the weekend? | Cuối tuần bạn làm gì? | 🏖️
+@lesson January to June | Tháng Một đến tháng Sáu
+January | /ˈdʒæn.ju.er.i/ | n. | tháng Một | It is very cold in January. | Tháng Một trời rất lạnh. | ❄️
+February | /ˈfeb.ru.er.i/ | n. | tháng Hai | February is a short month. | Tháng Hai là tháng ngắn. | 💝
+March | /mɑːrtʃ/ | n. | tháng Ba | My birthday is in March. | Sinh nhật tôi vào tháng Ba. | 🌱
+April | /ˈeɪ.prəl/ | n. | tháng Tư | It often rains in April. | Tháng Tư trời hay mưa. | 🌧️
+May | /meɪ/ | n. | tháng Năm | The flowers open in May. | Hoa nở vào tháng Năm. | 🌷
+June | /dʒuːn/ | n. | tháng Sáu | School ends in June. | Năm học kết thúc vào tháng Sáu. | 🎓
+month | /mʌnθ/ | n. | tháng | I visit my grandparents every month. | Tháng nào tôi cũng thăm ông bà. | 🗓️
+year | /jɪr/ | n. | năm | I started learning English last year. | Tôi bắt đầu học tiếng Anh năm ngoái. | 🎆
+@lesson July to December | Tháng Bảy đến tháng Mười Hai
+July | /dʒʊˈlaɪ/ | n. | tháng Bảy | We go to the beach in July. | Chúng tôi đi biển vào tháng Bảy. | 🏖️
+August | /ˈɑː.ɡəst/ | n. | tháng Tám | August is very hot here. | Ở đây tháng Tám rất nóng. | ☀️
+September | /sepˈtem.bɚ/ | n. | tháng Chín | The new school year starts in September. | Năm học mới bắt đầu vào tháng Chín. | 🏫
+October | /ɑːkˈtoʊ.bɚ/ | n. | tháng Mười | The leaves turn red in October. | Lá chuyển đỏ vào tháng Mười. | 🍂
+November | /noʊˈvem.bɚ/ | n. | tháng Mười Một | It gets dark early in November. | Tháng Mười Một trời tối sớm. | 🌒
+December | /dɪˈsem.bɚ/ | n. | tháng Mười Hai | We have a holiday in December. | Chúng tôi được nghỉ vào tháng Mười Hai. | 🎄
+date | /deɪt/ | n. | ngày tháng | What is the date today? | Hôm nay là ngày mấy? | 📆
+century | /ˈsen.tʃɚ.i/ | n. | thế kỷ | This house is from the last century. | Ngôi nhà này có từ thế kỷ trước. | 🏛️
+@lesson Seasons and days | Mùa và ngày
+spring | /sprɪŋ/ | n. | mùa xuân | Trees are green in spring. | Mùa xuân cây cối xanh tươi. | 🌸
+summer | /ˈsʌm.ɚ/ | n. | mùa hè | We swim a lot in summer. | Mùa hè chúng tôi bơi nhiều. | 🌞
+autumn | /ˈɑː.t̬əm/ | n. | mùa thu | I love the colours of autumn. | Tôi yêu màu sắc mùa thu. | 🍁
+winter | /ˈwɪn.t̬ɚ/ | n. | mùa đông | It snows in winter. | Mùa đông có tuyết rơi. | ⛄
+day | /deɪ/ | n. | ngày | Have a nice day! | Chúc một ngày tốt lành! | 🌤️
+week | /wiːk/ | n. | tuần | I work five days a week. | Tôi làm việc năm ngày một tuần. | 🗓️
+yesterday | /ˈjes.tɚ.deɪ/ | adv., n. | hôm qua | I saw her yesterday. | Hôm qua tôi gặp cô ấy. | ⏪
+tonight | /təˈnaɪt/ | adv., n. | tối nay | Let's watch a film tonight. | Tối nay mình xem phim nhé. | 🌙
+@lesson Time words | Từ chỉ thời gian
+midnight | /ˈmɪd.naɪt/ | n. | nửa đêm | He went to bed at midnight. | Anh ấy đi ngủ lúc nửa đêm. | 🕛
+moment | /ˈmoʊ.mənt/ | n. | khoảnh khắc, chốc lát | Wait a moment, please. | Vui lòng đợi một chút. | ⏳
+period | /ˈpɪr.i.əd/ | n. | khoảng thời gian; tiết học | We have a short period of rest. | Chúng tôi có một khoảng nghỉ ngắn. | ⏲️
+ago | /əˈɡoʊ/ | adv. | trước đây (cách đây) | I came here two years ago. | Tôi đến đây cách đây hai năm. | ⏮️
+soon | /suːn/ | adv. | sớm, chẳng bao lâu nữa | See you soon! | Hẹn sớm gặp lại! | 🔜
+later | /ˈleɪ.t̬ɚ/ | adv. | sau, lát nữa | I will call you later. | Lát nữa tôi gọi cho bạn. | ⏭️
+future | /ˈfjuː.tʃɚ/ | n., adj. | tương lai | What do you want to do in the future? | Bạn muốn làm gì trong tương lai? | 🔮
+past | /pæst/ | n., prep. | quá khứ; quá (giờ) | It is ten past five. | Bây giờ là năm giờ mười. | 🕰️
+
+@topic colours | Colours | Màu sắc | 🎨 | E5484D
+@lesson Basic colours | Màu cơ bản
+black | /blæk/ | adj., n. | màu đen | My cat is black. | Con mèo của tôi màu đen. | ⚫
+white | /waɪt/ | adj., n. | màu trắng | Snow is white. | Tuyết có màu trắng. | ⚪
+red | /red/ | adj., n. | màu đỏ | She has a red car. | Cô ấy có một chiếc ô tô màu đỏ. | 🔴
+blue | /bluː/ | adj., n. | màu xanh dương | The sky is blue today. | Hôm nay trời xanh. | 🔵
+green | /ɡriːn/ | adj., n. | màu xanh lá | Grass is green. | Cỏ màu xanh lá. | 🟢
+yellow | /ˈjel.oʊ/ | adj., n. | màu vàng | Bananas are yellow. | Chuối có màu vàng. | 🟡
+brown | /braʊn/ | adj., n. | màu nâu | He has brown eyes. | Anh ấy có mắt nâu. | 🟤
+grey | /ɡreɪ/ | adj., n. | màu xám | The sky is grey and cloudy. | Trời xám và nhiều mây. | 🩶
+@lesson More colours | Thêm màu sắc
+orange | /ˈɔːr.ɪndʒ/ | adj., n. | màu cam; quả cam | I want an orange T-shirt. | Tôi muốn một chiếc áo phông màu cam. | 🟠
+pink | /pɪŋk/ | adj., n. | màu hồng | Her bag is pink. | Túi của cô ấy màu hồng. | 🩷
+purple | /ˈpɝː.pəl/ | adj., n. | màu tím | Purple is my favourite colour. | Màu tím là màu tôi thích nhất. | 🟣
+cream | /kriːm/ | adj., n. | màu kem; kem (sữa) | The walls are cream. | Tường màu kem. | 🍦
+colour | /ˈkʌl.ɚ/ | n. | màu sắc | What colour is your bike? | Xe đạp của bạn màu gì? | 🎨
+dark | /dɑːrk/ | adj. | tối; sẫm màu | It is dark outside. | Bên ngoài trời tối. | 🌑
+light | /laɪt/ | n., adj. | ánh sáng; đèn; nhạt màu | Please turn on the light. | Làm ơn bật đèn lên. | 💡

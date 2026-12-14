@@ -1,0 +1,123 @@
+# MeoLingo – nội dung từ vựng A1 (đợt 1: thói quen, đồ ăn, gia đình, nhà)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+#
+# @topic  id | English title | Tên tiếng Việt | emoji | màu (hex)
+# @lesson English title | Tên tiếng Việt
+# từ | IPA (Mỹ) | từ loại | nghĩa tiếng Việt | câu ví dụ | dịch câu ví dụ | emoji
+@level A1
+
+@topic daily-routines | Daily Routines | Thói quen hằng ngày | ☀️ | 2F80ED
+@lesson Morning | Buổi sáng
+morning | /ˈmɔːr.nɪŋ/ | n. | buổi sáng | I drink coffee every morning. | Tôi uống cà phê mỗi sáng. | 🌅
+wake | /weɪk/ | v. | thức dậy | I wake up at six. | Tôi thức dậy lúc sáu giờ. | ⏰
+breakfast | /ˈbrek.fəst/ | n. | bữa sáng | We have breakfast at seven. | Chúng tôi ăn sáng lúc bảy giờ. | 🍳
+shower | /ˈʃaʊ.ɚ/ | n. | vòi sen; việc tắm | I take a shower after I get up. | Tôi tắm sau khi thức dậy. | 🚿
+wash | /wɑːʃ/ | v. | rửa, giặt | Wash your face with cold water. | Rửa mặt bằng nước lạnh. | 🧼
+tooth | /tuːθ/ | n. | cái răng (số nhiều: teeth) | I brush my teeth twice a day. | Tôi đánh răng hai lần một ngày. | 🦷
+clothes | /kloʊðz/ | n. | quần áo | She puts on her clothes quickly. | Cô ấy mặc quần áo thật nhanh. | 👕
+early | /ˈɝː.li/ | adj., adv. | sớm | My dad gets up early. | Bố tôi dậy sớm. | 🐓
+@lesson Going out | Đi làm, đi học
+school | /skuːl/ | n. | trường học | My sister walks to school. | Em gái tôi đi bộ đến trường. | 🏫
+work | /wɝːk/ | v., n. | làm việc; công việc | My mother works in a bank. | Mẹ tôi làm việc ở ngân hàng. | 💼
+office | /ˈɑː.fɪs/ | n. | văn phòng | The office opens at eight. | Văn phòng mở cửa lúc tám giờ. | 🏢
+bus | /bʌs/ | n. | xe buýt | I go to work by bus. | Tôi đi làm bằng xe buýt. | 🚌
+train | /treɪn/ | n. | tàu hỏa | The train is very fast. | Chuyến tàu rất nhanh. | 🚆
+walk | /wɑːk/ | v. | đi bộ | We walk to the park. | Chúng tôi đi bộ đến công viên. | 🚶
+drive | /draɪv/ | v. | lái xe | Can you drive a car? | Bạn có biết lái ô tô không? | 🚗
+late | /leɪt/ | adj., adv. | muộn, trễ | Don't be late for class! | Đừng đến lớp muộn nhé! | 🐢
+@lesson Evening | Buổi tối
+evening | /ˈiːv.nɪŋ/ | n. | buổi tối | I read books in the evening. | Tôi đọc sách vào buổi tối. | 🌆
+dinner | /ˈdɪn.ɚ/ | n. | bữa tối | Dinner is ready! | Bữa tối xong rồi! | 🍽️
+cook | /kʊk/ | v. | nấu ăn | My father cooks on Sundays. | Bố tôi nấu ăn vào Chủ nhật. | 👨‍🍳
+watch | /wɑːtʃ/ | v. | xem | We watch a film after dinner. | Chúng tôi xem phim sau bữa tối. | 📺
+homework | /ˈhoʊm.wɝːk/ | n. | bài tập về nhà | I do my homework at night. | Tôi làm bài tập về nhà vào buổi tối. | 📚
+tired | /taɪɚd/ | adj. | mệt | I am very tired today. | Hôm nay tôi rất mệt. | 😩
+sleep | /sliːp/ | v. | ngủ | Babies sleep a lot. | Em bé ngủ rất nhiều. | 😴
+bed | /bed/ | n. | cái giường | It's time for bed. | Đến giờ đi ngủ rồi. | 🛏️
+@lesson Telling the time | Giờ giấc
+time | /taɪm/ | n. | thời gian; giờ | What time is it? | Mấy giờ rồi? | ⌚
+hour | /aʊɚ/ | n. | giờ, tiếng (60 phút) | The film is two hours long. | Bộ phim dài hai tiếng. | ⏳
+minute | /ˈmɪn.ɪt/ | n. | phút | Wait a minute, please. | Làm ơn đợi một phút. | ⏱️
+clock | /klɑːk/ | n. | đồng hồ (treo tường, để bàn) | The clock on the wall is slow. | Chiếc đồng hồ trên tường chạy chậm. | 🕰️
+o'clock | /əˈklɑːk/ | adv. | (giờ) đúng | The class starts at nine o'clock. | Lớp học bắt đầu lúc chín giờ đúng. | 🕘
+afternoon | /ˌæf.tɚˈnuːn/ | n. | buổi chiều | I play football in the afternoon. | Tôi chơi bóng đá vào buổi chiều. | 🌤️
+today | /təˈdeɪ/ | adv., n. | hôm nay | Today is Monday. | Hôm nay là thứ Hai. | 📅
+tomorrow | /təˈmɑːr.oʊ/ | adv., n. | ngày mai | See you tomorrow! | Hẹn gặp lại ngày mai! | 🗓️
+
+@topic food-drinks | Food & Drinks | Đồ ăn & đồ uống | 🍜 | F08A0C
+@lesson Food | Món ăn
+food | /fuːd/ | n. | đồ ăn, thức ăn | I love Vietnamese food. | Tôi yêu đồ ăn Việt Nam. | 🍲
+bread | /bred/ | n. | bánh mì | She buys bread every morning. | Cô ấy mua bánh mì mỗi sáng. | 🍞
+rice | /raɪs/ | n. | cơm; gạo | We eat rice every day. | Chúng tôi ăn cơm mỗi ngày. | 🍚
+egg | /eɡ/ | n. | quả trứng | I'd like two eggs, please. | Cho tôi hai quả trứng nhé. | 🥚
+meat | /miːt/ | n. | thịt | He doesn't eat meat. | Anh ấy không ăn thịt. | 🥩
+chicken | /ˈtʃɪk.ɪn/ | n. | thịt gà; con gà | Chicken soup is good for you. | Súp gà rất tốt cho bạn. | 🍗
+fish | /fɪʃ/ | n. | cá | My cat loves fish. | Con mèo của tôi rất thích cá. | 🐟
+vegetable | /ˈvedʒ.tə.bəl/ | n. | rau, rau củ | Eat more vegetables! | Hãy ăn nhiều rau hơn! | 🥦
+@lesson Drinks | Đồ uống
+water | /ˈwɑː.t̬ɚ/ | n. | nước | Can I have some water? | Cho tôi xin ít nước được không? | 💧
+milk | /mɪlk/ | n. | sữa | Children need milk. | Trẻ em cần uống sữa. | 🥛
+tea | /tiː/ | n. | trà | Would you like a cup of tea? | Bạn có muốn một tách trà không? | 🍵
+coffee | /ˈkɑː.fi/ | n. | cà phê | Vietnamese coffee is very strong. | Cà phê Việt Nam rất đậm. | ☕
+juice | /dʒuːs/ | n. | nước ép | Orange juice, please. | Cho tôi nước cam ép nhé. | 🧃
+drink | /drɪŋk/ | v., n. | uống; đồ uống | What do you want to drink? | Bạn muốn uống gì? | 🥤
+cup | /kʌp/ | n. | cái tách, cái cốc | This cup is hot. | Cái tách này nóng. | 🫖
+thirsty | /ˈθɝː.sti/ | adj. | khát nước | I'm thirsty. Let's get a drink. | Tôi khát quá. Đi uống gì đi. | 🥵
+@lesson At a restaurant | Ở nhà hàng
+restaurant | /ˈres.tə.rɑːnt/ | n. | nhà hàng | Let's go to a restaurant tonight. | Tối nay mình đi nhà hàng nhé. | 🍴
+menu | /ˈmen.juː/ | n. | thực đơn | Can I see the menu, please? | Cho tôi xem thực đơn được không? | 📋
+order | /ˈɔːr.dɚ/ | v., n. | gọi món, đặt hàng | Are you ready to order? | Quý khách gọi món chưa ạ? | 🛎️
+eat | /iːt/ | v. | ăn | We eat lunch at twelve. | Chúng tôi ăn trưa lúc mười hai giờ. | 🥢
+hungry | /ˈhʌŋ.ɡri/ | adj. | đói | I'm so hungry! | Tôi đói quá! | 🤤
+delicious | /dɪˈlɪʃ.əs/ | adj. | ngon | This soup is delicious. | Món súp này ngon quá. | 😋
+table | /ˈteɪ.bəl/ | n. | cái bàn | A table for two, please. | Cho tôi một bàn hai người. | 🪑
+bill | /bɪl/ | n. | hóa đơn | Can we have the bill, please? | Cho chúng tôi xin hóa đơn. | 🧾
+
+@topic family-friends | Family & Friends | Gia đình & bạn bè | 👨‍👩‍👧 | 22B35E
+@lesson My family | Gia đình
+family | /ˈfæm.əl.i/ | n. | gia đình | I have a big family. | Tôi có một gia đình lớn. | 👨‍👩‍👧‍👦
+mother | /ˈmʌð.ɚ/ | n. | mẹ | My mother is a teacher. | Mẹ tôi là giáo viên. | 👩
+father | /ˈfɑː.ðɚ/ | n. | bố, cha | My father likes football. | Bố tôi thích bóng đá. | 👨
+parent | /ˈper.ənt/ | n. | bố hoặc mẹ (parents: bố mẹ) | My parents live in Hanoi. | Bố mẹ tôi sống ở Hà Nội. | 👫
+sister | /ˈsɪs.tɚ/ | n. | chị gái, em gái | My sister is ten years old. | Em gái tôi mười tuổi. | 👧
+brother | /ˈbrʌð.ɚ/ | n. | anh trai, em trai | I have one brother. | Tôi có một anh trai. | 👦
+child | /tʃaɪld/ | n. | đứa trẻ; con (số nhiều: children) | They have two children. | Họ có hai đứa con. | 🧒
+baby | /ˈbeɪ.bi/ | n. | em bé | The baby is sleeping. | Em bé đang ngủ. | 👶
+@lesson Relatives | Họ hàng
+grandmother | /ˈɡræn.mʌð.ɚ/ | n. | bà | My grandmother makes great cakes. | Bà tôi làm bánh rất ngon. | 👵
+grandfather | /ˈɡræn.fɑː.ðɚ/ | n. | ông | My grandfather is eighty. | Ông tôi tám mươi tuổi. | 👴
+aunt | /ænt/ | n. | cô, dì, bác gái | My aunt lives in Da Nang. | Dì tôi sống ở Đà Nẵng. | 👩‍🦰
+uncle | /ˈʌŋ.kəl/ | n. | chú, cậu, bác trai | My uncle has a farm. | Chú tôi có một trang trại. | 👨‍🦱
+son | /sʌn/ | n. | con trai | Their son is a doctor. | Con trai họ là bác sĩ. | 🧑
+daughter | /ˈdɑː.t̬ɚ/ | n. | con gái | She has one daughter. | Cô ấy có một cô con gái. | 👱‍♀️
+husband | /ˈhʌz.bənd/ | n. | chồng | Her husband is very kind. | Chồng cô ấy rất tốt bụng. | 🤵
+wife | /waɪf/ | n. | vợ | His wife is a nurse. | Vợ anh ấy là y tá. | 👰
+@lesson Friends | Bạn bè
+friend | /frend/ | n. | bạn, bạn bè | Tom is my friend. | Tom là bạn của tôi. | 🤝
+meet | /miːt/ | v. | gặp | Nice to meet you! | Rất vui được gặp bạn! | 👋
+party | /ˈpɑːr.t̬i/ | n. | bữa tiệc | Come to my party on Saturday. | Đến dự tiệc của tôi vào thứ Bảy nhé. | 🎉
+birthday | /ˈbɝːθ.deɪ/ | n. | sinh nhật | Happy birthday! | Chúc mừng sinh nhật! | 🎂
+happy | /ˈhæp.i/ | adj. | vui vẻ, hạnh phúc | I'm happy to see you. | Tôi rất vui khi gặp bạn. | 😊
+together | /təˈɡeð.ɚ/ | adv. | cùng nhau | Let's study together. | Mình cùng học nhé. | 🫂
+call | /kɑːl/ | v. | gọi điện; gọi | I call my mum every day. | Tôi gọi điện cho mẹ mỗi ngày. | 📞
+visit | /ˈvɪz.ɪt/ | v. | thăm | We visit our grandparents at Tet. | Chúng tôi thăm ông bà vào dịp Tết. | 🧳
+
+@topic home | My Home | Nhà của tôi | 🏠 | 6D3FE0
+@lesson Rooms | Các phòng
+house | /haʊs/ | n. | ngôi nhà | Our house is near the river. | Nhà chúng tôi ở gần sông. | 🏠
+home | /hoʊm/ | n., adv. | nhà, tổ ấm | I'm at home now. | Bây giờ tôi đang ở nhà. | 🏡
+apartment | /əˈpɑːrt.mənt/ | n. | căn hộ | They live in a small apartment. | Họ sống trong một căn hộ nhỏ. | 🏬
+room | /ruːm/ | n. | căn phòng | My room is small but nice. | Phòng tôi nhỏ nhưng đẹp. | 🛋️
+kitchen | /ˈkɪtʃ.ən/ | n. | nhà bếp | Mum is in the kitchen. | Mẹ đang ở trong bếp. | 🥘
+bedroom | /ˈbed.ruːm/ | n. | phòng ngủ | The bedroom has a big window. | Phòng ngủ có một cửa sổ lớn. | 🛌
+bathroom | /ˈbæθ.ruːm/ | n. | phòng tắm | Where is the bathroom? | Phòng tắm ở đâu? | 🛁
+garden | /ˈɡɑːr.dən/ | n. | khu vườn | We grow flowers in the garden. | Chúng tôi trồng hoa trong vườn. | 🌷
+@lesson Around the house | Quanh nhà
+door | /dɔːr/ | n. | cửa ra vào | Please close the door. | Làm ơn đóng cửa lại. | 🚪
+window | /ˈwɪn.doʊ/ | n. | cửa sổ | Open the window, please. | Làm ơn mở cửa sổ ra. | 🪟
+chair | /tʃer/ | n. | cái ghế | Sit on this chair. | Ngồi lên chiếc ghế này đi. | 💺
+floor | /flɔːr/ | n. | sàn nhà; tầng | The cat is sleeping on the floor. | Con mèo đang ngủ trên sàn nhà. | 🐈
+wall | /wɑːl/ | n. | bức tường | There is a picture on the wall. | Có một bức tranh trên tường. | 🧱
+key | /kiː/ | n. | chìa khóa | I can't find my keys. | Tôi không tìm thấy chìa khóa. | 🔑
+clean | /kliːn/ | v., adj. | dọn dẹp; sạch | I clean my room on Sundays. | Tôi dọn phòng vào Chủ nhật. | 🧹
+live | /lɪv/ | v. | sống | Where do you live? | Bạn sống ở đâu? | 📍

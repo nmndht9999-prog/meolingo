@@ -1,0 +1,158 @@
+# MeoLingo – nội dung A1: nghề nghiệp, giải trí, công nghệ, động từ thông dụng
+@level A1
+
+@topic jobs | Jobs & Work | Nghề nghiệp & công việc | 💼 | F08A0C
+@lesson Jobs | Nghề nghiệp
+job | /dʒɑːb/ | n. | công việc, việc làm | She has a new job. | Cô ấy có việc làm mới. | 💼
+worker | /ˈwɝː.kɚ/ | n. | công nhân, người lao động | The factory has two hundred workers. | Nhà máy có hai trăm công nhân. | 👷
+actor | /ˈæk.tɚ/ | n. | nam diễn viên | He is a famous actor. | Anh ấy là một diễn viên nổi tiếng. | 🎭
+actress | /ˈæk.trəs/ | n. | nữ diễn viên | The actress won a prize. | Nữ diễn viên đã giành giải thưởng. | 👩‍🎤
+artist | /ˈɑːr.t̬ɪst/ | n. | nghệ sĩ, họa sĩ | The artist painted the wall. | Người họa sĩ đã vẽ bức tường. | 👩‍🎨
+dancer | /ˈdæn.sɚ/ | n. | vũ công | She wants to be a dancer. | Cô bé muốn trở thành vũ công. | 💃
+singer | /ˈsɪŋ.ɚ/ | n. | ca sĩ | My sister is a good singer. | Chị tôi hát rất hay. | 🎤
+scientist | /ˈsaɪ.ən.tɪst/ | n. | nhà khoa học | The scientist works in a lab. | Nhà khoa học làm việc trong phòng thí nghiệm. | 🧑‍🔬
+@lesson At work | Ở chỗ làm
+career | /kəˈrɪr/ | n. | sự nghiệp | He wants a career in music. | Anh ấy muốn theo sự nghiệp âm nhạc. | 📈
+business | /ˈbɪz.nɪs/ | n. | việc kinh doanh | My parents have a small business. | Bố mẹ tôi có một cơ sở kinh doanh nhỏ. | 🏪
+company | /ˈkʌm.pə.ni/ | n. | công ty | I work for a big company. | Tôi làm việc cho một công ty lớn. | 🏢
+meeting | /ˈmiː.t̬ɪŋ/ | n. | cuộc họp | The meeting starts at nine. | Cuộc họp bắt đầu lúc chín giờ. | 📅
+interview | /ˈɪn.t̬ɚ.vjuː/ | n. | buổi phỏng vấn | I have a job interview today. | Hôm nay tôi có buổi phỏng vấn xin việc. | 🎙️
+model | /ˈmɑː.dəl/ | n. | người mẫu; mô hình | He made a model of a plane. | Cậu ấy làm một mô hình máy bay. | 🛩️
+plan | /plæn/ | n., v. | kế hoạch; lên kế hoạch | What are your plans for the weekend? | Cuối tuần bạn có kế hoạch gì? | 🗓️
+project | /ˈprɑː.dʒekt/ | n. | dự án, đề tài | We are working on a school project. | Chúng tôi đang làm một dự án ở trường. | 📁
+@lesson Useful nouns | Danh từ hữu ích
+report | /rɪˈpɔːrt/ | n., v. | bản báo cáo; báo cáo | I need to finish this report. | Tôi cần làm xong bản báo cáo này. | 📑
+design | /dɪˈzaɪn/ | n., v. | thiết kế | I like the design of this house. | Tôi thích thiết kế của ngôi nhà này. | 📐
+action | /ˈæk.ʃən/ | n. | hành động | We need action, not words. | Chúng ta cần hành động, không phải lời nói. | 🎬
+culture | /ˈkʌl.tʃɚ/ | n. | văn hóa | I love Japanese culture. | Tôi yêu văn hóa Nhật Bản. | 🏮
+line | /laɪn/ | n. | dòng; đường kẻ; hàng | Read the first line. | Đọc dòng đầu tiên. | 📏
+bar | /bɑːr/ | n. | quán bar; thanh (sô-cô-la) | We met at a bar near the beach. | Chúng tôi gặp nhau ở một quán bar gần biển. | 🍹
+present | /ˈprez.ənt/ | n. | món quà; hiện tại | This present is for you. | Món quà này dành cho bạn. | 🎁
+object | /ˈɑːb.dʒɪkt/ | n. | đồ vật | Name five objects in the room. | Kể tên năm đồ vật trong phòng. | 🗿
+
+@topic free-time | Free Time | Thời gian rảnh | ⚽ | 22B35E
+@lesson Sports | Thể thao
+hobby | /ˈhɑː.bi/ | n. | sở thích | My hobby is reading. | Sở thích của tôi là đọc sách. | 🎨
+sport | /spɔːrt/ | n. | môn thể thao | What sport do you play? | Bạn chơi môn thể thao nào? | 🏅
+football | /ˈfʊt.bɑːl/ | n. | bóng đá | We play football after school. | Chúng tôi đá bóng sau giờ học. | ⚽
+tennis | /ˈten.ɪs/ | n. | quần vợt | Do you play tennis? | Bạn có chơi quần vợt không? | 🎾
+ball | /bɑːl/ | n. | quả bóng | Throw me the ball! | Ném bóng cho tôi! | 🏐
+team | /tiːm/ | n. | đội | Our team won the game. | Đội chúng tôi đã thắng trận. | 👕
+player | /ˈpleɪ.ɚ/ | n. | người chơi, cầu thủ | He is the best player in the team. | Anh ấy là cầu thủ giỏi nhất đội. | 🏃
+match | /mætʃ/ | n. | trận đấu | Did you watch the match last night? | Tối qua bạn có xem trận đấu không? | 🏟️
+@lesson Let's play | Cùng chơi nào
+win | /wɪn/ | v. | thắng | I hope we win. | Mong là chúng ta thắng. | 🏆
+game | /ɡeɪm/ | n. | trò chơi; trận đấu | Let's play a game. | Mình chơi một trò chơi nhé. | 🎮
+play | /pleɪ/ | v. | chơi | The children play outside. | Bọn trẻ chơi ngoài trời. | 🪀
+swim | /swɪm/ | v. | bơi | Can you swim? | Bạn có biết bơi không? | 🏊
+swimming | /ˈswɪm.ɪŋ/ | n. | môn bơi | Swimming is good exercise. | Bơi là môn tập luyện tốt. | 🩱
+run | /rʌn/ | v. | chạy | I run in the park every morning. | Sáng nào tôi cũng chạy trong công viên. | 🏃‍♀️
+climb | /klaɪm/ | v. | leo, trèo | The cat can climb trees. | Mèo có thể trèo cây. | 🧗
+activity | /ækˈtɪv.ə.t̬i/ | n. | hoạt động | Swimming is my favourite activity. | Bơi là hoạt động tôi thích nhất. | 🤸
+@lesson Music | Âm nhạc
+music | /ˈmjuː.zɪk/ | n. | âm nhạc | I listen to music on the bus. | Tôi nghe nhạc trên xe buýt. | 🎵
+song | /sɑːŋ/ | n. | bài hát | This is my favourite song. | Đây là bài hát tôi thích nhất. | 🎶
+sing | /sɪŋ/ | v. | hát | She likes to sing in the shower. | Cô ấy thích hát khi tắm. | 🎙️
+band | /bænd/ | n. | ban nhạc | My brother plays in a band. | Anh tôi chơi trong một ban nhạc. | 🎸
+concert | /ˈkɑːn.sɚt/ | n. | buổi hòa nhạc | We went to a concert on Saturday. | Thứ Bảy chúng tôi đi xem hòa nhạc. | 🎫
+guitar | /ɡɪˈtɑːr/ | n. | đàn ghi-ta | He plays the guitar very well. | Anh ấy chơi ghi-ta rất hay. | 🎸
+piano | /piˈæn.oʊ/ | n. | đàn piano | My sister is learning the piano. | Em gái tôi đang học đàn piano. | 🎹
+dance | /dæns/ | v., n. | nhảy múa; điệu nhảy | Let's dance! | Mình nhảy đi! | 🕺
+@lesson Shows and festivals | Chương trình và lễ hội
+dancing | /ˈdæn.sɪŋ/ | n. | việc nhảy múa | She loves dancing. | Cô ấy rất thích nhảy. | 💃
+festival | /ˈfes.tə.vəl/ | n. | lễ hội | Tet is the biggest festival in Vietnam. | Tết là lễ hội lớn nhất ở Việt Nam. | 🏮
+event | /ɪˈvent/ | n. | sự kiện | The event starts at seven. | Sự kiện bắt đầu lúc bảy giờ. | 🎪
+show | /ʃoʊ/ | n., v. | chương trình; cho xem | Show me your photos. | Cho tôi xem ảnh của bạn. | 📺
+film | /fɪlm/ | n. | bộ phim | Let's watch a film tonight. | Tối nay mình xem phim nhé. | 🎞️
+movie | /ˈmuː.vi/ | n. | bộ phim (tiếng Mỹ) | This movie is very funny. | Bộ phim này rất hài. | 🍿
+story | /ˈstɔːr.i/ | n. | câu chuyện | Grandma tells us a story every night. | Tối nào bà cũng kể chuyện cho chúng tôi. | 📖
+@lesson Art and photos | Hội họa và ảnh
+paint | /peɪnt/ | v., n. | sơn, vẽ (màu); sơn | We paint the walls blue. | Chúng tôi sơn tường màu xanh. | 🖌️
+painting | /ˈpeɪn.t̬ɪŋ/ | n. | bức tranh | There is a painting on the wall. | Có một bức tranh trên tường. | 🖼️
+draw | /drɑː/ | v. | vẽ (bằng bút) | Can you draw a cat? | Bạn vẽ được con mèo không? | ✏️
+picture | /ˈpɪk.tʃɚ/ | n. | bức tranh, bức ảnh | Look at the picture. | Nhìn vào bức tranh. | 🖼️
+photo | /ˈfoʊ.t̬oʊ/ | n. | ảnh (cách nói ngắn) | Can I take a photo? | Tôi chụp ảnh được không? | 📷
+@lesson News and media | Tin tức và truyền thông
+news | /nuːz/ | n. | tin tức | Did you hear the news? | Bạn đã nghe tin chưa? | 📰
+newspaper | /ˈnuːzˌpeɪ.pɚ/ | n. | tờ báo | My grandpa reads the newspaper. | Ông tôi đọc báo. | 🗞️
+magazine | /ˈmæɡ.ə.ziːn/ | n. | tạp chí | I bought a fashion magazine. | Tôi đã mua một cuốn tạp chí thời trang. | 📔
+programme | /ˈproʊ.ɡræm/ | n. | chương trình | This TV programme is for children. | Chương trình truyền hình này dành cho trẻ em. | 📺
+blog | /blɑːɡ/ | n. | trang blog | She writes a blog about food. | Cô ấy viết blog về ẩm thực. | ✍️
+website | /ˈweb.saɪt/ | n. | trang web | Visit our website for more information. | Truy cập trang web của chúng tôi để biết thêm. | 🌐
+internet | /ˈɪn.t̬ɚ.net/ | n. | mạng internet | I use the internet every day. | Ngày nào tôi cũng dùng internet. | 🛜
+online | /ˈɑːn.laɪn/ | adj., adv. | trực tuyến | I buy clothes online. | Tôi mua quần áo trên mạng. | 💻
+
+@topic technology | Technology | Công nghệ | 💻 | 7C4DEB
+@lesson Phones and computers | Điện thoại và máy tính
+computer | /kəmˈpjuː.t̬ɚ/ | n. | máy tính | I do my homework on the computer. | Tôi làm bài tập trên máy tính. | 🖥️
+phone | /foʊn/ | n., v. | điện thoại; gọi điện | My phone is not working. | Điện thoại của tôi bị hỏng. | 📱
+TV | /ˌtiːˈviː/ | n. | ti vi (nói tắt) | What's on TV tonight? | Tối nay ti vi có gì? | 📺
+email | /ˈiː.meɪl/ | n., v. | thư điện tử | I will send you an email. | Tôi sẽ gửi email cho bạn. | 📧
+machine | /məˈʃiːn/ | n. | máy móc | The coffee machine is broken. | Máy pha cà phê bị hỏng. | ⚙️
+message | /ˈmes.ɪdʒ/ | n. | tin nhắn | I got a message from my mum. | Tôi nhận được tin nhắn của mẹ. | 💬
+send | /send/ | v. | gửi | Send me a photo. | Gửi cho tôi một tấm ảnh. | 📤
+radio | /ˈreɪ.di.oʊ/ | n. | đài, radio | I listen to the radio in the car. | Tôi nghe đài trên ô tô. | 📻
+@lesson Sharing online | Chia sẻ trên mạng
+telephone | /ˈtel.ə.foʊn/ | n. | điện thoại (cách nói đầy đủ) | The telephone is ringing. | Điện thoại đang reo. | ☎️
+television | /ˈtel.ə.vɪʒ.ən/ | n. | truyền hình, ti vi | We watch television after dinner. | Chúng tôi xem truyền hình sau bữa tối. | 📡
+camera | /ˈkæm.rə/ | n. | máy ảnh | I bought a new camera. | Tôi mua một chiếc máy ảnh mới. | 📸
+video | /ˈvɪd.i.oʊ/ | n. | video | Watch this funny video. | Xem video vui này đi. | 📹
+photograph | /ˈfoʊ.t̬ə.ɡræf/ | n. | bức ảnh (cách nói đầy đủ) | This is an old photograph of my family. | Đây là bức ảnh cũ của gia đình tôi. | 🖼️
+post | /poʊst/ | v., n. | đăng (bài); bài đăng | She posted a photo online. | Cô ấy đã đăng một tấm ảnh lên mạng. | 📲
+share | /ʃer/ | v. | chia sẻ | Can you share the video with me? | Bạn chia sẻ video cho tôi được không? | 🔗
+type | /taɪp/ | v., n. | gõ chữ; loại | Type your name here. | Gõ tên bạn vào đây. | ⌨️
+
+@topic verbs | Everyday Verbs | Động từ thông dụng | 🏃 | E5484D
+@lesson Go and come | Đi và đến
+go | /ɡoʊ/ | v. | đi | I go to school by bus. | Tôi đi học bằng xe buýt. | 🚶
+come | /kʌm/ | v. | đến, tới | Come to my house tomorrow. | Mai đến nhà tôi nhé. | 🫴
+get | /ɡet/ | v. | nhận được; lấy; trở nên | I get a lot of emails. | Tôi nhận được rất nhiều email. | 📥
+give | /ɡɪv/ | v. | đưa, cho | Give me the book, please. | Đưa tôi cuốn sách nhé. | 🎁
+take | /teɪk/ | v. | lấy; mang đi; đi (xe) | Take an umbrella with you. | Mang theo ô nhé. | 🤲
+make | /meɪk/ | v. | làm, tạo ra | I make breakfast for my family. | Tôi làm bữa sáng cho gia đình. | 🧑‍🍳
+put | /pʊt/ | v. | đặt, để | Put your bag on the chair. | Để túi lên ghế nhé. | 📥
+bring | /brɪŋ/ | v. | mang đến | Bring your friend to the party. | Dẫn bạn của bạn đến bữa tiệc nhé. | 🎒
+@lesson See and hear | Nhìn và nghe
+see | /siː/ | v. | nhìn thấy; gặp | I can see the sea from my room. | Từ phòng tôi có thể thấy biển. | 👁️
+hear | /hɪr/ | v. | nghe thấy | Can you hear me? | Bạn có nghe thấy tôi không? | 👂
+listen | /ˈlɪs.ən/ | v. | lắng nghe | Listen to the teacher. | Hãy lắng nghe giáo viên. | 🎧
+sound | /saʊnd/ | v., n. | nghe có vẻ; âm thanh | That sounds great! | Nghe hay đấy! | 🔊
+find | /faɪnd/ | v. | tìm thấy | I can't find my keys. | Tôi không tìm thấy chìa khóa. | 🔍
+lose | /luːz/ | v. | làm mất; thua | Don't lose your ticket. | Đừng làm mất vé nhé. | 😟
+keep | /kiːp/ | v. | giữ | Keep the change. | Không cần trả lại tiền thừa đâu. | 🔐
+use | /juːz/ | v., n. | dùng, sử dụng | Can I use your phone? | Tôi dùng điện thoại của bạn được không? | 🧰
+@lesson Start and finish | Bắt đầu và kết thúc
+beginning | /bɪˈɡɪn.ɪŋ/ | n. | phần đầu, lúc bắt đầu | Read the story from the beginning. | Đọc câu chuyện từ đầu. | 🔰
+start | /stɑːrt/ | v., n. | bắt đầu | The film starts at eight. | Phim bắt đầu lúc tám giờ. | ▶️
+finish | /ˈfɪn.ɪʃ/ | v. | làm xong, hoàn thành | Finish your homework first. | Làm xong bài tập trước đã. | 🏁
+end | /end/ | n., v. | phần cuối; kết thúc | I love the end of the film. | Tôi thích đoạn kết bộ phim. | 🔚
+stop | /stɑːp/ | v. | dừng lại | Stop the car, please! | Làm ơn dừng xe lại! | 🛑
+try | /traɪ/ | v. | thử; cố gắng | Try this cake. It's very good. | Thử bánh này đi. Ngon lắm. | 🤏
+turn | /tɝːn/ | v. | rẽ; xoay; bật/tắt | Turn left at the bank. | Rẽ trái ở chỗ ngân hàng. | ↪️
+@lesson Open and close | Mở và đóng
+open | /ˈoʊ.pən/ | v., adj. | mở; đang mở | Open the window, please. | Làm ơn mở cửa sổ. | 🔓
+close | /kloʊz/ | v. | đóng | Close the door, please. | Làm ơn đóng cửa. | 🚪
+sit | /sɪt/ | v. | ngồi | Please sit down. | Mời ngồi. | 🪑
+stand | /stænd/ | v. | đứng | Stand up, please. | Mời đứng dậy. | 🧍
+move | /muːv/ | v. | di chuyển; chuyển nhà | We moved to a new flat. | Chúng tôi đã chuyển sang căn hộ mới. | 📦
+fall | /fɑːl/ | v. | ngã, rơi | Be careful, don't fall! | Cẩn thận, đừng ngã! | 🍂
+lie | /laɪ/ | v. | nằm; nói dối | I lie on the beach in the sun. | Tôi nằm trên bãi biển dưới nắng. | 🏖️
+happen | /ˈhæp.ən/ | v. | xảy ra | What happened? | Chuyện gì đã xảy ra vậy? | 💥
+@lesson Help and need | Giúp và cần
+help | /help/ | v., n. | giúp đỡ | Can you help me? | Bạn giúp tôi được không? | 🆘
+need | /niːd/ | v. | cần | I need some water. | Tôi cần một chút nước. | 🙏
+want | /wɑːnt/ | v. | muốn | I want a new bike. | Tôi muốn một chiếc xe đạp mới. | 🤩
+let | /let/ | v. | để cho, cho phép | Let me help you. | Để tôi giúp bạn. | 🤲
+join | /dʒɔɪn/ | v. | tham gia | Do you want to join us? | Bạn có muốn tham gia cùng chúng tôi không? | ➕
+include | /ɪnˈkluːd/ | v. | bao gồm | The price includes breakfast. | Giá đã bao gồm bữa sáng. | 📦
+add | /æd/ | v. | thêm vào | Add some sugar to the tea. | Thêm chút đường vào trà. | ➕
+change | /tʃeɪndʒ/ | v., n. | thay đổi; tiền thừa | I want to change my hair style. | Tôi muốn đổi kiểu tóc. | 🔄
+@lesson Begin and become | Bắt đầu và trở thành
+begin | /bɪˈɡɪn/ | v. | bắt đầu (trang trọng hơn start) | Let's begin the lesson. | Chúng ta bắt đầu bài học nhé. | 🚦
+become | /bɪˈkʌm/ | v. | trở thành | She wants to become a doctor. | Cô ấy muốn trở thành bác sĩ. | 🦋
+build | /bɪld/ | v. | xây dựng | They are building a new school. | Họ đang xây một trường học mới. | 🏗️
+create | /kriˈeɪt/ | v. | tạo ra, sáng tạo | Create your own story. | Hãy tự sáng tác câu chuyện của bạn. | ✨
+decide | /dɪˈsaɪd/ | v. | quyết định | I can't decide what to eat. | Tôi không quyết được ăn gì. | 🤔
+follow | /ˈfɑː.loʊ/ | v. | đi theo; làm theo | Follow me, please. | Mời đi theo tôi. | 👣
+spend | /spend/ | v. | tiêu (tiền); dành (thời gian) | I spend a lot of time with my family. | Tôi dành nhiều thời gian cho gia đình. | ⌛
+interest | /ˈɪn.trɪst/ | n. | sự quan tâm, sở thích | I have an interest in art. | Tôi có hứng thú với nghệ thuật. | 💡

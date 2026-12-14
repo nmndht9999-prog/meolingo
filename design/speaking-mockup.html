@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MeoLingo – Speaking (pronunciation ≥ 90%) mockup</title>
+<style>
+  :root {
+    --blue-900: #0B3D91; --blue-700: #1259C3; --blue-500: #2F80ED; --blue-50: #EEF5FF;
+    --green-700: #15964C; --green-500: #22B35E; --green-50: #E9F8EF;
+    --orange-700: #D96A00; --orange-500: #F08A0C; --orange-50: #FFF4E6;
+    --ink: #0F1B2D; --muted: #6B7A90; --line: #E6EDF7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "SF Pro Text", "Segoe UI", system-ui, sans-serif; background: #DCE6F3; padding: 36px 40px 40px; width: 1440px; color: var(--ink); }
+  .stage { display: flex; gap: 48px; justify-content: center; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .caption { font-size: 15px; font-weight: 600; color: #3A4A63; }
+  .phone { background: #10151D; padding: 12px; border-radius: 60px; box-shadow: 0 24px 50px rgba(15,27,45,.25); }
+  .screen { width: 393px; height: 852px; border-radius: 48px; overflow: hidden; background: #F4F8FD; position: relative; }
+
+  .status { position: absolute; top: 0; left: 0; right: 0; height: 54px; display: flex; justify-content: space-between; align-items: center; padding: 6px 34px 0 46px; font-weight: 600; font-size: 16px; }
+  .island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 124px; height: 36px; background: #000; border-radius: 20px; }
+  .sys { display: flex; gap: 6px; align-items: center; }
+  .battery { width: 26px; height: 12px; border: 1.5px solid var(--ink); border-radius: 4px; padding: 1.5px; }
+  .battery i { display: block; height: 100%; width: 80%; background: var(--ink); border-radius: 2px; }
+
+  .top { position: absolute; top: 62px; left: 18px; right: 18px; display: flex; align-items: center; gap: 12px; }
+  .x { width: 36px; height: 36px; border-radius: 50%; background: #fff; display: grid; place-items: center; color: var(--muted); box-shadow: 0 2px 8px rgba(15,27,45,.06); }
+  .prog { flex: 1; height: 12px; border-radius: 12px; background: #DFE7F2; overflow: hidden; }
+  .prog i { display: block; height: 100%; width: 20%; border-radius: 12px; background: linear-gradient(90deg, #3DCB78, #22B35E); }
+  .count { font-size: 14px; font-weight: 800; color: var(--muted); }
+
+  .label { position: absolute; top: 116px; left: 0; right: 0; text-align: center; font-size: 12.5px; font-weight: 800; letter-spacing: 1px; color: #22A05A; }
+  .card { position: absolute; top: 146px; left: 20px; right: 20px; background: #fff; border-radius: 28px; padding: 26px 20px 20px; text-align: center; box-shadow: 0 12px 30px rgba(18,89,195,.10); }
+  .word { font-size: 44px; font-weight: 800; letter-spacing: -.8px; }
+  .ipa { font-size: 18px; color: var(--blue-700); margin-top: 4px; font-family: "Segoe UI", sans-serif; }
+  .mean { font-size: 16px; color: #44536A; margin-top: 10px; font-weight: 600; }
+  .ex { font-size: 14px; color: var(--muted); margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line); line-height: 1.5; }
+  .ex i { color: var(--ink); }
+  .ex b { color: var(--blue-700); }
+  .listen { display: flex; gap: 10px; justify-content: center; margin-top: 16px; }
+  .lbtn { display: flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 14px; background: var(--blue-50); color: var(--blue-700); font-weight: 800; font-size: 14px; }
+
+  /* recording */
+  .rec { position: absolute; left: 0; right: 0; bottom: 60px; text-align: center; }
+  .wave { display: flex; justify-content: center; align-items: center; gap: 4px; height: 50px; }
+  .wave i { width: 5px; border-radius: 4px; background: var(--green-500); opacity: .85; }
+  .rec .state { font-size: 15px; font-weight: 700; color: var(--green-700); margin: 8px 0 18px; }
+  .mic { width: 96px; height: 96px; border-radius: 50%; margin: 0 auto; display: grid; place-items: center; color: #fff;
+         background: radial-gradient(circle at 35% 30%, #5EDB93, #22B35E 55%, #15964C);
+         box-shadow: 0 0 0 14px rgba(34,179,94,.16), 0 0 0 30px rgba(34,179,94,.08), 0 10px 22px rgba(21,150,76,.35); }
+  .mic svg.i { width: 42px; height: 42px; stroke-width: 2.2; }
+  .need { margin-top: 34px; font-size: 13px; color: var(--muted); }
+  .need b { color: var(--ink); }
+
+  /* result panel */
+  .res { position: absolute; left: 0; right: 0; bottom: 0; border-radius: 30px 30px 0 0; padding: 22px 20px 40px; }
+  .res.fail { background: var(--orange-50); }
+  .res.pass { background: var(--green-50); }
+  .rrow { display: flex; align-items: center; gap: 16px; }
+  .ring { width: 86px; height: 86px; flex: none; }
+  .rtxt b { display: block; font-size: 20px; font-weight: 800; }
+  .rtxt span { display: block; font-size: 13.5px; color: #44536A; margin-top: 4px; line-height: 1.45; }
+  .heard { margin-top: 14px; background: #fff; border-radius: 16px; padding: 11px 14px; font-size: 14px; color: #44536A; display: flex; justify-content: space-between; }
+  .heard b { color: var(--ink); }
+  .syl { display: flex; gap: 6px; justify-content: center; margin-top: 12px; }
+  .syl span { padding: 6px 12px; border-radius: 10px; font-weight: 800; font-size: 16px; }
+  .ok { background: #D7F3E2; color: var(--green-700); } .bad { background: #FFE0C2; color: var(--orange-700); }
+  .btns { display: flex; gap: 10px; margin-top: 16px; }
+  .b { flex: 1; height: 52px; border-radius: 16px; display: flex; align-items: center; justify-content: center; gap: 7px; font-weight: 800; font-size: 16px; }
+  .b.out { background: #fff; color: var(--orange-700); border: 2px solid #FFD3A8; flex: .8; }
+  .b.or { color: #fff; background: linear-gradient(145deg, #FFA329, #EE7A0A); box-shadow: 0 5px 0 #B85A00; }
+  .b.gr { color: #fff; background: linear-gradient(145deg, #3DCB78, #15964C); box-shadow: 0 5px 0 #0E7A3B; }
+  .tries { text-align: center; font-size: 12.5px; color: var(--muted); margin-top: 12px; }
+  .tries u { color: var(--blue-700); text-decoration: none; font-weight: 700; }
+  .homebar { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 134px; height: 5px; border-radius: 3px; background: #111; z-index: 10; }
+  svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  svg.s { width: 18px; height: 18px; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="col"><div class="caption">1 · Nghe mẫu rồi bấm micro đọc</div><div class="phone"><div class="screen" id="a"></div></div></div>
+  <div class="col"><div class="caption">2 · Chưa đạt 90% → đọc lại</div><div class="phone"><div class="screen" id="b"></div></div></div>
+  <div class="col"><div class="caption">3 · Đạt từ 90% → qua từ tiếp</div><div class="phone"><div class="screen" id="c"></div></div></div>
+</div>
+
+<script>
+  const I = {
+    x: '<path d="M6 6l12 12M18 6 6 18"/>',
+    vol: '<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+    slow: '<path d="M4 15c0-4 3.5-7 8-7s8 3 8 7"/><path d="M3 15h18"/><circle cx="17.5" cy="11.5" r=".8" fill="currentColor"/><path d="M7 15v3M17 15v3"/>',
+    mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/>',
+    redo: '<path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v4.5h4.5"/>',
+    next: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  };
+  const svg = (k, c = 'i') => `<svg class="${c}" viewBox="0 0 24 24">${I[k]}</svg>`;
+  const ring = (pct, color, track) => {
+    const c = 2 * Math.PI * 34;
+    return `<svg class="ring" viewBox="0 0 86 86"><circle cx="43" cy="43" r="34" stroke="${track}" stroke-width="9" fill="none"/>
+      <circle cx="43" cy="43" r="34" stroke="${color}" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="${c * pct / 100} ${c}" transform="rotate(-90 43 43)"/>
+      <text x="43" y="50" text-anchor="middle" font-size="21" font-weight="800" fill="${color}" font-family="Segoe UI">${pct}%</text></svg>`;
+  };
+  const base = (cardTop = 146) => `
+    <div class="status"><span>9:41</span><div class="island"></div>
+      <div class="sys"><svg class="i s" viewBox="0 0 24 24" style="stroke-width:2.4"><path d="M2 20h.01M7 20v-4M12 20v-8M17 20V8"/></svg><div class="battery"><i></i></div></div></div>
+    <div class="top"><div class="x">${svg('x', 'i s')}</div><div class="prog"><i></i></div><div class="count">3/15</div></div>
+    <div class="label">LUYỆN NÓI · ĐỌC TO TỪ NÀY</div>
+    <div class="card" style="top:${cardTop}px">
+      <div class="word">quarter</div>
+      <div class="ipa">/ˈkwɔːr.tər/</div>
+      <div class="mean">15 phút · một phần tư</div>
+      <div class="ex"><i>It's a <b>quarter</b> past seven.</i><br>Bây giờ là 7 giờ 15.</div>
+      <div class="listen"><span class="lbtn">${svg('vol', 'i s')}Nghe mẫu</span><span class="lbtn">${svg('slow', 'i s')}Đọc chậm</span></div>
+    </div>
+    <div class="homebar"></div>`;
+
+  // 1 — recording
+  const bars = [10, 18, 28, 40, 24, 34, 46, 30, 20, 36, 44, 26, 16, 30, 22, 12, 8];
+  document.getElementById('a').innerHTML = base() + `
+    <div class="rec">
+      <div class="wave">${bars.map(h => `<i style="height:${h}px"></i>`).join('')}</div>
+      <div class="state">Đang nghe bạn đọc…</div>
+      <div class="mic">${svg('mic')}</div>
+      <div class="need">Phát âm đạt <b>90%</b> trở lên để qua từ</div>
+    </div>`;
+
+  // 2 — fail (78%)
+  document.getElementById('b').innerHTML = base() + `
+    <div class="res fail">
+      <div class="rrow">${ring(78, '#EE7A0A', '#FFE0C2')}
+        <div class="rtxt"><b>Gần đúng rồi!</b><span>Cần đạt 90% để qua từ.<br>Nghe mẫu rồi đọc lại nhé.</span></div></div>
+      <div class="heard"><span>App nghe được</span><b>“quota”</b></div>
+      <div class="btns"><div class="b out">${svg('vol', 'i s')}Nghe mẫu</div><div class="b or">${svg('redo', 'i s')}Đọc lại</div></div>
+      <div class="tries">Lần thử 2/3 · Sau 3 lần chưa đạt có thể <u>bỏ qua</u> (từ được đưa vào ôn tập)</div>
+    </div>`;
+
+  // 3 — pass (94%)
+  document.getElementById('c').innerHTML = base() + `
+    <div class="res pass">
+      <div class="rrow">${ring(94, '#15964C', '#CDEFD9')}
+        <div class="rtxt"><b>Chính xác! 🎉</b><span>Phát âm rất chuẩn.<br>Đã thuộc thêm 1 từ.</span></div></div>
+      <div class="heard"><span>App nghe được</span><b>“quarter”</b></div>
+      <div class="btns"><div class="b gr">Từ tiếp theo${svg('next', 'i s')}</div></div>
+      <div class="tries">Tự chuyển sang từ tiếp sau 2 giây</div>
+    </div>`;
+</script>
+</body>
+</html>
