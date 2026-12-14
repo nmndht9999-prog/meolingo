@@ -54,6 +54,7 @@ struct LearningPathView: View {
                         .padding(.vertical, 6)
                         .background(Capsule().fill(store.level(level)?.tint ?? Theme.blue500))
                     }
+                    .accessibilityIdentifier("level-picker")
                 }
             }
             .sheet(isPresented: $showLevels) {
@@ -129,6 +130,7 @@ struct LearningPathView: View {
             TopicRow(topic: topic)
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("topic-\(topic.id)")
     }
 
     private var testBanner: some View {

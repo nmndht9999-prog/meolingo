@@ -1,0 +1,87 @@
+name: Record demo
+
+# Runs the UI tests on an iPhone simulator while recording its screen, for the intro video.
+# Start it by hand: gh workflow run record-demo.yml
+on:
+  workflow_dispatch:
+
+jobs:
+  record:
+    runs-on: macos-15-intel  # same runner as Build IPA: the default arm64 pool is often full
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Pick an iPhone simulator
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devices"]
+          pairs = [(rt, d) for rt, ds in devices.items() if "iOS" in rt for d in ds]
+          pro = [p for p in pairs if p[1]["name"] in ("iPhone 16 Pro", "iPhone 15 Pro", "iPhone 17 Pro")]
+          pick = sorted(pro or [p for p in pairs if p[1]["name"].startswith("iPhone")], key=lambda p: p[0])[-1]
+          print(pick[1]["udid"])
+          ')
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+          xcrun simctl list devices | grep "$UDID"
+
+      - name: Build for testing
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing \
+            -project EnglishApp.xcodeproj \
+            -scheme EnglishApp \
+            -destination "id=$UDID" \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="-" \
+            | tee build.log | grep -E "error:|warning: .*Demo|BUILD" || true
+          grep -q "TEST BUILD SUCCEEDED\|BUILD SUCCEEDED" build.log
+
+      - name: Boot simulator
+        run: |
+          defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl ui "$UDID" appearance light
+          xcrun simctl status_bar "$UDID" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
+            --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
+          sleep 5
+
+      - name: Record the walkthrough
+        run: |
+          xcrun simctl io "$UDID" recordVideo --codec=h264 --force demo.mp4 > rec.log 2>&1 &
+          REC=$!
+          for i in $(seq 1 50); do grep -q "Recording started" rec.log && break; sleep 0.2; done
+          python3 -c 'import time; print("DEMO|RECSTART|%.3f" % time.time())' > marks.log
+          cat rec.log
+          TEST_RUNNER_DEMO_LOG="$PWD/runner-marks.log" xcodebuild test-without-building \
+            -project EnglishApp.xcodeproj \
+            -scheme EnglishApp \
+            -destination "id=$UDID" \
+            -derivedDataPath build \
+            -resultBundlePath demo.xcresult \
+            > test.log 2>&1 || echo "Tests reported failures (the recording is still kept)"
+          sleep 1
+          kill -INT $REC
+          wait $REC || true
+          if [ -s runner-marks.log ]; then cat runner-marks.log >> marks.log; else grep -h "DEMO|" test.log >> marks.log || true; fi
+          grep -E "Test Case|error|failed" test.log | tail -40
+          wc -l marks.log
+          ls -la demo.mp4
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: demo-recording
+          path: |
+            demo.mp4
+            marks.log
+            test.log
+            rec.log
+            build.log

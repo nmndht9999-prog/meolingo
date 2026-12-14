@@ -168,8 +168,11 @@ struct FlashcardSessionView: View {
     private func ratingButtons(_ word: Word) -> some View {
         HStack(spacing: 10) {
             rateButton("Chưa nhớ", note: "Xem lại ngay", color: Theme.red500, bg: Theme.red50) { rate(.again) }
+                .accessibilityIdentifier("rate-again")
             rateButton("Hơi nhớ", note: "1 ngày", color: Theme.orange700, bg: Theme.orange50) { rate(.hard) }
+                .accessibilityIdentifier("rate-hard")
             rateButton("Đã nhớ", note: store.goodIntervalText(word.id), color: Theme.green700, bg: Theme.green50) { rate(.good) }
+                .accessibilityIdentifier("rate-good")
         }
     }
 

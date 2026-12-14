@@ -131,6 +131,7 @@ struct TopicDetailView: View {
             }
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("lesson-node-\(i)")
     }
 }
 

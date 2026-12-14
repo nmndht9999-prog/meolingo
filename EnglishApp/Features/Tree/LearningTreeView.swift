@@ -35,6 +35,7 @@ struct LearningTreeView: View {
                 } label: {
                     Text("🏡 Vườn").font(.system(size: 15, weight: .bold))
                 }
+                .accessibilityIdentifier("tree-garden")
             }
         }
         .fullScreenCover(isPresented: $harvesting) {
@@ -99,6 +100,7 @@ struct LearningTreeView: View {
             }
             Button("\(store.progress.tree.species.fruit) Thu hoạch ngay") { harvesting = true }
                 .buttonStyle(ChunkyButtonStyle.orange)
+                .accessibilityIdentifier("tree-harvest")
         }
         .padding(16)
         .cardStyle(Theme.orange50, border: Color(hex: "FFDDB0"))

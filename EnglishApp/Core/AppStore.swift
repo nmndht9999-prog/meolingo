@@ -29,6 +29,9 @@ final class AppStore: ObservableObject {
         } else {
             progress = UserProgress()
         }
+        if let seed = Demo.seed, let demo = Demo.makeProgress(seed: seed, content: content) {
+            progress = demo
+        }
         for topic in content.topics {
             for lesson in topic.lessons {
                 for word in lesson.words {

@@ -58,6 +58,7 @@ struct HarvestView: View {
                             dismiss()
                         }
                         .buttonStyle(ChunkyButtonStyle.green)
+                        .accessibilityIdentifier("harvest-plant")
                     } else {
                         Button("\(oldSpecies.fruit) Hái quả") {
                             withAnimation(.spring(response: 0.5, dampingFraction: 0.6)) {
@@ -66,6 +67,7 @@ struct HarvestView: View {
                             }
                         }
                         .buttonStyle(ChunkyButtonStyle.orange)
+                        .accessibilityIdentifier("harvest-pick")
                     }
                 }
                 .padding(.horizontal, 20)
@@ -165,6 +167,7 @@ struct HarvestView: View {
                         )
                     }
                     .buttonStyle(.plain)
+                    .accessibilityIdentifier("seed-\(s.rawValue)")
                 }
             }
             Text(store.progress.tree.unlocked.contains(.cothu) ? "Bạn đã mở Cây cổ thụ 🌳" : "🌳 Cây cổ thụ mở khi đạt chuỗi 365 ngày")

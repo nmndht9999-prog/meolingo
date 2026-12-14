@@ -7,7 +7,8 @@ targets:
     type: application
     platform: iOS
     sources: [EnglishApp]
-    scheme: {}
+    scheme:
+      testTargets: [EnglishAppUITests]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishapp.learn
@@ -24,3 +25,15 @@ targets:
         TARGETED_DEVICE_FAMILY: "1"
         SWIFT_VERSION: "5.0"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+  EnglishAppUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [EnglishAppUITests]
+    dependencies:
+      - target: EnglishApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishapp.learn.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+        TEST_TARGET_NAME: EnglishApp

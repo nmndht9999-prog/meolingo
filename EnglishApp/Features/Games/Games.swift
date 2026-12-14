@@ -15,6 +15,7 @@ struct GameHeader: View {
                     .frame(width: 36, height: 36)
                     .background(Circle().fill(Color.white))
             }
+            .accessibilityIdentifier("game-close")
             Text(title)
                 .font(.system(size: 18, weight: .heavy))
                 .foregroundColor(Theme.ink)
@@ -83,7 +84,7 @@ struct MatchGameView: View {
         let isPicked = (isLeft ? pickedLeft : pickedRight) == tile
         let isWrong = wrong.contains(tile.id)
         let state: OptionState = isMatched ? .correct : (isWrong ? .wrong : (isPicked ? .selected : .normal))
-        return OptionButton(text: tile.text, state: state, fontSize: isLeft ? 17 : 14.5) {
+        return OptionButton(text: tile.text, state: state, fontSize: isLeft ? 17 : 14.5, testID: (isLeft ? "L|" : "R|") + tile.wordId) {
             guard !isMatched else { return }
             if isLeft { pickedLeft = tile } else { pickedRight = tile }
             check()
@@ -240,6 +241,7 @@ struct UnscrambleGameView: View {
                         .background(RoundedRectangle(cornerRadius: 14).fill(used ? Color.clear : Color(hex: "FFD9A8")).offset(y: 3))
                 }
                 .buttonStyle(.plain)
+                .accessibilityIdentifier("letter-\(letter.id)")
             }
         }
         .padding(.horizontal, 24)
@@ -308,7 +310,7 @@ struct ListenGameView: View {
                 Spacer(minLength: 0)
                 LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
                     ForEach(q.options, id: \.self) { option in
-                        OptionButton(text: option, state: state(option, q)) { choose(option, q) }
+                        OptionButton(text: option, state: state(option, q), isAnswer: option == q.answer) { choose(option, q) }
                     }
                 }
                 .padding(.horizontal, 20)

@@ -117,6 +117,7 @@ struct MiniGameHubView: View {
             .cardStyle()
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("game-\(kind.rawValue)")
     }
 }
 

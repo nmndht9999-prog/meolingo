@@ -41,6 +41,7 @@ struct CardsTabView: View {
                             .frame(width: 34, height: 34)
                             .background(Circle().fill(Theme.blue700))
                     }
+                    .accessibilityIdentifier("add-card")
                 }
             }
             .sheet(isPresented: $adding) {

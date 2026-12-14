@@ -49,6 +49,7 @@ struct LessonSheet: View {
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(open))
             .disabled(!open)
+            .accessibilityIdentifier("activity-start")
         }
         .padding(20)
         .padding(.top, 10)
@@ -115,6 +116,7 @@ struct LessonSheet: View {
             )
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("activity-\(activity.rawValue)")
     }
 
     @ViewBuilder

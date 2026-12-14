@@ -89,6 +89,7 @@ struct LevelTestView: View {
             Spacer()
             Button("Bắt đầu") { start() }
                 .buttonStyle(ChunkyButtonStyle.orange)
+                .accessibilityIdentifier("test-start")
         }
         .padding(20)
     }
@@ -177,7 +178,7 @@ struct LevelTestView: View {
             Spacer(minLength: 0)
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
                 ForEach(q.options, id: \.self) { option in
-                    OptionButton(text: option, state: option == picked ? .selected : .normal, fontSize: q.kind == .meaning ? 17 : 20) {
+                    OptionButton(text: option, state: option == picked ? .selected : .normal, fontSize: q.kind == .meaning ? 17 : 20, isAnswer: option == q.answer) {
                         picked = option
                     }
                 }
@@ -189,6 +190,7 @@ struct LevelTestView: View {
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(picked != nil))
             .disabled(picked == nil)
+            .accessibilityIdentifier("test-next")
             .padding(.horizontal, 20)
             .padding(.bottom, 20)
         }
@@ -237,6 +239,7 @@ struct LevelTestView: View {
                     .background(Circle().fill(listening ? Color(hex: "B3292E") : Theme.green700).offset(y: 5))
             }
             .buttonStyle(.plain)
+            .accessibilityIdentifier("test-mic")
             .disabled(!listening && speakTries >= 2)
             Text(speakTries >= 2 ? "Đã hết 2 lần ghi âm" : "Chạm để nói · tối đa 2 lần")
                 .font(.system(size: 13, weight: .semibold))
@@ -247,6 +250,7 @@ struct LevelTestView: View {
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(spokenScore != nil && !listening))
             .disabled(spokenScore == nil || listening)
+            .accessibilityIdentifier("test-next")
             .padding(.horizontal, 20)
             .padding(.bottom, 20)
         }

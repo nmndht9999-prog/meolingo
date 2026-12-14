@@ -23,6 +23,7 @@ struct HomeView: View {
                                    tint: Theme.green700, background: Theme.green50)
                     }
                     .buttonStyle(.plain)
+                    .accessibilityIdentifier("home-tree")
 
                     Button {
                         if !store.dueWords.isEmpty { reviewing = true } else { openTab(2) }
@@ -33,6 +34,7 @@ struct HomeView: View {
                                    badge: store.dueWords.isEmpty ? nil : "\(store.dueWords.count) thẻ")
                     }
                     .buttonStyle(.plain)
+                    .accessibilityIdentifier("home-review")
 
                     NavigationLink {
                         MiniGameHubView()
@@ -41,6 +43,7 @@ struct HomeView: View {
                                    tint: Theme.purple500, background: Theme.purple50)
                     }
                     .buttonStyle(.plain)
+                    .accessibilityIdentifier("home-games")
 
                     topics
                 }
@@ -152,6 +155,7 @@ struct HomeView: View {
                     }
                 }
                 .buttonStyle(SoftButtonStyle())
+                .accessibilityIdentifier("continue-lesson")
             }
             .padding(20)
             .frame(height: 262)
@@ -185,6 +189,7 @@ struct HomeView: View {
                     testLevel = store.level(code)
                 }
                 .buttonStyle(SoftButtonStyle(foreground: Theme.orange700))
+                .accessibilityIdentifier("home-level-test")
             } else {
                 Text("Nội dung trình độ này đang được soạn")
                     .font(.system(size: 22, weight: .heavy))

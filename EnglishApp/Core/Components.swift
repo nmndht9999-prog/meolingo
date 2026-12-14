@@ -66,6 +66,7 @@ struct SessionTopBar: View {
                     .background(Circle().fill(Color.white))
                     .shadow(color: Color.black.opacity(0.06), radius: 4, y: 2)
             }
+            .accessibilityIdentifier("session-close")
             BarView(value: progress, color: Theme.orange500, track: Color(hex: "DFE7F2"), height: 12)
             Text(label)
                 .font(.system(size: 14, weight: .heavy))
@@ -138,6 +139,9 @@ struct OptionButton: View {
     let text: String
     let state: OptionState
     var fontSize: CGFloat = 19
+    /// Accessibility identifiers used by the UI tests that record the demo.
+    var isAnswer = false
+    var testID: String? = nil
     let action: () -> Void
 
     private var colors: (bg: Color, border: Color, fg: Color) {
@@ -165,6 +169,7 @@ struct OptionButton: View {
                 .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(colors.border.opacity(0.5)).offset(y: 4))
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier(testID ?? (isAnswer ? "answer" : "option"))
     }
 }
 

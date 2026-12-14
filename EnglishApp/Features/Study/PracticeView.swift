@@ -93,7 +93,7 @@ struct PracticeView: View {
             Spacer(minLength: 0)
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
                 ForEach(q.options, id: \.self) { option in
-                    OptionButton(text: option, state: state(of: option, in: q), fontSize: q.kind == .meaning ? 17 : 20) {
+                    OptionButton(text: option, state: state(of: option, in: q), fontSize: q.kind == .meaning ? 17 : 20, isAnswer: option == q.answer) {
                         if !checked { picked = option }
                     }
                 }

@@ -68,6 +68,13 @@ final class PronunciationChecker: NSObject, ObservableObject {
     private var finished = true
 
     func requestAuthorization(_ done: @escaping (Bool) -> Void = { _ in }) {
+        if Demo.isOn {
+            DispatchQueue.main.async {
+                self.authorized = true
+                done(true)
+            }
+            return
+        }
         SFSpeechRecognizer.requestAuthorization { status in
             AVAudioSession.sharedInstance().requestRecordPermission { granted in
                 DispatchQueue.main.async {
@@ -81,6 +88,10 @@ final class PronunciationChecker: NSObject, ObservableObject {
 
     func listen(for word: String, maxSeconds: Double = 4, completion: @escaping (Int, String) -> Void) {
         cancel()
+        if Demo.isOn {
+            demoListen(for: word, completion: completion)
+            return
+        }
         guard let recognizer = recognizer, recognizer.isAvailable else {
             heard = ""
             phase = .scored
@@ -190,7 +201,53 @@ final class PronunciationChecker: NSObject, ObservableObject {
         done?(result.score, heard)
     }
 
+    // MARK: - Demo mode (no microphone on the recording simulator)
+
+    private func demoListen(for word: String, completion: @escaping (Int, String) -> Void) {
+        target = word
+        self.completion = completion
+        finished = false
+        latest = nil
+        heard = ""
+        phase = .listening
+        let spoken = Demo.spokenText(for: word)
+        var tick = 0
+        timers.append(Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] timer in
+            tick += 1
+            self?.level = CGFloat(0.35 + 0.6 * abs(sin(Double(tick) * 0.9)))
+            if tick >= 16 {
+                timer.invalidate()
+                self?.demoFinish(heard: spoken)
+            }
+        })
+    }
+
+    private func demoFinish(heard spoken: String) {
+        guard !finished else { return }
+        finished = true
+        timers.forEach { $0.invalidate() }
+        timers = []
+        level = 0
+        let score = PronunciationChecker.score(target: target, heard: spoken, confidence: 0.6)
+        heard = spoken
+        phase = .scored
+        let done = completion
+        completion = nil
+        done?(score, spoken)
+    }
+
     // MARK: - Scoring
+
+    /// The same rule as for a recognizer result, applied to one transcript.
+    static func score(target: String, heard: String, confidence: Double) -> Int {
+        let goal = normalize(target).replacingOccurrences(of: " ", with: "")
+        let said = normalize(heard).replacingOccurrences(of: " ", with: "")
+        guard !goal.isEmpty, !said.isEmpty else { return 0 }
+        if said == goal { return min(100, 90 + Int((confidence * 10).rounded())) }
+        let distance = levenshtein(Array(said), Array(goal))
+        let similarity = 1 - Double(distance) / Double(max(said.count, goal.count, 1))
+        return Int((max(0, similarity) * 89).rounded())
+    }
 
     static func normalize(_ text: String) -> String {
         String(text.lowercased().filter { $0.isLetter || $0 == " " }).trimmingCharacters(in: .whitespaces)

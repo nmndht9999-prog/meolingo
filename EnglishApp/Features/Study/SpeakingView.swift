@@ -78,6 +78,7 @@ struct SpeakingView: View {
                         .background(Capsule().fill(Theme.blue50))
                 }
                 .buttonStyle(.plain)
+                .accessibilityIdentifier("speak-listen")
             }
             .padding(.vertical, 18)
             .frame(maxWidth: .infinity)
@@ -163,6 +164,7 @@ struct SpeakingView: View {
                 .overlay(Circle().stroke((listening ? Theme.red500 : Theme.green500).opacity(0.25), lineWidth: 14).scaleEffect(1.18))
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("speak-mic")
         .disabled(lastScore != nil && lastScore! >= Self.passMark)
     }
 

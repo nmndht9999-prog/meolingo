@@ -65,6 +65,7 @@ struct DictationView: View {
                 .focused($focused)
                 .disabled(checked)
                 .onSubmit { if !checked { check(word) } }
+                .accessibilityIdentifier(Demo.isOn ? "dictation|\(word.en)" : "dictation")
                 .padding(.vertical, 16)
                 .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
                 .overlay(
