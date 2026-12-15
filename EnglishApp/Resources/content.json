@@ -34,8 +34,8 @@
   {
    "code": "C2",
    "name": "Thành thạo",
-   "oxfordWords": 0,
-   "color": "9AA7B8"
+   "oxfordWords": 62,
+   "color": "C2185B"
   }
  ],
  "topics": [
@@ -55187,6 +55187,702 @@
        "example": "Thankfully, nobody was hurt.",
        "exampleVi": "May thay, không ai bị thương.",
        "emoji": "🙏"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-academic-thinking",
+   "level": "C2",
+   "title": "Academic Thinking",
+   "titleVi": "Tư duy học thuật",
+   "emoji": "🎓",
+   "color": "C2185B",
+   "lessons": [
+    {
+     "id": "c2-academic-thinking-1",
+     "title": "Arguing a point",
+     "titleVi": "Lập luận",
+     "words": [
+      {
+       "id": "deduce",
+       "en": "deduce",
+       "ipa": "/dɪˈduːs/",
+       "pos": "v.",
+       "vi": "suy luận ra",
+       "example": "From the footprints, we can deduce that a cat was here.",
+       "exampleVi": "Từ dấu chân, ta có thể suy ra một con mèo đã ở đây.",
+       "emoji": "🐾"
+      },
+      {
+       "id": "negate",
+       "en": "negate",
+       "ipa": "/nɪˈɡeɪt/",
+       "pos": "v.",
+       "vi": "phủ định; làm mất tác dụng",
+       "example": "Eating fast food can negate the benefits of exercise.",
+       "exampleVi": "Ăn đồ ăn nhanh có thể xóa sạch lợi ích của việc tập thể dục.",
+       "emoji": "➖"
+      },
+      {
+       "id": "contradict",
+       "en": "contradict",
+       "ipa": "/ˌkɑːn.trəˈdɪkt/",
+       "pos": "v.",
+       "vi": "mâu thuẫn; cãi lại",
+       "example": "The new evidence seems to contradict his story.",
+       "exampleVi": "Bằng chứng mới có vẻ mâu thuẫn với lời kể của anh ta.",
+       "emoji": "↔️"
+      },
+      {
+       "id": "denote",
+       "en": "denote",
+       "ipa": "/dɪˈnoʊt/",
+       "pos": "v.",
+       "vi": "biểu thị",
+       "example": "A red circle on the map is used to denote a hospital.",
+       "exampleVi": "Vòng tròn đỏ trên bản đồ dùng để chỉ bệnh viện.",
+       "emoji": "🔴"
+      },
+      {
+       "id": "implicate",
+       "en": "implicate",
+       "ipa": "/ˈɪm.plɪ.keɪt/",
+       "pos": "v.",
+       "vi": "làm liên lụy; cho thấy có dính líu",
+       "example": "The evidence did not implicate the manager.",
+       "exampleVi": "Bằng chứng không cho thấy quản lý có dính líu.",
+       "emoji": "🕵️"
+      },
+      {
+       "id": "paradigm",
+       "en": "paradigm",
+       "ipa": "/ˈper.ə.daɪm/",
+       "pos": "n.",
+       "vi": "mô hình, hệ hình",
+       "example": "Online learning has become a new paradigm in education.",
+       "exampleVi": "Học trực tuyến đã thành một mô hình mới trong giáo dục.",
+       "emoji": "🔷"
+      },
+      {
+       "id": "empirical",
+       "en": "empirical",
+       "ipa": "/ɪmˈpɪr.ɪ.kəl/",
+       "pos": "adj.",
+       "vi": "dựa trên thực nghiệm",
+       "example": "There is little empirical evidence for this idea.",
+       "exampleVi": "Có rất ít bằng chứng thực nghiệm cho ý tưởng này.",
+       "emoji": "🔬"
+      },
+      {
+       "id": "qualitative",
+       "en": "qualitative",
+       "ipa": "/ˈkwɑː.lə.teɪ.tɪv/",
+       "pos": "adj.",
+       "vi": "định tính",
+       "example": "The study used qualitative interviews with teachers.",
+       "exampleVi": "Nghiên cứu dùng phỏng vấn định tính với giáo viên.",
+       "emoji": "🗣️"
+      }
+     ]
+    },
+    {
+     "id": "c2-academic-thinking-2",
+     "title": "Clear thinking",
+     "titleVi": "Tư duy mạch lạc",
+     "words": [
+      {
+       "id": "coherent",
+       "en": "coherent",
+       "ipa": "/koʊˈhɪr.ənt/",
+       "pos": "adj.",
+       "vi": "mạch lạc",
+       "example": "Your essay needs a more coherent structure.",
+       "exampleVi": "Bài luận của bạn cần bố cục mạch lạc hơn.",
+       "emoji": "🧩"
+      },
+      {
+       "id": "ambiguous",
+       "en": "ambiguous",
+       "ipa": "/æmˈbɪɡ.ju.əs/",
+       "pos": "adj.",
+       "vi": "mơ hồ, có nhiều nghĩa",
+       "example": "The question was ambiguous, so many students got it wrong.",
+       "exampleVi": "Câu hỏi mơ hồ nên nhiều học sinh làm sai.",
+       "emoji": "❓"
+      },
+      {
+       "id": "arbitrary",
+       "en": "arbitrary",
+       "ipa": "/ˈɑːr.bə.trer.i/",
+       "pos": "adj.",
+       "vi": "tùy tiện",
+       "example": "The rules seem completely arbitrary.",
+       "exampleVi": "Các quy định có vẻ hoàn toàn tùy tiện.",
+       "emoji": "🎲"
+      },
+      {
+       "id": "implicit",
+       "en": "implicit",
+       "ipa": "/ɪmˈplɪs.ɪt/",
+       "pos": "adj.",
+       "vi": "ngầm hiểu, ẩn ý",
+       "example": "There was an implicit criticism in her words.",
+       "exampleVi": "Trong lời cô ấy có ẩn ý chê trách.",
+       "emoji": "🤫"
+      },
+      {
+       "id": "intrinsic",
+       "en": "intrinsic",
+       "ipa": "/ɪnˈtrɪn.zɪk/",
+       "pos": "adj.",
+       "vi": "thuộc bản chất, nội tại",
+       "example": "Learning for fun gives you intrinsic motivation.",
+       "exampleVi": "Học vì niềm vui mang lại động lực nội tại.",
+       "emoji": "💎"
+      },
+      {
+       "id": "discrete",
+       "en": "discrete",
+       "ipa": "/dɪˈskriːt/",
+       "pos": "adj.",
+       "vi": "riêng biệt, rời rạc",
+       "example": "The course is divided into discrete units.",
+       "exampleVi": "Khóa học được chia thành các học phần riêng biệt.",
+       "emoji": "🧱"
+      },
+      {
+       "id": "finite",
+       "en": "finite",
+       "ipa": "/ˈfaɪ.naɪt/",
+       "pos": "adj.",
+       "vi": "có hạn",
+       "example": "Oil is a finite resource.",
+       "exampleVi": "Dầu mỏ là nguồn tài nguyên có hạn.",
+       "emoji": "⏳"
+      },
+      {
+       "id": "consequent",
+       "en": "consequent",
+       "ipa": "/ˈkɑːn.sə.kwənt/",
+       "pos": "adj.",
+       "vi": "do đó mà ra, kéo theo",
+       "example": "The storm and the consequent floods destroyed many homes.",
+       "exampleVi": "Cơn bão và lũ lụt kéo theo đã phá hủy nhiều ngôi nhà.",
+       "emoji": "🌊"
+      }
+     ]
+    },
+    {
+     "id": "c2-academic-thinking-3",
+     "title": "Numbers and data",
+     "titleVi": "Số liệu",
+     "words": [
+      {
+       "id": "percent",
+       "en": "percent",
+       "ipa": "/pɚˈsent/",
+       "pos": "n., adv.",
+       "vi": "phần trăm",
+       "example": "Ninety percent of students passed the test.",
+       "exampleVi": "Chín mươi phần trăm học sinh qua bài kiểm tra.",
+       "emoji": "💯"
+      },
+      {
+       "id": "compute",
+       "en": "compute",
+       "ipa": "/kəmˈpjuːt/",
+       "pos": "v.",
+       "vi": "tính toán",
+       "example": "The app will compute your daily calories.",
+       "exampleVi": "Ứng dụng sẽ tính lượng calo mỗi ngày của bạn.",
+       "emoji": "🧮"
+      },
+      {
+       "id": "equate",
+       "en": "equate",
+       "ipa": "/ɪˈkweɪt/",
+       "pos": "v.",
+       "vi": "đánh đồng",
+       "example": "Don't equate money with happiness.",
+       "exampleVi": "Đừng đánh đồng tiền bạc với hạnh phúc.",
+       "emoji": "🟰"
+      },
+      {
+       "id": "approximate",
+       "en": "approximate",
+       "ipa": "/əˈprɑːk.sə.mət/",
+       "pos": "adj.",
+       "vi": "xấp xỉ",
+       "example": "The approximate cost is two million dong.",
+       "exampleVi": "Chi phí xấp xỉ hai triệu đồng.",
+       "emoji": "≈"
+      },
+      {
+       "id": "aggregate",
+       "en": "aggregate",
+       "ipa": "/ˈæɡ.rɪ.ɡət/",
+       "pos": "adj., n.",
+       "vi": "tổng cộng; tổng thể",
+       "example": "The team won 4–2 on aggregate.",
+       "exampleVi": "Đội thắng chung cuộc 4–2 sau hai lượt trận.",
+       "emoji": "➕"
+      },
+      {
+       "id": "fluctuate",
+       "en": "fluctuate",
+       "ipa": "/ˈflʌk.tʃu.eɪt/",
+       "pos": "v.",
+       "vi": "dao động, lên xuống",
+       "example": "Vegetable prices fluctuate with the seasons.",
+       "exampleVi": "Giá rau lên xuống theo mùa.",
+       "emoji": "📈"
+      },
+      {
+       "id": "criteria",
+       "en": "criteria",
+       "ipa": "/kraɪˈtɪr.i.ə/",
+       "pos": "n.",
+       "vi": "các tiêu chí",
+       "example": "What criteria do you use to choose a school?",
+       "exampleVi": "Bạn dùng những tiêu chí nào để chọn trường?",
+       "emoji": "✅"
+      },
+      {
+       "id": "intermediate",
+       "en": "intermediate",
+       "ipa": "/ˌɪn.tɚˈmiː.di.ət/",
+       "pos": "adj.",
+       "vi": "trung cấp; trung gian",
+       "example": "She is in the intermediate English class.",
+       "exampleVi": "Cô ấy học lớp tiếng Anh trung cấp.",
+       "emoji": "📶"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-academic-process",
+   "level": "C2",
+   "title": "Systems & Processes",
+   "titleVi": "Hệ thống & quy trình",
+   "emoji": "⚙️",
+   "color": "880E4F",
+   "lessons": [
+    {
+     "id": "c2-academic-process-1",
+     "title": "Change and improvement",
+     "titleVi": "Thay đổi & cải tiến",
+     "words": [
+      {
+       "id": "distort",
+       "en": "distort",
+       "ipa": "/dɪˈstɔːrt/",
+       "pos": "v.",
+       "vi": "bóp méo, xuyên tạc",
+       "example": "Some news websites distort the facts.",
+       "exampleVi": "Một số trang tin bóp méo sự thật.",
+       "emoji": "🌀"
+      },
+      {
+       "id": "erode",
+       "en": "erode",
+       "ipa": "/ɪˈroʊd/",
+       "pos": "v.",
+       "vi": "xói mòn",
+       "example": "The sea will slowly erode the cliffs.",
+       "exampleVi": "Biển sẽ dần xói mòn những vách đá.",
+       "emoji": "🌊"
+      },
+      {
+       "id": "refine",
+       "en": "refine",
+       "ipa": "/rɪˈfaɪn/",
+       "pos": "v.",
+       "vi": "tinh chế; trau chuốt",
+       "example": "She wants to refine her speaking skills.",
+       "exampleVi": "Cô ấy muốn trau chuốt kỹ năng nói.",
+       "emoji": "✨"
+      },
+      {
+       "id": "innovate",
+       "en": "innovate",
+       "ipa": "/ˈɪn.ə.veɪt/",
+       "pos": "v.",
+       "vi": "đổi mới",
+       "example": "Companies must innovate to survive.",
+       "exampleVi": "Các công ty phải đổi mới để tồn tại.",
+       "emoji": "💡"
+      },
+      {
+       "id": "simulate",
+       "en": "simulate",
+       "ipa": "/ˈsɪm.jə.leɪt/",
+       "pos": "v.",
+       "vi": "mô phỏng",
+       "example": "The computer can simulate an earthquake.",
+       "exampleVi": "Máy tính có thể mô phỏng một trận động đất.",
+       "emoji": "🖥️"
+      },
+      {
+       "id": "automate",
+       "en": "automate",
+       "ipa": "/ˈɑː.tə.meɪt/",
+       "pos": "v.",
+       "vi": "tự động hóa",
+       "example": "Many factories automate simple jobs.",
+       "exampleVi": "Nhiều nhà máy tự động hóa các công việc đơn giản.",
+       "emoji": "🤖"
+      },
+      {
+       "id": "deviate",
+       "en": "deviate",
+       "ipa": "/ˈdiː.vi.eɪt/",
+       "pos": "v.",
+       "vi": "đi chệch",
+       "example": "Don't deviate from the plan.",
+       "exampleVi": "Đừng đi chệch kế hoạch.",
+       "emoji": "↪️"
+      },
+      {
+       "id": "overlap",
+       "en": "overlap",
+       "ipa": "/ˌoʊ.vɚˈlæp/",
+       "pos": "v., n.",
+       "vi": "chồng chéo; sự trùng lặp",
+       "example": "The two classes overlap on Monday.",
+       "exampleVi": "Hai lớp học trùng giờ vào thứ Hai.",
+       "emoji": "🔗"
+      }
+     ]
+    },
+    {
+     "id": "c2-academic-process-2",
+     "title": "Fitting together",
+     "titleVi": "Ăn khớp",
+     "words": [
+      {
+       "id": "conform",
+       "en": "conform",
+       "ipa": "/kənˈfɔːrm/",
+       "pos": "v.",
+       "vi": "tuân theo, làm theo số đông",
+       "example": "Teenagers often feel pressure to conform.",
+       "exampleVi": "Thanh thiếu niên thường chịu áp lực phải giống mọi người.",
+       "emoji": "👥"
+      },
+      {
+       "id": "compatible",
+       "en": "compatible",
+       "ipa": "/kəmˈpæt.ə.bəl/",
+       "pos": "adj.",
+       "vi": "tương thích, hợp nhau",
+       "example": "This charger is compatible with most phones.",
+       "exampleVi": "Bộ sạc này tương thích với hầu hết điện thoại.",
+       "emoji": "🔌"
+      },
+      {
+       "id": "concurrent",
+       "en": "concurrent",
+       "ipa": "/kənˈkɝː.ənt/",
+       "pos": "adj.",
+       "vi": "đồng thời",
+       "example": "He is serving two concurrent sentences.",
+       "exampleVi": "Anh ta đang thụ hai bản án cùng lúc.",
+       "emoji": "⏱️"
+      },
+      {
+       "id": "subordinate",
+       "en": "subordinate",
+       "ipa": "/səˈbɔːr.dən.ət/",
+       "pos": "n., adj.",
+       "vi": "cấp dưới; phụ",
+       "example": "She is kind to her subordinates.",
+       "exampleVi": "Bà ấy tốt với cấp dưới.",
+       "emoji": "🧑‍💼"
+      },
+      {
+       "id": "rigid",
+       "en": "rigid",
+       "ipa": "/ˈrɪdʒ.ɪd/",
+       "pos": "adj.",
+       "vi": "cứng nhắc",
+       "example": "The school has rigid rules.",
+       "exampleVi": "Trường có những quy định cứng nhắc.",
+       "emoji": "🧱"
+      },
+      {
+       "id": "predominant",
+       "en": "predominant",
+       "ipa": "/prɪˈdɑː.mə.nənt/",
+       "pos": "adj.",
+       "vi": "chiếm ưu thế",
+       "example": "Green is the predominant colour in the painting.",
+       "exampleVi": "Màu xanh lá là màu chủ đạo trong bức tranh.",
+       "emoji": "🟩"
+      },
+      {
+       "id": "eventual",
+       "en": "eventual",
+       "ipa": "/ɪˈven.tʃu.əl/",
+       "pos": "adj.",
+       "vi": "cuối cùng",
+       "example": "Nobody expected their eventual victory.",
+       "exampleVi": "Không ai ngờ chiến thắng cuối cùng của họ.",
+       "emoji": "🏁"
+      },
+      {
+       "id": "converse",
+       "en": "converse",
+       "ipa": "/ˈkɑːn.vɝːs/",
+       "pos": "n.",
+       "vi": "điều ngược lại",
+       "example": "Some people are shy at work, but the converse is true at home.",
+       "exampleVi": "Có người nhút nhát ở chỗ làm nhưng ở nhà lại ngược lại.",
+       "emoji": "🔄"
+      }
+     ]
+    },
+    {
+     "id": "c2-academic-process-3",
+     "title": "Running organizations",
+     "titleVi": "Điều hành tổ chức",
+     "words": [
+      {
+       "id": "administrate",
+       "en": "administrate",
+       "ipa": "/ədˈmɪn.ə.streɪt/",
+       "pos": "v.",
+       "vi": "quản lý, điều hành",
+       "example": "Who will administrate the new fund?",
+       "exampleVi": "Ai sẽ quản lý quỹ mới?",
+       "emoji": "🗂️"
+      },
+      {
+       "id": "legislate",
+       "en": "legislate",
+       "ipa": "/ˈledʒ.ɪ.sleɪt/",
+       "pos": "v.",
+       "vi": "lập pháp, ban hành luật",
+       "example": "The government plans to legislate against plastic bags.",
+       "exampleVi": "Chính phủ dự định ra luật cấm túi nilon.",
+       "emoji": "📜"
+      },
+      {
+       "id": "convene",
+       "en": "convene",
+       "ipa": "/kənˈviːn/",
+       "pos": "v.",
+       "vi": "triệu tập",
+       "example": "The committee will convene next Monday.",
+       "exampleVi": "Ủy ban sẽ họp vào thứ Hai tới.",
+       "emoji": "🏛️"
+      },
+      {
+       "id": "confer",
+       "en": "confer",
+       "ipa": "/kənˈfɝː/",
+       "pos": "v.",
+       "vi": "bàn bạc; trao tặng",
+       "example": "Let me confer with my team first.",
+       "exampleVi": "Để tôi bàn với nhóm trước đã.",
+       "emoji": "🤝"
+      },
+      {
+       "id": "mediate",
+       "en": "mediate",
+       "ipa": "/ˈmiː.di.eɪt/",
+       "pos": "v.",
+       "vi": "hòa giải",
+       "example": "A teacher tried to mediate between the two students.",
+       "exampleVi": "Một giáo viên cố hòa giải hai học sinh.",
+       "emoji": "⚖️"
+      },
+      {
+       "id": "orient",
+       "en": "orient",
+       "ipa": "/ˈɔːr.i.ent/",
+       "pos": "v.",
+       "vi": "định hướng",
+       "example": "The course will orient new students to campus life.",
+       "exampleVi": "Khóa học sẽ giúp sinh viên mới làm quen với đời sống đại học.",
+       "emoji": "🧭"
+      },
+      {
+       "id": "append",
+       "en": "append",
+       "ipa": "/əˈpend/",
+       "pos": "v.",
+       "vi": "thêm vào (cuối văn bản)",
+       "example": "Please append your CV to the email.",
+       "exampleVi": "Vui lòng đính kèm CV vào email.",
+       "emoji": "📎"
+      },
+      {
+       "id": "manual",
+       "en": "manual",
+       "ipa": "/ˈmæn.ju.əl/",
+       "pos": "adj., n.",
+       "vi": "bằng tay; sách hướng dẫn",
+       "example": "Read the manual before you use the machine.",
+       "exampleVi": "Đọc sách hướng dẫn trước khi dùng máy.",
+       "emoji": "📘"
+      }
+     ]
+    },
+    {
+     "id": "c2-academic-process-4",
+     "title": "People and limits",
+     "titleVi": "Con người & giới hạn",
+     "words": [
+      {
+       "id": "immigrate",
+       "en": "immigrate",
+       "ipa": "/ˈɪm.ə.ɡreɪt/",
+       "pos": "v.",
+       "vi": "nhập cư",
+       "example": "His family plans to immigrate to Canada.",
+       "exampleVi": "Gia đình anh ấy dự định nhập cư sang Canada.",
+       "emoji": "🧳"
+      },
+      {
+       "id": "migrate",
+       "en": "migrate",
+       "ipa": "/ˈmaɪ.ɡreɪt/",
+       "pos": "v.",
+       "vi": "di cư",
+       "example": "Many birds migrate south in winter.",
+       "exampleVi": "Nhiều loài chim di cư về phương nam vào mùa đông.",
+       "emoji": "🕊️"
+      },
+      {
+       "id": "discriminate",
+       "en": "discriminate",
+       "ipa": "/dɪˈskrɪm.ə.neɪt/",
+       "pos": "v.",
+       "vi": "phân biệt đối xử; phân biệt",
+       "example": "It is illegal to discriminate against women at work.",
+       "exampleVi": "Phân biệt đối xử với phụ nữ ở nơi làm việc là phạm pháp.",
+       "emoji": "🚫"
+      },
+      {
+       "id": "ignorant",
+       "en": "ignorant",
+       "ipa": "/ˈɪɡ.nɚ.ənt/",
+       "pos": "adj.",
+       "vi": "thiếu hiểu biết",
+       "example": "I was ignorant of the local customs.",
+       "exampleVi": "Tôi không biết gì về phong tục địa phương.",
+       "emoji": "🙈"
+      },
+      {
+       "id": "reluctance",
+       "en": "reluctance",
+       "ipa": "/rɪˈlʌk.təns/",
+       "pos": "n.",
+       "vi": "sự miễn cưỡng",
+       "example": "She agreed with some reluctance.",
+       "exampleVi": "Cô ấy đồng ý một cách miễn cưỡng.",
+       "emoji": "😕"
+      },
+      {
+       "id": "restrain",
+       "en": "restrain",
+       "ipa": "/rɪˈstreɪn/",
+       "pos": "v.",
+       "vi": "kiềm chế, ngăn lại",
+       "example": "I had to restrain myself from laughing.",
+       "exampleVi": "Tôi phải cố nhịn cười.",
+       "emoji": "🤐"
+      },
+      {
+       "id": "constrain",
+       "en": "constrain",
+       "ipa": "/kənˈstreɪn/",
+       "pos": "v.",
+       "vi": "hạn chế, gò bó",
+       "example": "Lack of money will constrain our plans.",
+       "exampleVi": "Thiếu tiền sẽ hạn chế kế hoạch của chúng ta.",
+       "emoji": "⛓️"
+      },
+      {
+       "id": "underlie",
+       "en": "underlie",
+       "ipa": "/ˌʌn.dɚˈlaɪ/",
+       "pos": "v.",
+       "vi": "là cơ sở, nằm bên dưới",
+       "example": "What reasons underlie his decision?",
+       "exampleVi": "Lý do nào nằm sau quyết định của anh ấy?",
+       "emoji": "🧱"
+      }
+     ]
+    },
+    {
+     "id": "c2-academic-process-5",
+     "title": "A few more academic words",
+     "titleVi": "Thêm vài từ học thuật",
+     "words": [
+      {
+       "id": "tape",
+       "en": "tape",
+       "ipa": "/teɪp/",
+       "pos": "n., v.",
+       "vi": "băng dính; băng ghi âm",
+       "example": "Fix the poster to the wall with tape.",
+       "exampleVi": "Dán tấm áp phích lên tường bằng băng dính.",
+       "emoji": "📼"
+      },
+      {
+       "id": "tense",
+       "en": "tense",
+       "ipa": "/tens/",
+       "pos": "adj., n.",
+       "vi": "căng thẳng; thì (ngữ pháp)",
+       "example": "English has twelve main tense forms.",
+       "exampleVi": "Tiếng Anh có mười hai thì chính.",
+       "emoji": "⏱️"
+      },
+      {
+       "id": "depress",
+       "en": "depress",
+       "ipa": "/dɪˈpres/",
+       "pos": "v.",
+       "vi": "làm chán nản; làm giảm",
+       "example": "Rainy weather can depress people.",
+       "exampleVi": "Trời mưa có thể làm người ta chán nản.",
+       "emoji": "🌧️"
+      },
+      {
+       "id": "incline",
+       "en": "incline",
+       "ipa": "/ɪnˈklaɪn/",
+       "pos": "n., v.",
+       "vi": "con dốc; nghiêng về",
+       "example": "The road has a steep incline.",
+       "exampleVi": "Con đường có một đoạn dốc đứng.",
+       "emoji": "⛰️"
+      },
+      {
+       "id": "notwithstanding",
+       "en": "notwithstanding",
+       "ipa": "/ˌnɑːt.wɪθˈstæn.dɪŋ/",
+       "pos": "prep.",
+       "vi": "mặc dù, bất chấp",
+       "example": "Notwithstanding the rain, the match went ahead.",
+       "exampleVi": "Bất chấp trời mưa, trận đấu vẫn diễn ra.",
+       "emoji": "☔"
+      },
+      {
+       "id": "whereby",
+       "en": "whereby",
+       "ipa": "/werˈbaɪ/",
+       "pos": "adv.",
+       "vi": "nhờ đó, theo đó",
+       "example": "They made a plan whereby each student helps a younger one.",
+       "exampleVi": "Họ lập kế hoạch theo đó mỗi học sinh kèm một em nhỏ hơn.",
+       "emoji": "🤝"
       }
      ]
     }

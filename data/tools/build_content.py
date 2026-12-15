@@ -21,8 +21,11 @@ LEVELS = [  # word counts come from the Oxford lists (lowest level of each headw
     {"code": "B1", "name": "Trung cấp", "oxfordWords": 701, "color": "2F80ED"},
     {"code": "B2", "name": "Trung cao cấp", "oxfordWords": 1300, "color": "7C4DEB"},
     {"code": "C1", "name": "Cao cấp", "oxfordWords": 1297, "color": "F08A0C"},
-    {"code": "C2", "name": "Thành thạo", "oxfordWords": 0, "color": "9AA7B8"},
+    # C2: Oxford 3000/5000 has no C2 list. C2 teaches the Academic Word List headwords
+    # (Coxhead 2000, data/awl-words.json) that A1–C1 do not already teach.
+    {"code": "C2", "name": "Thành thạo", "oxfordWords": 62, "color": "C2185B"},
 ]
+AWL = ROOT / "data" / "awl-words.json"
 
 
 def main():
@@ -32,6 +35,8 @@ def main():
         if ", " in e["word"]:  # "a, an" also counts as "a" and "an"
             for part in e["word"].lower().split(", "):
                 oxford.setdefault(part, []).append(e["level"])
+
+    awl = {e["word"].lower() for e in json.loads(AWL.read_text(encoding="utf-8"))["words"]}
 
     topics, errors, seen = [], [], set()
     for path in sorted(SRC.glob("*.txt")):
@@ -66,7 +71,10 @@ def main():
                 errors.append(f"{where}: '{en}' is used twice")
             seen.add(key)
             levels = oxford.get(key)
-            if not levels:
+            if level == "C2":
+                if key not in awl:
+                    errors.append(f"{where}: '{en}' is not in the Academic Word List")
+            elif not levels:
                 errors.append(f"{where}: '{en}' is not in the Oxford 3000/5000 list")
             elif ORDER.index(min(levels, key=ORDER.index)) > ORDER.index(level):
                 errors.append(f"{where}: '{en}' is Oxford {min(levels)} but taught at {level}")

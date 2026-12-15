@@ -1,0 +1,79 @@
+# MeoLingo – nội dung từ vựng C2 (từ học thuật)
+# Nguồn danh sách từ: Academic Word List (Averil Coxhead, 2000), Đại học Victoria Wellington
+# https://www.wgtn.ac.nz/lals/resources/academicwordlist – chỉ lấy từ đầu mục chưa được dạy ở A1–C1
+# (bỏ maximise, minimise, utilise vì đã dạy dạng maximize, minimize, utilize). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C2
+
+@topic c2-academic-thinking | Academic Thinking | Tư duy học thuật | 🎓 | C2185B
+@lesson Arguing a point | Lập luận
+deduce | /dɪˈduːs/ | v. | suy luận ra | From the footprints, we can deduce that a cat was here. | Từ dấu chân, ta có thể suy ra một con mèo đã ở đây. | 🐾
+negate | /nɪˈɡeɪt/ | v. | phủ định; làm mất tác dụng | Eating fast food can negate the benefits of exercise. | Ăn đồ ăn nhanh có thể xóa sạch lợi ích của việc tập thể dục. | ➖
+contradict | /ˌkɑːn.trəˈdɪkt/ | v. | mâu thuẫn; cãi lại | The new evidence seems to contradict his story. | Bằng chứng mới có vẻ mâu thuẫn với lời kể của anh ta. | ↔️
+denote | /dɪˈnoʊt/ | v. | biểu thị | A red circle on the map is used to denote a hospital. | Vòng tròn đỏ trên bản đồ dùng để chỉ bệnh viện. | 🔴
+implicate | /ˈɪm.plɪ.keɪt/ | v. | làm liên lụy; cho thấy có dính líu | The evidence did not implicate the manager. | Bằng chứng không cho thấy quản lý có dính líu. | 🕵️
+paradigm | /ˈper.ə.daɪm/ | n. | mô hình, hệ hình | Online learning has become a new paradigm in education. | Học trực tuyến đã thành một mô hình mới trong giáo dục. | 🔷
+empirical | /ɪmˈpɪr.ɪ.kəl/ | adj. | dựa trên thực nghiệm | There is little empirical evidence for this idea. | Có rất ít bằng chứng thực nghiệm cho ý tưởng này. | 🔬
+qualitative | /ˈkwɑː.lə.teɪ.tɪv/ | adj. | định tính | The study used qualitative interviews with teachers. | Nghiên cứu dùng phỏng vấn định tính với giáo viên. | 🗣️
+@lesson Clear thinking | Tư duy mạch lạc
+coherent | /koʊˈhɪr.ənt/ | adj. | mạch lạc | Your essay needs a more coherent structure. | Bài luận của bạn cần bố cục mạch lạc hơn. | 🧩
+ambiguous | /æmˈbɪɡ.ju.əs/ | adj. | mơ hồ, có nhiều nghĩa | The question was ambiguous, so many students got it wrong. | Câu hỏi mơ hồ nên nhiều học sinh làm sai. | ❓
+arbitrary | /ˈɑːr.bə.trer.i/ | adj. | tùy tiện | The rules seem completely arbitrary. | Các quy định có vẻ hoàn toàn tùy tiện. | 🎲
+implicit | /ɪmˈplɪs.ɪt/ | adj. | ngầm hiểu, ẩn ý | There was an implicit criticism in her words. | Trong lời cô ấy có ẩn ý chê trách. | 🤫
+intrinsic | /ɪnˈtrɪn.zɪk/ | adj. | thuộc bản chất, nội tại | Learning for fun gives you intrinsic motivation. | Học vì niềm vui mang lại động lực nội tại. | 💎
+discrete | /dɪˈskriːt/ | adj. | riêng biệt, rời rạc | The course is divided into discrete units. | Khóa học được chia thành các học phần riêng biệt. | 🧱
+finite | /ˈfaɪ.naɪt/ | adj. | có hạn | Oil is a finite resource. | Dầu mỏ là nguồn tài nguyên có hạn. | ⏳
+consequent | /ˈkɑːn.sə.kwənt/ | adj. | do đó mà ra, kéo theo | The storm and the consequent floods destroyed many homes. | Cơn bão và lũ lụt kéo theo đã phá hủy nhiều ngôi nhà. | 🌊
+@lesson Numbers and data | Số liệu
+percent | /pɚˈsent/ | n., adv. | phần trăm | Ninety percent of students passed the test. | Chín mươi phần trăm học sinh qua bài kiểm tra. | 💯
+compute | /kəmˈpjuːt/ | v. | tính toán | The app will compute your daily calories. | Ứng dụng sẽ tính lượng calo mỗi ngày của bạn. | 🧮
+equate | /ɪˈkweɪt/ | v. | đánh đồng | Don't equate money with happiness. | Đừng đánh đồng tiền bạc với hạnh phúc. | 🟰
+approximate | /əˈprɑːk.sə.mət/ | adj. | xấp xỉ | The approximate cost is two million dong. | Chi phí xấp xỉ hai triệu đồng. | ≈
+aggregate | /ˈæɡ.rɪ.ɡət/ | adj., n. | tổng cộng; tổng thể | The team won 4–2 on aggregate. | Đội thắng chung cuộc 4–2 sau hai lượt trận. | ➕
+fluctuate | /ˈflʌk.tʃu.eɪt/ | v. | dao động, lên xuống | Vegetable prices fluctuate with the seasons. | Giá rau lên xuống theo mùa. | 📈
+criteria | /kraɪˈtɪr.i.ə/ | n. | các tiêu chí | What criteria do you use to choose a school? | Bạn dùng những tiêu chí nào để chọn trường? | ✅
+intermediate | /ˌɪn.tɚˈmiː.di.ət/ | adj. | trung cấp; trung gian | She is in the intermediate English class. | Cô ấy học lớp tiếng Anh trung cấp. | 📶
+
+@topic c2-academic-process | Systems & Processes | Hệ thống & quy trình | ⚙️ | 880E4F
+@lesson Change and improvement | Thay đổi & cải tiến
+distort | /dɪˈstɔːrt/ | v. | bóp méo, xuyên tạc | Some news websites distort the facts. | Một số trang tin bóp méo sự thật. | 🌀
+erode | /ɪˈroʊd/ | v. | xói mòn | The sea will slowly erode the cliffs. | Biển sẽ dần xói mòn những vách đá. | 🌊
+refine | /rɪˈfaɪn/ | v. | tinh chế; trau chuốt | She wants to refine her speaking skills. | Cô ấy muốn trau chuốt kỹ năng nói. | ✨
+innovate | /ˈɪn.ə.veɪt/ | v. | đổi mới | Companies must innovate to survive. | Các công ty phải đổi mới để tồn tại. | 💡
+simulate | /ˈsɪm.jə.leɪt/ | v. | mô phỏng | The computer can simulate an earthquake. | Máy tính có thể mô phỏng một trận động đất. | 🖥️
+automate | /ˈɑː.tə.meɪt/ | v. | tự động hóa | Many factories automate simple jobs. | Nhiều nhà máy tự động hóa các công việc đơn giản. | 🤖
+deviate | /ˈdiː.vi.eɪt/ | v. | đi chệch | Don't deviate from the plan. | Đừng đi chệch kế hoạch. | ↪️
+overlap | /ˌoʊ.vɚˈlæp/ | v., n. | chồng chéo; sự trùng lặp | The two classes overlap on Monday. | Hai lớp học trùng giờ vào thứ Hai. | 🔗
+@lesson Fitting together | Ăn khớp
+conform | /kənˈfɔːrm/ | v. | tuân theo, làm theo số đông | Teenagers often feel pressure to conform. | Thanh thiếu niên thường chịu áp lực phải giống mọi người. | 👥
+compatible | /kəmˈpæt.ə.bəl/ | adj. | tương thích, hợp nhau | This charger is compatible with most phones. | Bộ sạc này tương thích với hầu hết điện thoại. | 🔌
+concurrent | /kənˈkɝː.ənt/ | adj. | đồng thời | He is serving two concurrent sentences. | Anh ta đang thụ hai bản án cùng lúc. | ⏱️
+subordinate | /səˈbɔːr.dən.ət/ | n., adj. | cấp dưới; phụ | She is kind to her subordinates. | Bà ấy tốt với cấp dưới. | 🧑‍💼
+rigid | /ˈrɪdʒ.ɪd/ | adj. | cứng nhắc | The school has rigid rules. | Trường có những quy định cứng nhắc. | 🧱
+predominant | /prɪˈdɑː.mə.nənt/ | adj. | chiếm ưu thế | Green is the predominant colour in the painting. | Màu xanh lá là màu chủ đạo trong bức tranh. | 🟩
+eventual | /ɪˈven.tʃu.əl/ | adj. | cuối cùng | Nobody expected their eventual victory. | Không ai ngờ chiến thắng cuối cùng của họ. | 🏁
+converse | /ˈkɑːn.vɝːs/ | n. | điều ngược lại | Some people are shy at work, but the converse is true at home. | Có người nhút nhát ở chỗ làm nhưng ở nhà lại ngược lại. | 🔄
+@lesson Running organizations | Điều hành tổ chức
+administrate | /ədˈmɪn.ə.streɪt/ | v. | quản lý, điều hành | Who will administrate the new fund? | Ai sẽ quản lý quỹ mới? | 🗂️
+legislate | /ˈledʒ.ɪ.sleɪt/ | v. | lập pháp, ban hành luật | The government plans to legislate against plastic bags. | Chính phủ dự định ra luật cấm túi nilon. | 📜
+convene | /kənˈviːn/ | v. | triệu tập | The committee will convene next Monday. | Ủy ban sẽ họp vào thứ Hai tới. | 🏛️
+confer | /kənˈfɝː/ | v. | bàn bạc; trao tặng | Let me confer with my team first. | Để tôi bàn với nhóm trước đã. | 🤝
+mediate | /ˈmiː.di.eɪt/ | v. | hòa giải | A teacher tried to mediate between the two students. | Một giáo viên cố hòa giải hai học sinh. | ⚖️
+orient | /ˈɔːr.i.ent/ | v. | định hướng | The course will orient new students to campus life. | Khóa học sẽ giúp sinh viên mới làm quen với đời sống đại học. | 🧭
+append | /əˈpend/ | v. | thêm vào (cuối văn bản) | Please append your CV to the email. | Vui lòng đính kèm CV vào email. | 📎
+manual | /ˈmæn.ju.əl/ | adj., n. | bằng tay; sách hướng dẫn | Read the manual before you use the machine. | Đọc sách hướng dẫn trước khi dùng máy. | 📘
+@lesson People and limits | Con người & giới hạn
+immigrate | /ˈɪm.ə.ɡreɪt/ | v. | nhập cư | His family plans to immigrate to Canada. | Gia đình anh ấy dự định nhập cư sang Canada. | 🧳
+migrate | /ˈmaɪ.ɡreɪt/ | v. | di cư | Many birds migrate south in winter. | Nhiều loài chim di cư về phương nam vào mùa đông. | 🕊️
+discriminate | /dɪˈskrɪm.ə.neɪt/ | v. | phân biệt đối xử; phân biệt | It is illegal to discriminate against women at work. | Phân biệt đối xử với phụ nữ ở nơi làm việc là phạm pháp. | 🚫
+ignorant | /ˈɪɡ.nɚ.ənt/ | adj. | thiếu hiểu biết | I was ignorant of the local customs. | Tôi không biết gì về phong tục địa phương. | 🙈
+reluctance | /rɪˈlʌk.təns/ | n. | sự miễn cưỡng | She agreed with some reluctance. | Cô ấy đồng ý một cách miễn cưỡng. | 😕
+restrain | /rɪˈstreɪn/ | v. | kiềm chế, ngăn lại | I had to restrain myself from laughing. | Tôi phải cố nhịn cười. | 🤐
+constrain | /kənˈstreɪn/ | v. | hạn chế, gò bó | Lack of money will constrain our plans. | Thiếu tiền sẽ hạn chế kế hoạch của chúng ta. | ⛓️
+underlie | /ˌʌn.dɚˈlaɪ/ | v. | là cơ sở, nằm bên dưới | What reasons underlie his decision? | Lý do nào nằm sau quyết định của anh ấy? | 🧱
+@lesson A few more academic words | Thêm vài từ học thuật
+tape | /teɪp/ | n., v. | băng dính; băng ghi âm | Fix the poster to the wall with tape. | Dán tấm áp phích lên tường bằng băng dính. | 📼
+tense | /tens/ | adj., n. | căng thẳng; thì (ngữ pháp) | English has twelve main tense forms. | Tiếng Anh có mười hai thì chính. | ⏱️
+depress | /dɪˈpres/ | v. | làm chán nản; làm giảm | Rainy weather can depress people. | Trời mưa có thể làm người ta chán nản. | 🌧️
+incline | /ɪnˈklaɪn/ | n., v. | con dốc; nghiêng về | The road has a steep incline. | Con đường có một đoạn dốc đứng. | ⛰️
+notwithstanding | /ˌnɑːt.wɪθˈstæn.dɪŋ/ | prep. | mặc dù, bất chấp | Notwithstanding the rain, the match went ahead. | Bất chấp trời mưa, trận đấu vẫn diễn ra. | ☔
+whereby | /werˈbaɪ/ | adv. | nhờ đó, theo đó | They made a plan whereby each student helps a younger one. | Họ lập kế hoạch theo đó mỗi học sinh kèm một em nhỏ hơn. | 🤝

@@ -163,7 +163,8 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 - **Từ vựng C1** (15/12/2026), có giọng đọc:
   - `data/content/c1-01.txt` … `c1-13.txt`: 1.273 thẻ, 25 chủ đề, 159 bài;
   - 1.295/1.295 mục Oxford C1 đã được dạy (22 từ đã có thẻ từ trước).
-- Tổng: 129 chủ đề, 619 bài, 4.953 thẻ từ. Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
+- **Từ vựng C2** (16/12/2026): Oxford không có C2, nên C2 dùng **Academic Word List** (Coxhead 2000, Đại học Victoria Wellington), lưu ở `data/awl-words.json` kèm nguồn. Dạy 62 từ đầu mục AWL chưa có ở A1–C1 (bỏ maximise/minimise/utilise vì trùng dạng -ize). File `data/content/c2-01.txt`: 2 chủ đề, 8 bài, có giọng đọc. `build_content.py` kiểm tra cấp C2 theo danh sách AWL.
+- Tổng: 131 chủ đề, 627 bài, 5.015 thẻ từ. Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
 
 ### Đang dở
 - Không có việc nào dở dang trong code.
@@ -174,7 +175,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 
 ### Việc tiếp theo (chỉ làm khi chủ dự án bảo)
 - **Nguồn chính thống:** chủ dự án mới yêu cầu từ vựng và chương trình học phải có nguồn sách chính thống. Từ vựng đã theo Oxford 3000/5000. Đề xuất đối chiếu 68 bài ngữ pháp với English Grammar Profile (Cambridge), chưa làm.
-- **C2:** Oxford 3000/5000 không có từ C2. Cần chủ dự án chọn nguồn khác (thành ngữ, collocation, từ học thuật…) trước khi làm.
+- **C2 mở rộng (tùy chọn):** có thể thêm thành ngữ, collocation… nhưng phải chọn nguồn chính thống trước.
 - Dung lượng: mỗi 800 từ thêm khoảng 1.600 file âm thanh, khoảng 12 MB. IPA hiện khoảng 36 MB, đủ tới C1 sẽ khoảng 85 MB. File trên 30 MB không gửi qua giao diện điện thoại hoặc web của Claude được, chỉ hiện trong ứng dụng desktop.
 
 ### Lỗi và hạn chế còn tồn tại
@@ -201,7 +202,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 | "Rút gọn mệnh đề quan hệ" là bài riêng ở B2 | Chủ dự án yêu cầu |
 | Mở hết khóa (`unlockAll = true`) | Để bạn bè trải nghiệm toàn bộ app |
 | Từ nhiều nghĩa gộp vào **một thẻ** | Chủ dự án chọn (15/12/2026) |
-| Dừng sau A2 | Chủ dự án cũ yêu cầu. Chủ dự án mới đã cho làm B1, B2, C1 (15/12/2026); C2 cần chọn nguồn |
+| Dừng sau A2 | Chủ dự án cũ yêu cầu. Chủ dự án mới đã cho làm B1, B2, C1 (15/12/2026); C2 làm theo Academic Word List (16/12/2026) |
 | Từ vựng và chương trình phải có nguồn sách chính thống | Chủ dự án mới yêu cầu (15/12/2026). Giao diện thì chỉ cần dễ nhìn |
 | Video giới thiệu phải quay app thật | Chủ dự án từ chối video dựng từ ảnh mockup |
 
