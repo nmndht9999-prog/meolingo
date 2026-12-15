@@ -1,0 +1,117 @@
+# MeoLingo – nội dung từ vựng B1 (đợt 6: động từ thông dụng, danh từ chỉ ý tưởng)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B1
+
+@topic b1-verbs | Useful Verbs | Động từ thông dụng | 🏃 | 00897B
+@lesson Talking to people | Nói chuyện với người khác
+admit | /ədˈmɪt/ | v. | thừa nhận | I admit that I was wrong. | Tôi thừa nhận là tôi đã sai. | 🙋
+advise | /ədˈvaɪz/ | v. | khuyên | I advise you to see a doctor. | Tôi khuyên bạn nên đi khám bác sĩ. | 🗨️
+announce | /əˈnaʊns/ | v. | thông báo, công bố | They will announce the winner tonight. | Tối nay họ sẽ công bố người chiến thắng. | 📢
+announcement | /əˈnaʊns.mənt/ | n. | lời thông báo | Please listen to this important announcement. | Xin hãy lắng nghe thông báo quan trọng này. | 🔊
+apologize | /əˈpɑː.lə.dʒaɪz/ | v. | xin lỗi | You should apologize to your sister. | Con nên xin lỗi chị. | 🙇
+persuade | /pɚˈsweɪd/ | v. | thuyết phục (ai làm gì) | I tried to persuade him to come with us. | Tôi đã cố thuyết phục anh ấy đi cùng chúng tôi. | 🤲
+convince | /kənˈvɪns/ | v. | làm cho tin, thuyết phục | It's hard to convince my parents that games can be useful. | Khó làm bố mẹ tin rằng trò chơi cũng có ích. | 💭
+remind | /rɪˈmaɪnd/ | v. | nhắc nhở; gợi nhớ | Please remind me to buy some milk. | Nhớ nhắc tôi mua sữa nhé. | 🎗️
+@lesson Opinions | Bày tỏ ý kiến
+admire | /ədˈmaɪr/ | v. | ngưỡng mộ; chiêm ngưỡng | I really admire my grandmother. | Tôi rất ngưỡng mộ bà tôi. | 😍
+appreciate | /əˈpriː.ʃi.eɪt/ | v. | trân trọng, cảm kích | I really appreciate your help. | Tôi thật sự cảm kích sự giúp đỡ của bạn. | 💐
+claim | /kleɪm/ | v., n. | khẳng định; yêu cầu (bồi thường) | He claims that he saw a UFO. | Anh ta khẳng định đã nhìn thấy UFO. | 📣
+confirm | /kənˈfɝːm/ | v. | xác nhận | Please confirm your booking by email. | Vui lòng xác nhận đặt chỗ qua email. | ✔️
+ignore | /ɪɡˈnɔːr/ | v. | phớt lờ, làm ngơ | Just ignore him, he's being silly. | Kệ cậu ta đi, cậu ta đang làm trò ngốc đấy. | 🙉
+reject | /rɪˈdʒekt/ | v. | từ chối, bác bỏ | They might reject my idea. | Họ có thể bác bỏ ý tưởng của tôi. | ❌
+recommendation | /ˌrek.ə.menˈdeɪ.ʃən/ | n. | lời giới thiệu, đề xuất | I bought this book on my friend's recommendation. | Tôi mua cuốn sách này theo lời giới thiệu của bạn. | 👌
+encourage | /ɪnˈkɝː.ɪdʒ/ | v. | khuyến khích, động viên | My parents always encourage me to try new things. | Bố mẹ luôn khuyến khích tôi thử điều mới. | 📣
+dislike | /dɪˈslaɪk/ | v., n. | không thích | I dislike getting up early. | Tôi không thích dậy sớm. | 👎
+@lesson Actions | Hành động
+pretend | /prɪˈtend/ | v. | giả vờ | He likes to pretend he is a superhero. | Cậu bé thích giả vờ mình là siêu anh hùng. | 🦸‍♂️
+prove | /pruːv/ | v. | chứng minh | Can you prove that you are right? | Bạn chứng minh được là mình đúng không? | 🧾
+suffer | /ˈsʌf.ɚ/ | v. | chịu đựng, bị (đau, bệnh) | Many people suffer from back pain. | Nhiều người bị đau lưng. | 😖
+bother | /ˈbɑː.ðɚ/ | v. | làm phiền; bận tâm | Sorry to bother you, but where is the station? | Xin lỗi làm phiền, nhà ga ở đâu ạ? | 🙋‍♀️
+hurry | /ˈhɝː.i/ | v., n. | vội vàng; sự vội | Hurry up, the bus is coming! | Nhanh lên, xe buýt đến rồi! | ⏩
+fold | /foʊld/ | v. | gấp | Fold the paper in half. | Gấp đôi tờ giấy lại. | 📄
+hang | /hæŋ/ | v. | treo | You can hang your coat behind the door. | Bạn có thể treo áo khoác sau cửa. | 🧥
+lay | /leɪ/ | v. | đặt, để (nằm); đẻ (trứng) | Lay the baby on the bed gently. | Đặt em bé lên giường thật nhẹ nhàng. | 🛏️
+@lesson More actions | Thêm hành động
+spread | /spred/ | v. | phết; lan rộng | Spread some butter on the bread. | Phết ít bơ lên bánh mì. | 🧈
+stick | /stɪk/ | v., n. | dán; que, gậy | Stick a stamp on the envelope. | Dán tem lên phong bì. | 🩹
+gather | /ˈɡæð.ɚ/ | v. | tụ họp; thu gom | The family gather together at Tet. | Gia đình sum họp vào dịp Tết. | 👨‍👩‍👧
+bury | /ˈber.i/ | v. | chôn | The dog likes to bury bones in the garden. | Con chó thích chôn xương trong vườn. | 🦴
+combine | /kəmˈbaɪn/ | v. | kết hợp | Combine the rice with the vegetables. | Trộn cơm với rau. | 🔗
+divide | /dɪˈvaɪd/ | v. | chia | Divide the cake into eight pieces. | Chia bánh thành tám miếng. | ➗
+measure | /ˈmeʒ.ɚ/ | v., n. | đo; biện pháp | Let me measure the window. | Để tôi đo cái cửa sổ. | 📏
+set | /set/ | v., n. | đặt, sắp xếp; bộ | Can you set the table for dinner? | Con dọn bàn ăn tối giúp mẹ nhé? | 🍽️
+@lesson Thinking verbs | Động từ suy nghĩ
+determine | /dɪˈtɝː.mɪn/ | v. | xác định; quyết định | Tests will determine the cause of the illness. | Các xét nghiệm sẽ xác định nguyên nhân gây bệnh. | 🔬
+indicate | /ˈɪn.dɪ.keɪt/ | v. | cho thấy; chỉ ra | The results indicate that the drug works. | Kết quả cho thấy thuốc có tác dụng. | 👉
+intend | /ɪnˈtend/ | v. | dự định | I intend to study abroad next year. | Tôi dự định đi du học vào năm sau. | 🗺️
+intention | /ɪnˈten.ʃən/ | n. | ý định | I have no intention of selling my house. | Tôi không có ý định bán nhà. | 💡
+occur | /əˈkɝː/ | v. | xảy ra | Accidents often occur on this road. | Tai nạn thường xảy ra trên con đường này. | ⚡
+reflect | /rɪˈflekt/ | v. | phản chiếu; phản ánh | The mountains reflect in the lake. | Núi in bóng xuống mặt hồ. | 🪞
+relate | /rɪˈleɪt/ | v. | liên quan; đồng cảm | I can relate to how you feel. | Tôi hiểu được cảm giác của bạn. | 🤝
+related | /rɪˈleɪ.tɪd/ | adj. | có liên quan; có họ hàng | Are you two related? | Hai bạn có họ hàng với nhau không? | 🔗
+@lesson Being and taking part | Tồn tại & tham gia
+consist | /kənˈsɪst/ | v. | bao gồm (consist of) | The test will consist of three parts. | Bài kiểm tra sẽ gồm ba phần. | 🧩
+remain | /rɪˈmeɪn/ | v. | vẫn còn; ở lại | Please remain in your seats. | Xin quý khách vui lòng ngồi yên tại chỗ. | 🪑
+represent | /ˌrep.rɪˈzent/ | v. | đại diện; tượng trưng | She will represent our school in the competition. | Cô ấy sẽ đại diện trường mình đi thi. | 🎖️
+require | /rɪˈkwaɪr/ | v. | đòi hỏi, cần | This job will require a lot of travel. | Công việc này sẽ đòi hỏi đi lại nhiều. | 📋
+tend | /tend/ | v. | có xu hướng | I tend to eat too much when I'm stressed. | Tôi hay ăn quá nhiều khi căng thẳng. | 📈
+wonder | /ˈwʌn.dɚ/ | v. | tự hỏi | I wonder what time it is in London now. | Tôi tự hỏi giờ ở London là mấy giờ. | 🤔
+participate | /pɑːrˈtɪs.ə.peɪt/ | v. | tham gia | All students should participate in the sports day. | Tất cả học sinh nên tham gia ngày hội thể thao. | 🙌
+involved | /ɪnˈvɑːlvd/ | adj. | có liên quan, tham gia vào | She is involved in many school activities. | Cô ấy tham gia nhiều hoạt động của trường. | 🧑‍🤝‍🧑
+
+@topic b1-ideas | Ideas & Abstract Words | Ý tưởng & khái niệm | 💡 | 8E44AD
+@lesson Ideas and beliefs | Ý tưởng & niềm tin
+belief | /bɪˈliːf/ | n. | niềm tin | It is a common belief that black cats bring bad luck. | Nhiều người tin rằng mèo đen mang lại xui xẻo. | 🐈‍⬛
+doubt | /daʊt/ | n., v. | sự nghi ngờ; nghi ngờ | I have no doubt that she will win. | Tôi không nghi ngờ gì việc cô ấy sẽ thắng. | 🤨
+truth | /truːθ/ | n. | sự thật | Please tell me the truth. | Hãy nói thật với tôi. | 🗝️
+reality | /riˈæl.ə.ti/ | n. | thực tế | In reality, the hotel was very small. | Thực tế khách sạn rất nhỏ. | 🌐
+impression | /ɪmˈpreʃ.ən/ | n. | ấn tượng | She made a good impression at the interview. | Cô ấy gây ấn tượng tốt trong buổi phỏng vấn. | 🌟
+influence | /ˈɪn.flu.əns/ | n., v. | sự ảnh hưởng; ảnh hưởng | My teacher had a big influence on me. | Thầy giáo có ảnh hưởng lớn đến tôi. | 🧲
+impact | /ˈɪm.pækt/ | n. | tác động | Social media has a big impact on young people. | Mạng xã hội tác động lớn đến giới trẻ. | 💥
+importance | /ɪmˈpɔːr.təns/ | n. | tầm quan trọng | Never forget the importance of sleep. | Đừng bao giờ quên tầm quan trọng của giấc ngủ. | ❗
+@lesson Problems and results | Vấn đề & kết quả
+disadvantage | /ˌdɪs.ədˈvæn.tɪdʒ/ | n. | bất lợi, nhược điểm | One disadvantage of living in the city is the noise. | Một nhược điểm khi sống ở thành phố là tiếng ồn. | ➖
+difficulty | /ˈdɪf.ə.kəl.ti/ | n. | sự khó khăn | She has difficulty reading small letters. | Cô ấy gặp khó khăn khi đọc chữ nhỏ. | 🧗‍♀️
+consequence | /ˈkɑːn.sə.kwens/ | n. | hậu quả | Think about the consequences before you act. | Hãy nghĩ đến hậu quả trước khi hành động. | 🔁
+risk | /rɪsk/ | n., v. | rủi ro; liều | Smoking increases the risk of cancer. | Hút thuốc làm tăng nguy cơ ung thư. | 🎲
+pressure | /ˈpreʃ.ɚ/ | n. | áp lực; áp suất | Students are under a lot of pressure before exams. | Học sinh chịu nhiều áp lực trước kỳ thi. | 😰
+complaint | /kəmˈpleɪnt/ | n. | lời phàn nàn, khiếu nại | We made a complaint about the noise. | Chúng tôi đã khiếu nại về tiếng ồn. | 🗯️
+improvement | /ɪmˈpruːv.mənt/ | n. | sự cải thiện | There is a big improvement in your English. | Tiếng Anh của bạn tiến bộ nhiều. | 📈
+reaction | /riˈæk.ʃən/ | n. | phản ứng | What was his reaction to the news? | Anh ấy phản ứng thế nào trước tin đó? | 😮
+@lesson Comparing and grouping | So sánh & phân loại
+comparison | /kəmˈper.ə.sən/ | n. | sự so sánh | In comparison with Hanoi, Hue is very quiet. | So với Hà Nội, Huế rất yên tĩnh. | ⚖️
+contrast | /ˈkɑːn.træst/ | n. | sự tương phản | There is a big contrast between rich and poor. | Có sự tương phản lớn giữa giàu và nghèo. | ◐
+similarity | /ˌsɪm.əˈler.ə.ti/ | n. | điểm giống nhau | There is a strong similarity between the two sisters. | Hai chị em rất giống nhau. | 👯
+category | /ˈkæt.ə.ɡɔːr.i/ | n. | hạng mục, loại | The film won in the best music category. | Bộ phim thắng ở hạng mục âm nhạc hay nhất. | 🗃️
+standard | /ˈstæn.dɚd/ | n., adj. | tiêu chuẩn; thông thường | The food here is of a high standard. | Đồ ăn ở đây đạt tiêu chuẩn cao. | 🏅
+range | /reɪndʒ/ | n. | phạm vi; loạt, dãy | The shop sells a wide range of shoes. | Cửa hàng bán rất nhiều loại giày. | 🎚️
+element | /ˈel.ə.mənt/ | n. | yếu tố; nguyên tố | Trust is an important element of friendship. | Niềm tin là một yếu tố quan trọng của tình bạn. | 🧪
+function | /ˈfʌŋk.ʃən/ | n., v. | chức năng; hoạt động | What is the function of this button? | Cái nút này có chức năng gì? | 🎛️
+@lesson Size and amount | Kích thước & số lượng
+total | /ˈtoʊ.təl/ | n., adj. | tổng số; toàn bộ | The total cost was five million dong. | Tổng chi phí là năm triệu đồng. | 🧮
+length | /leŋθ/ | n. | chiều dài; độ dài | The length of the bridge is two kilometres. | Chiều dài cây cầu là hai cây số. | 📏
+edge | /edʒ/ | n. | mép, rìa | Don't stand too close to the edge. | Đừng đứng sát mép quá. | 🧗
+decade | /ˈdek.eɪd/ | n. | thập kỷ | The city has changed a lot in the last decade. | Thành phố đã thay đổi nhiều trong thập kỷ qua. | 🔟
+addition | /əˈdɪʃ.ən/ | n. | sự thêm vào; phép cộng | In addition to English, she speaks French. | Ngoài tiếng Anh, cô ấy còn nói tiếng Pháp. | ➕
+basis | /ˈbeɪ.sɪs/ | n. | nền tảng, cơ sở | We meet on a weekly basis. | Chúng tôi gặp nhau hàng tuần. | 🧱
+base | /beɪs/ | n., v. | chân, đế; căn cứ; dựa trên | The film is based on a true story. | Bộ phim dựa trên một câu chuyện có thật. | 🏗️
+balance | /ˈbæl.əns/ | n., v. | sự cân bằng; giữ thăng bằng | It's important to find a balance between work and rest. | Điều quan trọng là cân bằng giữa làm việc và nghỉ ngơi. | ☯️
+plenty | /ˈplen.ti/ | pron. | nhiều, dư dả | Don't worry, we have plenty of time. | Đừng lo, chúng ta còn nhiều thời gian. | 🧺
+@lesson Everyday nouns | Danh từ thường gặp
+agreement | /əˈɡriː.mənt/ | n. | sự đồng ý; hợp đồng | The two countries signed an agreement. | Hai nước đã ký một thỏa thuận. | 📝
+atmosphere | /ˈæt.mə.sfɪr/ | n. | bầu không khí | The café has a relaxing atmosphere. | Quán cà phê có bầu không khí thư thái. | ☁️
+beauty | /ˈbjuː.ti/ | n. | vẻ đẹp | We were amazed by the beauty of Ha Long Bay. | Chúng tôi sửng sốt trước vẻ đẹp của vịnh Hạ Long. | 🌺
+collection | /kəˈlek.ʃən/ | n. | bộ sưu tập | He has a large collection of stamps. | Anh ấy có một bộ sưu tập tem lớn. | 🗂️
+content | /ˈkɑːn.tent/ | n. | nội dung; thứ chứa bên trong | The content of the course is very useful. | Nội dung khóa học rất hữu ích. | 📄
+issue | /ˈɪʃ.uː/ | n. | vấn đề | Traffic is a big issue in big cities. | Giao thông là vấn đề lớn ở các thành phố lớn. | 🚦
+lack | /læk/ | n., v. | sự thiếu; thiếu | I feel tired because of lack of sleep. | Tôi thấy mệt vì thiếu ngủ. | 🫙
+limit | /ˈlɪm.ɪt/ | n., v. | giới hạn; hạn chế | The speed limit here is 50 km an hour. | Giới hạn tốc độ ở đây là 50 km/giờ. | 🚸
+@lesson More useful nouns | Thêm danh từ hữu ích
+occasion | /əˈkeɪ.ʒən/ | n. | dịp | A birthday is a special occasion. | Sinh nhật là một dịp đặc biệt. | 🎊
+living | /ˈlɪv.ɪŋ/ | n. | kế sinh nhai | He makes a living by selling fruit. | Ông ấy kiếm sống bằng nghề bán hoa quả. | 🍉
+prediction | /prɪˈdɪk.ʃən/ | n. | lời dự đoán | My prediction is that Vietnam will win. | Tôi dự đoán Việt Nam sẽ thắng. | 🔮
+force | /fɔːrs/ | n., v. | sức mạnh, lực; ép buộc | The force of the wind broke the window. | Sức gió làm vỡ cửa sổ. | 🌪️
+favour | /ˈfeɪ.vɚ/ | n. | sự giúp đỡ, ân huệ | Can you do me a favour? | Bạn giúp tôi một việc được không? | 🙏
+spot | /spɑːt/ | n., v. | chỗ, điểm; vết đốm; nhận ra | This is a nice spot for a picnic. | Đây là chỗ đẹp để đi dã ngoại. | 📍
+sight | /saɪt/ | n. | thị lực; cảnh tượng | My grandfather's sight is getting worse. | Thị lực của ông tôi đang kém dần. | 👁️
+substance | /ˈsʌb.stəns/ | n. | chất | Plastic is a substance that is hard to break down. | Nhựa là một chất khó phân hủy. | 🧫

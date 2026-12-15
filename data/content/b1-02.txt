@@ -1,0 +1,117 @@
+# MeoLingo – nội dung từ vựng B1 (đợt 2: học tập, đọc viết, công việc, kinh tế)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B1
+
+@topic b1-study | Studying | Học tập | 🎓 | 14A3B8
+@lesson School and university | Trường học & đại học
+academic | /ˌæk.əˈdem.ɪk/ | adj. | (thuộc) học thuật, học tập | The academic year starts in September. | Năm học bắt đầu vào tháng Chín. | 🏫
+campus | /ˈkæm.pəs/ | n. | khuôn viên trường | There is a big library on campus. | Trong khuôn viên trường có một thư viện lớn. | 🌳
+primary | /ˈpraɪ.mer.i/ | adj. | (cấp) tiểu học; chính | My little sister goes to primary school. | Em gái tôi học tiểu học. | 🎒
+secondary | /ˈsek.ən.der.i/ | adj. | (cấp) trung học; thứ yếu | He teaches maths at a secondary school. | Anh ấy dạy toán ở một trường trung học. | 🏫
+graduate | /ˈɡrædʒ.u.eɪt/ | v., n. | tốt nghiệp; người đã tốt nghiệp | She will graduate from university next year. | Năm sau cô ấy sẽ tốt nghiệp đại học. | 🎓
+grade | /ɡreɪd/ | n. | điểm số; lớp, cấp | I got a good grade in English. | Tôi được điểm tốt môn tiếng Anh. | 🅰️
+assignment | /əˈsaɪn.mənt/ | n. | bài tập (được giao) | The assignment must be finished by Friday. | Bài tập phải xong trước thứ Sáu. | 📝
+revise | /rɪˈvaɪz/ | v. | ôn bài; sửa lại | I need to revise for my exam tomorrow. | Tôi cần ôn bài cho kỳ thi ngày mai. | 📚
+@lesson Qualifications | Bằng cấp & năng lực
+qualification | /ˌkwɑː.lə.fəˈkeɪ.ʃən/ | n. | bằng cấp, chứng chỉ | You need a teaching qualification for this job. | Bạn cần chứng chỉ sư phạm cho công việc này. | 📜
+qualified | /ˈkwɑː.lə.faɪd/ | adj. | đủ trình độ, có bằng cấp | She is a qualified nurse. | Cô ấy là một y tá có bằng cấp. | 👩‍⚕️
+qualify | /ˈkwɑː.lə.faɪ/ | v. | đủ điều kiện; giành quyền (vào vòng sau) | Our team hopes to qualify for the final. | Đội chúng tôi hy vọng giành vé vào chung kết. | ✅
+educate | /ˈedʒ.ə.keɪt/ | v. | giáo dục | Parents should educate their children about money. | Cha mẹ nên dạy con cái về tiền bạc. | 👨‍🏫
+educated | /ˈedʒ.ə.keɪ.tɪd/ | adj. | có học thức | My grandfather was an educated man. | Ông tôi là người có học thức. | 🧐
+educational | /ˌedʒ.əˈkeɪ.ʃən.əl/ | adj. | mang tính giáo dục | This is an educational game for children. | Đây là một trò chơi mang tính giáo dục cho trẻ em. | 🧩
+intelligence | /ɪnˈtel.ə.dʒəns/ | n. | trí thông minh | Dolphins are animals of great intelligence. | Cá heo là loài vật rất thông minh. | 🐬
+concentrate | /ˈkɑːn.sən.treɪt/ | v. | tập trung | I can't concentrate with all this noise. | Ồn thế này tôi không tập trung được. | 🎯
+@lesson Science and research | Khoa học & nghiên cứu
+laboratory | /ˈlæb.rə.tɔːr.i/ | n. | phòng thí nghiệm | The students are doing an experiment in the laboratory. | Học sinh đang làm thí nghiệm trong phòng thí nghiệm. | 🧪
+scientific | /ˌsaɪ.ənˈtɪf.ɪk/ | adj. | (thuộc) khoa học | There is no scientific proof for this idea. | Không có bằng chứng khoa học nào cho ý tưởng này. | 🔬
+theory | /ˈθɪr.i/ | n. | lý thuyết, giả thuyết | In theory, the plan should work. | Về lý thuyết, kế hoạch đó sẽ thành công. | 💡
+analyse | /ˈæn.əl.aɪz/ | v. | phân tích | We need to analyse the results carefully. | Chúng ta cần phân tích kết quả cẩn thận. | 🔍
+analysis | /əˈnæl.ə.sɪs/ | n. | sự phân tích | The analysis showed that the water was clean. | Kết quả phân tích cho thấy nước sạch. | 📊
+sample | /ˈsæm.pəl/ | n. | mẫu (thử) | The doctor took a blood sample. | Bác sĩ lấy một mẫu máu. | 🩸
+statistic | /stəˈtɪs.tɪk/ | n. | số liệu thống kê | This statistic shows that more people are cycling to work. | Số liệu này cho thấy nhiều người đạp xe đi làm hơn. | 📈
+percentage | /pɚˈsen.tɪdʒ/ | n. | tỉ lệ phần trăm | What percentage of students passed the test? | Bao nhiêu phần trăm học sinh qua bài kiểm tra? | 💯
+@lesson Explaining ideas | Giải thích ý tưởng
+define | /dɪˈfaɪn/ | v. | định nghĩa | How would you define success? | Bạn định nghĩa thành công như thế nào? | 📖
+definition | /ˌdef.əˈnɪʃ.ən/ | n. | định nghĩa | Look up the definition in your dictionary. | Tra định nghĩa trong từ điển của bạn. | 🔤
+diagram | /ˈdaɪ.ə.ɡræm/ | n. | biểu đồ, sơ đồ | The diagram shows how the heart works. | Sơ đồ cho thấy tim hoạt động thế nào. | 🗺️
+conclude | /kənˈkluːd/ | v. | kết luận; kết thúc | The report concludes that the plan is too expensive. | Bản báo cáo kết luận rằng kế hoạch quá tốn kém. | 🔚
+conclusion | /kənˈkluː.ʒən/ | n. | kết luận | Write a short conclusion at the end of your essay. | Viết một đoạn kết luận ngắn ở cuối bài luận. | 🏁
+summarize | /ˈsʌm.ə.raɪz/ | v. | tóm tắt | Can you summarize the story in three sentences? | Bạn tóm tắt câu chuyện trong ba câu được không? | ✂️
+summary | /ˈsʌm.ɚ.i/ | n. | bản tóm tắt | Here is a summary of the news. | Đây là bản tin tóm tắt. | 🗒️
+examine | /ɪɡˈzæm.ɪn/ | v. | xem xét kỹ; khám | The doctor will examine your eyes. | Bác sĩ sẽ khám mắt cho bạn. | 🩺
+
+@topic b1-reading | Reading & Writing | Đọc & viết | ✍️ | 9B59B6
+@lesson Literature | Văn học
+literature | /ˈlɪt.ɚ.ə.tʃɚ/ | n. | văn học | She studies English literature at university. | Cô ấy học văn học Anh ở đại học. | 📚
+poem | /ˈpoʊ.əm/ | n. | bài thơ | He wrote a poem for his mother. | Cậu ấy viết một bài thơ tặng mẹ. | 📜
+poet | /ˈpoʊ.ət/ | n. | nhà thơ | Nguyen Du is a famous Vietnamese poet. | Nguyễn Du là một nhà thơ nổi tiếng của Việt Nam. | 🪶
+poetry | /ˈpoʊ.ə.tri/ | n. | thơ ca | I enjoy reading poetry before bed. | Tôi thích đọc thơ trước khi ngủ. | 🌙
+narrative | /ˈner.ə.tɪv/ | n., adj. | bài tường thuật; (thuộc) kể chuyện | Write a short narrative about your holiday. | Viết một bài kể ngắn về kỳ nghỉ của bạn. | 🗣️
+chapter | /ˈtʃæp.tɚ/ | n. | chương (sách) | Please read chapter three for homework. | Về nhà các em đọc chương ba nhé. | 📖
+journal | /ˈdʒɝː.nəl/ | n. | tạp chí chuyên ngành; nhật ký | She keeps a journal of her travels. | Cô ấy ghi nhật ký những chuyến đi. | 📓
+quotation | /kwoʊˈteɪ.ʃən/ | n. | câu trích dẫn; bảng báo giá | The book starts with a quotation from Shakespeare. | Cuốn sách mở đầu bằng một câu trích dẫn của Shakespeare. | 💬
+@lesson Language | Ngôn ngữ
+translate | /trænsˈleɪt/ | v. | dịch | Can you translate this letter into English? | Bạn dịch lá thư này sang tiếng Anh được không? | 🌐
+translation | /trænsˈleɪ.ʃən/ | n. | bản dịch, sự dịch | I read the book in translation. | Tôi đọc cuốn sách qua bản dịch. | 📘
+spoken | /ˈspoʊ.kən/ | adj. | (thuộc) văn nói | My spoken English is better than my written English. | Tiếng Anh nói của tôi tốt hơn tiếng Anh viết. | 🗨️
+written | /ˈrɪt.ən/ | adj. | (thuộc) văn viết, bằng văn bản | Please give us your answer in written form. | Vui lòng trả lời bằng văn bản. | ✍️
+clause | /klɑːz/ | n. | mệnh đề; điều khoản | This sentence has two clauses. | Câu này có hai mệnh đề. | 🧱
+quote | /kwoʊt/ | v. | trích dẫn | The newspaper quoted the president's words. | Tờ báo trích dẫn lời của tổng thống. | ❝
+reference | /ˈref.ɚ.əns/ | n. | sự nhắc đến; tài liệu tham khảo | Keep this book for future reference. | Giữ cuốn sách này để sau này tham khảo. | 🔖
+presentation | /ˌprez.ənˈteɪ.ʃən/ | n. | bài thuyết trình | I have to give a presentation in class tomorrow. | Mai tôi phải thuyết trình trên lớp. | 📽️
+
+@topic b1-work | Work & Careers | Công việc & nghề nghiệp | 💼 | 5B6B7F
+@lesson Jobs and careers | Nghề nghiệp
+profession | /prəˈfeʃ.ən/ | n. | nghề (chuyên môn) | Teaching is a respected profession in Vietnam. | Dạy học là một nghề được kính trọng ở Việt Nam. | 👩‍🏫
+employment | /ɪmˈplɔɪ.mənt/ | n. | việc làm, sự tuyển dụng | It is hard to find employment in this small town. | Ở thị trấn nhỏ này khó tìm việc làm. | 🏢
+unemployed | /ˌʌn.ɪmˈplɔɪd/ | adj. | thất nghiệp | He has been unemployed for six months. | Anh ấy thất nghiệp đã sáu tháng. | 🪑
+unemployment | /ˌʌn.ɪmˈplɔɪ.mənt/ | n. | tình trạng thất nghiệp | Unemployment is rising in many countries. | Thất nghiệp đang tăng ở nhiều nước. | 📉
+candidate | /ˈkæn.dɪ.deɪt/ | n. | ứng viên | There are five candidates for the job. | Có năm ứng viên cho vị trí này. | 🙋‍♀️
+application | /ˌæp.ləˈkeɪ.ʃən/ | n. | đơn xin; ứng dụng | I sent my job application by email. | Tôi gửi đơn xin việc qua email. | 📨
+experienced | /ɪkˈspɪr.i.ənst/ | adj. | có kinh nghiệm | We need an experienced driver. | Chúng tôi cần một tài xế có kinh nghiệm. | 🧑‍✈️
+specialize | /ˈspeʃ.ə.laɪz/ | v. | chuyên về | This shop specializes in old books. | Cửa hàng này chuyên bán sách cũ. | 🎯
+@lesson At the office | Ở văn phòng
+staff | /stæf/ | n. | nhân viên (nói chung) | The hotel staff were very friendly. | Nhân viên khách sạn rất thân thiện. | 👥
+client | /ˈklaɪ.ənt/ | n. | khách hàng | The lawyer is meeting a client this afternoon. | Chiều nay luật sư gặp một khách hàng. | 🤝
+agent | /ˈeɪ.dʒənt/ | n. | người đại lý, nhân viên môi giới | We booked our trip through a travel agent. | Chúng tôi đặt chuyến đi qua một đại lý du lịch. | 🕵️
+appointment | /əˈpɔɪnt.mənt/ | n. | cuộc hẹn | I have an appointment with the dentist at ten. | Tôi có hẹn với nha sĩ lúc mười giờ. | 📅
+management | /ˈmæn.ɪdʒ.mənt/ | n. | sự quản lý; ban quản lý | The company is under new management. | Công ty đang có ban quản lý mới. | 🗂️
+organizer | /ˈɔːr.ɡən.aɪ.zɚ/ | n. | người tổ chức | The organizer of the concert thanked everyone. | Người tổ chức buổi hòa nhạc cảm ơn mọi người. | 📋
+planning | /ˈplæn.ɪŋ/ | n. | việc lập kế hoạch | A good wedding needs a lot of planning. | Một đám cưới tốt cần lên kế hoạch rất nhiều. | 🗓️
+assist | /əˈsɪst/ | v. | hỗ trợ, giúp đỡ | Our staff will assist you with your bags. | Nhân viên của chúng tôi sẽ hỗ trợ bạn mang hành lý. | 🛎️
+@lesson Working life | Đời sống công sở
+duty | /ˈduː.ti/ | n. | nhiệm vụ, bổn phận | It is the duty of the police to protect people. | Bảo vệ người dân là nhiệm vụ của cảnh sát. | 🫡
+shift | /ʃɪft/ | n. | ca làm việc | My mum works the night shift at the hospital. | Mẹ tôi làm ca đêm ở bệnh viện. | 🌙
+union | /ˈjuːn.jən/ | n. | công đoàn; liên minh | The workers joined a union. | Công nhân đã gia nhập công đoàn. | ✊
+quit | /kwɪt/ | v. | bỏ (việc, thói quen) | He decided to quit his job and travel. | Anh ấy quyết định nghỉ việc để đi du lịch. | 🚪
+retire | /rɪˈtaɪr/ | v. | nghỉ hưu | My father wants to retire at sixty. | Bố tôi muốn nghỉ hưu năm sáu mươi tuổi. | 🏖️
+retired | /rɪˈtaɪrd/ | adj. | đã nghỉ hưu | My grandmother is a retired teacher. | Bà tôi là giáo viên đã nghỉ hưu. | 👵
+engineering | /ˌen.dʒɪˈnɪr.ɪŋ/ | n. | ngành kỹ thuật | He is studying engineering in Ho Chi Minh City. | Anh ấy đang học ngành kỹ thuật ở TP. Hồ Chí Minh. | ⚙️
+contact | /ˈkɑːn.tækt/ | n., v. | sự liên lạc; liên lạc | Please contact me if you have any questions. | Có câu hỏi gì thì liên lạc với tôi nhé. | 📞
+@lesson Business | Kinh doanh
+brand | /brænd/ | n. | nhãn hiệu, thương hiệu | What brand of phone do you have? | Điện thoại của bạn hiệu gì? | 🏷️
+marketing | /ˈmɑːr.kɪ.tɪŋ/ | n. | tiếp thị | She works in marketing for a big company. | Cô ấy làm tiếp thị cho một công ty lớn. | 📣
+commercial | /kəmˈɝː.ʃəl/ | adj., n. | (thuộc) thương mại; quảng cáo (TV) | The film was a big commercial success. | Bộ phim thành công lớn về mặt thương mại. | 📺
+competitor | /kəmˈpet.ə.tɚ/ | n. | đối thủ cạnh tranh | Our prices are lower than our competitors'. | Giá của chúng tôi rẻ hơn của đối thủ. | 🥊
+competitive | /kəmˈpet.ə.tɪv/ | adj. | cạnh tranh; ham thắng | It's a very competitive market. | Đó là một thị trường cạnh tranh rất gay gắt. | 🏁
+profit | /ˈprɑː.fɪt/ | n. | lợi nhuận | The shop made a small profit last year. | Năm ngoái cửa hàng có lãi chút ít. | 💹
+invest | /ɪnˈvest/ | v. | đầu tư | They want to invest in a new factory. | Họ muốn đầu tư vào một nhà máy mới. | 💰
+financial | /faɪˈnæn.ʃəl/ | adj. | (thuộc) tài chính | The company is having financial problems. | Công ty đang gặp khó khăn tài chính. | 🏦
+@lesson Economy and trade | Kinh tế & thương mại
+economy | /iˈkɑː.nə.mi/ | n. | nền kinh tế | Vietnam's economy has grown quickly. | Kinh tế Việt Nam đã phát triển nhanh. | 🌏
+economic | /ˌiː.kəˈnɑː.mɪk/ | adj. | (thuộc) kinh tế | The country has serious economic problems. | Đất nước đang gặp những vấn đề kinh tế nghiêm trọng. | 📊
+trade | /treɪd/ | n., v. | thương mại; buôn bán | Trade between the two countries is increasing. | Thương mại giữa hai nước đang tăng. | 🚢
+export | /ɪkˈspɔːrt/ | v., n. | xuất khẩu | Vietnam exports a lot of coffee and rice. | Việt Nam xuất khẩu nhiều cà phê và gạo. | ☕
+import | /ɪmˈpɔːrt/ | v., n. | nhập khẩu | We import most of our oil. | Chúng tôi nhập khẩu phần lớn dầu mỏ. | 📦
+goods | /ɡʊdz/ | n. | hàng hóa | The shop sells electrical goods. | Cửa hàng bán đồ điện. | 🛒
+consumer | /kənˈsuː.mɚ/ | n. | người tiêu dùng | Consumers want cheaper and better products. | Người tiêu dùng muốn sản phẩm rẻ hơn và tốt hơn. | 🧍
+consume | /kənˈsuːm/ | v. | tiêu thụ | Big cars consume a lot of petrol. | Xe to tốn nhiều xăng. | ⛽
+@lesson Growth | Tăng trưởng
+producer | /prəˈduː.sɚ/ | n. | nhà sản xuất | Brazil is the world's biggest coffee producer. | Brazil là nước sản xuất cà phê lớn nhất thế giới. | 🏭
+production | /prəˈdʌk.ʃən/ | n. | sự sản xuất | Production at the factory stopped for a week. | Nhà máy ngừng sản xuất một tuần. | ⚙️
+growth | /ɡroʊθ/ | n. | sự tăng trưởng, phát triển | Sleep is important for a child's growth. | Giấc ngủ quan trọng với sự phát triển của trẻ. | 🌱
+supply | /səˈplaɪ/ | v., n. | cung cấp; nguồn cung | The farm can supply vegetables to local restaurants. | Nông trại có thể cung cấp rau cho các nhà hàng địa phương. | 🚚
+expand | /ɪkˈspænd/ | v. | mở rộng | The company plans to expand into Asia. | Công ty dự định mở rộng sang châu Á. | ↔️
+development | /dɪˈvel.əp.mənt/ | n. | sự phát triển | The development of the city has been very fast. | Thành phố phát triển rất nhanh. | 🏗️
+global | /ˈɡloʊ.bəl/ | adj. | toàn cầu | Climate change is a global problem. | Biến đổi khí hậu là vấn đề toàn cầu. | 🌍
+worldwide | /ˌwɝːldˈwaɪd/ | adj., adv. | khắp thế giới | The film was shown worldwide. | Bộ phim được chiếu khắp thế giới. | 🗺️

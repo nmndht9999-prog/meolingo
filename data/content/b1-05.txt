@@ -1,0 +1,117 @@
+# MeoLingo – nội dung từ vựng B1 (đợt 5: tội phạm & luật pháp, xã hội & văn hóa, giải trí & thể thao)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B1
+
+@topic b1-crime | Crime & the Law | Tội phạm & luật pháp | ⚖️ | 455A64
+@lesson Crime | Tội phạm
+murder | /ˈmɝː.dɚ/ | n., v. | vụ giết người; giết | The police are investigating a murder. | Cảnh sát đang điều tra một vụ giết người. | 🔪
+killing | /ˈkɪl.ɪŋ/ | n. | sự giết chóc, vụ giết | The killing of elephants for ivory must stop. | Việc giết voi lấy ngà phải chấm dứt. | 🐘
+victim | /ˈvɪk.tɪm/ | n. | nạn nhân | The victim of the robbery was an old woman. | Nạn nhân vụ cướp là một bà cụ. | 🆘
+commit | /kəˈmɪt/ | v. | phạm (tội, lỗi) | He didn't commit the crime. | Anh ta không phạm tội đó. | 🚔
+cheat | /tʃiːt/ | v. | gian lận, lừa | Don't cheat in the exam. | Đừng gian lận trong kỳ thi. | 👀
+violent | /ˈvaɪ.ə.lənt/ | adj. | bạo lực, dữ dội | I don't like violent films. | Tôi không thích phim bạo lực. | 💥
+weapon | /ˈwep.ən/ | n. | vũ khí | The police found the weapon in the river. | Cảnh sát tìm thấy hung khí dưới sông. | 🗡️
+shoot | /ʃuːt/ | v. | bắn; quay (phim) | They will shoot the film in Ninh Binh. | Họ sẽ quay bộ phim ở Ninh Bình. | 🎥
+@lesson Police and courts | Cảnh sát & tòa án
+arrest | /əˈrest/ | v., n. | bắt giữ; sự bắt giữ | The police arrested two men last night. | Đêm qua cảnh sát bắt giữ hai người đàn ông. | 🚓
+investigate | /ɪnˈves.tə.ɡeɪt/ | v. | điều tra | Police are trying to investigate the fire. | Cảnh sát đang cố điều tra vụ cháy. | 🕵️
+clue | /kluː/ | n. | manh mối | The detective found an important clue. | Thám tử tìm thấy một manh mối quan trọng. | 🔎
+judge | /dʒʌdʒ/ | n., v. | thẩm phán, giám khảo; đánh giá | Don't judge people by their clothes. | Đừng đánh giá người khác qua quần áo. | 👨‍⚖️
+court | /kɔːrt/ | n. | tòa án; sân (quần vợt) | He will appear in court next week. | Tuần sau anh ta sẽ ra tòa. | 🏛️
+guilty | /ˈɡɪl.ti/ | adj. | có tội; cảm thấy có lỗi | I feel guilty about eating all the cake. | Tôi thấy có lỗi vì đã ăn hết bánh. | 😓
+innocent | /ˈɪn.ə.sənt/ | adj. | vô tội; ngây thơ | The court decided that he was innocent. | Tòa kết luận anh ấy vô tội. | 😇
+prisoner | /ˈprɪz.ən.ɚ/ | n. | tù nhân | The prisoner escaped last night. | Tên tù nhân đã trốn thoát đêm qua. | ⛓️
+@lesson Rules | Luật lệ
+legal | /ˈliː.ɡəl/ | adj. | hợp pháp; (thuộc) pháp luật | Is it legal to ride a motorbike without a helmet? | Đi xe máy không đội mũ bảo hiểm có hợp pháp không? | 📜
+illegal | /ɪˈliː.ɡəl/ | adj. | bất hợp pháp | It is illegal to drive without a licence. | Lái xe không có bằng là vi phạm pháp luật. | 🚫
+ban | /bæn/ | v., n. | cấm; lệnh cấm | Many cities ban smoking in restaurants. | Nhiều thành phố cấm hút thuốc trong nhà hàng. | ⛔
+punish | /ˈpʌn.ɪʃ/ | v. | trừng phạt | Parents shouldn't punish children too hard. | Cha mẹ không nên phạt con quá nặng. | 👊
+punishment | /ˈpʌn.ɪʃ.mənt/ | n. | hình phạt | His punishment was to clean the classroom. | Hình phạt của cậu ấy là dọn lớp. | 🧹
+warn | /wɔːrn/ | v. | cảnh báo | I must warn you that the road is dangerous. | Tôi phải cảnh báo bạn rằng con đường này nguy hiểm. | ⚠️
+warning | /ˈwɔːr.nɪŋ/ | n. | lời cảnh báo | There is a storm warning for tonight. | Có cảnh báo bão cho đêm nay. | 🚩
+guard | /ɡɑːrd/ | n., v. | người bảo vệ; canh gác | A guard stands outside the bank. | Một người bảo vệ đứng bên ngoài ngân hàng. | 💂
+@lesson Danger | Nguy hiểm
+bomb | /bɑːm/ | n. | quả bom | An old bomb was found near the river. | Người ta tìm thấy một quả bom cũ gần sông. | 💣
+explode | /ɪkˈsploʊd/ | v. | nổ | The gas tank could explode. | Bình ga có thể phát nổ. | 💥
+explosion | /ɪkˈsploʊ.ʒən/ | n. | vụ nổ | We heard a loud explosion. | Chúng tôi nghe thấy một tiếng nổ lớn. | 🔥
+poison | /ˈpɔɪ.zən/ | n. | chất độc | Keep the rat poison away from children. | Để thuốc chuột tránh xa trẻ em. | ☠️
+poisonous | /ˈpɔɪ.zən.əs/ | adj. | có độc | Some mushrooms are poisonous. | Một số loại nấm có độc. | 🍄
+security | /səˈkjʊr.ə.ti/ | n. | an ninh, sự bảo vệ | Airport security checked our bags. | Bộ phận an ninh sân bay kiểm tra túi của chúng tôi. | 🛡️
+fighting | /ˈfaɪ.tɪŋ/ | n. | cuộc giao tranh, đánh nhau | There was fighting in the streets. | Trên phố đã xảy ra đánh nhau. | 🥊
+battle | /ˈbæt.əl/ | n. | trận đánh; cuộc chiến | The battle of Dien Bien Phu was in 1954. | Trận Điện Biên Phủ diễn ra năm 1954. | ⚔️
+
+@topic b1-society | Society & Culture | Xã hội & văn hóa | 🏛️ | C0392B
+@lesson Politics | Chính trị
+politics | /ˈpɑː.lə.tɪks/ | n. | chính trị | I'm not very interested in politics. | Tôi không quan tâm lắm đến chính trị. | 🗳️
+political | /pəˈlɪt.ɪ.kəl/ | adj. | (thuộc) chính trị | There are two main political parties. | Có hai đảng chính trị chính. | 🏛️
+politician | /ˌpɑː.ləˈtɪʃ.ən/ | n. | chính trị gia | The politician made a speech in the square. | Chính trị gia phát biểu ở quảng trường. | 🎤
+election | /iˈlek.ʃən/ | n. | cuộc bầu cử | The election will take place in May. | Cuộc bầu cử sẽ diễn ra vào tháng Năm. | 🗳️
+vote | /voʊt/ | v., n. | bỏ phiếu; lá phiếu | You can vote when you are eighteen. | Bạn được bỏ phiếu khi đủ mười tám tuổi. | ✋
+policy | /ˈpɑː.lə.si/ | n. | chính sách | The company has a no-smoking policy. | Công ty có chính sách cấm hút thuốc. | 📑
+authority | /əˈθɔːr.ə.ti/ | n. | quyền lực; nhà chức trách | Only the manager has the authority to change prices. | Chỉ quản lý mới có quyền thay đổi giá. | 👑
+official | /əˈfɪʃ.əl/ | adj., n. | chính thức; quan chức | English is an official language in Singapore. | Tiếng Anh là ngôn ngữ chính thức ở Singapore. | 🪪
+@lesson The nation | Quốc gia
+nation | /ˈneɪ.ʃən/ | n. | quốc gia, dân tộc | The whole nation watched the final. | Cả nước theo dõi trận chung kết. | 🇻🇳
+flag | /flæɡ/ | n. | lá cờ | The Vietnamese flag is red with a yellow star. | Quốc kỳ Việt Nam màu đỏ có ngôi sao vàng. | 🚩
+royal | /ˈrɔɪ.əl/ | adj. | (thuộc) hoàng gia | We visited the royal palace in Hue. | Chúng tôi tham quan hoàng cung ở Huế. | 🏯
+prince | /prɪns/ | n. | hoàng tử | The prince lived in a big castle. | Hoàng tử sống trong một tòa lâu đài lớn. | 🤴
+princess | /ˈprɪn.ses/ | n. | công chúa | My daughter wants to be a princess. | Con gái tôi muốn làm công chúa. | 👸
+servant | /ˈsɝː.vənt/ | n. | người hầu | The king had many servants. | Nhà vua có rất nhiều người hầu. | 🧑‍🍳
+protest | /ˈproʊ.test/ | n., v. | cuộc biểu tình; phản đối | Students held a protest against the new rules. | Sinh viên phản đối các quy định mới. | 📢
+poverty | /ˈpɑː.vɚ.ti/ | n. | sự nghèo đói | Many families still live in poverty. | Nhiều gia đình vẫn sống trong cảnh nghèo. | 🏚️
+@lesson Religion and traditions | Tôn giáo & truyền thống
+religion | /rɪˈlɪdʒ.ən/ | n. | tôn giáo | People of every religion are welcome here. | Người thuộc mọi tôn giáo đều được chào đón ở đây. | 🛐
+religious | /rɪˈlɪdʒ.əs/ | adj. | (thuộc) tôn giáo; sùng đạo | My grandmother is very religious. | Bà tôi rất sùng đạo. | 📿
+priest | /priːst/ | n. | linh mục, thầy tu | The priest spoke to the people in the church. | Linh mục nói chuyện với mọi người trong nhà thờ. | ⛪
+pray | /preɪ/ | v. | cầu nguyện | They go to the pagoda to pray for good luck. | Họ lên chùa cầu may. | 🙏
+prayer | /prer/ | n. | lời cầu nguyện | She said a short prayer before dinner. | Cô ấy đọc một lời cầu nguyện ngắn trước bữa tối. | 🕯️
+ceremony | /ˈser.ə.moʊ.ni/ | n. | nghi lễ, buổi lễ | The wedding ceremony was very beautiful. | Lễ cưới rất đẹp. | 💒
+celebration | /ˌsel.əˈbreɪ.ʃən/ | n. | lễ kỷ niệm, sự ăn mừng | There was a big celebration after the match. | Có một bữa ăn mừng lớn sau trận đấu. | 🎉
+custom | /ˈkʌs.təm/ | n. | phong tục | Giving lucky money at Tet is an old custom. | Mừng tuổi dịp Tết là một phong tục lâu đời. | 🧧
+@lesson Living together | Sống cùng nhau
+cultural | /ˈkʌl.tʃɚ.əl/ | adj. | (thuộc) văn hóa | Hanoi has many cultural events. | Hà Nội có nhiều sự kiện văn hóa. | 🎎
+folk | /foʊk/ | adj. | dân gian | Quan ho is a kind of Vietnamese folk music. | Quan họ là một loại nhạc dân gian Việt Nam. | 🪕
+donate | /ˈdoʊ.neɪt/ | v. | quyên góp, hiến tặng | We donate old clothes to poor families. | Chúng tôi quyên góp quần áo cũ cho các gia đình nghèo. | 🎁
+respect | /rɪˈspekt/ | n., v. | sự tôn trọng; tôn trọng | We should respect older people. | Chúng ta nên tôn trọng người lớn tuổi. | 🙇
+responsibility | /rɪˌspɑːn.səˈbɪl.ə.ti/ | n. | trách nhiệm | Taking care of the dog is your responsibility. | Chăm con chó là trách nhiệm của con. | 🧑‍🍼
+responsible | /rɪˈspɑːn.sə.bəl/ | adj. | chịu trách nhiệm; có trách nhiệm | Who is responsible for this mess? | Ai chịu trách nhiệm cho đống bừa bộn này? | 🙋‍♂️
+equal | /ˈiː.kwəl/ | adj. | bằng nhau, bình đẳng | Men and women should get equal pay. | Nam và nữ nên được trả lương bằng nhau. | 🟰
+unfair | /ʌnˈfer/ | adj. | không công bằng | It's unfair that he got more cake than me! | Thật không công bằng khi cậu ấy được nhiều bánh hơn tôi! | 😠
+
+@topic b1-fun | Sport & Entertainment | Thể thao & giải trí | 🎉 | FF7043
+@lesson Sport | Thể thao
+champion | /ˈtʃæm.pi.ən/ | n. | nhà vô địch | She is the national swimming champion. | Cô ấy là nhà vô địch bơi lội quốc gia. | 🥇
+beat | /biːt/ | v. | đánh bại; đập (tim) | Vietnam beat Thailand two-one. | Việt Nam thắng Thái Lan hai một. | 🏆
+kick | /kɪk/ | v., n. | đá; cú đá | Kick the ball to me! | Đá bóng sang cho tôi! | 🦵
+racing | /ˈreɪ.sɪŋ/ | n. | môn đua (xe, ngựa) | My uncle loves car racing. | Chú tôi mê đua xe. | 🏎️
+rugby | /ˈrʌɡ.bi/ | n. | bóng bầu dục | Rugby is popular in England and New Zealand. | Bóng bầu dục phổ biến ở Anh và New Zealand. | 🏉
+stadium | /ˈsteɪ.di.əm/ | n. | sân vận động | My Dinh Stadium is in Hanoi. | Sân vận động Mỹ Đình ở Hà Nội. | 🏟️
+supporter | /səˈpɔːr.tɚ/ | n. | cổ động viên, người ủng hộ | Thousands of supporters came to the match. | Hàng nghìn cổ động viên đến xem trận đấu. | 📣
+captain | /ˈkæp.tən/ | n. | đội trưởng; thuyền trưởng | He is the captain of the school football team. | Cậu ấy là đội trưởng đội bóng của trường. | ©️
+@lesson Free time | Thời gian rảnh
+leisure | /ˈliː.ʒɚ/ | n. | thời gian rảnh, giải trí | What do you do in your leisure time? | Lúc rảnh bạn làm gì? | 🛋️
+outdoor | /ˈaʊt.dɔːr/ | adj. | ngoài trời | The hotel has an outdoor swimming pool. | Khách sạn có một bể bơi ngoài trời. | 🏊
+outdoors | /ˌaʊtˈdɔːrz/ | adv. | ở ngoài trời | Children should play outdoors more. | Trẻ em nên chơi ngoài trời nhiều hơn. | 🌳
+indoor | /ˈɪn.dɔːr/ | adj. | trong nhà | Badminton is an indoor sport. | Cầu lông là môn thể thao trong nhà. | 🏸
+indoors | /ˌɪnˈdɔːrz/ | adv. | ở trong nhà | It's raining, so let's stay indoors. | Trời mưa nên mình ở trong nhà nhé. | 🏠
+entertain | /ˌen.tɚˈteɪn/ | v. | giải trí, tiếp đãi | The clown came to entertain the children. | Chú hề đến để mua vui cho bọn trẻ. | 🤡
+entertainment | /ˌen.tɚˈteɪn.mənt/ | n. | sự giải trí | There is live entertainment at the restaurant every night. | Nhà hàng có biểu diễn trực tiếp mỗi tối. | 🎶
+row | /roʊ/ | n., v. | hàng, dãy; chèo (thuyền) | We sat in the front row. | Chúng tôi ngồi hàng ghế đầu. | 💺
+@lesson Shows and the arts | Biểu diễn & nghệ thuật
+performance | /pɚˈfɔːr.məns/ | n. | buổi biểu diễn; thành tích | The water puppet performance was wonderful. | Buổi diễn múa rối nước thật tuyệt vời. | 🎭
+exhibition | /ˌek.səˈbɪʃ.ən/ | n. | cuộc triển lãm | There is a photo exhibition at the museum. | Bảo tàng đang có một triển lãm ảnh. | 🖼️
+statue | /ˈstætʃ.uː/ | n. | bức tượng | There is a statue of a famous general in the park. | Trong công viên có tượng một vị tướng nổi tiếng. | 🗿
+drum | /drʌm/ | n. | cái trống | He plays the drums in a band. | Anh ấy chơi trống trong một ban nhạc. | 🥁
+plot | /plɑːt/ | n. | cốt truyện | The plot of the film was hard to follow. | Cốt truyện bộ phim khó theo dõi. | 🧵
+theme | /θiːm/ | n. | chủ đề | The theme of the party is the sea. | Chủ đề bữa tiệc là biển cả. | 🎨
+setting | /ˈset.ɪŋ/ | n. | bối cảnh; khung cảnh | The setting of the story is a small village. | Bối cảnh câu chuyện là một ngôi làng nhỏ. | 🏘️
+trick | /trɪk/ | n. | trò ảo thuật; mẹo; trò lừa | My uncle showed us a card trick. | Chú tôi biểu diễn cho chúng tôi một trò ảo thuật với bài. | 🃏
+@lesson Stories | Truyện
+horror | /ˈhɔːr.ɚ/ | n. | sự kinh hoàng; (phim) kinh dị | I can't watch horror films at night. | Tôi không dám xem phim kinh dị vào ban đêm. | 😱
+ghost | /ɡoʊst/ | n. | con ma | Do you believe in ghosts? | Bạn có tin vào ma không? | 👻
+magic | /ˈmædʒ.ɪk/ | n., adj. | phép thuật; ảo thuật | The old man used magic to turn the frog into a prince. | Ông lão dùng phép biến con ếch thành hoàng tử. | 🪄
+giant | /ˈdʒaɪ.ənt/ | n., adj. | người khổng lồ; khổng lồ | Saint Giong grew into a giant. | Thánh Gióng lớn lên thành người khổng lồ. | 🧌
+imaginary | /ɪˈmædʒ.ə.ner.i/ | adj. | tưởng tượng | My little brother has an imaginary friend. | Em trai tôi có một người bạn tưởng tượng. | 🦄
+mystery | /ˈmɪs.tɚ.i/ | n. | điều bí ẩn; truyện trinh thám | How the cat got onto the roof is a mystery. | Con mèo lên mái nhà bằng cách nào vẫn là điều bí ẩn. | ❓
+horrible | /ˈhɔːr.ə.bəl/ | adj. | kinh khủng, tồi tệ | The weather was horrible all week. | Thời tiết tồi tệ cả tuần. | 🤮
+fascinating | /ˈfæs.ən.eɪ.tɪŋ/ | adj. | hấp dẫn, lôi cuốn | The museum was fascinating. | Bảo tàng thật hấp dẫn. | 🤩

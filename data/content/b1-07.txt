@@ -1,0 +1,124 @@
+# MeoLingo – nội dung từ vựng B1 (đợt 7: trạng từ & từ nối, tính từ miêu tả)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B1
+
+@topic b1-linking | Adverbs & Linking Words | Trạng từ & từ nối | 🔗 | 1565C0
+@lesson How often | Mức độ thường xuyên
+frequently | /ˈfriː.kwənt.li/ | adv. | thường xuyên | Buses run frequently in the city centre. | Xe buýt chạy thường xuyên ở trung tâm thành phố. | 🔁
+regularly | /ˈreɡ.jə.lɚ.li/ | adv. | đều đặn | You should exercise regularly. | Bạn nên tập thể dục đều đặn. | 📆
+rarely | /ˈrer.li/ | adv. | hiếm khi | It rarely snows in Vietnam. | Ở Việt Nam hiếm khi có tuyết. | ❄️
+hardly | /ˈhɑːrd.li/ | adv. | hầu như không | I can hardly hear you. | Tôi gần như không nghe thấy bạn nói. | 🔇
+generally | /ˈdʒen.ɚ.əl.i/ | adv. | nói chung, thường thì | The weather is generally hot in summer. | Mùa hè thời tiết nói chung là nóng. | 🌡️
+typically | /ˈtɪp.ɪ.kəl.i/ | adv. | thường, điển hình là | A typically Vietnamese breakfast is pho or bread. | Bữa sáng kiểu Việt thường là phở hoặc bánh mì. | 🥖
+eventually | /ɪˈven.tʃu.ə.li/ | adv. | cuối cùng | After two hours, we eventually found the hotel. | Sau hai tiếng, cuối cùng chúng tôi cũng tìm thấy khách sạn. | 🏁
+forever | /fɔːˈrev.ɚ/ | adv. | mãi mãi | I will remember this day forever. | Tôi sẽ nhớ ngày này mãi mãi. | ♾️
+@lesson How much | Mức độ nhiều ít
+absolutely | /ˌæb.səˈluːt.li/ | adv. | hoàn toàn, tuyệt đối | You're absolutely right. | Bạn hoàn toàn đúng. | 💯
+totally | /ˈtoʊ.təl.i/ | adv. | hoàn toàn | I totally forgot about the meeting. | Tôi quên béng cuộc họp. | 🙈
+slightly | /ˈslaɪt.li/ | adv. | hơi, một chút | The new shoes are slightly too big. | Đôi giày mới hơi rộng một chút. | 🤏
+fairly | /ˈfer.li/ | adv. | khá; một cách công bằng | The test was fairly easy. | Bài kiểm tra khá dễ. | 👌
+highly | /ˈhaɪ.li/ | adv. | rất, hết sức | I highly recommend this restaurant. | Tôi rất khuyên bạn đến nhà hàng này. | ⭐
+heavily | /ˈhev.əl.i/ | adv. | nặng nề, rất nhiều | It rained heavily all night. | Trời mưa to suốt đêm. | 🌧️
+incredibly | /ɪnˈkred.ə.bli/ | adv. | cực kỳ, khó tin | The view from the top was incredibly beautiful. | Cảnh nhìn từ trên đỉnh đẹp không tưởng. | 🤯
+approximately | /əˈprɑːk.sə.mət.li/ | adv. | xấp xỉ, khoảng | The trip takes approximately three hours. | Chuyến đi mất khoảng ba tiếng. | ≈
+@lesson How we do things | Cách làm việc
+directly | /dɪˈrekt.li/ | adv. | trực tiếp, thẳng | You can buy tickets directly from the theatre. | Bạn có thể mua vé trực tiếp ở nhà hát. | ➡️
+effectively | /ɪˈfek.tɪv.li/ | adv. | một cách hiệu quả | She uses her time very effectively. | Cô ấy dùng thời gian rất hiệu quả. | ⏱️
+perfectly | /ˈpɝː.fekt.li/ | adv. | hoàn hảo; hoàn toàn | The dress fits you perfectly. | Chiếc váy vừa với bạn như in. | 👗
+properly | /ˈprɑː.pɚ.li/ | adv. | đúng cách, đàng hoàng | Wash your hands properly before you eat. | Rửa tay thật kỹ trước khi ăn. | 🧼
+successfully | /səkˈses.fəl.i/ | adv. | thành công | The team successfully finished the project. | Nhóm đã hoàn thành dự án thành công. | 🎯
+strongly | /ˈstrɑːŋ.li/ | adv. | mạnh mẽ, kiên quyết | I strongly believe that everyone should learn to swim. | Tôi tin chắc rằng ai cũng nên học bơi. | 💪
+seriously | /ˈsɪr.i.əs.li/ | adv. | nghiêm túc; nghiêm trọng | Take your studies seriously. | Hãy học hành nghiêm túc. | 🧐
+simply | /ˈsɪm.pli/ | adv. | đơn giản là; một cách đơn giản | Simply press this button to start. | Chỉ cần nhấn nút này để bắt đầu. | 🔘
+@lesson What we think | Thái độ người nói
+obviously | /ˈɑːb.vi.əs.li/ | adv. | rõ ràng là | Obviously, you need a passport to travel abroad. | Rõ ràng là bạn cần hộ chiếu để ra nước ngoài. | 👁️
+naturally | /ˈnætʃ.ɚ.əl.i/ | adv. | một cách tự nhiên; dĩ nhiên | Her hair is naturally curly. | Tóc cô ấy xoăn tự nhiên. | 🌿
+surely | /ˈʃʊr.li/ | adv. | chắc chắn (là) | Surely you don't believe that story? | Chắc bạn không tin câu chuyện đó chứ? | 🤨
+possibly | /ˈpɑː.sə.bli/ | adv. | có lẽ, có thể | It will possibly rain this afternoon. | Chiều nay có thể trời sẽ mưa. | 🌦️
+personally | /ˈpɝː.sən.əl.i/ | adv. | về phần mình, cá nhân | Personally, I prefer tea to coffee. | Riêng tôi thì thích trà hơn cà phê. | 🙋‍♂️
+indeed | /ɪnˈdiːd/ | adv. | thật vậy, quả thực | It was indeed a wonderful trip. | Quả thực đó là một chuyến đi tuyệt vời. | ✅
+necessarily | /ˌnes.əˈser.əl.i/ | adv. | nhất thiết | Expensive food is not necessarily better. | Đồ ăn đắt không nhất thiết ngon hơn. | 🤷
+particularly | /pɚˈtɪk.jə.lɚ.li/ | adv. | đặc biệt là | I like fruit, particularly mangoes. | Tôi thích hoa quả, đặc biệt là xoài. | 🥭
+@lesson Time and focus | Thời gian & trọng tâm
+currently | /ˈkɝː.ənt.li/ | adv. | hiện nay | She is currently living in Da Lat. | Hiện cô ấy đang sống ở Đà Lạt. | 🕒
+previously | /ˈpriː.vi.əs.li/ | adv. | trước đây | He previously worked as a teacher. | Trước đây anh ấy làm giáo viên. | ⏮️
+originally | /əˈrɪdʒ.ən.əl.i/ | adv. | ban đầu, vốn là | My family is originally from Nghe An. | Gia đình tôi gốc Nghệ An. | 🌱
+meanwhile | /ˈmiːn.waɪl/ | adv. | trong khi đó | I'll cook dinner. Meanwhile, you can set the table. | Mình sẽ nấu bữa tối. Trong lúc đó bạn dọn bàn nhé. | ⏳
+mainly | /ˈmeɪn.li/ | adv. | chủ yếu | The students are mainly from Hanoi. | Học sinh chủ yếu đến từ Hà Nội. | 🎯
+specifically | /spəˈsɪf.ɪ.kli/ | adv. | cụ thể, riêng cho | This book is written specifically for beginners. | Cuốn sách này được viết riêng cho người mới bắt đầu. | 🔍
+similarly | /ˈsɪm.ə.lɚ.li/ | adv. | tương tự | The two brothers dress similarly. | Hai anh em ăn mặc giống nhau. | 👬
+equally | /ˈiː.kwə.li/ | adv. | đều nhau, như nhau | We shared the money equally. | Chúng tôi chia tiền đều nhau. | ⚖️
+@lesson Linking words | Từ nối
+despite | /dɪˈspaɪt/ | prep. | mặc dù, bất chấp | We went out despite the rain. | Chúng tôi vẫn ra ngoài dù trời mưa. | ☔
+though | /ðoʊ/ | conj., adv. | mặc dù; tuy nhiên | The food was good. It was expensive, though. | Đồ ăn ngon. Tuy vậy, hơi đắt. | 🤔
+therefore | /ˈðer.fɔːr/ | adv. | vì vậy, do đó | It was raining; therefore, the match was cancelled. | Trời mưa, do đó trận đấu bị hủy. | ∴
+unless | /ənˈles/ | conj. | trừ khi | You will be late unless you hurry. | Bạn sẽ muộn trừ khi bạn nhanh lên. | 🏃‍♀️
+unlike | /ʌnˈlaɪk/ | prep. | không giống, khác với | Unlike her sister, she is very quiet. | Không giống chị mình, cô ấy rất ít nói. | ≠
+whether | /ˈweð.ɚ/ | conj. | liệu, có... hay không | I don't know whether he will come. | Tôi không biết liệu anh ấy có đến không. | ❔
+nor | /nɔːr/ | conj. | cũng không | Neither my brother nor I can swim. | Cả anh trai tôi lẫn tôi đều không biết bơi. | 🚫
+plus | /plʌs/ | prep., conj. | cộng; thêm vào đó | Two plus three is five. | Hai cộng ba bằng năm. | ➕
+@lesson More linking words | Thêm từ nối
+throughout | /θruːˈaʊt/ | prep. | suốt; khắp | It rained throughout the night. | Trời mưa suốt đêm. | 🌧️
+within | /wɪˈðɪn/ | prep. | trong vòng; bên trong | Please reply within three days. | Vui lòng trả lời trong vòng ba ngày. | ⏲️
+whatever | /wɑːˈtev.ɚ/ | pron. | bất cứ thứ gì | You can eat whatever you like. | Bạn ăn gì cũng được. | 🍱
+whenever | /wenˈev.ɚ/ | conj. | bất cứ khi nào | Call me whenever you need help. | Cứ gọi tôi bất cứ khi nào bạn cần giúp. | 📲
+till | /tɪl/ | prep., conj. | cho đến khi | Wait here till I come back. | Đợi ở đây cho đến khi tôi quay lại. | ⏸️
+ought | /ɑːt/ | modal v. | nên (ought to) | You ought to see a doctor. | Bạn nên đi khám bác sĩ. | 👨‍⚕️
+
+@topic b1-describing | Describing Things | Tính từ miêu tả | 🎨 | F39C12
+@lesson What things are like | Đặc điểm của vật
+sharp | /ʃɑːrp/ | adj. | sắc, nhọn; đột ngột | Be careful, that knife is very sharp. | Cẩn thận, con dao đó rất sắc. | 🔪
+silent | /ˈsaɪ.lənt/ | adj. | im lặng | The classroom was completely silent. | Lớp học hoàn toàn im lặng. | 🤫
+smart | /smɑːrt/ | adj. | thông minh; bảnh bao | She is a smart girl. | Cô bé rất thông minh. | 🧠
+solid | /ˈsɑː.lɪd/ | adj. | rắn, chắc chắn | The table is made of solid wood. | Cái bàn làm bằng gỗ đặc. | 🪵
+tight | /taɪt/ | adj. | chật, chặt | These jeans are too tight. | Chiếc quần jean này chật quá. | 👖
+tiny | /ˈtaɪ.ni/ | adj. | rất nhỏ, tí hon | The kitten was tiny. | Chú mèo con bé xíu. | 🐁
+ugly | /ˈʌɡ.li/ | adj. | xấu xí | That building is really ugly. | Tòa nhà đó thật xấu. | 👹
+fancy | /ˈfæn.si/ | adj. | sang trọng, cầu kỳ | We had dinner at a fancy restaurant. | Chúng tôi ăn tối ở một nhà hàng sang trọng. | 🍾
+@lesson Important and strong | Quan trọng & mạnh mẽ
+essential | /ɪˈsen.ʃəl/ | adj. | thiết yếu | Water is essential for life. | Nước là thiết yếu cho sự sống. | 💧
+basic | /ˈbeɪ.sɪk/ | adj. | cơ bản | I only know basic Japanese. | Tôi chỉ biết tiếng Nhật cơ bản. | 🔤
+central | /ˈsen.trəl/ | adj. | ở trung tâm; chủ yếu | Our hotel is in central Hanoi. | Khách sạn của chúng tôi ở trung tâm Hà Nội. | 🎯
+complex | /kɑːmˈpleks/ | adj. | phức tạp | The human brain is very complex. | Bộ não con người rất phức tạp. | 🧬
+advanced | /ədˈvænst/ | adj. | nâng cao, tiên tiến | She is in the advanced class. | Cô ấy học lớp nâng cao. | 🚀
+powerful | /ˈpaʊ.ɚ.fəl/ | adj. | mạnh mẽ, có quyền lực | This computer is very powerful. | Máy tính này rất mạnh. | ⚡
+impressive | /ɪmˈpres.ɪv/ | adj. | ấn tượng | Your English is very impressive. | Tiếng Anh của bạn rất ấn tượng. | 👏
+leading | /ˈliː.dɪŋ/ | adj. | hàng đầu | He is a leading doctor in the country. | Ông ấy là một bác sĩ hàng đầu cả nước. | 🥇
+@lesson Useful and ready | Tiện lợi & sẵn sàng
+convenient | /kənˈviːn.jənt/ | adj. | thuận tiện | Is Friday convenient for you? | Thứ Sáu có tiện cho bạn không? | 🗓️
+practical | /ˈpræk.tɪ.kəl/ | adj. | thực tế, thiết thực | We need a practical solution. | Chúng ta cần một giải pháp thiết thực. | 🛠️
+suitable | /ˈsuː.tə.bəl/ | adj. | phù hợp | This film is not suitable for children. | Bộ phim này không phù hợp với trẻ em. | 🔞
+reliable | /rɪˈlaɪ.ə.bəl/ | adj. | đáng tin cậy | My old car is still very reliable. | Chiếc xe cũ của tôi vẫn rất bền bỉ. | 🚙
+effective | /ɪˈfek.tɪv/ | adj. | hiệu quả | This medicine is very effective. | Thuốc này rất hiệu quả. | 💊
+proper | /ˈprɑː.pɚ/ | adj. | đúng, thích hợp; thực sự | You need proper shoes for hiking. | Bạn cần giày phù hợp để đi bộ đường dài. | 🥾
+prepared | /prɪˈperd/ | adj. | đã chuẩn bị sẵn sàng | Are you prepared for the exam? | Bạn đã chuẩn bị cho kỳ thi chưa? | 📝
+organized | /ˈɔːr.ɡə.naɪzd/ | adj. | ngăn nắp, có tổ chức | She is very organized and never forgets anything. | Cô ấy rất ngăn nắp và không bao giờ quên gì. | 🗂️
+@lesson When things happen | Khi nào xảy ra
+immediate | /ɪˈmiː.di.ət/ | adj. | ngay lập tức | We need an immediate answer. | Chúng tôi cần câu trả lời ngay. | ⚡
+sudden | /ˈsʌd.ən/ | adj. | đột ngột | There was a sudden noise outside. | Bên ngoài có tiếng động đột ngột. | 💢
+previous | /ˈpriː.vi.əs/ | adj. | trước (đó) | She had a cat in her previous house. | Ở nhà cũ cô ấy có nuôi một con mèo. | ⏪
+current | /ˈkɝː.ənt/ | adj., n. | hiện tại; dòng chảy | What is your current address? | Địa chỉ hiện tại của bạn là gì? | 🏠
+continuous | /kənˈtɪn.ju.əs/ | adj. | liên tục | There was continuous rain for three days. | Mưa liên tục trong ba ngày. | ➰
+repeated | /rɪˈpiː.tɪd/ | adj. | lặp đi lặp lại | After repeated attempts, he passed his driving test. | Sau nhiều lần thử, anh ấy đã đỗ bằng lái. | 🔁
+historic | /hɪˈstɔːr.ɪk/ | adj. | mang tính lịch sử (quan trọng) | It was a historic day for the country. | Đó là một ngày lịch sử của đất nước. | 🏛️
+historical | /hɪˈstɔːr.ɪ.kəl/ | adj. | (thuộc) lịch sử | I love historical films. | Tôi rất thích phim lịch sử. | 📜
+@lesson Sure or not | Chắc chắn hay không
+definite | /ˈdef.ən.ət/ | adj. | rõ ràng, chắc chắn | Is the meeting time definite? | Giờ họp đã chắc chắn chưa? | ✔️
+obvious | /ˈɑːb.vi.əs/ | adj. | rõ ràng, hiển nhiên | The answer is obvious. | Câu trả lời quá rõ ràng. | 💡
+expected | /ɪkˈspek.tɪd/ | adj. | được dự kiến, như mong đợi | The expected time of arrival is 9 p.m. | Giờ đến dự kiến là 9 giờ tối. | 🕘
+unlikely | /ʌnˈlaɪ.kli/ | adj. | không chắc xảy ra | It's unlikely to rain today. | Hôm nay khó có mưa. | 🙅
+odd | /ɑːd/ | adj. | kỳ quặc; (số) lẻ | It's odd that he didn't call. | Lạ là anh ấy không gọi. | 🦓
+rare | /rer/ | adj. | hiếm | This is a very rare bird. | Đây là một loài chim rất hiếm. | 🦜
+familiar | /fəˈmɪl.jɚ/ | adj. | quen thuộc | Her face looks familiar. | Khuôn mặt cô ấy trông quen quen. | 👀
+aware | /əˈwer/ | adj. | nhận thức được, biết | Are you aware of the dangers of smoking? | Bạn có biết tác hại của thuốc lá không? | 🧠
+@lesson More describing words | Thêm tính từ
+private | /ˈpraɪ.vət/ | adj. | riêng tư; tư nhân | This is a private beach. | Đây là bãi biển riêng. | 🔐
+fixed | /fɪkst/ | adj. | cố định | The price is fixed, you can't bargain. | Giá cố định, không mặc cả được. | 📌
+due | /duː/ | adj. | đến hạn; dự kiến (đến) | The train is due at five o'clock. | Tàu dự kiến đến lúc năm giờ. | 🚆
+covered | /ˈkʌv.ɚd/ | adj. | được bao phủ | The mountains were covered in snow. | Những ngọn núi phủ đầy tuyết. | 🏔️
+used | /juːst/ | adj. | quen với (used to); đã qua sử dụng | I'm used to getting up early. | Tôi quen dậy sớm rồi. | 🌅
+medium | /ˈmiː.di.əm/ | adj. | trung bình, vừa | I'd like a medium coffee, please. | Cho tôi một ly cà phê cỡ vừa. | ☕
+indirect | /ˌɪn.dəˈrekt/ | adj. | gián tiếp | We took an indirect route to avoid the traffic. | Chúng tôi đi đường vòng để tránh tắc đường. | ↩️
+various | /ˈver.i.əs/ | adj. | khác nhau, nhiều loại | The shop sells various kinds of tea. | Cửa hàng bán nhiều loại trà khác nhau. | 🍵
+unable | /ʌnˈeɪ.bəl/ | adj. | không thể | I'm unable to come to the party. | Tôi không thể đến bữa tiệc. | 🚷
+unnecessary | /ʌnˈnes.ə.ser.i/ | adj. | không cần thiết | Don't buy unnecessary things. | Đừng mua những thứ không cần thiết. | 🛍️

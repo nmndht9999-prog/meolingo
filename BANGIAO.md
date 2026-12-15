@@ -154,16 +154,21 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 - **Từ vựng A2** (commit `888403e`), có giọng đọc cho mọi từ và câu ví dụ (tổng 4.530 file âm thanh):
   - `data/content/a2-01.txt` … `a2-06.txt`: 793 thẻ, 25 chủ đề, 98 bài;
   - 801/801 mục Oxford A2 đã được dạy, vì 5 từ trùng cách viết với A1 (can, close, last, light, may) được gộp nghĩa vào thẻ A1, còn rest, ring, rock có hai nghĩa trong một thẻ.
+- **Từ vựng B1** (15/12/2026, người nhận bàn giao yêu cầu), có giọng đọc:
+  - `data/content/b1-01.txt` … `b1-07.txt`: 691 thẻ, 20 chủ đề, 86 bài;
+  - 699/699 mục Oxford B1 đã được dạy (8 từ đã có thẻ từ trước).
+- Tổng: 71 chủ đề, 298 bài, 2.384 thẻ từ.
 
 ### Đang dở
-- Không có việc nào dở dang trong code. Mọi thay đổi nội dung đã commit và build.
-- Chủ dự án có nhắc ý định gửi tài liệu bàn giao qua Zalo cho người tên "Minh Ngọc". Việc này **chưa làm**. Phải hỏi lại và được xác nhận trước khi gửi.
+- Không có việc nào dở dang trong code.
+- Tài liệu bàn giao đã được gửi cho người nhận và đã lấy về máy mới (15/12/2026).
 
-> Kiểm tra nhanh trạng thái thật: `git status`, `git log -3`, `python -I data/tools/vocab_coverage.py A2`.
+> Kiểm tra nhanh trạng thái thật: `git status`, `git log -3`, `python -I data/tools/vocab_coverage.py B1`.
 > Kiểm tra câu nào chưa có giọng đọc: chạy lại `make_audio.py`. Nếu không có file mới thì đã đủ.
 
-### Việc tiếp theo (chủ dự án yêu cầu **dừng sau A2**, chỉ làm khi họ bảo)
-- Từ vựng **B1** (701 từ), **B2** (1.300), **C1** (1.297): cùng định dạng file `data/content/b1-XX.txt`…, mỗi bài khoảng 8 từ, chủ đề theo nghĩa. Dùng `vocab_coverage.py` để biết còn thiếu từ nào.
+### Việc tiếp theo (chỉ làm khi chủ dự án bảo)
+- **Nguồn chính thống:** chủ dự án mới yêu cầu từ vựng và chương trình học phải có nguồn sách chính thống. Từ vựng đã theo Oxford 3000/5000. Đề xuất đối chiếu 68 bài ngữ pháp với English Grammar Profile (Cambridge), chưa làm.
+- Từ vựng **B2** (1.300), **C1** (1.297): cùng định dạng file `data/content/b2-XX.txt`…, mỗi bài khoảng 8 từ, chủ đề theo nghĩa. Dùng `vocab_coverage.py` để biết còn thiếu từ nào.
 - **C2:** Oxford 3000/5000 không có từ C2. Cần chủ dự án chọn nguồn khác (thành ngữ, collocation, từ học thuật…) trước khi làm.
 - Dung lượng: mỗi 800 từ thêm khoảng 1.600 file âm thanh, khoảng 12 MB. IPA hiện khoảng 36 MB, đủ tới C1 sẽ khoảng 85 MB. File trên 30 MB không gửi qua giao diện điện thoại hoặc web của Claude được, chỉ hiện trong ứng dụng desktop.
 
@@ -191,7 +196,8 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 | "Rút gọn mệnh đề quan hệ" là bài riêng ở B2 | Chủ dự án yêu cầu |
 | Mở hết khóa (`unlockAll = true`) | Để bạn bè trải nghiệm toàn bộ app |
 | Từ nhiều nghĩa gộp vào **một thẻ** | Chủ dự án chọn (15/12/2026) |
-| Dừng sau A2 | Chủ dự án yêu cầu, B1–C1 làm sau |
+| Dừng sau A2 | Chủ dự án cũ yêu cầu. Chủ dự án mới đã cho làm B1 (15/12/2026); B2–C1 làm sau |
+| Từ vựng và chương trình phải có nguồn sách chính thống | Chủ dự án mới yêu cầu (15/12/2026). Giao diện thì chỉ cần dễ nhìn |
 | Video giới thiệu phải quay app thật | Chủ dự án từ chối video dựng từ ảnh mockup |
 
 ## 8. Cách đã thử mà không được (đừng lặp lại)

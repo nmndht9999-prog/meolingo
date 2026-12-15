@@ -1,0 +1,146 @@
+# MeoLingo – nội dung từ vựng B1 (đợt 4: nấu ăn, đồ đạc & quần áo, sức khỏe, thiên nhiên)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B1
+
+@topic b1-cooking | Cooking | Nấu nướng | 🍲 | E5484D
+@lesson Cooking verbs | Động từ nấu ăn
+bake | /beɪk/ | v. | nướng (bánh, trong lò) | My mum likes to bake cakes at the weekend. | Mẹ tôi thích nướng bánh vào cuối tuần. | 🎂
+fry | /fraɪ/ | v. | rán, chiên | Fry the onions in a little oil. | Phi hành với một chút dầu. | 🍳
+pour | /pɔːr/ | v. | rót, đổ | Can you pour me a glass of water? | Bạn rót cho tôi một cốc nước được không? | 🫗
+mix | /mɪks/ | v. | trộn | Mix the eggs and the sugar together. | Trộn trứng với đường. | 🥣
+slice | /slaɪs/ | n., v. | lát; thái lát | Would you like a slice of cake? | Bạn ăn một miếng bánh nhé? | 🍰
+roll | /roʊl/ | v., n. | lăn, cuộn; ổ bánh mì nhỏ | Roll the rice paper around the vegetables. | Cuốn bánh tráng quanh rau. | 🌯
+freeze | /friːz/ | v. | đóng băng; cấp đông | You can freeze the soup for next week. | Bạn có thể cấp đông món súp cho tuần sau. | 🧊
+frozen | /ˈfroʊ.zən/ | adj. | đông lạnh; đóng băng | We bought some frozen fish. | Chúng tôi mua ít cá đông lạnh. | 🐟
+@lesson In the kitchen | Trong bếp
+pan | /pæn/ | n. | chảo | Heat some oil in a pan. | Đun nóng ít dầu trong chảo. | 🍳
+pot | /pɑːt/ | n. | nồi; chậu, bình | She made a big pot of soup. | Cô ấy nấu một nồi canh lớn. | 🍲
+tin | /tɪn/ | n. | hộp thiếc, lon | Open a tin of tomatoes. | Mở một hộp cà chua. | 🥫
+container | /kənˈteɪ.nɚ/ | n. | hộp đựng; công-te-nơ | Keep the rice in a plastic container. | Đựng gạo trong hộp nhựa. | 🫙
+ingredient | /ɪnˈɡriː.di.ənt/ | n. | nguyên liệu | Fish sauce is an important ingredient in Vietnamese food. | Nước mắm là nguyên liệu quan trọng trong món Việt. | 🧄
+flour | /flaʊr/ | n. | bột mì | You need flour, eggs and milk to make pancakes. | Bạn cần bột mì, trứng và sữa để làm bánh kếp. | 🌾
+grain | /ɡreɪn/ | n. | hạt (ngũ cốc); ngũ cốc | Rice is the main grain in Asia. | Gạo là loại ngũ cốc chính ở châu Á. | 🍚
+mixture | /ˈmɪks.tʃɚ/ | n. | hỗn hợp | Pour the mixture into the pan. | Đổ hỗn hợp vào chảo. | 🥄
+@lesson Food and drink | Đồ ăn & thức uống
+spicy | /ˈspaɪ.si/ | adj. | cay | Do you like spicy food? | Bạn có thích đồ ăn cay không? | 🌶️
+mild | /maɪld/ | adj. | nhẹ, dịu; ôn hòa | I'd like a mild curry, please. | Cho tôi món cà ri ít cay nhé. | 🍛
+alcohol | /ˈæl.kə.hɑːl/ | n. | rượu, cồn | You must not drive after drinking alcohol. | Không được lái xe sau khi uống rượu bia. | 🍷
+alcoholic | /ˌæl.kəˈhɑː.lɪk/ | adj. | có cồn | Beer is an alcoholic drink. | Bia là đồ uống có cồn. | 🍺
+drunk | /drʌŋk/ | adj. | say rượu | He was too drunk to drive home. | Anh ta say đến mức không lái xe về được. | 🥴
+liquid | /ˈlɪk.wɪd/ | n., adj. | chất lỏng; ở thể lỏng | You can't take liquids in your hand luggage. | Bạn không được mang chất lỏng trong hành lý xách tay. | 💧
+powder | /ˈpaʊ.dɚ/ | n. | bột | Add a spoon of chocolate powder to the milk. | Cho một thìa bột sô-cô-la vào sữa. | 🥛
+bubble | /ˈbʌb.əl/ | n. | bong bóng, bọt | The children love blowing bubbles. | Bọn trẻ rất thích thổi bong bóng. | 🫧
+
+@topic b1-home | Home & Things | Nhà cửa & đồ vật | 🏠 | 6D3FE0
+@lesson Around the home | Quanh nhà
+ceiling | /ˈsiː.lɪŋ/ | n. | trần nhà | There is a fan on the ceiling. | Trên trần nhà có một cái quạt. | 🪭
+curtain | /ˈkɝː.tən/ | n. | rèm cửa | Can you close the curtains, please? | Bạn kéo rèm lại giúp nhé? | 🪟
+shelf | /ʃelf/ | n. | giá, kệ | Put the books back on the shelf. | Để sách lại lên giá. | 📚
+pipe | /paɪp/ | n. | ống (nước, khí) | A water pipe broke in the kitchen. | Một ống nước trong bếp bị vỡ. | 🚰
+heating | /ˈhiː.tɪŋ/ | n. | hệ thống sưởi | Turn the heating on, it's cold. | Bật máy sưởi lên, trời lạnh quá. | ♨️
+fence | /fens/ | n. | hàng rào | The dog jumped over the fence. | Con chó nhảy qua hàng rào. | 🚧
+yard | /jɑːrd/ | n. | sân | The children are playing in the yard. | Bọn trẻ đang chơi ngoài sân. | 🏡
+decorate | /ˈdek.ə.reɪt/ | v. | trang trí | We decorate the house with peach flowers at Tet. | Chúng tôi trang trí nhà bằng hoa đào vào dịp Tết. | 🌸
+@lesson Small things | Đồ vật nhỏ
+nail | /neɪl/ | n. | cái đinh; móng tay | Hit the nail with the hammer. | Đóng cây đinh bằng búa. | 🔨
+pin | /pɪn/ | n., v. | ghim; ghim lại | She used a pin to fix the paper to the wall. | Cô ấy dùng ghim để ghim tờ giấy lên tường. | 📌
+needle | /ˈniː.dəl/ | n. | cây kim | My grandmother sews with a needle and thread. | Bà tôi khâu bằng kim chỉ. | 🪡
+string | /strɪŋ/ | n. | dây, sợi dây; dây đàn | Tie the box with some string. | Buộc cái hộp bằng ít dây. | 🧵
+rope | /roʊp/ | n. | dây thừng | They pulled the boat with a rope. | Họ kéo thuyền bằng dây thừng. | 🪢
+chain | /tʃeɪn/ | n. | dây xích; chuỗi | Lock your bike with a chain. | Khóa xe đạp bằng dây xích. | ⛓️
+frame | /freɪm/ | n. | khung | I bought a frame for this photo. | Tôi mua một cái khung cho tấm ảnh này. | 🖼️
+tube | /tuːb/ | n. | ống, tuýp | I need a new tube of toothpaste. | Tôi cần một tuýp kem đánh răng mới. | 🧴
+@lesson Household | Việc nhà
+bell | /bel/ | n. | cái chuông | The school bell rings at seven. | Chuông trường reo lúc bảy giờ. | 🔔
+alarm | /əˈlɑːrm/ | n. | chuông báo; đồng hồ báo thức | I set my alarm for six o'clock. | Tôi đặt báo thức lúc sáu giờ. | ⏰
+net | /net/ | n. | lưới | The fishermen pulled in their nets. | Ngư dân kéo lưới lên. | 🥅
+mess | /mes/ | n. | sự bừa bộn | Your room is a mess! | Phòng con bừa bộn quá! | 🌀
+stuff | /stʌf/ | n. | đồ đạc, thứ (nói chung) | Put your stuff in the cupboard. | Cất đồ của bạn vào tủ. | 🎒
+iron | /ˈaɪ.ɚn/ | n., v. | bàn là; sắt; là (quần áo) | I need to iron my shirt. | Tôi cần là chiếc áo sơ mi. | 👔
+layer | /ˈleɪ.ɚ/ | n. | lớp | There was a thin layer of dust on the table. | Có một lớp bụi mỏng trên bàn. | 🍰
+block | /blɑːk/ | n., v. | khối, tòa nhà; chặn | We live in a block of flats. | Chúng tôi sống trong một khu chung cư. | 🏢
+@lesson Materials | Chất liệu
+cloth | /klɑːθ/ | n. | vải; khăn lau | Clean the table with a wet cloth. | Lau bàn bằng khăn ướt. | 🧽
+cotton | /ˈkɑː.tən/ | n. | vải bông, bông | This T-shirt is made of cotton. | Chiếc áo phông này làm bằng vải bông. | 👕
+wool | /wʊl/ | n. | len | My grandmother knitted me a wool hat. | Bà đan cho tôi một chiếc mũ len. | 🧶
+leather | /ˈleð.ɚ/ | n. | da (thuộc) | He bought a leather jacket. | Anh ấy mua một chiếc áo khoác da. | 🧥
+fur | /fɝː/ | n. | lông (thú) | The cat has soft white fur. | Con mèo có bộ lông trắng mềm. | 🐈
+smooth | /smuːð/ | adj. | mịn, nhẵn; trôi chảy | The baby's skin is very smooth. | Da em bé rất mịn. | 🫳
+rough | /rʌf/ | adj. | thô ráp; gồ ghề | The road was rough and full of holes. | Con đường gồ ghề và đầy ổ gà. | 🪨
+shiny | /ˈʃaɪ.ni/ | adj. | sáng bóng | He has a shiny new car. | Anh ấy có một chiếc xe mới sáng bóng. | ✨
+@lesson Clothes and style | Quần áo & phong cách
+underwear | /ˈʌn.dɚ.wer/ | n. | đồ lót | Pack enough underwear for a week. | Mang đủ đồ lót cho một tuần. | 🩲
+costume | /ˈkɑː.stuːm/ | n. | trang phục (biểu diễn, hóa trang) | She wore a cat costume to the party. | Cô ấy mặc bộ đồ hóa trang con mèo đến bữa tiệc. | 🎭
+glove | /ɡlʌv/ | n. | găng tay | Wear gloves when you work in the garden. | Đeo găng tay khi làm vườn. | 🧤
+cap | /kæp/ | n. | mũ lưỡi trai; nắp | He always wears a baseball cap. | Anh ấy lúc nào cũng đội mũ lưỡi trai. | 🧢
+dressed | /drest/ | adj. | đã mặc quần áo | Get dressed, we're late! | Mặc quần áo vào, mình muộn rồi! | 👗
+coloured | /ˈkʌl.ɚd/ | adj. | có màu | She bought some coloured pencils. | Cô bé mua mấy cây bút chì màu. | 🖍️
+fashionable | /ˈfæʃ.ən.ə.bəl/ | adj. | hợp thời trang | Wide trousers are fashionable again. | Quần ống rộng lại đang hợp mốt. | 👖
+old-fashioned | /ˌoʊldˈfæʃ.ənd/ | adj. | lỗi thời, cổ | My dad's glasses look old-fashioned. | Cặp kính của bố trông cũ kiểu. | 👓
+
+@topic b1-health | Body & Health | Cơ thể & sức khỏe | 🩺 | E91E63
+@lesson The body | Cơ thể
+chest | /tʃest/ | n. | ngực | He had a pain in his chest. | Anh ấy bị đau ngực. | 🫁
+throat | /θroʊt/ | n. | cổ họng | I have a sore throat. | Tôi bị đau họng. | 🗣️
+tongue | /tʌŋ/ | n. | cái lưỡi | The doctor asked me to show my tongue. | Bác sĩ bảo tôi thè lưỡi ra. | 👅
+lip | /lɪp/ | n. | môi | My lips are dry in winter. | Mùa đông môi tôi bị khô. | 👄
+toe | /toʊ/ | n. | ngón chân | I hurt my toe on the table. | Tôi va ngón chân vào bàn. | 🦶
+muscle | /ˈmʌs.əl/ | n. | cơ bắp | Swimming is good for your muscles. | Bơi lội tốt cho cơ bắp. | 💪
+bend | /bend/ | v. | uốn cong, cúi xuống | Bend your knees when you lift something heavy. | Khuỵu gối khi nâng vật nặng. | 🧎
+weigh | /weɪ/ | v. | cân; nặng (bao nhiêu) | How much does your bag weigh? | Túi của bạn nặng bao nhiêu? | ⚖️
+@lesson Feeling ill | Khi bị ốm
+symptom | /ˈsɪmp.təm/ | n. | triệu chứng | A high temperature is a symptom of flu. | Sốt cao là một triệu chứng của cúm. | 🤒
+painful | /ˈpeɪn.fəl/ | adj. | đau đớn | My back is very painful today. | Hôm nay lưng tôi đau lắm. | 😣
+pale | /peɪl/ | adj. | xanh xao, nhợt nhạt; nhạt (màu) | You look pale. Are you OK? | Trông bạn xanh xao quá. Bạn ổn chứ? | 😶
+breathe | /briːð/ | v. | thở | Breathe in slowly through your nose. | Hít vào thật chậm bằng mũi. | 🌬️
+breathing | /ˈbriː.ðɪŋ/ | n. | hơi thở, sự thở | His breathing became slow and quiet. | Hơi thở của anh ấy chậm và nhẹ dần. | 😮‍💨
+bite | /baɪt/ | v., n. | cắn; vết cắn | Be careful, that dog might bite. | Cẩn thận, con chó đó có thể cắn đấy. | 🦟
+injure | /ˈɪn.dʒɚ/ | v. | làm bị thương | You can injure your back if you lift that box. | Bạn có thể bị đau lưng nếu nhấc cái hộp đó. | 🤕
+injured | /ˈɪn.dʒɚd/ | adj. | bị thương | Two people were injured in the accident. | Hai người bị thương trong vụ tai nạn. | 🚑
+@lesson Getting better | Hồi phục
+treatment | /ˈtriːt.mənt/ | n. | sự điều trị | She is receiving treatment in hospital. | Cô ấy đang được điều trị ở bệnh viện. | 💊
+treat | /triːt/ | v., n. | đối xử; chữa trị; chiêu đãi | Doctors treat many patients every day. | Các bác sĩ chữa cho nhiều bệnh nhân mỗi ngày. | 👨‍⚕️
+operation | /ˌɑː.pəˈreɪ.ʃən/ | n. | ca phẫu thuật; sự hoạt động | He needs an operation on his knee. | Anh ấy cần phẫu thuật đầu gối. | 🏥
+emergency | /ɪˈmɝː.dʒən.si/ | n. | trường hợp khẩn cấp | In an emergency, call 115. | Trong trường hợp khẩn cấp, hãy gọi 115. | 🚨
+safety | /ˈseɪf.ti/ | n. | sự an toàn | Wear a helmet for your safety. | Đội mũ bảo hiểm để an toàn. | ⛑️
+fitness | /ˈfɪt.nəs/ | n. | thể lực, sự khỏe mạnh | I go running to improve my fitness. | Tôi chạy bộ để nâng cao thể lực. | 🏃
+mental | /ˈmen.təl/ | adj. | (thuộc) tinh thần, trí óc | Sleep is important for your mental health. | Giấc ngủ quan trọng cho sức khỏe tinh thần. | 🧠
+strength | /streŋθ/ | n. | sức mạnh; điểm mạnh | He doesn't have the strength to walk far. | Ông ấy không đủ sức đi xa. | 🏋️
+
+@topic b1-nature | Nature & Environment | Thiên nhiên & môi trường | 🌿 | 2E7D32
+@lesson Plants and animals | Cây cối & động vật
+bee | /biː/ | n. | con ong | A bee is flying around the flowers. | Một con ong đang bay quanh những bông hoa. | 🐝
+leaf | /liːf/ | n. | chiếc lá | A yellow leaf fell from the tree. | Một chiếc lá vàng rơi xuống từ cái cây. | 🍂
+seed | /siːd/ | n. | hạt giống | We planted some seeds in the garden. | Chúng tôi gieo ít hạt giống trong vườn. | 🌱
+branch | /bræntʃ/ | n. | cành cây; chi nhánh | A bird is sitting on the branch. | Một con chim đang đậu trên cành cây. | 🌳
+shell | /ʃel/ | n. | vỏ (sò, trứng, hạt) | The children collected shells on the beach. | Bọn trẻ nhặt vỏ sò trên bãi biển. | 🐚
+wing | /wɪŋ/ | n. | cánh | The bird hurt its wing. | Con chim bị thương ở cánh. | 🪽
+tail | /teɪl/ | n. | cái đuôi | The dog is wagging its tail. | Con chó đang vẫy đuôi. | 🐕
+hunt | /hʌnt/ | v. | săn bắt | Cats hunt mice and birds. | Mèo săn chuột và chim. | 🐆
+@lesson The ground | Mặt đất
+soil | /sɔɪl/ | n. | đất (trồng trọt) | Rice grows well in wet soil. | Lúa mọc tốt trên đất ẩm. | 🪴
+sand | /sænd/ | n. | cát | The children are playing in the sand. | Bọn trẻ đang nghịch cát. | 🏖️
+mud | /mʌd/ | n. | bùn | His boots were covered in mud. | Ủng của anh ấy dính đầy bùn. | 🥾
+dust | /dʌst/ | n. | bụi | There is a lot of dust under the bed. | Dưới gầm giường có nhiều bụi. | 🌫️
+dirt | /dɝːt/ | n. | đất, bụi bẩn | Wash the dirt off your hands. | Rửa sạch đất bẩn trên tay đi. | 🧼
+surface | /ˈsɝː.fəs/ | n. | bề mặt | The surface of the table is very smooth. | Mặt bàn rất nhẵn. | 🟫
+diamond | /ˈdaɪ.mənd/ | n. | kim cương | She has a diamond ring. | Cô ấy có một chiếc nhẫn kim cương. | 💎
+coal | /koʊl/ | n. | than đá | Quang Ninh is famous for its coal mines. | Quảng Ninh nổi tiếng với các mỏ than. | ⚫
+@lesson Natural disasters | Thiên tai
+earthquake | /ˈɝːθ.kweɪk/ | n. | động đất | The earthquake destroyed many buildings. | Trận động đất phá hủy nhiều tòa nhà. | 🌋
+flood | /flʌd/ | n., v. | lũ lụt; làm ngập | The flood came after a week of heavy rain. | Lũ đến sau một tuần mưa lớn. | 🌊
+hurricane | /ˈhɝː.ə.keɪn/ | n. | bão lớn (cuồng phong) | The hurricane hit the coast last night. | Cơn bão lớn đổ bộ vào bờ biển đêm qua. | 🌀
+damage | /ˈdæm.ɪdʒ/ | n., v. | thiệt hại; làm hư hại | The storm caused a lot of damage. | Cơn bão gây thiệt hại nặng. | 🏚️
+survive | /sɚˈvaɪv/ | v. | sống sót | Plants can't survive without water. | Cây không thể sống thiếu nước. | 🌵
+escape | /ɪˈskeɪp/ | v., n. | trốn thoát; sự thoát ra | They had to escape from the burning house. | Họ phải thoát ra khỏi ngôi nhà đang cháy. | 🏃‍♂️
+flow | /floʊ/ | v., n. | chảy; dòng chảy | The Red River flows through Hanoi. | Sông Hồng chảy qua Hà Nội. | 🏞️
+sink | /sɪŋk/ | v., n. | chìm; bồn rửa | The boat began to sink in the storm. | Con thuyền bắt đầu chìm trong cơn bão. | 🚢
+@lesson The environment | Môi trường
+fuel | /ˈfjuː.əl/ | n. | nhiên liệu | Cars use a lot of fuel. | Ô tô dùng nhiều nhiên liệu. | ⛽
+renewable | /rɪˈnuː.ə.bəl/ | adj. | có thể tái tạo | Wind and sun are renewable energy. | Gió và mặt trời là năng lượng tái tạo. | ♻️
+environmental | /ɪnˌvaɪ.rənˈmen.təl/ | adj. | (thuộc) môi trường | Plastic is a serious environmental problem. | Nhựa là một vấn đề môi trường nghiêm trọng. | 🌎
+resource | /ˈriː.sɔːrs/ | n. | tài nguyên, nguồn lực | Water is a very important resource. | Nước là một tài nguyên rất quan trọng. | 💧
+waste | /weɪst/ | n., v. | rác thải; lãng phí | Don't waste food. | Đừng lãng phí thức ăn. | 🗑️
+nuclear | /ˈnuː.kli.ɚ/ | adj. | (thuộc) hạt nhân | Some countries use nuclear power. | Một số nước dùng năng lượng hạt nhân. | ☢️
+shine | /ʃaɪn/ | v. | chiếu sáng, tỏa sáng | The sun will shine all day tomorrow. | Ngày mai trời nắng cả ngày. | ☀️
+chemical | /ˈkem.ɪ.kəl/ | n., adj. | hóa chất; (thuộc) hóa học | Farmers should use fewer chemicals. | Nông dân nên dùng ít hóa chất hơn. | ⚗️

@@ -1,0 +1,119 @@
+# MeoLingo – nội dung từ vựng B1 (đợt 3: tiền & mua sắm, công nghệ & truyền thông, du lịch)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B1
+
+@topic b1-money | Money & Shopping | Tiền bạc & mua sắm | 💳 | 27AE60
+@lesson Paying | Thanh toán
+payment | /ˈpeɪ.mənt/ | n. | sự thanh toán, khoản tiền trả | We accept payment by card. | Chúng tôi nhận thanh toán bằng thẻ. | 💳
+receipt | /rɪˈsiːt/ | n. | hóa đơn, biên lai | Keep the receipt in case you want to return it. | Giữ hóa đơn phòng khi bạn muốn trả hàng. | 🧾
+charge | /tʃɑːrdʒ/ | v., n. | tính tiền; phí; sạc (pin) | They charge ten dollars for delivery. | Họ tính mười đô la phí giao hàng. | 💲
+coin | /kɔɪn/ | n. | đồng xu | He put a coin in the machine. | Anh ấy bỏ một đồng xu vào máy. | 🪙
+currency | /ˈkɝː.ən.si/ | n. | tiền tệ | The currency of Vietnam is the dong. | Đơn vị tiền tệ của Việt Nam là đồng. | 💱
+exchange | /ɪksˈtʃeɪndʒ/ | v., n. | đổi; sự trao đổi | Where can I exchange dollars for dong? | Tôi có thể đổi đô la sang tiền đồng ở đâu? | 🔄
+account | /əˈkaʊnt/ | n. | tài khoản | I opened a bank account last week. | Tuần trước tôi mở một tài khoản ngân hàng. | 🏦
+tax | /tæks/ | n. | thuế | The price includes tax. | Giá đã bao gồm thuế. | 🧮
+@lesson Spending | Chi tiêu
+afford | /əˈfɔːrd/ | v. | có đủ tiền (để mua, làm) | We can't afford a new car this year. | Năm nay chúng tôi không đủ tiền mua xe mới. | 🚗
+discount | /ˈdɪs.kaʊnt/ | n. | sự giảm giá | Students get a ten percent discount. | Sinh viên được giảm giá mười phần trăm. | 🏷️
+spending | /ˈspen.dɪŋ/ | n. | sự chi tiêu | We need to reduce our spending. | Chúng ta cần giảm chi tiêu. | 💸
+luxury | /ˈlʌk.ʃɚ.i/ | n., adj. | sự xa xỉ; hạng sang | They stayed in a luxury hotel. | Họ ở trong một khách sạn hạng sang. | 💎
+valuable | /ˈvæl.jə.bəl/ | adj. | có giá trị, quý giá | Don't leave valuable things in the car. | Đừng để đồ có giá trị trong xe. | 💍
+value | /ˈvæl.juː/ | n. | giá trị | The value of the house has gone up. | Giá trị căn nhà đã tăng lên. | ⚖️
+worth | /wɝːθ/ | adj. | đáng giá; đáng (làm gì) | This old painting is worth a lot of money. | Bức tranh cũ này đáng giá rất nhiều tiền. | 🖼️
+loss | /lɑːs/ | n. | sự mất mát; thua lỗ | The company made a loss this year. | Năm nay công ty bị lỗ. | 📉
+@lesson Shopping | Mua sắm
+mall | /mɑːl/ | n. | trung tâm mua sắm | Let's meet at the shopping mall. | Gặp nhau ở trung tâm mua sắm nhé. | 🏬
+queue | /kjuː/ | n., v. | hàng (người) chờ; xếp hàng | There was a long queue at the bank. | Ở ngân hàng có một hàng dài người chờ. | 🧍‍♂️
+label | /ˈleɪ.bəl/ | n. | nhãn | Read the label before you wash this shirt. | Đọc nhãn trước khi giặt chiếc áo này. | 🏷️
+package | /ˈpæk.ɪdʒ/ | n. | gói hàng, bưu kiện | A package arrived for you this morning. | Sáng nay có một gói hàng gửi cho bạn. | 📦
+deliver | /dɪˈlɪv.ɚ/ | v. | giao (hàng) | They will deliver the sofa on Monday. | Họ sẽ giao ghế sofa vào thứ Hai. | 🚚
+hire | /haɪr/ | v. | thuê (trong thời gian ngắn); tuyển | We hired a car for the weekend. | Chúng tôi thuê một chiếc ô tô cho cuối tuần. | 🔑
+rent | /rent/ | n., v. | tiền thuê nhà; thuê | How much is the rent for this flat? | Tiền thuê căn hộ này là bao nhiêu? | 🏠
+property | /ˈprɑː.pɚ.ti/ | n. | tài sản; bất động sản | This land is private property. | Mảnh đất này là tài sản tư nhân. | 🏘️
+
+@topic b1-tech | Technology & Media | Công nghệ & truyền thông | 💻 | 3949AB
+@lesson Computers | Máy tính
+software | /ˈsɑːft.wer/ | n. | phần mềm | You need to install new software. | Bạn cần cài phần mềm mới. | 💿
+keyboard | /ˈkiː.bɔːrd/ | n. | bàn phím | My laptop keyboard is broken. | Bàn phím máy tính của tôi bị hỏng. | ⌨️
+click | /klɪk/ | v., n. | nhấp chuột; tiếng tách | Click on the link to open the page. | Nhấp vào đường link để mở trang. | 🖱️
+file | /faɪl/ | n. | tệp tin; hồ sơ | Save the file before you close it. | Lưu tệp trước khi đóng. | 📁
+scan | /skæn/ | v. | quét (ảnh, mã) | Scan the QR code to pay. | Quét mã QR để thanh toán. | 📲
+attach | /əˈtætʃ/ | v. | đính kèm; gắn | Please attach a photo to your email. | Vui lòng đính kèm một tấm ảnh vào email. | 📎
+update | /ʌpˈdeɪt/ | v., n. | cập nhật; bản cập nhật | You should update your phone regularly. | Bạn nên cập nhật điện thoại thường xuyên. | 🔄
+version | /ˈvɝː.ʒən/ | n. | phiên bản | Have you got the latest version of the app? | Bạn có phiên bản mới nhất của ứng dụng chưa? | 🆕
+@lesson Modern technology | Công nghệ hiện đại
+AI | /ˌeɪˈaɪ/ | n. | trí tuệ nhân tạo | AI can help doctors find diseases early. | Trí tuệ nhân tạo có thể giúp bác sĩ phát hiện bệnh sớm. | 🤖
+Wi-Fi | /ˈwaɪ.faɪ/ | n. | mạng Wi-Fi | What's the Wi-Fi password? | Mật khẩu Wi-Fi là gì? | 📶
+access | /ˈæk.ses/ | n., v. | quyền truy cập; truy cập | Do you have internet access at home? | Ở nhà bạn có truy cập internet không? | 🔓
+battery | /ˈbæt.ɚ.i/ | n. | pin | My phone battery is almost dead. | Pin điện thoại của tôi sắp hết. | 🔋
+robot | /ˈroʊ.bɑːt/ | n. | người máy, rô-bốt | A robot cleans our floor every day. | Một con rô-bốt lau sàn nhà tôi mỗi ngày. | 🦾
+technical | /ˈtek.nɪ.kəl/ | adj. | (thuộc) kỹ thuật | We had a technical problem with the sound. | Chúng tôi gặp sự cố kỹ thuật với âm thanh. | 🛠️
+technique | /tekˈniːk/ | n. | kỹ thuật, phương pháp | She has a good technique for remembering new words. | Cô ấy có cách hay để nhớ từ mới. | 🧠
+signal | /ˈsɪɡ.nəl/ | n. | tín hiệu | There's no phone signal in the mountains. | Trên núi không có sóng điện thoại. | 📡
+switch | /swɪtʃ/ | v., n. | chuyển, bật/tắt; công tắc | Switch off the lights when you leave. | Tắt đèn khi bạn ra ngoài. | 💡
+@lesson TV and radio | Truyền hình & phát thanh
+channel | /ˈtʃæn.əl/ | n. | kênh | Which channel is the football on? | Bóng đá chiếu kênh nào? | 📺
+episode | /ˈep.ə.soʊd/ | n. | tập (phim) | I watched the last episode last night. | Tối qua tôi xem tập cuối. | 🎬
+documentary | /ˌdɑː.kjəˈmen.tɚ.i/ | n. | phim tài liệu | We watched a documentary about elephants. | Chúng tôi xem một bộ phim tài liệu về voi. | 🐘
+podcast | /ˈpɑːd.kæst/ | n. | chương trình podcast | I listen to an English podcast on the bus. | Tôi nghe một podcast tiếng Anh trên xe buýt. | 🎧
+viewer | /ˈvjuː.ɚ/ | n. | người xem | The show has millions of viewers. | Chương trình có hàng triệu người xem. | 👀
+studio | /ˈstuː.di.oʊ/ | n. | trường quay, phòng thu | The band is recording in the studio. | Ban nhạc đang thu âm trong phòng thu. | 🎙️
+script | /skrɪpt/ | n. | kịch bản | The actors are reading the script. | Các diễn viên đang đọc kịch bản. | 📃
+release | /rɪˈliːs/ | v., n. | phát hành; thả ra | They will release the film in cinemas next month. | Họ sẽ phát hành bộ phim ra rạp vào tháng sau. | 🎞️
+@lesson News | Tin tức
+headline | /ˈhed.laɪn/ | n. | tiêu đề (bài báo) | The story was in all the headlines. | Câu chuyện xuất hiện trên tiêu đề mọi tờ báo. | 📰
+editor | /ˈed.ɪ.tɚ/ | n. | biên tập viên | She is the editor of a fashion magazine. | Cô ấy là biên tập viên của một tạp chí thời trang. | ✏️
+press | /pres/ | n., v. | báo chí; nhấn | The minister spoke to the press. | Bộ trưởng phát biểu với báo chí. | 🗞️
+highlight | /ˈhaɪ.laɪt/ | n., v. | điểm nổi bật; làm nổi bật | The highlight of the trip was Ha Long Bay. | Điểm nổi bật của chuyến đi là vịnh Hạ Long. | 🌟
+printing | /ˈprɪn.tɪŋ/ | n. | việc in ấn | The printing of the book took two weeks. | Việc in cuốn sách mất hai tuần. | 🖨️
+latest | /ˈleɪ.tɪst/ | adj. | mới nhất | Have you heard the latest news? | Bạn đã nghe tin mới nhất chưa? | 🔥
+communication | /kəˌmjuː.nəˈkeɪ.ʃən/ | n. | sự giao tiếp, liên lạc | Good communication is important in a team. | Giao tiếp tốt rất quan trọng trong một nhóm. | 💬
+connection | /kəˈnek.ʃən/ | n. | sự kết nối; mối liên hệ | The internet connection is very slow today. | Hôm nay kết nối mạng rất chậm. | 🔌
+@lesson Photos and advertising | Ảnh & quảng cáo
+photographer | /fəˈtɑː.ɡrə.fɚ/ | n. | nhiếp ảnh gia | We hired a photographer for the wedding. | Chúng tôi thuê một thợ chụp ảnh cho đám cưới. | 📷
+photography | /fəˈtɑː.ɡrə.fi/ | n. | nghệ thuật nhiếp ảnh | My hobby is photography. | Sở thích của tôi là nhiếp ảnh. | 🌄
+portrait | /ˈpɔːr.trɪt/ | n. | chân dung | There is a portrait of my grandfather on the wall. | Trên tường có bức chân dung của ông tôi. | 🖼️
+album | /ˈæl.bəm/ | n. | an-bum (ảnh, nhạc) | The singer's new album is great. | An-bum mới của ca sĩ đó rất hay. | 💽
+ad | /æd/ | n. | quảng cáo | I saw an ad for cheap flights online. | Tôi thấy một quảng cáo vé máy bay rẻ trên mạng. | 📢
+campaign | /kæmˈpeɪn/ | n. | chiến dịch | The school started a campaign to stop plastic waste. | Trường phát động chiến dịch chống rác thải nhựa. | 🚩
+promote | /prəˈmoʊt/ | v. | quảng bá; thăng chức | The singer is on TV to promote her new song. | Ca sĩ lên TV để quảng bá bài hát mới. | 📣
+trend | /trend/ | n. | xu hướng | Short videos are a big trend on social media. | Video ngắn là một xu hướng lớn trên mạng xã hội. | 📈
+
+@topic b1-travel | Travel | Du lịch | 🧭 | F2994A
+@lesson Planning a trip | Lên kế hoạch chuyến đi
+accommodation | /əˌkɑː.məˈdeɪ.ʃən/ | n. | chỗ ở | The price includes flights and accommodation. | Giá đã bao gồm vé máy bay và chỗ ở. | 🏨
+reservation | /ˌrez.ɚˈveɪ.ʃən/ | n. | sự đặt chỗ trước | I'd like to make a reservation for two people. | Tôi muốn đặt chỗ cho hai người. | 📞
+destination | /ˌdes.təˈneɪ.ʃən/ | n. | điểm đến | Da Nang is a popular holiday destination. | Đà Nẵng là điểm đến du lịch được yêu thích. | 📍
+arrival | /əˈraɪ.vəl/ | n. | sự đến nơi | Our arrival time is six o'clock. | Giờ đến của chúng tôi là sáu giờ. | 🛬
+departure | /dɪˈpɑːr.tʃɚ/ | n. | sự khởi hành | Please be at the airport two hours before departure. | Hãy có mặt ở sân bay hai tiếng trước giờ khởi hành. | 🛫
+attraction | /əˈtræk.ʃən/ | n. | điểm thu hút; sức hấp dẫn | Hoan Kiem Lake is a big tourist attraction. | Hồ Hoàn Kiếm là một điểm du lịch lớn. | 🎡
+attract | /əˈtrækt/ | v. | thu hút | Hoi An attracts many visitors every year. | Hội An thu hút nhiều du khách mỗi năm. | 🧲
+expedition | /ˌek.spəˈdɪʃ.ən/ | n. | cuộc thám hiểm | They went on an expedition to the North Pole. | Họ tham gia một chuyến thám hiểm Bắc Cực. | 🏔️
+@lesson On the road | Trên đường đi
+tyre | /taɪr/ | n. | lốp xe | My bike has a flat tyre. | Xe đạp của tôi bị xẹp lốp. | 🛞
+garage | /ɡəˈrɑːʒ/ | n. | nhà để xe; xưởng sửa xe | Dad parks the car in the garage. | Bố đỗ xe trong nhà để xe. | 🚘
+fasten | /ˈfæs.ən/ | v. | thắt, buộc chặt | Please fasten your seat belt. | Xin vui lòng thắt dây an toàn. | 🔒
+helicopter | /ˈhel.əˌkɑːp.tɚ/ | n. | máy bay trực thăng | A helicopter took the injured man to hospital. | Một chiếc trực thăng đưa người bị thương đến bệnh viện. | 🚁
+path | /pæθ/ | n. | đường mòn, lối đi | Follow the path through the forest. | Đi theo lối mòn xuyên rừng. | 🥾
+ahead | /əˈhed/ | adv. | phía trước; trước | Go straight ahead and turn left. | Đi thẳng về phía trước rồi rẽ trái. | ⬆️
+backwards | /ˈbæk.wɚdz/ | adv. | lùi lại, về phía sau | He took a step backwards. | Anh ấy lùi lại một bước. | ⬅️
+border | /ˈbɔːr.dɚ/ | n. | biên giới | We crossed the border into Laos. | Chúng tôi qua biên giới sang Lào. | 🛂
+@lesson Places to stay | Nơi lưu trú
+countryside | /ˈkʌn.tri.saɪd/ | n. | vùng nông thôn | We love walking in the countryside. | Chúng tôi thích đi bộ ở vùng quê. | 🌾
+cottage | /ˈkɑː.tɪdʒ/ | n. | nhà tranh, nhà nhỏ ở quê | They rented a small cottage by the lake. | Họ thuê một ngôi nhà nhỏ cạnh hồ. | 🛖
+remote | /rɪˈmoʊt/ | adj. | xa xôi, hẻo lánh | They live in a remote village in the mountains. | Họ sống ở một ngôi làng hẻo lánh trên núi. | 🏞️
+location | /loʊˈkeɪ.ʃən/ | n. | vị trí, địa điểm | The hotel is in a great location near the beach. | Khách sạn ở vị trí tuyệt vời gần bãi biển. | 📌
+locate | /ˈloʊ.keɪt/ | v. | xác định vị trí | The app can locate your phone if you lose it. | Ứng dụng có thể tìm vị trí điện thoại nếu bạn làm mất. | 🛰️
+located | /ˈloʊ.keɪ.tɪd/ | adj. | nằm ở, tọa lạc | The museum is located in the city centre. | Bảo tàng nằm ở trung tâm thành phố. | 🏛️
+port | /pɔːrt/ | n. | cảng | Hai Phong is a big port in the north. | Hải Phòng là một cảng lớn ở miền Bắc. | ⚓
+tent | /tent/ | n. | lều | We slept in a tent on the beach. | Chúng tôi ngủ trong lều trên bãi biển. | ⛺
+@lesson Directions | Phương hướng
+northern | /ˈnɔːr.ðɚn/ | adj. | (thuộc) phía bắc | Sa Pa is in northern Vietnam. | Sa Pa ở miền Bắc Việt Nam. | ⬆️
+southern | /ˈsʌð.ɚn/ | adj. | (thuộc) phía nam | Can Tho is a city in southern Vietnam. | Cần Thơ là một thành phố ở miền Nam Việt Nam. | ⬇️
+eastern | /ˈiː.stɚn/ | adj. | (thuộc) phía đông | The sun rises in the eastern sky. | Mặt trời mọc ở bầu trời phía đông. | 🌅
+western | /ˈwes.tɚn/ | adj. | (thuộc) phía tây; phương Tây | He loves western food. | Anh ấy rất thích đồ ăn phương Tây. | 🌇
+entrance | /ˈen.trəns/ | n. | lối vào | Meet me at the main entrance. | Gặp tôi ở lối vào chính. | 🚪
+entry | /ˈen.tri/ | n. | sự đi vào; mục (từ điển) | Entry to the museum is free on Sundays. | Vào bảo tàng miễn phí vào Chủ nhật. | 🎟️
+explore | /ɪkˈsplɔːr/ | v. | khám phá | Let's explore the old town this afternoon. | Chiều nay mình đi khám phá phố cổ nhé. | 🔭
+sailor | /ˈseɪ.lɚ/ | n. | thủy thủ | His grandfather was a sailor. | Ông của anh ấy từng là thủy thủ. | ⛵
+apart | /əˈpɑːrt/ | adv. | cách nhau; riêng ra | The two villages are five kilometres apart. | Hai ngôi làng cách nhau năm cây số. | ↔️

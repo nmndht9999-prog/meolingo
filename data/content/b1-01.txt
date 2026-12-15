@@ -1,0 +1,98 @@
+# MeoLingo – nội dung từ vựng B1 (đợt 1: cảm xúc, tính cách, các mối quan hệ)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B1
+
+@topic b1-feelings | Feelings | Cảm xúc | 😊 | F2994A
+@lesson Joy and surprise | Niềm vui & ngạc nhiên
+amazed | /əˈmeɪzd/ | adj. | kinh ngạc, sửng sốt | I was amazed by how quickly she learned English. | Tôi kinh ngạc vì cô ấy học tiếng Anh nhanh đến vậy. | 😲
+glad | /ɡlæd/ | adj. | vui mừng, sẵn lòng | I'm glad you came to the party. | Mình rất vui vì bạn đã đến bữa tiệc. | 😊
+happiness | /ˈhæp.i.nəs/ | n. | niềm hạnh phúc | Money can't buy happiness. | Tiền không mua được hạnh phúc. | 🥰
+pleasure | /ˈpleʒ.ɚ/ | n. | niềm vui thích, sự hân hạnh | Reading gives me a lot of pleasure. | Đọc sách mang lại cho tôi nhiều niềm vui. | 😌
+excitement | /ɪkˈsaɪt.mənt/ | n. | sự háo hức, phấn khích | The children couldn't sleep because of the excitement. | Bọn trẻ không ngủ được vì quá háo hức. | 🤩
+cheerful | /ˈtʃɪr.fəl/ | adj. | vui vẻ, tươi tắn | Our teacher is always cheerful in the morning. | Cô giáo chúng tôi lúc nào buổi sáng cũng vui vẻ. | 😄
+proud | /praʊd/ | adj. | tự hào | My parents are very proud of me. | Bố mẹ rất tự hào về tôi. | 🏅
+grateful | /ˈɡreɪt.fəl/ | adj. | biết ơn | I'm grateful for all your help. | Tôi rất biết ơn mọi sự giúp đỡ của bạn. | 🙏
+@lesson Bad feelings | Cảm xúc tiêu cực
+upset | /ʌpˈset/ | adj. | buồn bực, khó chịu | She was upset because she failed the test. | Cô ấy buồn vì trượt bài kiểm tra. | 😢
+lonely | /ˈloʊn.li/ | adj. | cô đơn | He felt lonely in the new city. | Anh ấy thấy cô đơn ở thành phố mới. | 🥀
+annoy | /əˈnɔɪ/ | v. | làm phiền, làm bực mình | Does it annoy you when people talk on the phone in the cinema? | Người ta nói điện thoại trong rạp có làm bạn bực không? | 😤
+annoyed | /əˈnɔɪd/ | adj. | bực mình (cảm thấy) | I was annoyed because the bus was late again. | Tôi bực mình vì xe buýt lại đến muộn. | 😒
+annoying | /əˈnɔɪ.ɪŋ/ | adj. | gây bực mình, phiền phức | That noise is really annoying. | Tiếng ồn đó thật là phiền. | 🔊
+disappointed | /ˌdɪs.əˈpɔɪn.tɪd/ | adj. | thất vọng (cảm thấy) | We were disappointed with the hotel. | Chúng tôi thất vọng về khách sạn. | 😞
+disappointing | /ˌdɪs.əˈpɔɪn.tɪŋ/ | adj. | đáng thất vọng | The end of the film was disappointing. | Đoạn kết bộ phim thật đáng thất vọng. | 👎
+mood | /muːd/ | n. | tâm trạng | Dad is in a good mood today. | Hôm nay bố đang vui (tâm trạng tốt). | 🌦️
+@lesson Fear and embarrassment | Sợ hãi & ngượng ngùng
+frighten | /ˈfraɪ.tən/ | v. | làm hoảng sợ | Loud noises frighten my dog. | Tiếng động lớn làm con chó của tôi sợ. | 🐕
+frightened | /ˈfraɪ.tənd/ | adj. | sợ hãi (cảm thấy) | The little boy was frightened of the dark. | Cậu bé sợ bóng tối. | 😨
+frightening | /ˈfraɪ.tən.ɪŋ/ | adj. | đáng sợ | It was a frightening experience. | Đó là một trải nghiệm đáng sợ. | 👻
+embarrassed | /ɪmˈber.əst/ | adj. | ngượng, xấu hổ (cảm thấy) | I felt embarrassed when I forgot her name. | Tôi thấy ngượng khi quên tên cô ấy. | 😳
+embarrassing | /ɪmˈber.ə.sɪŋ/ | adj. | gây ngượng ngùng | Falling over in the street is so embarrassing! | Ngã giữa đường thật là ngượng! | 🙈
+confuse | /kənˈfjuːz/ | v. | làm bối rối; nhầm lẫn | People often confuse the two brothers. | Người ta hay nhầm hai anh em. | 🔀
+confused | /kənˈfjuːzd/ | adj. | bối rối, lúng túng | I'm confused. Can you explain it again? | Tôi đang rối quá. Bạn giải thích lại được không? | 😕
+emotion | /ɪˈmoʊ.ʃən/ | n. | cảm xúc | She doesn't often show her emotions. | Cô ấy ít khi để lộ cảm xúc. | 🎭
+@lesson Calm and comfort | Bình tĩnh & dễ chịu
+calm | /kɑːm/ | adj., v. | bình tĩnh; làm dịu | Stay calm and listen to me. | Hãy bình tĩnh và nghe tôi nói. | 🧘
+relaxed | /rɪˈlækst/ | adj. | thoải mái, thư thái (cảm thấy) | I feel relaxed after a hot bath. | Tôi thấy thư thái sau khi tắm nước nóng. | 😌
+relaxing | /rɪˈlæk.sɪŋ/ | adj. | giúp thư giãn | We had a relaxing weekend by the sea. | Chúng tôi có một cuối tuần thư giãn bên biển. | 🏖️
+peaceful | /ˈpiːs.fəl/ | adj. | yên bình | The village is quiet and peaceful. | Ngôi làng yên tĩnh và thanh bình. | 🕊️
+pleasant | /ˈplez.ənt/ | adj. | dễ chịu, thú vị | We had a pleasant evening with our friends. | Chúng tôi có một buổi tối dễ chịu cùng bạn bè. | 🌸
+unpleasant | /ʌnˈplez.ənt/ | adj. | khó chịu, không vui | There was an unpleasant smell in the kitchen. | Trong bếp có mùi khó chịu. | 🤢
+uncomfortable | /ʌnˈkʌmf.tɚ.bəl/ | adj. | không thoải mái, khó chịu | These shoes are uncomfortable. | Đôi giày này đi không thoải mái. | 👟
+passion | /ˈpæʃ.ən/ | n. | niềm đam mê | Music is her greatest passion. | Âm nhạc là niềm đam mê lớn nhất của cô ấy. | ❤️‍🔥
+
+@topic b1-character | Character | Tính cách | 🦁 | 2F80ED
+@lesson Good qualities | Đức tính tốt
+brave | /breɪv/ | adj. | dũng cảm | The brave firefighter saved the child. | Người lính cứu hỏa dũng cảm đã cứu đứa trẻ. | 🦸
+honest | /ˈɑː.nɪst/ | adj. | trung thực | Please be honest with me. | Hãy thành thật với tôi. | 🤝
+generous | /ˈdʒen.ɚ.əs/ | adj. | hào phóng, rộng lượng | My grandmother is very generous with her time. | Bà tôi rất sẵn lòng dành thời gian cho người khác. | 🎁
+gentle | /ˈdʒen.təl/ | adj. | dịu dàng, nhẹ nhàng | Be gentle with the baby. | Nhẹ tay với em bé nhé. | 🐑
+sensible | /ˈsen.sə.bəl/ | adj. | biết điều, hợp lý | It's sensible to save some money every month. | Mỗi tháng để dành ít tiền là việc khôn ngoan. | 🧠
+confident | /ˈkɑːn.fə.dənt/ | adj. | tự tin | She is confident when she speaks English. | Cô ấy tự tin khi nói tiếng Anh. | 😎
+talented | /ˈtæl.ən.tɪd/ | adj. | có tài, tài năng | He is a talented young singer. | Cậu ấy là một ca sĩ trẻ có tài. | 🌟
+keen | /kiːn/ | adj. | say mê, hăng hái | My brother is keen on football. | Em trai tôi mê bóng đá. | ⚽
+@lesson Bad qualities | Tính xấu
+cruel | /ˈkruː.əl/ | adj. | độc ác, tàn nhẫn | It's cruel to keep a dog in a small cage. | Nhốt chó trong cái lồng nhỏ là tàn nhẫn. | 😈
+careless | /ˈker.ləs/ | adj. | bất cẩn, cẩu thả | I made a careless mistake in my homework. | Tôi mắc một lỗi bất cẩn trong bài tập về nhà. | 🙃
+silly | /ˈsɪl.i/ | adj. | ngớ ngẩn, ngốc nghếch | Don't be silly, of course I like you! | Đừng ngốc thế, tất nhiên là mình quý bạn rồi! | 🤪
+mad | /mæd/ | adj. | điên rồ; phát cuồng (vì) | He's mad about video games. | Cậu ấy mê trò chơi điện tử như điên. | 🤯
+shy | /ʃaɪ/ | adj. | nhút nhát, ngại ngùng | She's too shy to sing in front of the class. | Cô bé quá nhút nhát để hát trước lớp. | 🙊
+attitude | /ˈæt.ə.tuːd/ | n. | thái độ | He has a positive attitude to work. | Anh ấy có thái độ tích cực với công việc. | 👍
+spirit | /ˈspɪr.ɪt/ | n. | tinh thần; linh hồn | The team played with great spirit. | Cả đội thi đấu với tinh thần rất cao. | ✨
+@lesson Goals and effort | Mục tiêu & nỗ lực
+ambition | /æmˈbɪʃ.ən/ | n. | hoài bão, tham vọng | Her ambition is to become a doctor. | Hoài bão của cô ấy là trở thành bác sĩ. | 🎯
+ambitious | /æmˈbɪʃ.əs/ | adj. | có nhiều hoài bão | He is young and ambitious. | Anh ấy trẻ và đầy hoài bão. | 🚀
+determined | /dɪˈtɝː.mɪnd/ | adj. | quyết tâm | I'm determined to pass the exam this time. | Lần này tôi quyết tâm thi đỗ. | 💪
+effort | /ˈef.ɚt/ | n. | sự cố gắng, nỗ lực | Learning a language takes a lot of effort. | Học một ngôn ngữ cần nhiều nỗ lực. | 🏋️
+achievement | /əˈtʃiːv.mənt/ | n. | thành tựu | Finishing the marathon was a great achievement. | Chạy hết cuộc marathon là một thành tựu lớn. | 🏆
+aim | /eɪm/ | n., v. | mục đích; nhắm tới | Our aim is to learn ten new words every day. | Mục tiêu của chúng tôi là mỗi ngày học mười từ mới. | 🏹
+talent | /ˈtæl.ənt/ | n. | tài năng, năng khiếu | She has a real talent for drawing. | Cô ấy thật sự có năng khiếu vẽ. | 🎨
+challenge | /ˈtʃæl.ɪndʒ/ | n. | thử thách | Moving to a new country is a big challenge. | Chuyển đến một nước mới là một thử thách lớn. | 🧗
+
+@topic b1-relationships | Relationships | Các mối quan hệ | 💞 | D9468A
+@lesson Love and marriage | Tình yêu & hôn nhân
+marriage | /ˈmer.ɪdʒ/ | n. | hôn nhân | They have had a long and happy marriage. | Họ có một cuộc hôn nhân lâu dài và hạnh phúc. | 💍
+bride | /braɪd/ | n. | cô dâu | The bride wore a beautiful white dress. | Cô dâu mặc một chiếc váy trắng tuyệt đẹp. | 👰
+engaged | /ɪnˈɡeɪdʒd/ | adj. | đã đính hôn | Lan and Minh got engaged last summer. | Lan và Minh đính hôn vào mùa hè năm ngoái. | 💎
+kiss | /kɪs/ | v., n. | hôn; nụ hôn | She gave her mother a kiss goodbye. | Cô ấy hôn tạm biệt mẹ. | 😘
+romantic | /roʊˈmæn.tɪk/ | adj. | lãng mạn | We had a romantic dinner by the river. | Chúng tôi ăn tối lãng mạn bên bờ sông. | 🌹
+friendship | /ˈfrend.ʃɪp/ | n. | tình bạn | Their friendship started at primary school. | Tình bạn của họ bắt đầu từ hồi tiểu học. | 🤗
+sex | /seks/ | n. | giới tính | Please write your name, age and sex on the form. | Hãy ghi tên, tuổi và giới tính vào tờ đơn. | ⚧️
+sexual | /ˈsek.ʃu.əl/ | adj. | (thuộc) giới tính, tình dục | The school teaches pupils about sexual health. | Trường dạy học sinh về sức khỏe sinh sản. | 🩺
+@lesson Family and generations | Gia đình & các thế hệ
+relative | /ˈrel.ə.tɪv/ | n. | họ hàng | We visit our relatives at Tet. | Chúng tôi đi thăm họ hàng vào dịp Tết. | 👨‍👩‍👧‍👦
+relation | /rɪˈleɪ.ʃən/ | n. | mối quan hệ; người thân | Good relations between neighbours are important. | Quan hệ tốt giữa hàng xóm với nhau rất quan trọng. | 🔗
+generation | /ˌdʒen.əˈreɪ.ʃən/ | n. | thế hệ | Three generations live in this house. | Ba thế hệ cùng sống trong ngôi nhà này. | 👴
+childhood | /ˈtʃaɪld.hʊd/ | n. | thời thơ ấu | I spent my childhood in the countryside. | Tôi trải qua thời thơ ấu ở nông thôn. | 🧒
+youth | /juːθ/ | n. | tuổi trẻ; thanh niên | In his youth, he played a lot of sport. | Hồi trẻ, ông ấy chơi thể thao rất nhiều. | 🧑
+aged | /eɪdʒd/ | adj. | ở độ tuổi | The course is for children aged 8 to 12. | Khóa học dành cho trẻ từ 8 đến 12 tuổi. | 🎂
+ours | /aʊrz/ | pron. | của chúng tôi, của chúng ta | That car isn't ours. | Chiếc xe đó không phải của chúng tôi. | 🚗
+theirs | /ðerz/ | pron. | của họ | Our garden is smaller than theirs. | Vườn nhà mình nhỏ hơn vườn nhà họ. | 🏡
+@lesson People around us | Những người quanh ta
+stranger | /ˈstreɪn.dʒɚ/ | n. | người lạ | Don't get in a car with a stranger. | Đừng lên xe với người lạ. | 🕴️
+neighbourhood | /ˈneɪ.bɚ.hʊd/ | n. | khu phố, vùng lân cận | There are many good restaurants in our neighbourhood. | Khu phố nhà tôi có nhiều nhà hàng ngon. | 🏘️
+host | /hoʊst/ | n., v. | chủ nhà; đăng cai | Our host made us a wonderful dinner. | Chủ nhà nấu cho chúng tôi một bữa tối tuyệt vời. | 🏠
+enemy | /ˈen.ə.mi/ | n. | kẻ thù | In the story, the dragon is the hero's enemy. | Trong truyện, con rồng là kẻ thù của người anh hùng. | ⚔️
+native | /ˈneɪ.tɪv/ | adj., n. | bản xứ; người bản xứ | Our teacher is a native speaker of English. | Giáo viên của chúng tôi là người bản xứ nói tiếng Anh. | 🗣️
+immigrant | /ˈɪm.ə.ɡrənt/ | n. | người nhập cư | Many immigrants came to the city to find work. | Nhiều người nhập cư đến thành phố để tìm việc. | 🧳
+identity | /aɪˈden.tə.ti/ | n. | danh tính; bản sắc | You need an identity card to open a bank account. | Bạn cần thẻ căn cước để mở tài khoản ngân hàng. | 🪪
+volunteer | /ˌvɑː.lənˈtɪr/ | n., v. | tình nguyện viên; tình nguyện | She works as a volunteer at the hospital. | Cô ấy làm tình nguyện viên ở bệnh viện. | 🙋
