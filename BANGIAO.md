@@ -174,7 +174,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 > Kiểm tra câu nào chưa có giọng đọc: chạy lại `make_audio.py`. Nếu không có file mới thì đã đủ.
 
 ### Việc tiếp theo (chỉ làm khi chủ dự án bảo)
-- **Nguồn chính thống:** chủ dự án mới yêu cầu từ vựng và chương trình học phải có nguồn sách chính thống. Từ vựng đã theo Oxford 3000/5000. Đề xuất đối chiếu 68 bài ngữ pháp với English Grammar Profile (Cambridge), chưa làm.
+- **Nguồn chính thống:** chủ dự án mới yêu cầu từ vựng và chương trình học phải có nguồn sách chính thống. Từ vựng đã theo Oxford 3000/5000. Đã đối chiếu các điểm ngữ pháp chính với English Grammar Profile (Cambridge), xem `data/doi-chieu-ngu-phap-EGP.md`: không bài nào lệch quá một cấp; đề xuất chuyển bài "Câu chẻ" từ B2 lên C1.
 - **C2 mở rộng (tùy chọn):** có thể thêm thành ngữ, collocation… nhưng phải chọn nguồn chính thống trước.
 - Dung lượng: mỗi 800 từ thêm khoảng 1.600 file âm thanh, khoảng 12 MB. IPA hiện khoảng 36 MB, đủ tới C1 sẽ khoảng 85 MB. File trên 30 MB không gửi qua giao diện điện thoại hoặc web của Claude được, chỉ hiện trong ứng dụng desktop.
 
