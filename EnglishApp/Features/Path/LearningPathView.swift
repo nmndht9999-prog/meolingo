@@ -7,6 +7,8 @@ struct LearningPathView: View {
     @State private var query = ""
     @State private var showLevels = false
     @State private var testLevel: LevelInfo?
+    /// 0 = vocabulary topics, 1 = grammar lessons.
+    @State private var tab = 0
 
     private let filters = ["Tất cả", "Đang học", "Hoàn thành", "Mới"]
 
@@ -31,15 +33,25 @@ struct LearningPathView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
+                    Picker("Nội dung", selection: $tab) {
+                        Text("Từ vựng").tag(0)
+                        Text("Ngữ pháp").tag(1)
+                    }
+                    .pickerStyle(.segmented)
+                    .accessibilityIdentifier("path-tab")
                     chips
-                    content
+                    if tab == 1 {
+                        GrammarPathSection(level: level, filter: filter, query: query)
+                    } else {
+                        content
+                    }
                 }
                 .padding(.horizontal, 20)
                 .padding(.bottom, 24)
             }
             .background(Theme.bg.ignoresSafeArea())
             .navigationTitle("Learning Path")
-            .searchable(text: $query, prompt: "Tìm chủ đề")
+            .searchable(text: $query, prompt: tab == 1 ? "Tìm bài ngữ pháp" : "Tìm chủ đề")
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button {

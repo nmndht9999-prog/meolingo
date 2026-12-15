@@ -345,10 +345,12 @@ struct UserProgress: Codable {
     var badges: [String] = []
     var games = GameRecords()
     var settings = AppSettings()
+    /// Grammar lesson id -> best exercise score (0–100).
+    var grammar: [String: Int] = [:]
 
     enum CodingKeys: String, CodingKey {
         case lessons, cards, customWords, streak, bestStreak, lastWateredDay, wateredDays, todayDate, todayActivities,
-             todayCards, tree, currentLevel, passedLevels, levelTestAttempts, badges, games, settings
+             todayCards, tree, currentLevel, passedLevels, levelTestAttempts, badges, games, settings, grammar
     }
 }
 
@@ -373,6 +375,7 @@ extension UserProgress {
         levelTestAttempts = c.value(.levelTestAttempts, default: levelTestAttempts)
         badges = c.value(.badges, default: badges)
         games = c.value(.games, default: games)
+        grammar = c.value(.grammar, default: grammar)
         settings = c.value(.settings, default: settings)
     }
 }

@@ -1,4 +1,4 @@
-"""Make the bundled pronunciation audio: every word and example sentence, US female voice.
+"""Make the bundled pronunciation audio: every word, example sentence and grammar sentence, US female voice.
 
 Uses Kokoro (open-source TTS, runs on this computer). Needs a Python with kokoro-onnx and soundfile,
 plus the model files (kokoro-v1.0.onnx, voices-v1.0.bin) and ffmpeg on PATH:
@@ -34,6 +34,9 @@ def texts_from_content():
                 words.append(w["en"].strip())
                 if w.get("example", "").strip():
                     sentences.append(w["example"].strip())
+    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import build_grammar
+    sentences += build_grammar.audio_texts()
     ordered = list(dict.fromkeys(words + sentences))
     return ordered, set(words)
 

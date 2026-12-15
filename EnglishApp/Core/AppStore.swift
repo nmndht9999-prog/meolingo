@@ -10,6 +10,7 @@ struct Toast: Identifiable {
 /// Holds the bundled content and the learner's progress, and owns every rule that changes progress.
 final class AppStore: ObservableObject {
     let content: ContentBundle
+    let grammar: GrammarBundle
     @Published private(set) var progress: UserProgress {
         didSet { save() }
     }
@@ -21,6 +22,7 @@ final class AppStore: ObservableObject {
 
     init() {
         content = AppStore.loadContent()
+        grammar = AppStore.loadGrammar()
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         fileURL = dir.appendingPathComponent("progress.json")
@@ -48,6 +50,15 @@ final class AppStore: ObservableObject {
               let data = try? Data(contentsOf: url),
               let bundle = try? JSONDecoder().decode(ContentBundle.self, from: data) else {
             return ContentBundle(version: 0, levels: [], topics: [])
+        }
+        return bundle
+    }
+
+    private static func loadGrammar() -> GrammarBundle {
+        guard let url = Bundle.main.url(forResource: "grammar", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let bundle = try? JSONDecoder().decode(GrammarBundle.self, from: data) else {
+            return .empty
         }
         return bundle
     }
@@ -160,6 +171,48 @@ final class AppStore: ObservableObject {
         if p.isCompleted && !wasCompleted, let ref = topic(ofWord: lesson.words.first?.id ?? ""),
            isTopicCompleted(ref) {
             addBadge("Chủ đề \(ref.title)")
+        }
+        registerStudy()
+    }
+
+    // MARK: - Grammar
+
+    func grammarLessons(level code: String) -> [GrammarLesson] {
+        grammar.lessons.filter { $0.level == code }.sorted { $0.order < $1.order }
+    }
+
+    func grammarLesson(_ id: String) -> GrammarLesson? { grammar.lessons.first { $0.id == id } }
+
+    func plannedGrammar(level code: String) -> [String] {
+        grammar.planned.first { $0.level == code }?.items ?? []
+    }
+
+    /// Best exercise score, or nil if the lesson was never finished.
+    func grammarScore(_ lesson: GrammarLesson) -> Int? { progress.grammar[lesson.id] }
+
+    func isGrammarCompleted(_ lesson: GrammarLesson) -> Bool { (progress.grammar[lesson.id] ?? 0) >= 80 }
+
+    func isGrammarStarted(_ lesson: GrammarLesson) -> Bool { progress.grammar[lesson.id] != nil }
+
+    /// Same rule as vocabulary lessons: in order, unless the trial build opens everything.
+    func isGrammarUnlocked(_ lesson: GrammarLesson) -> Bool {
+        let list = grammarLessons(level: lesson.level)
+        guard let i = list.firstIndex(of: lesson) else { return false }
+        return Self.unlockAll || i == 0 || isGrammarCompleted(list[i - 1])
+    }
+
+    func grammarCompletedCount(level code: String) -> Int {
+        grammarLessons(level: code).filter { isGrammarCompleted($0) }.count
+    }
+
+    func finishGrammar(_ lesson: GrammarLesson, score: Int) {
+        let wasCompleted = isGrammarCompleted(lesson)
+        progress.grammar[lesson.id] = max(progress.grammar[lesson.id] ?? 0, score)
+        rollToday()
+        progress.todayActivities += 1
+        let all = grammarLessons(level: lesson.level)
+        if !wasCompleted, isGrammarCompleted(lesson), all.allSatisfy({ isGrammarCompleted($0) }) {
+            addBadge("Ngữ pháp \(lesson.level)")
         }
         registerStudy()
     }

@@ -9,3 +9,6 @@ xcuserdata/
 
 # File PDF gốc của Oxford: chỉ dùng để tạo data/oxford-words.json, không đưa lên GitHub
 data/oxford-source/
+
+# Python cache
+__pycache__/
