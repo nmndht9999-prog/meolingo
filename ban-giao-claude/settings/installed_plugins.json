@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "plugins": {
+    "ascii-theme@quan-mods": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\Soobi\\.claude\\plugins\\cache\\quan-mods\\ascii-theme\\0.1.0",
+        "version": "0.1.0",
+        "installedAt": "2026-10-30T06:40:04.670Z",
+        "lastUpdated": "2026-10-30T06:40:04.670Z"
+      }
+    ]
+  }
+}

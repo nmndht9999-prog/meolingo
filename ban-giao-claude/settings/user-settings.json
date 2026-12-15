@@ -1,0 +1,21 @@
+{
+  "enabledPlugins": {
+    "ascii-theme@quan-mods": true
+  },
+  "extraKnownMarketplaces": {
+    "quan-mods": {
+      "source": {
+        "source": "directory",
+        "path": "C:\\Users\\Soobi\\Documents\\claude-mods"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": "auto"
+    }
+  },
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "agentPushNotifEnabled": true
+}

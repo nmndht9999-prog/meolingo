@@ -1,0 +1,4 @@
+- [iOS build & install path](ios-build-and-install-path.md) — Windows user, GitHub Actions unsigned IPA, free Apple ID + Sideloadly; features/UI to come
+- [Vocabulary source: Oxford](vocabulary-source-oxford.md) — Oxford 3000/5000 headwords + CEFR; own Vietnamese meanings/examples, no copied definitions
+- [Level unlock rule](level-unlock-rule.md) — strict order (100% lessons + 80% test) is the design; trial build opens all via AppStore.unlockAll
+- [Promo video uses real app](promo-video-real-app.md) — video must show real app interaction, never mockup images

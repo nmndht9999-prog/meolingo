@@ -1,0 +1,10 @@
+{
+  "name": "ascii-theme",
+  "version": "0.1.0",
+  "description": "Hình nền ASCII động cho Claude Code: /wallpaper để chọn 8 cảnh (sứa, koi, rùa, mây, thuyền, đom đóm, trăng, lá thu)",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "Lê Minh Quân"
+  }
+}
