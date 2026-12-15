@@ -1,0 +1,95 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 6: động từ chỉ hành động & thay đổi)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-action-verbs | Action Verbs | Động từ hành động | 🏃 | 00897B
+@lesson Moving | Di chuyển
+crawl | /krɑːl/ | v. | bò, trườn | Babies crawl before they walk. | Trẻ con biết bò trước khi biết đi. | 👶
+creep | /kriːp/ | v. | rón rén, bò lén | I tried to creep upstairs without waking anyone. | Tôi cố rón rén lên lầu để không ai thức giấc. | 🐈
+descend | /dɪˈsend/ | v. | đi xuống | The plane began to descend. | Máy bay bắt đầu hạ độ cao. | 🛬
+flee | /fliː/ | v. | chạy trốn | Many families had to flee the war. | Nhiều gia đình phải chạy trốn chiến tranh. | 🏃
+leap | /liːp/ | v., n. | nhảy vọt; bước nhảy vọt | The cat can leap onto the table. | Con mèo có thể nhảy phốc lên bàn. | 🐆
+plunge | /plʌndʒ/ | v. | lao xuống; giảm mạnh | The children love to plunge into the cold river. | Bọn trẻ thích lao xuống dòng sông lạnh. | 🏊
+soar | /sɔːr/ | v. | bay vút lên; tăng vọt | We watched the eagle soar above the mountains. | Chúng tôi ngắm đại bàng bay vút trên núi. | 🦅
+stumble | /ˈstʌm.bəl/ | v. | vấp ngã | Be careful not to stumble on the steps. | Cẩn thận kẻo vấp ở bậc thang. | 🪨
+@lesson Hitting and breaking | Va đập & làm vỡ
+punch | /pʌntʃ/ | v., n. | đấm; cú đấm | The boxer can punch very hard. | Võ sĩ có thể đấm rất mạnh. | 🥊
+slap | /slæp/ | v. | tát, vỗ | He likes to slap his friends on the back. | Cậu ấy hay vỗ lưng bạn bè. | ✋
+slam | /slæm/ | v. | đóng sầm | Please don't slam the door. | Xin đừng đóng sầm cửa. | 🚪
+smash | /smæʃ/ | v. | đập vỡ tan | Don't smash the glass! | Đừng đập vỡ cái cốc! | 💥
+crush | /krʌʃ/ | v. | nghiền nát | Crush the garlic with a knife. | Đập dập tỏi bằng dao. | 🧄
+shatter | /ˈʃæt.ɚ/ | v. | vỡ tan tành | The cup will shatter if you drop it. | Cái cốc sẽ vỡ tan nếu bạn làm rơi. | 🪟
+snap | /snæp/ | v. | gãy tách; chụp nhanh | Don't bend the pencil, it will snap. | Đừng bẻ cây bút chì, nó sẽ gãy đấy. | ✏️
+rip | /rɪp/ | v. | xé toạc | Be careful not to rip your jeans. | Cẩn thận kẻo rách quần jean. | 👖
+@lesson Using your hands | Thao tác bằng tay
+carve | /kɑːrv/ | v. | chạm khắc; thái (thịt) | The artist will carve a statue from wood. | Nghệ nhân sẽ tạc một bức tượng bằng gỗ. | 🪵
+grind | /ɡraɪnd/ | v. | xay, nghiền | Grind the coffee beans just before you make coffee. | Xay hạt cà phê ngay trước khi pha. | ☕
+squeeze | /skwiːz/ | v. | vắt, ép | Squeeze some lime on the noodles. | Vắt ít chanh vào bún. | 🍋
+toss | /tɑːs/ | v. | tung, ném nhẹ | Toss the salad with the dressing. | Trộn đều salad với nước sốt. | 🥗
+twist | /twɪst/ | v., n. | vặn, xoắn; tình tiết bất ngờ | The film has a surprising twist at the end. | Bộ phim có cú bẻ lái bất ngờ ở cuối. | 🌀
+whip | /wɪp/ | v., n. | đánh (kem, trứng); roi | Whip the cream until it is thick. | Đánh kem cho đến khi đặc lại. | 🍰
+wipe | /waɪp/ | v. | lau, chùi | Wipe the table after dinner. | Lau bàn sau bữa tối. | 🧽
+spray | /spreɪ/ | v., n. | phun, xịt | Spray some water on the plants. | Xịt ít nước lên cây. | 💦
+@lesson Turning and changing size | Xoay & đổi kích thước
+shrink | /ʃrɪŋk/ | v. | co lại | My T-shirt will shrink if I wash it in hot water. | Áo phông sẽ bị co nếu giặt bằng nước nóng. | 👕
+widen | /ˈwaɪ.dən/ | v. | mở rộng | The city plans to widen the road. | Thành phố dự định mở rộng con đường. | 🛣️
+tighten | /ˈtaɪ.tən/ | v. | siết chặt | Tighten your seat belt. | Thắt chặt dây an toàn. | 🔩
+swing | /swɪŋ/ | v., n. | đung đưa; xích đu | The children love to swing in the park. | Bọn trẻ thích chơi xích đu trong công viên. | 🎠
+spin | /spɪn/ | v. | quay tròn | The washing machine will spin the clothes dry. | Máy giặt sẽ vắt quần áo cho khô. | 🌀
+rotate | /ˈroʊ.teɪt/ | v. | xoay; luân phiên | The Earth takes 24 hours to rotate once. | Trái Đất mất 24 giờ để tự quay một vòng. | 🌍
+bounce | /baʊns/ | v. | nảy lên | The ball will bounce off the wall. | Quả bóng sẽ nảy ra khỏi tường. | 🏀
+dip | /dɪp/ | v., n. | nhúng; sự giảm nhẹ | Dip the spring roll in fish sauce. | Chấm nem vào nước mắm. | 🥢
+@lesson Water and liquids | Nước & chất lỏng
+soak | /soʊk/ | v. | ngâm; làm ướt sũng | Soak the beans in water overnight. | Ngâm đậu trong nước qua đêm. | 🫘
+pump | /pʌmp/ | v., n. | bơm; cái bơm | I need to pump up my bike tyres. | Tôi cần bơm lốp xe đạp. | 🚲
+drown | /draʊn/ | v. | chết đuối; nhấn chìm | Learn to swim so you don't drown. | Hãy học bơi để không bị đuối nước. | 🏊
+suck | /sʌk/ | v. | mút, hút | Babies suck their thumbs. | Em bé hay mút tay. | 🍼
+stir | /stɝː/ | v. | khuấy | Stir the soup slowly. | Khuấy nồi canh thật chậm. | 🥄
+leak | /liːk/ | v., n. | rò rỉ; chỗ rò | The roof began to leak during the storm. | Mái nhà bắt đầu dột trong cơn bão. | 💧
+dissolve | /dɪˈzɑːlv/ | v. | hòa tan; giải tán | Sugar will dissolve in hot water. | Đường sẽ tan trong nước nóng. | 🧊
+shed | /ʃed/ | v., n. | rụng, trút bỏ; nhà kho nhỏ | Trees shed their leaves in autumn. | Cây trút lá vào mùa thu. | 🍂
+@lesson Sounds and looks | Âm thanh & ánh nhìn
+sigh | /saɪ/ | v., n. | thở dài | She gave a sigh of relief. | Cô ấy thở phào nhẹ nhõm. | 😮‍💨
+yell | /jel/ | v. | la hét | Don't yell at me! | Đừng quát tôi! | 📢
+glance | /ɡlæns/ | v., n. | liếc nhìn | She took a quick glance at her watch. | Cô ấy liếc nhanh đồng hồ. | 👀
+nod | /nɑːd/ | v. | gật đầu | Nod if you understand. | Gật đầu nếu bạn hiểu. | 🙂‍↕️
+burst | /bɝːst/ | v. | vỡ tung; bật (khóc, cười) | The balloon will burst if you blow it up too much. | Bóng bay sẽ nổ nếu bạn thổi căng quá. | 🎈
+vanish | /ˈvæn.ɪʃ/ | v. | biến mất | The magician made the coin vanish. | Ảo thuật gia làm đồng xu biến mất. | 🪄
+fade | /feɪd/ | v. | phai màu; mờ dần | The colour will fade in the sun. | Màu sẽ phai dưới nắng. | 🌫️
+linger | /ˈlɪŋ.ɡɚ/ | v. | nán lại; còn vương vấn | The smell of coffee seemed to linger in the room. | Mùi cà phê như còn vương lại trong phòng. | ☕
+@lesson Starting and stopping | Bắt đầu & kết thúc
+cease | /siːs/ | v. | ngừng | The factory will cease production next month. | Nhà máy sẽ ngừng sản xuất vào tháng sau. | ⛔
+halt | /hɑːlt/ | v., n. | dừng lại | The train came to a halt. | Đoàn tàu dừng hẳn lại. | 🛑
+terminate | /ˈtɝː.mə.neɪt/ | v. | chấm dứt | They decided to terminate the contract. | Họ quyết định chấm dứt hợp đồng. | ❌
+postpone | /poʊstˈpoʊn/ | v. | hoãn lại | We had to postpone the trip because of the storm. | Chúng tôi phải hoãn chuyến đi vì cơn bão. | ⏸️
+resume | /rɪˈzuːm/ | v. | tiếp tục lại | The match will resume after the rain stops. | Trận đấu sẽ tiếp tục sau khi tạnh mưa. | ▶️
+commence | /kəˈmens/ | v. | bắt đầu (trang trọng) | The ceremony will commence at nine o'clock. | Buổi lễ sẽ bắt đầu lúc chín giờ. | 🎬
+initiate | /ɪˈnɪʃ.i.eɪt/ | v. | khởi xướng | The school will initiate a new reading programme. | Trường sẽ khởi xướng một chương trình đọc sách mới. | 🚀
+expire | /ɪkˈspaɪr/ | v. | hết hạn | My passport will expire next year. | Hộ chiếu của tôi sẽ hết hạn vào năm sau. | 📅
+@lesson Getting bigger | Tăng lên
+accelerate | /əkˈsel.ə.reɪt/ | v. | tăng tốc | The car began to accelerate. | Chiếc xe bắt đầu tăng tốc. | 🏎️
+accumulate | /əˈkjuː.mjə.leɪt/ | v. | tích lũy | Dust can accumulate quickly under the bed. | Bụi có thể tích tụ nhanh dưới gầm giường. | 📦
+intensify | /ɪnˈten.sə.faɪ/ | v. | tăng cường | The storm will intensify tonight. | Cơn bão sẽ mạnh lên vào tối nay. | 🌀
+heighten | /ˈhaɪ.tən/ | v. | làm tăng thêm | The music helps heighten the tension in the film. | Âm nhạc làm tăng sự căng thẳng trong phim. | 🎻
+escalate | /ˈes.kə.leɪt/ | v. | leo thang | We don't want the argument to escalate. | Chúng tôi không muốn cuộc cãi vã leo thang. | 📈
+surge | /sɝːdʒ/ | n., v. | sự tăng vọt; dâng trào | There was a surge in demand for masks. | Nhu cầu khẩu trang tăng vọt. | 🌊
+maximize | /ˈmæk.sə.maɪz/ | v. | tối đa hóa | We want to maximize our profits. | Chúng tôi muốn tối đa hóa lợi nhuận. | 🔝
+minimize | /ˈmɪn.ə.maɪz/ | v. | giảm thiểu | Wear a helmet to minimize the risk of injury. | Đội mũ bảo hiểm để giảm thiểu nguy cơ chấn thương. | 🔻
+@lesson Getting worse | Xấu đi
+diminish | /dɪˈmɪn.ɪʃ/ | v. | giảm bớt | The pain will diminish after a few days. | Cơn đau sẽ giảm sau vài ngày. | 📉
+weaken | /ˈwiː.kən/ | v. | làm suy yếu | Stress can weaken your immune system. | Căng thẳng có thể làm suy yếu hệ miễn dịch. | 🥀
+worsen | /ˈwɝː.sən/ | v. | trở nên tệ hơn | Traffic will worsen during the holiday. | Giao thông sẽ tệ hơn trong dịp lễ. | 🚗
+deteriorate | /dɪˈtɪr.i.ə.reɪt/ | v. | xấu đi, suy giảm | His health began to deteriorate. | Sức khỏe của ông ấy bắt đầu suy giảm. | 🏚️
+devastate | /ˈdev.ə.steɪt/ | v. | tàn phá | Storms can devastate whole villages. | Bão có thể tàn phá cả ngôi làng. | 🌪️
+undermine | /ˌʌn.dɚˈmaɪn/ | v. | làm suy yếu, phá hoại ngầm | Lies can undermine trust. | Lời nói dối có thể làm xói mòn lòng tin. | 🕳️
+mitigate | /ˈmɪt.ə.ɡeɪt/ | v. | làm giảm nhẹ | Trees can mitigate the effects of heat in cities. | Cây xanh có thể giảm bớt cái nóng ở thành phố. | 🌳
+inflict | /ɪnˈflɪkt/ | v. | gây ra (thiệt hại, đau đớn) | The storm will inflict heavy damage on the crops. | Cơn bão sẽ gây thiệt hại nặng cho mùa màng. | ⛈️
+@lesson Keeping going | Kiên trì & phát triển
+endure | /ɪnˈdʊr/ | v. | chịu đựng | They had to endure a long, cold winter. | Họ phải chịu đựng một mùa đông dài lạnh giá. | 🥶
+persist | /pɚˈsɪst/ | v. | kiên trì; vẫn tiếp diễn | If the pain continues to persist, see a doctor. | Nếu cơn đau vẫn kéo dài, hãy đi khám bác sĩ. | 🔁
+prevail | /prɪˈveɪl/ | v. | thắng thế; thịnh hành | We believe that justice will prevail. | Chúng tôi tin công lý sẽ chiến thắng. | ⚖️
+sustain | /səˈsteɪn/ | v. | duy trì; chịu (tổn thương) | It's hard to sustain a high level of energy all day. | Khó mà duy trì năng lượng cao suốt cả ngày. | 🔋
+thrive | /θraɪv/ | v. | phát triển mạnh | These plants thrive in warm weather. | Những cây này phát triển mạnh khi trời ấm. | 🌱
+flourish | /ˈflɝː.ɪʃ/ | v. | hưng thịnh, phát đạt | Small businesses flourish in this area. | Các doanh nghiệp nhỏ phát đạt ở khu vực này. | 🌸
+strive | /straɪv/ | v. | cố gắng, phấn đấu | We always strive to do our best. | Chúng tôi luôn phấn đấu làm tốt nhất. | 💪
+stabilize | /ˈsteɪ.bə.laɪz/ | v. | ổn định | Doctors managed to stabilize the patient. | Các bác sĩ đã giúp bệnh nhân ổn định. | ⚖️

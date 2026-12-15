@@ -1,0 +1,95 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 7: động từ giao tiếp, tư duy, tổ chức)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-thinking-verbs | Verbs for Ideas & People | Động từ tư duy & giao tiếp | 🧠 | 8E44AD
+@lesson Saying things | Phát biểu
+articulate | /ɑːrˈtɪk.jə.leɪt/ | v., adj. | diễn đạt rõ; ăn nói lưu loát | It's hard to articulate my feelings in English. | Thật khó diễn đạt cảm xúc của tôi bằng tiếng Anh. | 🗣️
+assert | /əˈsɝːt/ | v. | khẳng định | She continued to assert that she was innocent. | Cô ấy tiếp tục khẳng định mình vô tội. | ☝️
+boast | /boʊst/ | v. | khoe khoang; có (điều đáng tự hào) | He likes to boast about his new car. | Anh ta thích khoe chiếc xe mới. | 🦚
+proclaim | /proʊˈkleɪm/ | v. | tuyên bố | The king will proclaim a national holiday. | Nhà vua sẽ tuyên bố một ngày lễ quốc gia. | 📯
+recount | /rɪˈkaʊnt/ | v. | kể lại | Grandpa likes to recount stories from the war. | Ông thích kể lại chuyện thời chiến. | 📖
+elaborate | /ɪˈlæb.ə.reɪt/ | v., adj. | nói chi tiết hơn; công phu | Could you elaborate on your idea? | Bạn có thể nói rõ hơn ý tưởng của mình không? | 🧩
+exaggerate | /ɪɡˈzædʒ.ə.reɪt/ | v. | phóng đại | Don't exaggerate, it wasn't that bad. | Đừng phóng đại, có tệ đến thế đâu. | 🐘
+enquire | /ɪnˈkwaɪr/ | v. | hỏi thăm, hỏi | I'm writing to enquire about the job. | Tôi viết thư để hỏi về công việc. | ✉️
+@lesson Agreeing and opposing | Đồng ý & phản đối
+concede | /kənˈsiːd/ | v. | thừa nhận (miễn cưỡng); chịu thua | He had to concede that she was right. | Anh ấy đành thừa nhận cô ấy đúng. | 🏳️
+contend | /kənˈtend/ | v. | cho rằng; cạnh tranh | Five teams contend for the title. | Năm đội tranh chức vô địch. | 🥊
+condemn | /kənˈdem/ | v. | lên án | World leaders condemn the attack. | Các nhà lãnh đạo thế giới lên án vụ tấn công. | 👎
+denounce | /dɪˈnaʊns/ | v. | tố cáo, lên án công khai | The newspaper will denounce the corruption. | Tờ báo sẽ tố cáo nạn tham nhũng. | 📢
+defy | /dɪˈfaɪ/ | v. | bất chấp, thách thức | The teenagers defy their parents' rules. | Bọn thanh thiếu niên bất chấp quy định của bố mẹ. | 😤
+provoke | /prəˈvoʊk/ | v. | khiêu khích; gây ra | Don't provoke the dog. | Đừng trêu tức con chó. | 🐕
+insult | /ɪnˈsʌlt/ | v., n. | xúc phạm; lời lăng mạ | Don't insult my cooking! | Đừng chê bai đồ ăn tôi nấu! | 😠
+betray | /bɪˈtreɪ/ | v. | phản bội | I would never betray my best friend. | Tôi sẽ không bao giờ phản bội bạn thân. | 🗡️
+@lesson Praising and promising | Khen ngợi & hứa hẹn
+applaud | /əˈplɑːd/ | v. | vỗ tay tán thưởng; khen ngợi | The audience began to applaud. | Khán giả bắt đầu vỗ tay. | 👏
+congratulate | /kənˈɡrætʃ.ə.leɪt/ | v. | chúc mừng | Let me congratulate you on your new job. | Cho tôi chúc mừng bạn có công việc mới. | 🎉
+endorse | /ɪnˈdɔːrs/ | v. | tán thành; quảng cáo cho | Many doctors endorse this diet. | Nhiều bác sĩ ủng hộ chế độ ăn này. | 👍
+reassure | /ˌriː.əˈʃʊr/ | v. | trấn an | The doctor tried to reassure the worried mother. | Bác sĩ cố trấn an người mẹ đang lo lắng. | 🤗
+bless | /bles/ | v. | ban phước | Bless you! | Chúa phù hộ bạn! (nói khi ai hắt hơi) | 🤧
+pledge | /pledʒ/ | v., n. | cam kết; lời cam kết | The company will pledge money to help flood victims. | Công ty sẽ cam kết ủng hộ tiền cho nạn nhân lũ lụt. | 🤝
+vow | /vaʊ/ | v., n. | thề; lời thề | They vow to love each other forever. | Họ thề sẽ yêu nhau mãi mãi. | 💍
+worship | /ˈwɝː.ʃɪp/ | v., n. | thờ cúng; sự tôn thờ | Many Vietnamese families worship their ancestors. | Nhiều gia đình Việt thờ cúng tổ tiên. | 🛐
+@lesson Thinking it through | Suy nghĩ thấu đáo
+contemplate | /ˈkɑːn.təm.pleɪt/ | v. | suy ngẫm, tính đến | She is starting to contemplate a career change. | Cô ấy đang tính chuyện đổi nghề. | 🤔
+conceive | /kənˈsiːv/ | v. | hình dung; nảy ra (ý tưởng) | I can't conceive of life without music. | Tôi không thể hình dung cuộc sống thiếu âm nhạc. | 💭
+presume | /prɪˈzuːm/ | v. | cho rằng, đoán | I presume you are Mr Nam? | Tôi đoán ông là ông Nam? | 🧐
+deem | /diːm/ | v. | coi là | The building was deemed unsafe. | Tòa nhà bị coi là không an toàn. | ⚠️
+devise | /dɪˈvaɪz/ | v. | nghĩ ra, sáng chế | We need to devise a new plan. | Chúng ta cần nghĩ ra một kế hoạch mới. | 💡
+formulate | /ˈfɔːr.mjə.leɪt/ | v. | xây dựng (kế hoạch); diễn đạt | It took him a while to formulate an answer. | Anh ấy mất một lúc mới nghĩ ra câu trả lời. | 📝
+characterize | /ˈker.ək.tə.raɪz/ | v. | mô tả đặc điểm; là đặc trưng của | Hot weather and heavy rain characterize the south. | Khí hậu nóng và mưa nhiều là đặc trưng của miền Nam. | 🏷️
+differentiate | /ˌdɪf.əˈren.ʃi.eɪt/ | v. | phân biệt | Can you differentiate between these two colours? | Bạn có phân biệt được hai màu này không? | 🔍
+@lesson Giving information | Thông báo & chỉ định
+notify | /ˈnoʊ.tə.faɪ/ | v. | thông báo | Please notify us of any change of address. | Vui lòng báo cho chúng tôi nếu đổi địa chỉ. | 🔔
+instruct | /ɪnˈstrʌkt/ | v. | hướng dẫn, chỉ thị | The teacher will instruct you on what to do. | Giáo viên sẽ hướng dẫn bạn phải làm gì. | 🧑‍🏫
+dictate | /ˈdɪk.teɪt/ | v. | đọc cho viết; ra lệnh | The teacher will dictate a short text. | Cô giáo sẽ đọc một đoạn ngắn cho cả lớp chép. | ✍️
+disclose | /dɪˈskloʊz/ | v. | tiết lộ | The company won't disclose the price. | Công ty sẽ không tiết lộ giá. | 🔓
+conceal | /kənˈsiːl/ | v. | che giấu | She couldn't conceal her surprise. | Cô ấy không giấu được sự ngạc nhiên. | 🙈
+designate | /ˈdez.ɪɡ.neɪt/ | v. | chỉ định | This area is designated for smoking. | Khu vực này được dành cho người hút thuốc. | 📍
+appoint | /əˈpɔɪnt/ | v. | bổ nhiệm | They will appoint a new head teacher. | Họ sẽ bổ nhiệm một hiệu trưởng mới. | 🎖️
+entitle | /ɪnˈtaɪ.təl/ | v. | cho quyền; đặt tên (sách) | Your ticket will entitle you to a free drink. | Vé của bạn cho phép bạn được một đồ uống miễn phí. | 🎫
+@lesson Working together | Phối hợp
+collaborate | /kəˈlæb.ə.reɪt/ | v. | hợp tác | The two singers plan to collaborate on a new song. | Hai ca sĩ dự định hợp tác làm bài hát mới. | 🎶
+cooperate | /koʊˈɑː.pə.reɪt/ | v. | cộng tác | Everyone must cooperate to keep the city clean. | Mọi người phải cùng nhau giữ thành phố sạch sẽ. | 🤝
+coincide | /ˌkoʊ.ɪnˈsaɪd/ | v. | trùng khớp | My birthday will coincide with Tet this year. | Năm nay sinh nhật tôi trùng với Tết. | 📅
+correspond | /ˌkɔːr.əˈspɑːnd/ | v. | tương ứng; trao đổi thư từ | The numbers correspond to the pictures. | Các con số tương ứng với các bức tranh. | 🔢
+correlate | /ˈkɔːr.ə.leɪt/ | v. | có tương quan | Sleep and good marks often correlate. | Giấc ngủ và điểm cao thường có tương quan. | 📈
+comply | /kəmˈplaɪ/ | v. | tuân thủ | All restaurants must comply with safety rules. | Mọi nhà hàng phải tuân thủ quy định an toàn. | ✅
+adhere | /ədˈhɪr/ | v. | tuân theo; dính chặt | Players must adhere to the rules. | Cầu thủ phải tuân theo luật. | 📏
+align | /əˈlaɪn/ | v. | căn chỉnh; phù hợp với | Align the text to the left. | Căn lề trái cho văn bản. | ⬅️
+@lesson Putting things together | Kết hợp & tạo thành
+assemble | /əˈsem.bəl/ | v. | lắp ráp; tập hợp | It took an hour to assemble the desk. | Mất một tiếng để lắp xong cái bàn. | 🪛
+compile | /kəmˈpaɪl/ | v. | biên soạn, tổng hợp | We need to compile a list of all the students. | Chúng ta cần lập danh sách tất cả học sinh. | 📋
+constitute | /ˈkɑːn.stə.tuːt/ | v. | cấu thành, tạo thành | Women constitute half of the workforce. | Phụ nữ chiếm một nửa lực lượng lao động. | 🧩
+complement | /ˈkɑːm.plə.ment/ | v., n. | bổ sung cho nhau | The wine will complement the fish well. | Rượu vang sẽ rất hợp với món cá. | 🍷
+supplement | /ˈsʌp.lə.ment/ | n., v. | phần bổ sung; bổ sung | She takes a vitamin supplement every day. | Cô ấy uống thực phẩm bổ sung vitamin mỗi ngày. | 💊
+substitute | /ˈsʌb.stə.tuːt/ | n., v. | người/vật thay thế; thay thế | You can substitute butter with oil. | Bạn có thể thay bơ bằng dầu ăn. | 🔄
+reproduce | /ˌriː.prəˈduːs/ | v. | sinh sản; tái tạo | Fish reproduce by laying eggs. | Cá sinh sản bằng cách đẻ trứng. | 🐟
+render | /ˈren.dɚ/ | v. | làm cho; thể hiện | The heavy rain will render the road unusable. | Mưa lớn sẽ khiến con đường không đi được. | 🌧️
+@lesson Helping things grow | Hỗ trợ & nâng đỡ
+facilitate | /fəˈsɪl.ə.teɪt/ | v. | tạo điều kiện | New roads will facilitate trade. | Đường mới sẽ tạo thuận lợi cho thương mại. | 🛣️
+empower | /ɪmˈpaʊ.ɚ/ | v. | trao quyền | Education can empower women. | Giáo dục có thể giúp phụ nữ tự chủ. | 💪
+foster | /ˈfɑː.stɚ/ | v. | nuôi dưỡng; khuyến khích | Teachers try to foster a love of reading. | Giáo viên cố gắng nuôi dưỡng niềm yêu thích đọc sách. | 📚
+enrich | /ɪnˈrɪtʃ/ | v. | làm phong phú | Travel can enrich your life. | Du lịch có thể làm cuộc sống phong phú hơn. | ✨
+elevate | /ˈel.ə.veɪt/ | v. | nâng lên | Elevate your leg to reduce the pain. | Kê cao chân để bớt đau. | ⬆️
+cater | /ˈkeɪ.tɚ/ | v. | phục vụ ăn uống; đáp ứng | The restaurant can cater for 200 guests. | Nhà hàng có thể phục vụ 200 khách. | 🍽️
+bolster | /ˈboʊl.stɚ/ | v. | củng cố | The win helped bolster the team's confidence. | Chiến thắng giúp đội tự tin hơn. | 🧱
+mobilize | /ˈmoʊ.bə.laɪz/ | v. | huy động | The village will mobilize volunteers to clean the beach. | Làng sẽ huy động tình nguyện viên dọn bãi biển. | 📣
+@lesson Control | Kiểm soát
+manipulate | /məˈnɪp.jə.leɪt/ | v. | thao túng | Some ads try to manipulate children. | Một số quảng cáo cố thao túng trẻ em. | 🎭
+suppress | /səˈpres/ | v. | đàn áp; kìm nén | She tried to suppress a laugh. | Cô ấy cố nhịn cười. | 🤐
+confine | /kənˈfaɪn/ | v. | giới hạn; giam giữ | Please confine your answer to 100 words. | Vui lòng trả lời trong giới hạn 100 từ. | 🔲
+deprive | /dɪˈpraɪv/ | v. | tước đoạt | Don't deprive yourself of sleep. | Đừng để bản thân thiếu ngủ. | 🚫
+seize | /siːz/ | v. | nắm lấy; tịch thu | You should seize this chance. | Bạn nên nắm lấy cơ hội này. | ✊
+inhibit | /ɪnˈhɪb.ɪt/ | v. | kìm hãm, ngăn cản | Fear can inhibit learning. | Nỗi sợ có thể cản trở việc học. | 🛑
+induce | /ɪnˈduːs/ | v. | gây ra; xui khiến | This medicine may induce sleep. | Thuốc này có thể gây buồn ngủ. | 😴
+compel | /kəmˈpel/ | v. | buộc, ép | The rain will compel us to stay indoors. | Cơn mưa sẽ buộc chúng tôi phải ở trong nhà. | ⛓️
+@lesson Bringing back and changing | Khôi phục & đảo ngược
+renew | /rɪˈnuː/ | v. | gia hạn; làm mới | I need to renew my passport. | Tôi cần gia hạn hộ chiếu. | 🔄
+revive | /rɪˈvaɪv/ | v. | hồi sinh, khôi phục | They want to revive old village festivals. | Họ muốn khôi phục các lễ hội làng xưa. | 🌱
+reverse | /rɪˈvɝːs/ | v., n. | đảo ngược; lùi (xe) | Can you reverse the car into the garage? | Bạn lùi xe vào nhà để xe được không? | 🔙
+regain | /rɪˈɡeɪn/ | v. | lấy lại | It took him a month to regain his strength. | Anh ấy mất một tháng để lấy lại sức. | 💪
+retrieve | /rɪˈtriːv/ | v. | lấy lại, khôi phục | Can you retrieve the deleted photos? | Bạn có khôi phục được ảnh đã xóa không? | 🗂️
+unify | /ˈjuː.nə.faɪ/ | v. | thống nhất | The king wanted to unify the country. | Nhà vua muốn thống nhất đất nước. | 🤝
+unveil | /ʌnˈveɪl/ | v. | khánh thành; công bố | The company will unveil its new phone next week. | Công ty sẽ ra mắt điện thoại mới vào tuần sau. | 🎁
+overturn | /ˌoʊ.vɚˈtɝːn/ | v. | lật ngược; bác bỏ | A higher court may overturn the decision. | Tòa cấp cao hơn có thể bác bỏ quyết định này. | 🔃

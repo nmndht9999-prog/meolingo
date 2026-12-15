@@ -1,0 +1,113 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 11: tính từ nâng cao 1)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-adjectives-1 | Advanced Adjectives (1) | Tính từ nâng cao (1) | 🎨 | F39C12
+@lesson Excellent | Tuyệt vời
+superb | /suːˈpɝːb/ | adj. | tuyệt hảo | The food at the wedding was superb. | Đồ ăn ở đám cưới tuyệt hảo. | 🍽️
+terrific | /təˈrɪf.ɪk/ | adj. | tuyệt vời; khủng khiếp | You did a terrific job! | Bạn làm tuyệt lắm! | 👍
+glorious | /ˈɡlɔːr.i.əs/ | adj. | rực rỡ; vẻ vang | We had a glorious sunny day at the beach. | Chúng tôi có một ngày nắng đẹp rực rỡ ở biển. | ☀️
+tremendous | /trɪˈmen.dəs/ | adj. | to lớn; tuyệt vời | Thank you for your tremendous help. | Cảm ơn sự giúp đỡ to lớn của bạn. | 🙏
+immense | /ɪˈmens/ | adj. | mênh mông, rất lớn | The cave is immense. | Hang động rộng mênh mông. | 🕳️
+profound | /prəˈfaʊnd/ | adj. | sâu sắc | The book had a profound effect on me. | Cuốn sách ảnh hưởng sâu sắc đến tôi. | 💫
+exceptional | /ɪkˈsep.ʃən.əl/ | adj. | xuất chúng; ngoại lệ | She is an exceptional student. | Cô ấy là một học sinh xuất chúng. | 🌟
+magical | /ˈmædʒ.ɪ.kəl/ | adj. | kỳ diệu | Hoi An looks magical at night. | Hội An về đêm trông thật huyền ảo. | 🏮
+@lesson Attractive | Hấp dẫn
+appealing | /əˈpiː.lɪŋ/ | adj. | hấp dẫn | The idea of a long holiday is very appealing. | Ý tưởng về một kỳ nghỉ dài rất hấp dẫn. | 🏖️
+charming | /ˈtʃɑːr.mɪŋ/ | adj. | duyên dáng, quyến rũ | Da Lat is a charming city. | Đà Lạt là một thành phố đầy quyến rũ. | 🌸
+engaging | /ɪnˈɡeɪ.dʒɪŋ/ | adj. | lôi cuốn | The teacher has an engaging style. | Cô giáo có phong cách giảng dạy lôi cuốn. | 🎤
+intriguing | /ɪnˈtriː.ɡɪŋ/ | adj. | hấp dẫn, gây tò mò | The film has an intriguing story. | Bộ phim có cốt truyện gây tò mò. | 🕵️
+compelling | /kəmˈpel.ɪŋ/ | adj. | thuyết phục; cuốn hút | There is compelling evidence that exercise helps. | Có bằng chứng thuyết phục rằng tập thể dục có ích. | 📈
+beloved | /bɪˈlʌv.ɪd/ | adj. | yêu dấu | The singer was beloved by millions. | Ca sĩ được hàng triệu người yêu mến. | 💖
+meaningful | /ˈmiː.nɪŋ.fəl/ | adj. | có ý nghĩa | Volunteering is meaningful work. | Làm tình nguyện là công việc có ý nghĩa. | 🌱
+worthwhile | /ˌwɝːθˈwaɪl/ | adj. | đáng giá, đáng làm | The trip was long but worthwhile. | Chuyến đi dài nhưng rất đáng. | 👌
+@lesson Harsh and strange | Khắc nghiệt & kỳ quặc
+absurd | /əbˈsɝːd/ | adj. | vô lý, lố bịch | It's absurd to pay so much for a T-shirt. | Trả nhiều tiền thế cho một cái áo phông thật vô lý. | 🤪
+bizarre | /bɪˈzɑːr/ | adj. | kỳ dị | I had a bizarre dream last night. | Đêm qua tôi mơ một giấc mơ kỳ dị. | 👽
+brutal | /ˈbruː.təl/ | adj. | tàn bạo; khắc nghiệt | The heat this summer was brutal. | Cái nóng mùa hè này thật khắc nghiệt. | 🔥
+vicious | /ˈvɪʃ.əs/ | adj. | hung ác, dữ dằn | The dog looks vicious, but it's friendly. | Con chó trông dữ nhưng rất thân thiện. | 🐺
+harsh | /hɑːrʃ/ | adj. | khắc nghiệt; gay gắt | The winters in the north can be harsh. | Mùa đông miền Bắc có thể rất khắc nghiệt. | 🥶
+crude | /kruːd/ | adj. | thô (chưa tinh chế); thô thiển | The price of crude oil fell. | Giá dầu thô giảm. | 🛢️
+fierce | /fɪrs/ | adj. | dữ dội, hung tợn | There was fierce competition for the job. | Cuộc cạnh tranh cho công việc rất gay gắt. | 🐯
+grave | /ɡreɪv/ | adj., n. | nghiêm trọng; ngôi mộ | The patient is in grave danger. | Bệnh nhân đang gặp nguy hiểm nghiêm trọng. | ⚠️
+@lesson Causing harm | Gây hại
+damaging | /ˈdæm.ɪ.dʒɪŋ/ | adj. | gây hại | Too much sun is damaging to your skin. | Nắng quá nhiều gây hại cho da. | ☀️
+destructive | /dɪˈstrʌk.tɪv/ | adj. | có tính phá hoại | The typhoon was very destructive. | Cơn bão rất có sức tàn phá. | 🌪️
+devastating | /ˈdev.ə.steɪ.tɪŋ/ | adj. | tàn khốc | The flood had a devastating effect on farmers. | Trận lũ gây hậu quả tàn khốc cho nông dân. | 🌊
+disastrous | /dɪˈzæs.trəs/ | adj. | thảm hại | The party was a disastrous failure. | Bữa tiệc thất bại thảm hại. | 💥
+disturbing | /dɪˈstɝː.bɪŋ/ | adj. | đáng lo ngại, gây xáo động | The news was very disturbing. | Tin tức rất đáng lo ngại. | 😟
+adverse | /ædˈvɝːs/ | adj. | bất lợi | The drug can have adverse effects. | Thuốc có thể gây tác dụng phụ bất lợi. | ⚠️
+misleading | /mɪsˈliː.dɪŋ/ | adj. | gây hiểu lầm | The advert was misleading. | Quảng cáo đó gây hiểu lầm. | 🎭
+problematic | /ˌprɑː.bləˈmæt.ɪk/ | adj. | có vấn đề, nan giải | Parking in the city centre is problematic. | Đỗ xe ở trung tâm thành phố rất khó khăn. | 🅿️
+@lesson Weak and lacking | Yếu & thiếu
+fragile | /ˈfrædʒ.əl/ | adj. | dễ vỡ, mong manh | Be careful, the vase is fragile. | Cẩn thận, chiếc bình dễ vỡ. | 🏺
+delicate | /ˈdel.ə.kət/ | adj. | mỏng manh; tế nhị | This is a delicate situation. | Đây là một tình huống tế nhị. | 🦋
+vulnerable | /ˈvʌl.nɚ.ə.bəl/ | adj. | dễ bị tổn thương | Old people are vulnerable in cold weather. | Người già dễ bị ảnh hưởng khi trời lạnh. | 🧓
+flawed | /flɑːd/ | adj. | có khuyết điểm | The plan was flawed from the start. | Kế hoạch có lỗi ngay từ đầu. | 🧩
+inadequate | /ɪˈnæd.ə.kwət/ | adj. | không đủ, không thỏa đáng | The hospital has inadequate equipment. | Bệnh viện thiếu thiết bị. | 📉
+insufficient | /ˌɪn.səˈfɪʃ.ənt/ | adj. | không đủ | There is insufficient money in your account. | Tài khoản của bạn không đủ tiền. | 💳
+marginal | /ˈmɑːr.dʒɪ.nəl/ | adj. | rất nhỏ, không đáng kể | There was only a marginal improvement. | Chỉ có cải thiện rất nhỏ. | 🤏
+minimal | /ˈmɪn.ə.məl/ | adj. | tối thiểu | The storm caused minimal damage. | Cơn bão gây thiệt hại tối thiểu. | 🔻
+@lesson Feelings | Cảm xúc
+eager | /ˈiː.ɡɚ/ | adj. | háo hức | The children are eager to open their presents. | Bọn trẻ háo hức mở quà. | 🎁
+reluctant | /rɪˈlʌk.tənt/ | adj. | miễn cưỡng | He was reluctant to talk about his past. | Anh ấy ngại nói về quá khứ. | 😕
+hopeful | /ˈhoʊp.fəl/ | adj. | đầy hy vọng | We are hopeful that he will recover. | Chúng tôi hy vọng ông ấy sẽ bình phục. | 🌅
+frustrated | /ˈfrʌs.treɪ.tɪd/ | adj. | bực bội (cảm thấy) | I get frustrated when my phone is slow. | Tôi bực mình khi điện thoại chạy chậm. | 😤
+frustrating | /ˈfrʌs.treɪ.tɪŋ/ | adj. | gây bực bội | Waiting in traffic is frustrating. | Chờ trong kẹt xe thật bực mình. | 🚦
+thrilled | /θrɪld/ | adj. | vui sướng | I'm thrilled to hear your news! | Tôi rất vui khi nghe tin của bạn! | 🤩
+sceptical | /ˈskep.tɪ.kəl/ | adj. | hoài nghi | I'm sceptical about the new diet. | Tôi hoài nghi về chế độ ăn mới. | 🤨
+cautious | /ˈkɑː.ʃəs/ | adj. | thận trọng | Be cautious when you swim in the sea. | Hãy thận trọng khi bơi ở biển. | ⚠️
+@lesson Character | Tính cách
+humble | /ˈhʌm.bəl/ | adj. | khiêm nhường; giản dị | Despite his fame, he stayed humble. | Dù nổi tiếng, ông ấy vẫn khiêm nhường. | 🙇
+thoughtful | /ˈθɑːt.fəl/ | adj. | chu đáo; trầm ngâm | It was thoughtful of you to bring flowers. | Bạn thật chu đáo khi mang hoa đến. | 💐
+supportive | /səˈpɔːr.tɪv/ | adj. | luôn ủng hộ | My family is very supportive. | Gia đình tôi luôn ủng hộ tôi. | 🤗
+dedicated | /ˈded.ə.keɪ.tɪd/ | adj. | tận tụy; chuyên dụng | She is a dedicated nurse. | Cô ấy là một y tá tận tụy. | 🫡
+competent | /ˈkɑːm.pə.tənt/ | adj. | có năng lực | He is a competent driver. | Anh ấy là một tài xế có tay nghề. | 🚗
+mature | /məˈtʊr/ | adj. | trưởng thành | She is very mature for her age. | Cô bé rất chững chạc so với tuổi. | 🧑
+alert | /əˈlɝːt/ | adj. | tỉnh táo, cảnh giác | Coffee helps me stay alert. | Cà phê giúp tôi tỉnh táo. | ☕
+awkward | /ˈɑː.kwɚd/ | adj. | ngượng ngập; vụng về | There was an awkward silence. | Có một khoảng lặng ngượng ngùng. | 😬
+@lesson Clear or not | Rõ ràng hay mơ hồ
+straightforward | /ˌstreɪtˈfɔːr.wɚd/ | adj. | đơn giản, dễ hiểu; thẳng thắn | The instructions are straightforward. | Hướng dẫn rất dễ hiểu. | ➡️
+explicit | /ɪkˈsplɪs.ɪt/ | adj. | rõ ràng, tường minh | The teacher gave explicit instructions. | Giáo viên đưa ra hướng dẫn rõ ràng. | 📋
+transparent | /trænˈsper.ənt/ | adj. | trong suốt; minh bạch | The box is made of transparent plastic. | Chiếc hộp làm bằng nhựa trong suốt. | 🔍
+vague | /veɪɡ/ | adj. | mơ hồ | I have only a vague memory of that day. | Tôi chỉ nhớ mang máng về ngày hôm đó. | 🌫️
+subtle | /ˈsʌt.əl/ | adj. | tinh tế, khó nhận ra | There is a subtle difference between the two colours. | Có một khác biệt tinh tế giữa hai màu. | 🎨
+stark | /stɑːrk/ | adj. | rõ rệt; trơ trụi | There is a stark difference between rich and poor. | Có sự khác biệt rõ rệt giữa giàu và nghèo. | ⚫
+pronounced | /prəˈnaʊnst/ | adj. | rõ rệt | She has a pronounced southern accent. | Cô ấy có giọng miền Nam rất rõ. | 🗣️
+manifest | /ˈmæn.ə.fest/ | v., adj. | biểu hiện; hiển nhiên | Stress can manifest itself as headaches. | Căng thẳng có thể biểu hiện thành đau đầu. | 🤕
+@lesson Important | Quan trọng
+integral | /ˈɪn.tə.ɡrəl/ | adj. | không thể thiếu | Music is an integral part of the festival. | Âm nhạc là phần không thể thiếu của lễ hội. | 🧩
+instrumental | /ˌɪn.strəˈmen.təl/ | adj. | có vai trò quan trọng; (nhạc) không lời | She was instrumental in starting the project. | Cô ấy đóng vai trò then chốt trong việc khởi động dự án. | 🎹
+influential | /ˌɪn.fluˈen.ʃəl/ | adj. | có ảnh hưởng | He is an influential writer. | Ông ấy là nhà văn có tầm ảnh hưởng. | 🌐
+prominent | /ˈprɑː.mə.nənt/ | adj. | nổi bật, nổi tiếng | A prominent doctor spoke at the event. | Một bác sĩ nổi tiếng phát biểu tại sự kiện. | 🌟
+decisive | /dɪˈsaɪ.sɪv/ | adj. | quyết đoán; mang tính quyết định | It was the decisive goal of the match. | Đó là bàn thắng quyết định của trận đấu. | ⚽
+substantial | /səbˈstæn.ʃəl/ | adj. | đáng kể | She received a substantial pay rise. | Cô ấy được tăng lương đáng kể. | 💰
+sheer | /ʃɪr/ | adj. | hoàn toàn; dốc đứng | The plan was sheer madness. | Kế hoạch đó hoàn toàn điên rồ. | 🧗
+mere | /mɪr/ | adj. | chỉ là | The tickets cost a mere 20,000 dong. | Vé chỉ có 20.000 đồng. | 🪙
+@lesson Types | Phân loại
+generic | /dʒəˈner.ɪk/ | adj. | chung; không có thương hiệu | Generic medicines are cheaper. | Thuốc không thương hiệu thì rẻ hơn. | 💊
+specialized | /ˈspeʃ.əl.aɪzd/ | adj. | chuyên biệt | This job needs specialized knowledge. | Công việc này cần kiến thức chuyên môn. | 🎓
+hybrid | /ˈhaɪ.brɪd/ | n., adj. | lai; xe hybrid | He drives a hybrid car. | Anh ấy lái xe hybrid. | 🚗
+dual | /ˈduː.əl/ | adj. | kép, hai | She has dual citizenship. | Cô ấy có hai quốc tịch. | 2️⃣
+joint | /dʒɔɪnt/ | adj., n. | chung; khớp xương | They opened a joint bank account. | Họ mở một tài khoản ngân hàng chung. | 🤝
+collective | /kəˈlek.tɪv/ | adj. | tập thể | It was a collective decision. | Đó là quyết định tập thể. | 👥
+cooperative | /koʊˈɑː.pɚ.ə.tɪv/ | adj., n. | hợp tác; hợp tác xã | The farmers formed a cooperative. | Nông dân lập một hợp tác xã. | 🌾
+institutional | /ˌɪn.stəˈtuː.ʃən.əl/ | adj. | (thuộc) thể chế, tổ chức | The university needs institutional changes. | Trường đại học cần thay đổi về thể chế. | 🏛️
+@lesson Systems | Hệ thống
+systematic | /ˌsɪs.təˈmæt.ɪk/ | adj. | có hệ thống | We need a systematic approach. | Chúng ta cần cách tiếp cận có hệ thống. | 🗂️
+structural | /ˈstrʌk.tʃɚ.əl/ | adj. | (thuộc) cấu trúc | The building has structural problems. | Tòa nhà có vấn đề về kết cấu. | 🏗️
+functional | /ˈfʌŋk.ʃən.əl/ | adj. | thực dụng; hoạt động được | The kitchen is small but functional. | Căn bếp nhỏ nhưng tiện dụng. | 🍳
+operational | /ˌɑː.pəˈreɪ.ʃən.əl/ | adj. | đang hoạt động; (thuộc) vận hành | The new airport will be operational next year. | Sân bay mới sẽ đi vào hoạt động năm sau. | ✈️
+organizational | /ˌɔːr.ɡən.əˈzeɪ.ʃən.əl/ | adj. | (thuộc) tổ chức | She has good organizational skills. | Cô ấy có kỹ năng tổ chức tốt. | 📋
+integrated | /ˈɪn.tə.ɡreɪ.tɪd/ | adj. | tích hợp | The phone has an integrated camera. | Điện thoại có camera tích hợp. | 📷
+interactive | /ˌɪn.tɚˈæk.tɪv/ | adj. | tương tác | The museum has interactive displays. | Bảo tàng có các màn hình tương tác. | 🖐️
+intensive | /ɪnˈten.sɪv/ | adj. | chuyên sâu; cấp tốc | She took an intensive English course. | Cô ấy học một khóa tiếng Anh cấp tốc. | 📚
+@lesson True and matching | Xác thực & tương ứng
+authentic | /ɑːˈθen.tɪk/ | adj. | đích thực | This restaurant serves authentic Hue food. | Nhà hàng này phục vụ món Huế chính gốc. | 🍲
+credible | /ˈkred.ə.bəl/ | adj. | đáng tin | We need a credible witness. | Chúng ta cần một nhân chứng đáng tin. | ✅
+rational | /ˈræʃ.ən.əl/ | adj. | hợp lý, lý trí | Let's try to make a rational decision. | Hãy cố đưa ra quyết định hợp lý. | 🧠
+comparable | /ˈkɑːm.pɚ.ə.bəl/ | adj. | có thể so sánh, tương đương | The two phones are comparable in price. | Hai điện thoại có giá tương đương. | ⚖️
+corresponding | /ˌkɔːr.əˈspɑːn.dɪŋ/ | adj. | tương ứng | Sales rose by 10% compared with the corresponding month last year. | Doanh số tăng 10% so với cùng tháng năm ngoái. | 📊
+consecutive | /kənˈsek.jə.tɪv/ | adj. | liên tiếp | It rained for five consecutive days. | Trời mưa năm ngày liên tiếp. | 🔁
+successive | /səkˈses.ɪv/ | adj. | kế tiếp nhau | The team won three successive matches. | Đội thắng ba trận liên tiếp. | 🏆
+respective | /rɪˈspek.tɪv/ | adj. | tương ứng của mỗi người | They went back to their respective homes. | Họ ai về nhà nấy. | 🏠

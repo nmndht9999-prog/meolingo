@@ -1,0 +1,135 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 9: danh từ trừu tượng – cảm xúc, giá trị, xã hội)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-inner-life | Feelings & Values | Cảm xúc & giá trị | 💗 | F2994A
+@lesson Strong feelings | Cảm xúc mạnh
+affection | /əˈfek.ʃən/ | n. | tình cảm, sự trìu mến | She has great affection for her grandmother. | Cô ấy rất yêu quý bà. | 🥰
+compassion | /kəmˈpæʃ.ən/ | n. | lòng trắc ẩn | Nurses show compassion to their patients. | Y tá thể hiện lòng trắc ẩn với bệnh nhân. | 🤲
+contempt | /kənˈtempt/ | n. | sự khinh bỉ | He looked at the cheat with contempt. | Anh ấy nhìn kẻ gian lận với vẻ khinh bỉ. | 😒
+hatred | /ˈheɪ.trɪd/ | n. | lòng căm thù | War creates hatred between people. | Chiến tranh gieo rắc hận thù giữa con người. | 💢
+grief | /ɡriːf/ | n. | nỗi đau buồn | She couldn't hide her grief. | Cô ấy không giấu được nỗi đau buồn. | 😢
+misery | /ˈmɪz.ɚ.i/ | n. | sự khốn khổ | The war brought misery to millions. | Chiến tranh mang lại khốn khổ cho hàng triệu người. | 🌧️
+rage | /reɪdʒ/ | n. | cơn thịnh nộ | He shouted in rage. | Anh ta hét lên giận dữ. | 😡
+outrage | /ˈaʊt.reɪdʒ/ | n. | sự phẫn nộ | The price increase caused public outrage. | Việc tăng giá gây phẫn nộ trong dư luận. | 🔥
+@lesson Mixed feelings | Cảm xúc đan xen
+embarrassment | /ɪmˈber.əs.mənt/ | n. | sự ngượng ngùng | His face went red with embarrassment. | Mặt anh ấy đỏ bừng vì ngượng. | 😳
+frustration | /frʌsˈtreɪ.ʃən/ | n. | sự bực bội, thất vọng | I shouted in frustration. | Tôi hét lên vì bực bội. | 😤
+curiosity | /ˌkjʊr.iˈɑː.sə.ti/ | n. | sự tò mò | Children are full of curiosity. | Trẻ em đầy tò mò. | 🧐
+optimism | /ˈɑːp.tə.mɪ.zəm/ | n. | sự lạc quan | She faces the future with optimism. | Cô ấy đón nhận tương lai với sự lạc quan. | 🌈
+obsession | /əbˈseʃ.ən/ | n. | nỗi ám ảnh, sự say mê quá độ | His obsession with video games worries his parents. | Sự mê trò chơi điện tử của cậu ấy làm bố mẹ lo lắng. | 🎮
+sensation | /senˈseɪ.ʃən/ | n. | cảm giác; sự náo động | I had a burning sensation in my throat. | Tôi có cảm giác bỏng rát ở cổ họng. | 🔥
+sentiment | /ˈsen.tə.mənt/ | n. | tình cảm, quan điểm | Public sentiment is against the new tax. | Dư luận phản đối loại thuế mới. | 💭
+instinct | /ˈɪn.stɪŋkt/ | n. | bản năng | Trust your instinct. | Hãy tin vào trực giác của bạn. | 🐾
+@lesson Character | Phẩm cách
+dignity | /ˈdɪɡ.nə.ti/ | n. | phẩm giá | Everyone deserves to be treated with dignity. | Ai cũng xứng đáng được đối xử có phẩm giá. | 🎖️
+integrity | /ɪnˈteɡ.rə.ti/ | n. | sự chính trực | He is a man of integrity. | Ông ấy là người chính trực. | 🧭
+loyalty | /ˈlɔɪ.əl.ti/ | n. | lòng trung thành | Dogs are famous for their loyalty. | Chó nổi tiếng vì lòng trung thành. | 🐕
+courtesy | /ˈkɝː.tə.si/ | n. | phép lịch sự | It's common courtesy to say thank you. | Nói cảm ơn là phép lịch sự thông thường. | 🙏
+conscience | /ˈkɑːn.ʃəns/ | n. | lương tâm | I have a clear conscience. | Lương tâm tôi trong sạch. | 😇
+ego | /ˈiː.ɡoʊ/ | n. | cái tôi | He has a big ego. | Anh ta có cái tôi rất lớn. | 🦚
+wit | /wɪt/ | n. | sự dí dỏm | She is famous for her quick wit. | Cô ấy nổi tiếng vì sự dí dỏm nhanh nhạy. | 😏
+virtue | /ˈvɝː.tʃuː/ | n. | đức tính | Patience is a virtue. | Kiên nhẫn là một đức tính tốt. | 🌿
+@lesson The mind | Tâm trí
+consciousness | /ˈkɑːn.ʃəs.nəs/ | n. | ý thức | He lost consciousness after the fall. | Anh ấy bất tỉnh sau cú ngã. | 😵
+ignorance | /ˈɪɡ.nɚ.əns/ | n. | sự thiếu hiểu biết | Racism often comes from ignorance. | Phân biệt chủng tộc thường xuất phát từ sự thiếu hiểu biết. | 🙈
+logic | /ˈlɑː.dʒɪk/ | n. | lô-gíc | I don't understand the logic of his decision. | Tôi không hiểu lô-gíc trong quyết định của anh ấy. | 🧩
+reasoning | /ˈriː.zən.ɪŋ/ | n. | lập luận | Your reasoning is clear. | Lập luận của bạn rất rõ ràng. | 💭
+realization | /ˌriː.ə.ləˈzeɪ.ʃən/ | n. | sự nhận ra | I came to the realization that I was wrong. | Tôi nhận ra rằng mình đã sai. | 💡
+reflection | /rɪˈflek.ʃən/ | n. | sự phản chiếu; sự suy ngẫm | She saw her reflection in the water. | Cô ấy nhìn thấy bóng mình dưới nước. | 🪞
+intent | /ɪnˈtent/ | n. | ý định | He came with the intent to steal. | Hắn đến với ý định trộm cắp. | 🎯
+motive | /ˈmoʊ.tɪv/ | n. | động cơ | What was the motive for the crime? | Động cơ gây án là gì? | ❓
+@lesson Spiritual words | Từ ngữ tâm linh
+devil | /ˈdev.əl/ | n. | ma quỷ | Talk of the devil, here he is! | Vừa nhắc Tào Tháo, Tào Tháo đến! | 😈
+demon | /ˈdiː.mən/ | n. | quỷ dữ | The story is about a demon that lives in the forest. | Câu chuyện kể về con quỷ sống trong rừng. | 👹
+angel | /ˈeɪn.dʒəl/ | n. | thiên thần | You're an angel for helping me! | Bạn đúng là thiên thần khi giúp tôi! | 😇
+miracle | /ˈmɪr.ə.kəl/ | n. | phép màu | It's a miracle that nobody was hurt. | Thật là kỳ diệu khi không ai bị thương. | ✨
+sin | /sɪn/ | n. | tội lỗi | Some people believe lying is a sin. | Một số người tin rằng nói dối là tội lỗi. | ⛪
+mercy | /ˈmɝː.si/ | n. | lòng thương xót | The king showed mercy to the prisoners. | Nhà vua khoan hồng cho các tù nhân. | 🕊️
+blessing | /ˈbles.ɪŋ/ | n. | phước lành, điều may mắn | Good health is a blessing. | Sức khỏe tốt là một điều may mắn. | 🙏
+grace | /ɡreɪs/ | n. | vẻ duyên dáng; ân sủng | She dances with grace. | Cô ấy múa thật duyên dáng. | 🩰
+@lesson Death and memory | Sự mất mát & tưởng nhớ
+funeral | /ˈfjuː.nɚ.əl/ | n. | đám tang | Many people came to the funeral. | Nhiều người đến dự đám tang. | ⚱️
+burial | /ˈber.i.əl/ | n. | sự chôn cất | The burial took place in the family cemetery. | Lễ an táng diễn ra ở nghĩa trang gia đình. | 🪦
+memorial | /məˈmɔːr.i.əl/ | n. | đài tưởng niệm | They built a memorial to the soldiers. | Họ xây đài tưởng niệm các chiến sĩ. | 🕯️
+ritual | /ˈrɪtʃ.u.əl/ | n. | nghi lễ, thói quen | Drinking coffee is my morning ritual. | Uống cà phê là thói quen buổi sáng của tôi. | ☕
+glory | /ˈɡlɔːr.i/ | n. | vinh quang | The team won glory at the SEA Games. | Đội giành vinh quang tại SEA Games. | 🏆
+fate | /feɪt/ | n. | số phận | Nobody knows what fate will bring. | Không ai biết số phận sẽ mang lại điều gì. | 🔮
+legacy | /ˈleɡ.ə.si/ | n. | di sản (để lại) | His music is his greatest legacy. | Âm nhạc là di sản lớn nhất ông để lại. | 📜
+sacrifice | /ˈsæk.rə.faɪs/ | n., v. | sự hy sinh; hy sinh | Parents make many sacrifices for their children. | Cha mẹ hy sinh rất nhiều vì con cái. | ❤️
+
+@topic c1-social-issues | Social Issues | Vấn đề xã hội | ⚖️ | 8E44AD
+@lesson Unfair treatment | Đối xử bất công
+discrimination | /dɪˌskrɪm.əˈneɪ.ʃən/ | n. | sự phân biệt đối xử | Discrimination against women is illegal. | Phân biệt đối xử với phụ nữ là bất hợp pháp. | 🚫
+prejudice | /ˈpredʒ.ə.dɪs/ | n. | định kiến | We must fight prejudice in society. | Chúng ta phải đấu tranh với định kiến trong xã hội. | 🧱
+stereotype | /ˈster.i.ə.taɪp/ | n. | khuôn mẫu, định kiến | It's a stereotype that boys don't cry. | "Con trai không khóc" là một định kiến. | 🏷️
+inequality | /ˌɪn.ɪˈkwɑː.lə.ti/ | n. | sự bất bình đẳng | Income inequality is growing. | Bất bình đẳng thu nhập đang gia tăng. | 📊
+slavery | /ˈsleɪ.vɚ.i/ | n. | chế độ nô lệ | Slavery was abolished in the USA in 1865. | Chế độ nô lệ bị bãi bỏ ở Mỹ năm 1865. | ⛓️
+exploitation | /ˌek.splɔɪˈteɪ.ʃən/ | n. | sự bóc lột; sự khai thác | Child labour is a form of exploitation. | Lao động trẻ em là một hình thức bóc lột. | 🏭
+propaganda | /ˌprɑː.pəˈɡæn.də/ | n. | sự tuyên truyền | The film was war propaganda. | Bộ phim là sản phẩm tuyên truyền thời chiến. | 📢
+rhetoric | /ˈret.ɚ.ɪk/ | n. | lời lẽ hoa mỹ; tu từ | His speech was full of empty rhetoric. | Bài phát biểu của ông ta đầy lời lẽ sáo rỗng. | 🎤
+@lesson Fair societies | Xã hội công bằng
+fairness | /ˈfer.nəs/ | n. | sự công bằng | Children have a strong sense of fairness. | Trẻ em rất coi trọng sự công bằng. | ⚖️
+humanity | /hjuːˈmæn.ə.ti/ | n. | nhân loại; lòng nhân đạo | Climate change is a threat to humanity. | Biến đổi khí hậu là mối đe dọa với nhân loại. | 🌍
+solidarity | /ˌsɑː.ləˈder.ə.ti/ | n. | tình đoàn kết | The workers showed solidarity with each other. | Công nhân thể hiện tình đoàn kết với nhau. | ✊
+harmony | /ˈhɑːr.mə.ni/ | n. | sự hòa hợp | The villagers live in harmony with nature. | Dân làng sống hòa hợp với thiên nhiên. | ☯️
+inclusion | /ɪnˈkluː.ʒən/ | n. | sự hòa nhập, bao gồm | The school supports the inclusion of disabled children. | Nhà trường hỗ trợ trẻ khuyết tật hòa nhập. | 🤝
+exclusion | /ɪkˈskluː.ʒən/ | n. | sự loại trừ | Social exclusion can lead to depression. | Bị xã hội gạt ra ngoài có thể dẫn đến trầm cảm. | 🚷
+privilege | /ˈprɪv.əl.ɪdʒ/ | n. | đặc quyền; vinh hạnh | It's a privilege to work with you. | Được làm việc với bạn là một vinh hạnh. | 🎟️
+isolation | /ˌaɪ.səlˈeɪ.ʃən/ | n. | sự cô lập | Many old people live in isolation. | Nhiều người già sống cô độc. | 🏝️
+@lesson Disagreement | Bất đồng
+clash | /klæʃ/ | n., v. | cuộc xung đột; va chạm | There was a clash between fans after the match. | Có một vụ xô xát giữa các cổ động viên sau trận đấu. | ⚡
+confrontation | /ˌkɑːn.frənˈteɪ.ʃən/ | n. | sự đối đầu | She tries to avoid confrontation. | Cô ấy cố tránh đối đầu. | 🥊
+contention | /kənˈten.ʃən/ | n. | sự tranh cãi; luận điểm | The price is still a point of contention. | Giá cả vẫn là điểm tranh cãi. | 🗯️
+dispute | /dɪˈspjuːt/ | n. | cuộc tranh chấp | The neighbours had a dispute about the fence. | Hai nhà hàng xóm tranh chấp về hàng rào. | 🚧
+denial | /dɪˈnaɪ.əl/ | n. | sự phủ nhận | He is in denial about his health problems. | Anh ấy không chịu thừa nhận vấn đề sức khỏe của mình. | 🙅
+objection | /əbˈdʒek.ʃən/ | n. | sự phản đối | Does anyone have any objection? | Có ai phản đối không? | ✋
+refusal | /rɪˈfjuː.zəl/ | n. | sự từ chối | His refusal to help surprised us. | Việc anh ấy từ chối giúp làm chúng tôi bất ngờ. | 🚫
+rejection | /rɪˈdʒek.ʃən/ | n. | sự bác bỏ, từ chối | She was hurt by the rejection. | Cô ấy bị tổn thương vì bị từ chối. | 💔
+@lesson Agreement | Đồng thuận
+consent | /kənˈsent/ | n. | sự đồng ý | You need your parents' consent to go on the trip. | Bạn cần bố mẹ đồng ý để đi chuyến này. | ✍️
+cooperation | /koʊˌɑː.pəˈreɪ.ʃən/ | n. | sự hợp tác | Thank you for your cooperation. | Cảm ơn sự hợp tác của bạn. | 🤝
+collaboration | /kəˌlæb.əˈreɪ.ʃən/ | n. | sự cộng tác | The song is a collaboration between two singers. | Bài hát là sự kết hợp của hai ca sĩ. | 🎶
+compliance | /kəmˈplaɪ.əns/ | n. | sự tuân thủ | The company is in compliance with the law. | Công ty tuân thủ pháp luật. | ✅
+acceptance | /əkˈsep.təns/ | n. | sự chấp nhận | She got a letter of acceptance from the university. | Cô ấy nhận được thư báo trúng tuyển từ trường đại học. | 📩
+endorsement | /ɪnˈdɔːrs.mənt/ | n. | sự tán thành; hợp đồng quảng cáo | The plan has the endorsement of the minister. | Kế hoạch được bộ trưởng tán thành. | 👍
+assurance | /əˈʃʊr.əns/ | n. | sự cam đoan | He gave me his assurance that he would help. | Anh ấy cam đoan với tôi rằng sẽ giúp. | 🤞
+appreciation | /əˌpriː.ʃiˈeɪ.ʃən/ | n. | sự trân trọng | Please accept this gift as a sign of our appreciation. | Xin nhận món quà này như lời cảm ơn của chúng tôi. | 🎁
+
+@topic c1-progress | Problems & Progress | Trục trặc & tiến bộ | 🛠️ | 5B6B7F
+@lesson Things going wrong | Sự cố
+hazard | /ˈhæz.ɚd/ | n. | mối nguy hiểm | Wet floors are a safety hazard. | Sàn ướt là mối nguy về an toàn. | ⚠️
+chaos | /ˈkeɪ.ɑːs/ | n. | sự hỗn loạn | The storm caused chaos on the roads. | Cơn bão gây hỗn loạn trên đường. | 🌀
+collision | /kəˈlɪʒ.ən/ | n. | sự va chạm | There was a collision between a bus and a truck. | Có một vụ va chạm giữa xe buýt và xe tải. | 💥
+breakdown | /ˈbreɪk.daʊn/ | n. | sự hỏng hóc; sự suy sụp | We had a breakdown on the highway. | Xe chúng tôi bị hỏng trên đường cao tốc. | 🚗
+defect | /ˈdiː.fekt/ | n. | khuyết tật, lỗi | The phone has a defect, so I returned it. | Chiếc điện thoại bị lỗi nên tôi đã trả lại. | 🐞
+flaw | /flɑː/ | n. | khuyết điểm | Everyone has their flaws. | Ai cũng có khuyết điểm. | 🧩
+complication | /ˌkɑːm.pləˈkeɪ.ʃən/ | n. | biến chứng; sự rắc rối | There were no complications after the operation. | Không có biến chứng nào sau ca mổ. | 🩺
+strain | /streɪn/ | n. | sự căng thẳng; sức ép | Looking at a screen all day puts a strain on your eyes. | Nhìn màn hình cả ngày gây căng thẳng cho mắt. | 👀
+@lesson Moving forward | Tiến về phía trước
+breakthrough | /ˈbreɪk.θruː/ | n. | bước đột phá | Scientists made a breakthrough in cancer research. | Các nhà khoa học có bước đột phá trong nghiên cứu ung thư. | 🚀
+accomplishment | /əˈkɑːm.plɪʃ.mənt/ | n. | thành tựu | Learning to swim was a big accomplishment for her. | Biết bơi là một thành tựu lớn với cô bé. | 🏅
+excellence | /ˈek.səl.əns/ | n. | sự xuất sắc | The school is known for academic excellence. | Trường nổi tiếng về thành tích học tập xuất sắc. | 🌟
+momentum | /moʊˈmen.təm/ | n. | đà, động lực | The team gained momentum in the second half. | Đội lấy được đà trong hiệp hai. | 🏃
+emergence | /ɪˈmɝː.dʒəns/ | n. | sự xuất hiện | The emergence of smartphones changed our lives. | Sự xuất hiện của điện thoại thông minh đã thay đổi cuộc sống. | 📱
+revival | /rɪˈvaɪ.vəl/ | n. | sự hồi sinh | There is a revival of interest in old music. | Âm nhạc xưa đang được quan tâm trở lại. | 📻
+transformation | /ˌtræns.fɚˈmeɪ.ʃən/ | n. | sự biến đổi | The city has gone through a huge transformation. | Thành phố đã trải qua một sự biến đổi lớn. | 🦋
+prosperity | /prɑːˈsper.ə.ti/ | n. | sự thịnh vượng | We wish you health and prosperity in the new year. | Chúc bạn năm mới sức khỏe và thịnh vượng. | 🧧
+@lesson Changes and fixes | Thay đổi & sửa chữa
+adaptation | /ˌæd.æpˈteɪ.ʃən/ | n. | sự thích nghi; bản chuyển thể | The film is an adaptation of a famous novel. | Bộ phim chuyển thể từ một cuốn tiểu thuyết nổi tiếng. | 🎬
+adjustment | /əˈdʒʌst.mənt/ | n. | sự điều chỉnh | I made a small adjustment to the plan. | Tôi điều chỉnh kế hoạch một chút. | 🎚️
+modification | /ˌmɑː.də.fəˈkeɪ.ʃən/ | n. | sự sửa đổi | The car needs a few modifications. | Chiếc xe cần sửa đổi một vài chỗ. | 🔧
+conversion | /kənˈvɝː.ʒən/ | n. | sự chuyển đổi | The conversion of the old factory into a museum took two years. | Việc chuyển nhà máy cũ thành bảo tàng mất hai năm. | 🔁
+correction | /kəˈrek.ʃən/ | n. | sự sửa lỗi | The teacher made corrections in red ink. | Cô giáo sửa lỗi bằng mực đỏ. | ✏️
+replacement | /rɪˈpleɪs.mənt/ | n. | sự thay thế; người thay thế | We need a replacement for the broken part. | Chúng ta cần linh kiện thay cho bộ phận bị hỏng. | 🔄
+removal | /rɪˈmuː.vəl/ | n. | sự loại bỏ, dời đi | Rubbish removal is on Monday. | Thu gom rác vào thứ Hai. | 🗑️
+restoration | /ˌres.təˈreɪ.ʃən/ | n. | sự phục hồi, trùng tu | The restoration of the old temple took five years. | Việc trùng tu ngôi chùa cổ mất năm năm. | 🏯
+@lesson Help and advice | Giúp đỡ & lời khuyên
+guidance | /ˈɡaɪ.dəns/ | n. | sự hướng dẫn | Students need guidance when choosing a career. | Học sinh cần được hướng dẫn khi chọn nghề. | 🧭
+encouragement | /ɪnˈkɝː.ɪdʒ.mənt/ | n. | sự động viên | Thanks for your encouragement. | Cảm ơn bạn đã động viên. | 📣
+inspiration | /ˌɪn.spəˈreɪ.ʃən/ | n. | nguồn cảm hứng | Nature is her inspiration. | Thiên nhiên là nguồn cảm hứng của cô ấy. | 💡
+hint | /hɪnt/ | n. | gợi ý | Give me a hint! | Gợi ý cho tôi đi! | 🔍
+reminder | /rɪˈmaɪn.dɚ/ | n. | lời nhắc | I set a reminder on my phone. | Tôi đặt lời nhắc trên điện thoại. | ⏰
+notification | /ˌnoʊ.tə.fəˈkeɪ.ʃən/ | n. | thông báo | Turn off notifications when you study. | Tắt thông báo khi học bài. | 🔔
+consultation | /ˌkɑːn.səlˈteɪ.ʃən/ | n. | sự tham khảo ý kiến; buổi khám | The first consultation with the doctor is free. | Lần khám đầu tiên với bác sĩ được miễn phí. | 🩺
+critique | /krɪˈtiːk/ | n. | bài phê bình | She wrote a critique of the film. | Cô ấy viết một bài phê bình bộ phim. | 📝

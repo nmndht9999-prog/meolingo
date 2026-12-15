@@ -1,0 +1,102 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 12: tính từ nâng cao 2)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-adjectives-2 | Advanced Adjectives (2) | Tính từ nâng cao (2) | 🎨 | E67E22
+@lesson Rules and suitability | Quy định & sự phù hợp
+accessible | /əkˈses.ə.bəl/ | adj. | dễ tiếp cận | The museum is accessible to wheelchair users. | Bảo tàng có lối đi cho người dùng xe lăn. | ♿
+eligible | /ˈel.ə.dʒə.bəl/ | adj. | đủ điều kiện | You are eligible to vote at eighteen. | Bạn đủ điều kiện bầu cử khi mười tám tuổi. | ✅
+applicable | /əˈplɪk.ə.bəl/ | adj. | có thể áp dụng | This rule is not applicable to children. | Quy định này không áp dụng cho trẻ em. | 📏
+mandatory | /ˈmæn.də.tɔːr.i/ | adj. | bắt buộc | Wearing a helmet is mandatory. | Đội mũ bảo hiểm là bắt buộc. | ⛑️
+inappropriate | /ˌɪn.əˈproʊ.pri.ət/ | adj. | không phù hợp | Shorts are inappropriate for a temple visit. | Quần đùi không phù hợp khi đi chùa. | 🩳
+irrelevant | /ɪˈrel.ə.vənt/ | adj. | không liên quan | His age is irrelevant to the job. | Tuổi của anh ấy không liên quan đến công việc. | 🚫
+favourable | /ˈfeɪ.vɚ.ə.bəl/ | adj. | thuận lợi; tán thành | The weather is favourable for the trip. | Thời tiết thuận lợi cho chuyến đi. | 🌤️
+desirable | /dɪˈzaɪr.ə.bəl/ | adj. | đáng mong muốn | Experience is desirable but not necessary. | Có kinh nghiệm là tốt nhưng không bắt buộc. | ⭐
+@lesson Size and time | Quy mô & thời gian
+large-scale | /ˌlɑːrdʒˈskeɪl/ | adj. | quy mô lớn | It is a large-scale project. | Đó là một dự án quy mô lớn. | 🏗️
+lengthy | /ˈleŋ.θi/ | adj. | dài dòng, kéo dài | The meeting was lengthy and boring. | Cuộc họp dài và nhàm chán. | ⏳
+endless | /ˈend.ləs/ | adj. | vô tận | The rice fields seem endless. | Cánh đồng lúa như bất tận. | ♾️
+countless | /ˈkaʊnt.ləs/ | adj. | vô số | I've told you countless times! | Tôi đã nói với bạn không biết bao nhiêu lần! | 🔢
+lifelong | /ˈlaɪf.lɑːŋ/ | adj. | suốt đời | They have been lifelong friends. | Họ là bạn suốt đời. | 🤝
+long-standing | /ˌlɑːŋˈstæn.dɪŋ/ | adj. | lâu đời | The two families have a long-standing friendship. | Hai gia đình có tình bạn lâu năm. | 🕰️
+long-time | /ˈlɑːŋ.taɪm/ | adj. | lâu năm | She is a long-time customer of the shop. | Bà ấy là khách quen lâu năm của cửa hàng. | 🛍️
+all-time | /ˈɑːl.taɪm/ | adj. | mọi thời đại | It's my all-time favourite film. | Đó là bộ phim tôi thích nhất mọi thời đại. | 🏆
+@lesson Order and timing | Thứ tự & thời điểm
+latter | /ˈlæt.ɚ/ | adj., n. | cái sau (trong hai) | Of tea and coffee, I prefer the latter. | Giữa trà và cà phê, tôi thích cái sau hơn. | 2️⃣
+lesser | /ˈles.ɚ/ | adj. | nhỏ hơn, kém hơn | It's the lesser of two evils. | Đó là lựa chọn ít tệ hơn trong hai cái tệ. | ⚖️
+interim | /ˈɪn.tɚ.ɪm/ | adj. | tạm thời | He is the interim manager. | Anh ấy là quản lý tạm thời. | ⏳
+preliminary | /prɪˈlɪm.ə.ner.i/ | adj. | sơ bộ | These are only the preliminary results. | Đây mới chỉ là kết quả sơ bộ. | 📋
+prospective | /prəˈspek.tɪv/ | adj. | tương lai, tiềm năng | The school welcomes prospective students. | Trường chào đón các học sinh tương lai. | 🎓
+upcoming | /ˈʌpˌkʌm.ɪŋ/ | adj. | sắp tới | Are you ready for the upcoming exams? | Bạn đã sẵn sàng cho kỳ thi sắp tới chưa? | 📅
+forthcoming | /ˌfɔːrθˈkʌm.ɪŋ/ | adj. | sắp đến; sẵn sàng cung cấp | Details of the forthcoming concert are online. | Thông tin về buổi hòa nhạc sắp tới có trên mạng. | 🎵
+timely | /ˈtaɪm.li/ | adj. | đúng lúc, kịp thời | Thanks for your timely help. | Cảm ơn sự giúp đỡ kịp thời của bạn. | ⏰
+@lesson Places | Vị trí
+adjacent | /əˈdʒeɪ.sənt/ | adj. | liền kề | The car park is adjacent to the hotel. | Bãi đỗ xe nằm cạnh khách sạn. | ↔️
+neighbouring | /ˈneɪ.bɚ.ɪŋ/ | adj. | lân cận | People from neighbouring villages came to the festival. | Người dân các làng lân cận đến dự lễ hội. | 🏘️
+residential | /ˌrez.əˈden.ʃəl/ | adj. | (thuộc) khu dân cư | This is a quiet residential area. | Đây là khu dân cư yên tĩnh. | 🏡
+suburban | /səˈbɝː.bən/ | adj. | (thuộc) ngoại ô | They live in a suburban house with a garden. | Họ sống trong một ngôi nhà ngoại ô có vườn. | 🌳
+situated | /ˈsɪtʃ.u.eɪ.tɪd/ | adj. | tọa lạc | The hotel is situated near the beach. | Khách sạn nằm gần bãi biển. | 📍
+interior | /ɪnˈtɪr.i.ɚ/ | n., adj. | nội thất; bên trong | The interior of the house is very modern. | Nội thất ngôi nhà rất hiện đại. | 🛋️
+halfway | /ˌhæfˈweɪ/ | adj., adv. | nửa đường | We stopped halfway to have lunch. | Chúng tôi dừng ở giữa đường ăn trưa. | ⏸️
+bare | /ber/ | adj. | trần, trơ trụi | Don't walk with bare feet on the hot sand. | Đừng đi chân trần trên cát nóng. | 🦶
+@lesson Cultures and eras | Văn hóa & thời đại
+indigenous | /ɪnˈdɪdʒ.ə.nəs/ | adj. | bản địa | This plant is indigenous to Vietnam. | Loài cây này là cây bản địa của Việt Nam. | 🌿
+tribal | /ˈtraɪ.bəl/ | adj. | (thuộc) bộ lạc | The museum shows tribal art. | Bảo tàng trưng bày nghệ thuật bộ lạc. | 🪶
+sacred | /ˈseɪ.krɪd/ | adj. | thiêng liêng | The mountain is sacred to local people. | Ngọn núi linh thiêng với người dân địa phương. | ⛩️
+secular | /ˈsek.jə.lɚ/ | adj. | thế tục | It is a secular school, not a religious one. | Đó là trường thế tục, không phải trường tôn giáo. | 🏫
+medieval | /ˌmed.iˈiː.vəl/ | adj. | (thuộc) thời trung cổ | We visited a medieval castle in France. | Chúng tôi thăm một lâu đài thời trung cổ ở Pháp. | 🏰
+revolutionary | /ˌrev.əˈluː.ʃən.er.i/ | adj. | mang tính cách mạng | The internet was a revolutionary invention. | Internet là một phát minh mang tính cách mạng. | 💡
+evolutionary | /ˌev.əˈluː.ʃən.er.i/ | adj. | (thuộc) tiến hóa | The changes were evolutionary, not sudden. | Những thay đổi diễn ra từ từ, không đột ngột. | 🐒
+mainstream | /ˈmeɪn.striːm/ | adj., n. | chính thống, phổ biến | Electric cars are becoming mainstream. | Xe điện đang trở nên phổ biến. | 🌊
+@lesson People and identity | Con người & bản sắc
+feminist | /ˈfem.ə.nɪst/ | n., adj. | người theo chủ nghĩa nữ quyền | She is a well-known feminist writer. | Bà ấy là nhà văn nữ quyền nổi tiếng. | ♀️
+lesbian | /ˈlez.bi.ən/ | adj., n. | đồng tính nữ | The film tells the story of a lesbian couple. | Bộ phim kể về một cặp đôi đồng tính nữ. | 🏳️‍🌈
+trans | /trænz/ | adj. | chuyển giới | Trans people should be treated with respect. | Người chuyển giới cần được đối xử tôn trọng. | 🏳️‍⚧️
+parental | /pəˈren.təl/ | adj. | (thuộc) cha mẹ | Children need parental support. | Trẻ em cần sự hỗ trợ của cha mẹ. | 👪
+intimate | /ˈɪn.tə.mət/ | adj. | thân mật; ấm cúng | It's an intimate little restaurant. | Đó là một nhà hàng nhỏ ấm cúng. | 🕯️
+anonymous | /əˈnɑː.nə.məs/ | adj. | vô danh, nặc danh | The money came from an anonymous donor. | Số tiền đến từ một nhà hảo tâm giấu tên. | 🎭
+vocal | /ˈvoʊ.kəl/ | adj. | (thuộc) giọng hát; lên tiếng mạnh mẽ | She has been very vocal about the problem. | Cô ấy đã lên tiếng mạnh mẽ về vấn đề này. | 🎤
+verbal | /ˈvɝː.bəl/ | adj. | bằng lời nói | They made a verbal agreement. | Họ thỏa thuận miệng với nhau. | 🗣️
+@lesson Attitudes | Thái độ
+persistent | /pɚˈsɪs.tənt/ | adj. | kiên trì; dai dẳng | I have a persistent cough. | Tôi bị ho dai dẳng. | 🔁
+passive | /ˈpæs.ɪv/ | adj. | thụ động | Don't be passive in class. Ask questions! | Đừng thụ động trong lớp. Hãy đặt câu hỏi! | 🛋️
+defensive | /dɪˈfen.sɪv/ | adj. | phòng thủ; hay tự vệ | He gets defensive when you criticize him. | Anh ấy hay phản ứng khi bị phê bình. | 🛡️
+inclined | /ɪnˈklaɪnd/ | adj. | có xu hướng, muốn | I'm inclined to agree with you. | Tôi nghiêng về phía đồng ý với bạn. | ↗️
+encouraging | /ɪnˈkɝː.ɪ.dʒɪŋ/ | adj. | đáng khích lệ | The first results are encouraging. | Kết quả ban đầu rất đáng khích lệ. | 👏
+troubled | /ˈtrʌb.əld/ | adj. | lo âu; gặp nhiều khó khăn | He had a troubled childhood. | Anh ấy có một tuổi thơ nhiều sóng gió. | 🌧️
+worthy | /ˈwɝː.ði/ | adj. | xứng đáng | The project is worthy of support. | Dự án xứng đáng được ủng hộ. | 🏅
+superior | /suːˈpɪr.i.ɚ/ | adj., n. | vượt trội; cấp trên | This phone is superior to the old one. | Chiếc điện thoại này vượt trội hơn cái cũ. | 🔝
+@lesson Same or different | Giống & khác
+alike | /əˈlaɪk/ | adj., adv. | giống nhau | The twins look alike. | Hai đứa sinh đôi trông giống nhau. | 👯
+contrary | /ˈkɑːn.trer.i/ | n., adj. | ngược lại | On the contrary, I loved it! | Ngược lại, tôi rất thích! | 🔄
+distinctive | /dɪˈstɪŋk.tɪv/ | adj. | đặc trưng | Fish sauce has a distinctive smell. | Nước mắm có mùi đặc trưng. | 🐟
+exclusive | /ɪkˈskluː.sɪv/ | adj. | độc quyền; dành riêng; sang trọng | The newspaper has an exclusive interview with the singer. | Tờ báo có cuộc phỏng vấn độc quyền với ca sĩ. | 🔐
+inclusive | /ɪnˈkluː.sɪv/ | adj. | bao gồm; hòa nhập | The price is inclusive of breakfast. | Giá đã bao gồm bữa sáng. | 🍳
+selective | /səˈlek.tɪv/ | adj. | có chọn lọc | The university is very selective. | Trường đại học tuyển chọn rất kỹ. | 🔍
+symbolic | /sɪmˈbɑː.lɪk/ | adj. | mang tính biểu tượng | The lotus is symbolic of purity. | Hoa sen là biểu tượng của sự thanh khiết. | 🪷
+varied | /ˈver.id/ | adj. | đa dạng | The menu is very varied. | Thực đơn rất đa dạng. | 🍱
+@lesson Strength and size | Độ vững chắc & mức độ
+robust | /roʊˈbʌst/ | adj. | chắc chắn, khỏe mạnh | This phone case is very robust. | Ốp điện thoại này rất chắc chắn. | 💪
+intact | /ɪnˈtækt/ | adj. | nguyên vẹn | The old temple is still intact. | Ngôi chùa cổ vẫn còn nguyên vẹn. | 🏯
+inherent | /ɪnˈhɪr.ənt/ | adj. | vốn có | There are risks inherent in every sport. | Môn thể thao nào cũng có rủi ro vốn có. | 🧬
+underlying | /ˌʌn.dɚˈlaɪ.ɪŋ/ | adj. | tiềm ẩn, cơ bản | We need to find the underlying cause of the problem. | Chúng ta cần tìm ra nguyên nhân sâu xa của vấn đề. | 🔍
+unprecedented | /ʌnˈpres.ə.den.tɪd/ | adj. | chưa từng có | The city saw unprecedented flooding. | Thành phố chứng kiến trận lũ chưa từng có. | 🌊
+overwhelming | /ˌoʊ.vɚˈwel.mɪŋ/ | adj. | áp đảo; choáng ngợp | The response was overwhelming. | Phản hồi nhiều đến choáng ngợp. | 🌊
+viable | /ˈvaɪ.ə.bəl/ | adj. | khả thi | Is the plan financially viable? | Kế hoạch có khả thi về tài chính không? | ✅
+moderate | /ˈmɑː.dɚ.ət/ | adj. | vừa phải, ôn hòa | Moderate exercise is good for you. | Tập thể dục vừa phải rất tốt. | 🚶
+@lesson Small details | Chi tiết nhỏ
+occasional | /əˈkeɪ.ʒən.əl/ | adj. | thỉnh thoảng | I have the occasional cup of coffee. | Thỉnh thoảng tôi uống một tách cà phê. | ☕
+seasonal | /ˈsiː.zən.əl/ | adj. | theo mùa | Lychees are a seasonal fruit. | Vải là loại quả theo mùa. | 🍒
+passing | /ˈpæs.ɪŋ/ | adj., n. | thoáng qua; sự qua đời | It was just a passing idea. | Đó chỉ là một ý nghĩ thoáng qua. | 💨
+sole | /soʊl/ | adj. | duy nhất | She was the sole survivor. | Cô ấy là người sống sót duy nhất. | 1️⃣
+oral | /ˈɔːr.əl/ | adj. | bằng miệng; (thuộc) miệng | We have an oral exam tomorrow. | Mai chúng tôi thi vấn đáp. | 🗣️
+partial | /ˈpɑːr.ʃəl/ | adj. | một phần; thiên vị | The plan was only a partial success. | Kế hoạch chỉ thành công một phần. | 🌗
+fluid | /ˈfluː.ɪd/ | n., adj. | chất lỏng; linh hoạt | Drink plenty of fluids when you have a fever. | Uống nhiều nước khi bị sốt. | 💧
+handy | /ˈhæn.di/ | adj. | tiện dụng | A small torch is handy when the power goes off. | Một chiếc đèn pin nhỏ rất tiện khi mất điện. | 🔦
+@lesson A few more | Thêm vài từ
+absent | /ˈæb.sənt/ | adj. | vắng mặt | Three students were absent today. | Hôm nay có ba học sinh vắng mặt. | 🪑
+invisible | /ɪnˈvɪz.ə.bəl/ | adj. | vô hình | Germs are invisible to the naked eye. | Vi trùng không thể nhìn thấy bằng mắt thường. | 👻
+imminent | /ˈɪm.ə.nənt/ | adj. | sắp xảy ra | A storm is imminent. | Cơn bão sắp ập đến. | ⛈️
+academy | /əˈkæd.ə.mi/ | n. | học viện | He studies at a music academy. | Anh ấy học ở một học viện âm nhạc. | 🎼
+auto | /ˈɑː.toʊ/ | adj., n. | tự động; ô tô | Turn on auto mode on your camera. | Bật chế độ tự động trên máy ảnh. | 📷
+cult | /kʌlt/ | n., adj. | giáo phái; được hâm mộ cuồng nhiệt | The film has a cult following. | Bộ phim có một lượng fan cuồng nhiệt. | 🎬

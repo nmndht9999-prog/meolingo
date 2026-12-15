@@ -1,0 +1,106 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 3: kinh doanh, tài chính, công sở)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-business | Business & Finance | Kinh doanh & tài chính | 📈 | 27AE60
+@lesson Companies | Doanh nghiệp
+enterprise | /ˈen.tɚ.praɪz/ | n. | doanh nghiệp; sự dám nghĩ dám làm | Small enterprises create many jobs. | Các doanh nghiệp nhỏ tạo ra nhiều việc làm. | 🏢
+start-up | /ˈstɑːrt.ʌp/ | n. | công ty khởi nghiệp | She works for a tech start-up in Ho Chi Minh City. | Cô ấy làm cho một công ty khởi nghiệp công nghệ ở TP. Hồ Chí Minh. | 🚀
+venture | /ˈven.tʃɚ/ | n. | dự án kinh doanh mạo hiểm | Their new business venture was a success. | Dự án kinh doanh mới của họ đã thành công. | 🧭
+franchise | /ˈfræn.tʃaɪz/ | n. | nhượng quyền thương mại | He opened a coffee franchise. | Anh ấy mở một cửa hàng cà phê nhượng quyền. | ☕
+merger | /ˈmɝː.dʒɚ/ | n. | sự sáp nhập | The merger created the country's biggest bank. | Vụ sáp nhập tạo ra ngân hàng lớn nhất nước. | 🔗
+merge | /mɝːdʒ/ | v. | sáp nhập, hợp nhất | The two schools will merge next year. | Hai trường sẽ sáp nhập vào năm sau. | 🔀
+acquisition | /ˌæk.wəˈzɪʃ.ən/ | n. | sự mua lại; sự tiếp thu | Language acquisition is fast in young children. | Trẻ nhỏ tiếp thu ngôn ngữ rất nhanh. | 🧠
+monopoly | /məˈnɑː.pəl.i/ | n. | sự độc quyền | One company has a monopoly on the market. | Một công ty độc quyền thị trường. | 🎲
+@lesson Owners and profits | Chủ sở hữu & lợi nhuận
+shareholder | /ˈʃerˌhoʊl.dɚ/ | n. | cổ đông | Shareholders will meet next week. | Các cổ đông sẽ họp vào tuần sau. | 👥
+stake | /steɪk/ | n. | cổ phần; điều được đặt cược | Our future is at stake. | Tương lai của chúng ta đang bị đe dọa. | 🎯
+equity | /ˈek.wə.ti/ | n. | sự công bằng; vốn cổ phần | The school believes in equity for all students. | Nhà trường đề cao sự công bằng cho mọi học sinh. | ⚖️
+dividend | /ˈdɪv.ə.dend/ | n. | cổ tức | The company paid a dividend to its shareholders. | Công ty trả cổ tức cho cổ đông. | 💵
+portfolio | /pɔːrtˈfoʊ.li.oʊ/ | n. | hồ sơ năng lực; danh mục đầu tư | The designer showed us her portfolio. | Nhà thiết kế cho chúng tôi xem hồ sơ tác phẩm của cô ấy. | 🗂️
+earnings | /ˈɝː.nɪŋz/ | n. | thu nhập, lợi nhuận | Her earnings went up last year. | Thu nhập của cô ấy tăng năm ngoái. | 💰
+proceeds | /ˈproʊ.siːdz/ | n. | số tiền thu được | The proceeds from the concert went to charity. | Tiền thu được từ buổi hòa nhạc được làm từ thiện. | 🎗️
+profitable | /ˈprɑː.fɪ.tə.bəl/ | adj. | có lãi | The café became profitable after a year. | Quán cà phê bắt đầu có lãi sau một năm. | 📈
+@lesson Public money | Ngân sách
+deficit | /ˈdef.ə.sɪt/ | n. | thâm hụt | The country has a large budget deficit. | Đất nước bị thâm hụt ngân sách lớn. | 📉
+surplus | /ˈsɝː.pləs/ | n. | thặng dư | Vietnam has a trade surplus with the USA. | Việt Nam xuất siêu sang Mỹ. | 📊
+expenditure | /ɪkˈspen.dɪ.tʃɚ/ | n. | chi tiêu | Government expenditure on schools has increased. | Chi tiêu của chính phủ cho trường học đã tăng. | 🧾
+subsidy | /ˈsʌb.sə.di/ | n. | tiền trợ cấp | Farmers get a subsidy for growing rice. | Nông dân được trợ cấp trồng lúa. | 🌾
+taxpayer | /ˈtæksˌpeɪ.ɚ/ | n. | người đóng thuế | The new bridge was paid for by taxpayers. | Cây cầu mới được xây bằng tiền người đóng thuế. | 🧮
+allowance | /əˈlaʊ.əns/ | n. | tiền trợ cấp; tiền tiêu vặt | My parents give me a weekly allowance. | Bố mẹ cho tôi tiền tiêu vặt hàng tuần. | 💸
+allocation | /ˌæl.əˈkeɪ.ʃən/ | n. | sự phân bổ | The allocation of money to each school is unfair. | Việc phân bổ tiền cho từng trường không công bằng. | 🥧
+allocate | /ˈæl.ə.keɪt/ | v. | phân bổ | We need to allocate more time to speaking practice. | Chúng ta cần dành thêm thời gian luyện nói. | ⏱️
+@lesson Trade | Thương mại
+commerce | /ˈkɑː.mɝːs/ | n. | thương mại | Hoi An was a centre of commerce in the past. | Hội An từng là trung tâm thương mại. | 🚢
+e-commerce | /ˈiːˌkɑː.mɝːs/ | n. | thương mại điện tử | E-commerce is growing fast in Vietnam. | Thương mại điện tử đang phát triển nhanh ở Việt Nam. | 🛒
+commodity | /kəˈmɑː.də.ti/ | n. | hàng hóa, mặt hàng | Coffee is an important commodity. | Cà phê là một mặt hàng quan trọng. | ☕
+marketplace | /ˈmɑːr.kɪt.pleɪs/ | n. | thị trường; chợ | The online marketplace sells almost everything. | Chợ trực tuyến bán gần như mọi thứ. | 🏪
+merchant | /ˈmɝː.tʃənt/ | n. | thương nhân | Japanese merchants came to Hoi An centuries ago. | Thương nhân Nhật đến Hội An từ nhiều thế kỷ trước. | 🧑‍💼
+vendor | /ˈven.dɚ/ | n. | người bán hàng | Street vendors sell banh mi near the school. | Người bán hàng rong bán bánh mì gần trường. | 🥖
+outlet | /ˈaʊt.let/ | n. | cửa hàng; ổ cắm; lối thoát | Sport is a good outlet for stress. | Thể thao là cách tốt để giải tỏa căng thẳng. | 🔌
+trademark | /ˈtreɪd.mɑːrk/ | n. | nhãn hiệu đã đăng ký | The name is a registered trademark. | Cái tên này là nhãn hiệu đã đăng ký. | ™️
+@lesson Moving goods | Vận chuyển hàng hóa
+cargo | /ˈkɑːr.ɡoʊ/ | n. | hàng hóa (chuyên chở) | The ship carries cargo to Singapore. | Con tàu chở hàng đến Singapore. | 🚢
+shipping | /ˈʃɪp.ɪŋ/ | n. | việc vận chuyển | Shipping is free for orders over 300,000 dong. | Miễn phí vận chuyển cho đơn trên 300.000 đồng. | 📦
+warehouse | /ˈwer.haʊs/ | n. | nhà kho | The goods are stored in a warehouse. | Hàng hóa được cất trong nhà kho. | 🏭
+bulk | /bʌlk/ | n. | khối lượng lớn; phần lớn | It's cheaper to buy rice in bulk. | Mua gạo số lượng lớn thì rẻ hơn. | 📦
+catalogue | /ˈkæt.əl.ɑːɡ/ | n. | danh mục, catalô | Look at the catalogue and choose a sofa. | Xem catalô rồi chọn một bộ sofa. | 📖
+transaction | /trænˈzæk.ʃən/ | n. | giao dịch | Every transaction is recorded by the bank. | Mọi giao dịch đều được ngân hàng ghi lại. | 💳
+turnover | /ˈtɝːnˌoʊ.vɚ/ | n. | doanh số; tỉ lệ nghỉ việc | The shop has a turnover of ten billion dong a year. | Cửa hàng có doanh số mười tỉ đồng một năm. | 🔄
+premium | /ˈpriː.mi.əm/ | n., adj. | phí bảo hiểm; cao cấp | We bought premium coffee beans. | Chúng tôi mua hạt cà phê cao cấp. | ⭐
+@lesson Paying and costs | Chi trả & chi phí
+compensation | /ˌkɑːm.pənˈseɪ.ʃən/ | n. | tiền bồi thường | The workers received compensation for their injuries. | Công nhân được bồi thường thương tích. | 💰
+compensate | /ˈkɑːm.pən.seɪt/ | v. | bồi thường; bù đắp | Nothing can compensate for the loss of a friend. | Không gì bù đắp được sự mất mát một người bạn. | 🩹
+bonus | /ˈboʊ.nəs/ | n. | tiền thưởng; điểm cộng | Workers get a bonus at Tet. | Công nhân được thưởng Tết. | 🧧
+incur | /ɪnˈkɝː/ | v. | chịu, gánh (chi phí, thiệt hại) | You may incur extra charges for late payment. | Bạn có thể phải chịu phí nếu trả muộn. | 💸
+costly | /ˈkɑːst.li/ | adj. | tốn kém | It was a costly mistake. | Đó là một sai lầm đắt giá. | 💔
+offset | /ˌɑːfˈset/ | v. | bù đắp | Higher prices will offset the cost of the new machines. | Giá cao hơn sẽ bù đắp chi phí máy móc mới. | ⚖️
+default | /dɪˈfɑːlt/ | n., adj. | mặc định; sự vỡ nợ | The default language of the app is English. | Ngôn ngữ mặc định của ứng dụng là tiếng Anh. | ⚙️
+quota | /ˈkwoʊ.tə/ | n. | hạn ngạch, chỉ tiêu | Each worker has a daily quota. | Mỗi công nhân có chỉ tiêu hằng ngày. | 📏
+@lesson Growth and results | Tăng trưởng & kết quả
+boom | /buːm/ | n. | sự bùng nổ | There is a tourism boom in Da Nang. | Du lịch Đà Nẵng đang bùng nổ. | 💥
+boost | /buːst/ | v., n. | thúc đẩy; sự thúc đẩy | A good night's sleep can boost your mood. | Ngủ ngon có thể làm tâm trạng tốt hơn. | 🚀
+productivity | /ˌproʊ.dʌkˈtɪv.ə.ti/ | n. | năng suất | New machines increased productivity. | Máy móc mới làm tăng năng suất. | ⚙️
+productive | /prəˈdʌk.tɪv/ | adj. | năng suất, hiệu quả | I had a very productive day. | Tôi đã có một ngày làm việc hiệu quả. | ✅
+benchmark | /ˈbentʃ.mɑːrk/ | n. | tiêu chuẩn đánh giá | This phone is the benchmark for other phones. | Chiếc điện thoại này là chuẩn mực cho các điện thoại khác. | 📏
+analytics | /ˌæn.əˈlɪt.ɪks/ | n. | phân tích dữ liệu | Website analytics show who visits our page. | Phân tích trang web cho biết ai ghé thăm trang của chúng tôi. | 📊
+audit | /ˈɑː.dɪt/ | n. | cuộc kiểm toán | The company has an audit every year. | Công ty được kiểm toán hằng năm. | 🔍
+yield | /jiːld/ | n., v. | sản lượng; mang lại; nhường đường | Rice yield was high this year. | Năng suất lúa năm nay cao. | 🌾
+@lesson Giving and receiving | Cho & nhận
+donor | /ˈdoʊ.nɚ/ | n. | nhà tài trợ; người hiến | She is a regular blood donor. | Cô ấy thường xuyên hiến máu. | 🩸
+fundraising | /ˈfʌndˌreɪ.zɪŋ/ | n. | việc gây quỹ | The school held a fundraising event for flood victims. | Trường tổ chức sự kiện gây quỹ cho nạn nhân lũ lụt. | 🎗️
+non-profit | /ˌnɑːnˈprɑː.fɪt/ | adj. | phi lợi nhuận | She works for a non-profit organization. | Cô ấy làm cho một tổ chức phi lợi nhuận. | 🤲
+beneficiary | /ˌben.əˈfɪʃ.i.er.i/ | n. | người thụ hưởng | Poor children are the main beneficiary of the project. | Trẻ em nghèo là đối tượng hưởng lợi chính của dự án. | 👧
+recipient | /rɪˈsɪp.i.ənt/ | n. | người nhận | Write the name of the recipient on the envelope. | Ghi tên người nhận lên phong bì. | 📬
+backing | /ˈbæk.ɪŋ/ | n. | sự ủng hộ, hậu thuẫn | The plan has the backing of the whole team. | Kế hoạch được cả đội ủng hộ. | 👍
+cryptocurrency | /ˈkrɪp.toʊˌkɝː.ən.si/ | n. | tiền mã hóa | Bitcoin is a well-known cryptocurrency. | Bitcoin là một loại tiền mã hóa nổi tiếng. | 🪙
+patent | /ˈpæt.ənt/ | n. | bằng sáng chế | She got a patent for her invention. | Cô ấy được cấp bằng sáng chế cho phát minh. | 📜
+
+@topic c1-management | Management | Quản lý & tổ chức | 🗂️ | 5B6B7F
+@lesson Managing people | Quản lý con người
+supervise | /ˈsuː.pɚ.vaɪz/ | v. | giám sát | Teachers supervise the children at lunch. | Giáo viên trông học sinh vào giờ ăn trưa. | 👀
+supervision | /ˌsuː.pɚˈvɪʒ.ən/ | n. | sự giám sát | Young children need constant supervision. | Trẻ nhỏ cần được trông chừng liên tục. | 🧒
+supervisor | /ˈsuː.pɚ.vaɪ.zɚ/ | n. | người giám sát | Ask your supervisor for a day off. | Xin người quản lý trực tiếp cho nghỉ một ngày. | 🧑‍💼
+oversee | /ˌoʊ.vɚˈsiː/ | v. | giám sát, trông nom | She will oversee the building of the new school. | Cô ấy sẽ giám sát việc xây trường mới. | 🏗️
+administer | /ədˈmɪn.ə.stɚ/ | v. | quản lý; cho dùng (thuốc) | Only nurses can administer this medicine. | Chỉ y tá mới được cho bệnh nhân dùng thuốc này. | 💉
+coordinate | /koʊˈɔːr.dən.eɪt/ | v. | phối hợp | She will coordinate the event. | Cô ấy sẽ điều phối sự kiện. | 🧩
+coordination | /koʊˌɔːr.dənˈeɪ.ʃən/ | n. | sự phối hợp | Dancing needs good coordination. | Nhảy múa đòi hỏi sự phối hợp tốt. | 💃
+coordinator | /koʊˈɔːr.dən.eɪ.tɚ/ | n. | điều phối viên | The project coordinator sent us the plan. | Điều phối viên dự án gửi kế hoạch cho chúng tôi. | 📋
+@lesson People at work | Người lao động
+personnel | /ˌpɝː.sənˈel/ | n. | nhân sự | Only authorized personnel can enter. | Chỉ nhân sự được phép mới được vào. | 🚷
+contractor | /ˈkɑːn.træk.tɚ/ | n. | nhà thầu | We hired a contractor to build the house. | Chúng tôi thuê nhà thầu xây nhà. | 👷
+practitioner | /prækˈtɪʃ.ən.ɚ/ | n. | người hành nghề | She is a medical practitioner. | Bà ấy là người hành nghề y. | 🩺
+mentor | /ˈmen.tɔːr/ | n. | người hướng dẫn, cố vấn | My first boss was also my mentor. | Sếp đầu tiên cũng là người dìu dắt tôi. | 🧑‍🏫
+aide | /eɪd/ | n. | phụ tá | The president's aide answered the phone. | Trợ lý của tổng thống nghe điện thoại. | 🧑‍💻
+tenure | /ˈten.jɚ/ | n. | nhiệm kỳ, thời gian giữ chức | During her tenure as head teacher, the school improved. | Trong thời gian bà làm hiệu trưởng, trường tiến bộ rõ rệt. | 🗓️
+resignation | /ˌrez.ɪɡˈneɪ.ʃən/ | n. | sự từ chức | He handed in his resignation. | Anh ấy đã nộp đơn xin nghỉ việc. | 📄
+dismissal | /dɪˈsmɪs.əl/ | n. | sự sa thải | The worker complained about his unfair dismissal. | Công nhân khiếu nại việc bị sa thải bất công. | 🚪
+@lesson Strategy and renting | Chiến lược & thuê mướn
+strategic | /strəˈtiː.dʒɪk/ | adj. | (thuộc) chiến lược | Da Nang is in a strategic position. | Đà Nẵng có vị trí chiến lược. | ♟️
+tactic | /ˈtæk.tɪk/ | n. | chiến thuật | The coach changed his tactics at half-time. | Huấn luyện viên đổi chiến thuật ở giờ nghỉ giữa hiệp. | 📋
+tactical | /ˈtæk.tɪ.kəl/ | adj. | (thuộc) chiến thuật | It was a tactical decision. | Đó là một quyết định mang tính chiến thuật. | 🧠
+milestone | /ˈmaɪl.stoʊn/ | n. | cột mốc | Getting your first job is an important milestone. | Có công việc đầu tiên là một cột mốc quan trọng. | 🪧
+gig | /ɡɪɡ/ | n. | buổi diễn; việc làm ngắn hạn | The band has a gig on Saturday night. | Ban nhạc có buổi diễn vào tối thứ Bảy. | 🎸
+rental | /ˈren.təl/ | n., adj. | việc cho thuê; tiền thuê | We booked a car rental at the airport. | Chúng tôi đặt thuê xe ở sân bay. | 🚗
+tenant | /ˈten.ənt/ | n. | người thuê nhà | The tenant pays rent every month. | Người thuê nhà trả tiền thuê hằng tháng. | 🏠
+landlord | /ˈlænd.lɔːrd/ | n. | chủ nhà cho thuê | Our landlord fixed the broken window. | Chủ nhà đã sửa cái cửa sổ vỡ. | 🔑

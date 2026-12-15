@@ -1,0 +1,122 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 10: danh từ học thuật)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-academic-nouns | Academic Nouns | Danh từ học thuật | 📚 | 3949AB
+@lesson Present or missing | Có mặt hay thiếu vắng
+absence | /ˈæb.səns/ | n. | sự vắng mặt; sự thiếu | Nobody noticed his absence. | Không ai để ý anh ấy vắng mặt. | 🪑
+attendance | /əˈten.dəns/ | n. | sự có mặt, chuyên cần | Attendance at the meeting was low. | Số người dự họp rất ít. | 🙋
+admission | /ədˈmɪʃ.ən/ | n. | sự thừa nhận; phí vào cửa; sự nhập học | Admission to the museum is free. | Vào cửa bảo tàng miễn phí. | 🎟️
+availability | /əˌveɪ.ləˈbɪl.ə.ti/ | n. | tình trạng còn trống, sẵn có | Check the availability of rooms online. | Kiểm tra phòng trống trên mạng. | 📅
+abundance | /əˈbʌn.dəns/ | n. | sự dồi dào | The market has an abundance of fresh fruit. | Chợ có rất nhiều trái cây tươi. | 🍉
+excess | /ɪkˈses/ | n. | sự vượt quá, dư thừa | Eating to excess is bad for you. | Ăn uống quá độ có hại. | ➕
+deficiency | /dɪˈfɪʃ.ən.si/ | n. | sự thiếu hụt | Vitamin D deficiency is common in winter. | Thiếu vitamin D thường gặp vào mùa đông. | ➖
+inability | /ˌɪn.əˈbɪl.ə.ti/ | n. | sự không có khả năng | His inability to swim scared him. | Việc không biết bơi khiến anh ấy sợ. | 🚫
+@lesson Groups and order | Nhóm & thứ bậc
+array | /əˈreɪ/ | n. | dãy, loạt | The shop has a wide array of cakes. | Cửa hàng có đủ loại bánh. | 🧁
+cluster | /ˈklʌs.tɚ/ | n. | cụm, chùm | A cluster of houses stood near the river. | Một cụm nhà nằm gần bờ sông. | 🍇
+assembly | /əˈsem.bli/ | n. | buổi chào cờ, tập trung; hội đồng; sự lắp ráp | The whole school meets for assembly on Monday. | Toàn trường chào cờ vào thứ Hai. | 🏫
+hierarchy | /ˈhaɪ.rɑːr.ki/ | n. | hệ thống thứ bậc | The company has a strict hierarchy. | Công ty có thứ bậc nghiêm ngặt. | 🔺
+classification | /ˌklæs.ə.fəˈkeɪ.ʃən/ | n. | sự phân loại | The classification of animals is based on their features. | Việc phân loại động vật dựa trên đặc điểm của chúng. | 🗂️
+ranking | /ˈræŋ.kɪŋ/ | n. | thứ hạng | The team moved up in the world ranking. | Đội tăng hạng trên bảng xếp hạng thế giới. | 📶
+segment | /ˈseɡ.mənt/ | n. | phần, đoạn | Cut the orange into segments. | Tách quả cam thành từng múi. | 🍊
+entity | /ˈen.tə.ti/ | n. | thực thể | The two companies are now a single entity. | Hai công ty giờ là một thực thể. | 🧩
+@lesson Areas and limits | Phạm vi & giới hạn
+domain | /doʊˈmeɪn/ | n. | lĩnh vực; tên miền | Cooking used to be the domain of women. | Nấu ăn từng là việc của phụ nữ. | 🌐
+realm | /relm/ | n. | lĩnh vực; vương quốc | It's not beyond the realm of possibility. | Điều đó không phải là không thể. | 🏰
+scope | /skoʊp/ | n. | phạm vi | That question is outside the scope of this lesson. | Câu hỏi đó nằm ngoài phạm vi bài học này. | 🔭
+span | /spæn/ | n. | khoảng (thời gian); nhịp (cầu) | Young children have a short attention span. | Trẻ nhỏ khó tập trung lâu. | ↔️
+boundary | /ˈbaʊn.dɚ.i/ | n. | ranh giới | The river forms the boundary between the two provinces. | Con sông là ranh giới giữa hai tỉnh. | 🚧
+niche | /niːtʃ/ | n. | thị trường ngách; chỗ thích hợp | She found a niche selling handmade bags. | Cô ấy tìm được thị trường ngách là bán túi thủ công. | 🎯
+hub | /hʌb/ | n. | trung tâm, đầu mối | Ho Chi Minh City is a business hub. | TP. Hồ Chí Minh là trung tâm kinh doanh. | 🕸️
+grid | /ɡrɪd/ | n. | lưới ô vuông; mạng lưới điện | The streets are laid out in a grid. | Các con phố được bố trí theo kiểu bàn cờ. | #️⃣
+@lesson How well things work | Mức độ hiệu quả
+efficiency | /ɪˈfɪʃ.ən.si/ | n. | hiệu suất | The new machine improved efficiency. | Máy mới nâng cao hiệu suất. | ⚙️
+effectiveness | /ɪˈfek.tɪv.nəs/ | n. | tính hiệu quả | We tested the effectiveness of the vaccine. | Chúng tôi kiểm tra hiệu quả của vắc-xin. | 💉
+competence | /ˈkɑːm.pə.təns/ | n. | năng lực | Nobody doubts her competence as a doctor. | Không ai nghi ngờ năng lực bác sĩ của cô ấy. | 🎓
+capability | /ˌkeɪ.pəˈbɪl.ə.ti/ | n. | khả năng | The phone has a capability to translate speech. | Điện thoại có khả năng dịch lời nói. | 📱
+precision | /prɪˈsɪʒ.ən/ | n. | độ chính xác | The work needs great precision. | Công việc đòi hỏi độ chính xác cao. | 🎯
+reliability | /rɪˌlaɪ.əˈbɪl.ə.ti/ | n. | độ tin cậy | This brand is known for reliability. | Thương hiệu này nổi tiếng về độ bền. | 🔒
+consistency | /kənˈsɪs.tən.si/ | n. | sự nhất quán; độ đặc | Mix until the sauce has a smooth consistency. | Trộn đến khi nước sốt mịn đều. | 🥣
+flexibility | /ˌflek.səˈbɪl.ə.ti/ | n. | sự linh hoạt | The job offers a lot of flexibility. | Công việc rất linh hoạt. | 🤸
+@lesson How much and how likely | Mức độ & khả năng
+intensity | /ɪnˈten.sə.ti/ | n. | cường độ | The intensity of the storm surprised everyone. | Cường độ cơn bão làm mọi người bất ngờ. | 🌪️
+likelihood | /ˈlaɪ.kli.hʊd/ | n. | khả năng xảy ra | There is a strong likelihood of rain. | Nhiều khả năng trời sẽ mưa. | 🌧️
+prevalence | /ˈprev.əl.əns/ | n. | sự phổ biến | The prevalence of short-sightedness among children is rising. | Tỉ lệ cận thị ở trẻ em đang tăng. | 👓
+incidence | /ˈɪn.sɪ.dəns/ | n. | tỉ lệ mắc, tần suất xảy ra | There is a high incidence of flu in winter. | Tỉ lệ mắc cúm cao vào mùa đông. | 🤧
+occurrence | /əˈkɝː.əns/ | n. | sự xảy ra | Power cuts are a common occurrence in summer. | Mất điện là chuyện thường vào mùa hè. | 💡
+threshold | /ˈθreʃ.hoʊld/ | n. | ngưỡng; ngưỡng cửa | Everyone has a different pain threshold. | Mỗi người có ngưỡng chịu đau khác nhau. | 🚪
+peak | /piːk/ | n. | đỉnh, cao điểm | Avoid the roads at peak times. | Tránh ra đường vào giờ cao điểm. | 🏔️
+odds | /ɑːdz/ | n. | khả năng, cơ hội | The odds of winning the lottery are very low. | Cơ hội trúng xổ số rất thấp. | 🎲
+@lesson Ideas and arguments | Ý tưởng & lập luận
+analogy | /əˈnæl.ə.dʒi/ | n. | sự so sánh tương đồng | The teacher used an analogy to explain electricity. | Thầy giáo dùng phép so sánh để giải thích điện. | 🔀
+premise | /ˈprem.ɪs/ | n. | tiền đề | The film is based on a simple premise. | Bộ phim dựa trên một tiền đề đơn giản. | 🧱
+proposition | /ˌprɑː.pəˈzɪʃ.ən/ | n. | đề xuất; mệnh đề | Opening a café is an expensive proposition. | Mở quán cà phê là một việc tốn kém. | 💼
+essence | /ˈes.əns/ | n. | bản chất; tinh chất | Time is of the essence. | Thời gian là yếu tố then chốt. | 💧
+irony | /ˈaɪ.rə.ni/ | n. | sự trớ trêu | The irony is that the fire station burned down. | Trớ trêu thay, chính trạm cứu hỏa lại bị cháy. | 🙃
+discourse | /ˈdɪs.kɔːrs/ | n. | diễn ngôn, cuộc thảo luận | Social media has changed political discourse. | Mạng xã hội đã thay đổi cách tranh luận chính trị. | 💬
+assertion | /əˈsɝː.ʃən/ | n. | sự khẳng định | There is no evidence for his assertion. | Không có bằng chứng cho lời khẳng định của anh ta. | ☝️
+revelation | /ˌrev.əˈleɪ.ʃən/ | n. | sự tiết lộ; điều bất ngờ | The new chef was a revelation. | Người đầu bếp mới đúng là một bất ngờ thú vị. | 🎁
+@lesson Getting things done | Thực hiện công việc
+implementation | /ˌɪm.plə.menˈteɪ.ʃən/ | n. | sự thực hiện | The implementation of the plan will take a year. | Việc thực hiện kế hoạch sẽ mất một năm. | 📋
+establishment | /ɪˈstæb.lɪʃ.mənt/ | n. | sự thành lập; cơ sở (kinh doanh) | The restaurant is a family establishment. | Nhà hàng là cơ sở kinh doanh của gia đình. | 🏢
+integration | /ˌɪn.təˈɡreɪ.ʃən/ | n. | sự hội nhập, tích hợp | The app has integration with your calendar. | Ứng dụng được tích hợp với lịch của bạn. | 🧩
+identification | /aɪˌden.tə.fəˈkeɪ.ʃən/ | n. | sự nhận dạng; giấy tờ tùy thân | Bring some identification with you. | Mang theo giấy tờ tùy thân. | 🪪
+calculation | /ˌkæl.kjəˈleɪ.ʃən/ | n. | phép tính | My calculation was wrong. | Phép tính của tôi bị sai. | 🧮
+confirmation | /ˌkɑːn.fɚˈmeɪ.ʃən/ | n. | sự xác nhận | You will get an email confirmation. | Bạn sẽ nhận email xác nhận. | ✅
+cancellation | /ˌkæn.səlˈeɪ.ʃən/ | n. | sự hủy bỏ | There is a fee for late cancellation. | Hủy muộn sẽ mất phí. | ❌
+submission | /səbˈmɪʃ.ən/ | n. | sự nộp (bài); sự khuất phục | The deadline for submission is Friday. | Hạn nộp bài là thứ Sáu. | 📤
+@lesson Keeping things going | Duy trì
+maintenance | /ˈmeɪn.tən.əns/ | n. | sự bảo trì | The lift is closed for maintenance. | Thang máy đóng để bảo trì. | 🔧
+preservation | /ˌprez.ɚˈveɪ.ʃən/ | n. | sự bảo tồn | The preservation of old buildings is important. | Việc bảo tồn các tòa nhà cổ rất quan trọng. | 🏛️
+reconstruction | /ˌriː.kənˈstrʌk.ʃən/ | n. | sự tái thiết | The reconstruction of the bridge took a year. | Việc xây lại cây cầu mất một năm. | 🏗️
+disposal | /dɪˈspoʊ.zəl/ | n. | sự xử lý (rác); quyền sử dụng | The car is at your disposal. | Chiếc xe sẵn sàng để bạn dùng. | 🚗
+handling | /ˈhænd.lɪŋ/ | n. | cách xử lý | I was unhappy with their handling of the problem. | Tôi không hài lòng với cách họ xử lý vấn đề. | 🫴
+restraint | /rɪˈstreɪnt/ | n. | sự kiềm chế | The police showed great restraint. | Cảnh sát đã rất kiềm chế. | 🤐
+tolerance | /ˈtɑː.lɚ.əns/ | n. | sự khoan dung; khả năng chịu đựng | We should teach children tolerance. | Chúng ta nên dạy trẻ lòng khoan dung. | 🤝
+resilience | /rɪˈzɪl.jəns/ | n. | khả năng phục hồi, sự kiên cường | The people showed great resilience after the flood. | Người dân thể hiện sự kiên cường sau trận lũ. | 🌱
+@lesson Relationships between things | Mối quan hệ
+dependence | /dɪˈpen.dəns/ | n. | sự phụ thuộc | We must reduce our dependence on oil. | Chúng ta phải giảm sự phụ thuộc vào dầu mỏ. | 🔗
+involvement | /ɪnˈvɑːlv.mənt/ | n. | sự tham gia, liên quan | Parents' involvement in school is important. | Sự tham gia của phụ huynh vào việc học rất quan trọng. | 👨‍👩‍👧
+engagement | /ɪnˈɡeɪdʒ.mənt/ | n. | sự đính hôn; sự tham gia | They announced their engagement. | Họ thông báo đính hôn. | 💍
+interference | /ˌɪn.tɚˈfɪr.əns/ | n. | sự can thiệp | I don't want any interference from my parents. | Tôi không muốn bố mẹ can thiệp. | 🙅
+intervention | /ˌɪn.tɚˈven.ʃən/ | n. | sự can thiệp | Early intervention can help children with learning problems. | Can thiệp sớm có thể giúp trẻ gặp khó khăn trong học tập. | 🩺
+separation | /ˌsep.əˈreɪ.ʃən/ | n. | sự chia cách | After a long separation, the family met again. | Sau thời gian dài xa cách, gia đình gặp lại nhau. | 💔
+withdrawal | /wɪðˈdrɑː.əl/ | n. | sự rút (tiền, quân) | You can make a withdrawal at any ATM. | Bạn có thể rút tiền ở bất kỳ cây ATM nào. | 🏧
+succession | /səkˈseʃ.ən/ | n. | sự liên tiếp; sự kế vị | He won three games in succession. | Anh ấy thắng ba ván liên tiếp. | 🔁
+@lesson Rules and rights | Quy định & quyền
+protocol | /ˈproʊ.tə.kɑːl/ | n. | nghi thức; giao thức | Follow the safety protocol. | Tuân thủ quy trình an toàn. | 📋
+provision | /prəˈvɪʒ.ən/ | n. | sự cung cấp; điều khoản | The provision of clean water is a priority. | Cung cấp nước sạch là ưu tiên hàng đầu. | 🚰
+precedent | /ˈpres.ə.dənt/ | n. | tiền lệ | This decision will set a precedent. | Quyết định này sẽ tạo ra tiền lệ. | 📜
+ruling | /ˈruː.lɪŋ/ | n., adj. | phán quyết; cầm quyền | The court's ruling was final. | Phán quyết của tòa là cuối cùng. | ⚖️
+copyright | /ˈkɑː.pi.raɪt/ | n. | bản quyền | You can't copy the book because of copyright. | Bạn không được sao chép cuốn sách vì có bản quyền. | ©️
+license | /ˈlaɪ.səns/ | v. | cấp phép | The city will license more taxis. | Thành phố sẽ cấp phép thêm taxi. | 🪪
+discretion | /dɪˈskreʃ.ən/ | n. | quyền tự quyết; sự kín đáo | Tipping is at your discretion. | Tiền boa tùy bạn quyết định. | 🤫
+scrutiny | /ˈskruː.tən.i/ | n. | sự xem xét kỹ lưỡng | The plan is under close scrutiny. | Kế hoạch đang được xem xét kỹ lưỡng. | 🔍
+@lesson Public life | Đời sống công cộng
+disclosure | /dɪˈskloʊ.ʒɚ/ | n. | sự tiết lộ | The disclosure of personal data is illegal. | Tiết lộ dữ liệu cá nhân là bất hợp pháp. | 🔓
+declaration | /ˌdek.ləˈreɪ.ʃən/ | n. | bản tuyên bố | The Declaration of Independence was read in 1945. | Bản Tuyên ngôn Độc lập được đọc năm 1945. | 📜
+transparency | /trænˈsper.ən.si/ | n. | sự minh bạch | People want more transparency from the government. | Người dân muốn chính phủ minh bạch hơn. | 🔍
+representation | /ˌrep.rɪ.zenˈteɪ.ʃən/ | n. | sự đại diện; hình ảnh thể hiện | Women need equal representation in parliament. | Phụ nữ cần được đại diện bình đẳng trong quốc hội. | 🗳️
+sensitivity | /ˌsen.səˈtɪv.ə.ti/ | n. | sự nhạy cảm | Teeth sensitivity is common. | Ê buốt răng là chuyện phổ biến. | 🦷
+vulnerability | /ˌvʌl.nɚ.əˈbɪl.ə.ti/ | n. | sự dễ bị tổn thương | The flood showed the vulnerability of coastal towns. | Trận lũ cho thấy các thị trấn ven biển dễ bị tổn thương. | 🌊
+stability | /stəˈbɪl.ə.ti/ | n. | sự ổn định | Children need stability at home. | Trẻ em cần sự ổn định trong gia đình. | ⚖️
+dominance | /ˈdɑː.mə.nəns/ | n. | sự thống trị | The team's dominance in the league is clear. | Sự thống trị của đội trong giải đấu là rõ ràng. | 👑
+@lesson Movement and direction | Chuyển động & phương hướng
+circulation | /ˌsɝː.kjəˈleɪ.ʃən/ | n. | sự tuần hoàn; số lượng phát hành | Walking is good for your circulation. | Đi bộ tốt cho tuần hoàn máu. | 🩸
+rotation | /roʊˈteɪ.ʃən/ | n. | sự quay; sự luân phiên | The rotation of the Earth causes day and night. | Sự tự quay của Trái Đất tạo ra ngày và đêm. | 🌍
+transit | /ˈtræn.zɪt/ | n. | sự quá cảnh; vận chuyển | My luggage was lost in transit. | Hành lý của tôi bị thất lạc trong lúc vận chuyển. | ✈️
+transmission | /trænzˈmɪʃ.ən/ | n. | sự lây truyền; sự phát sóng | Wash your hands to stop the transmission of disease. | Rửa tay để ngăn lây truyền bệnh. | 🦠
+descent | /dɪˈsent/ | n. | sự đi xuống; dòng dõi | The plane began its descent. | Máy bay bắt đầu hạ độ cao. | 🛬
+mobility | /moʊˈbɪl.ə.ti/ | n. | khả năng di chuyển | Exercise improves mobility in older people. | Tập thể dục giúp người già đi lại dễ hơn. | 🦽
+orientation | /ˌɔːr.i.enˈteɪ.ʃən/ | n. | sự định hướng; buổi giới thiệu | New students attend an orientation week. | Sinh viên mới tham gia tuần lễ định hướng. | 🧭
+alignment | /əˈlaɪn.mənt/ | n. | sự thẳng hàng; sự đồng nhất | Check the alignment of the wheels. | Kiểm tra độ thẳng hàng của bánh xe. | 📏
+@lesson Attitudes and goals | Thái độ & mục tiêu
+mindset | /ˈmaɪnd.set/ | n. | tư duy, cách nghĩ | A positive mindset helps you learn faster. | Tư duy tích cực giúp bạn học nhanh hơn. | 🧠
+outlook | /ˈaʊt.lʊk/ | n. | quan điểm; triển vọng | She has a positive outlook on life. | Cô ấy có cái nhìn tích cực về cuộc sống. | 🌅
+aspiration | /ˌæs.pəˈreɪ.ʃən/ | n. | khát vọng | She has aspirations to become a writer. | Cô ấy có khát vọng trở thành nhà văn. | 🌠
+dedication | /ˌded.əˈkeɪ.ʃən/ | n. | sự tận tụy | The teacher's dedication inspired us. | Sự tận tụy của thầy đã truyền cảm hứng cho chúng tôi. | 🫡
+endeavour | /ɪnˈdev.ɚ/ | n., v. | sự cố gắng; nỗ lực | We will endeavour to answer all emails quickly. | Chúng tôi sẽ cố gắng trả lời mọi email nhanh chóng. | 💪
+willingness | /ˈwɪl.ɪŋ.nəs/ | n. | sự sẵn lòng | She showed a willingness to learn. | Cô ấy thể hiện sự ham học hỏi. | 🙋
+merit | /ˈmer.ɪt/ | n. | giá trị, công trạng | The idea has some merit. | Ý tưởng này cũng có giá trị. | 🏅
+relevance | /ˈrel.ə.vəns/ | n. | sự liên quan, tính thích đáng | What is the relevance of this question? | Câu hỏi này có liên quan gì? | 🔗

@@ -1,0 +1,116 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 1: chính trị, nhà nước, ngoại giao)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-politics | Politics & Government | Chính trị & nhà nước | 🏛️ | C0392B
+@lesson Elections | Bầu cử
+ballot | /ˈbæl.ət/ | n. | lá phiếu; cuộc bỏ phiếu kín | Voters put their ballot papers in the box. | Cử tri bỏ phiếu vào thùng. | 🗳️
+electoral | /iˈlek.tɚ.əl/ | adj. | (thuộc) bầu cử | The country is changing its electoral system. | Đất nước đang thay đổi hệ thống bầu cử. | 🧾
+poll | /poʊl/ | n. | cuộc thăm dò ý kiến | A recent poll shows most people support the plan. | Một cuộc thăm dò gần đây cho thấy đa số ủng hộ kế hoạch. | 📊
+referendum | /ˌref.əˈren.dəm/ | n. | cuộc trưng cầu dân ý | The country held a referendum on the new law. | Đất nước tổ chức trưng cầu dân ý về luật mới. | ✅
+turnout | /ˈtɝːn.aʊt/ | n. | tỉ lệ cử tri đi bầu | Turnout was high in this election. | Tỉ lệ đi bầu trong cuộc bầu cử này rất cao. | 🙋
+constituency | /kənˈstɪtʃ.u.ən.si/ | n. | khu vực bầu cử | She represents a rural constituency. | Bà ấy đại diện cho một khu vực bầu cử nông thôn. | 🗺️
+nominate | /ˈnɑː.mə.neɪt/ | v. | đề cử | The party will nominate a new leader. | Đảng sẽ đề cử một lãnh đạo mới. | 👉
+nomination | /ˌnɑː.məˈneɪ.ʃən/ | n. | sự đề cử | The film received five nominations. | Bộ phim nhận được năm đề cử. | 🎬
+nominee | /ˌnɑː.məˈniː/ | n. | người được đề cử | All the nominees are waiting for the result. | Tất cả những người được đề cử đang chờ kết quả. | 🎖️
+@lesson Making laws | Làm luật
+legislation | /ˌledʒ.ɪˈsleɪ.ʃən/ | n. | luật pháp, việc lập pháp | New legislation will protect workers' rights. | Luật mới sẽ bảo vệ quyền lợi người lao động. | 📜
+legislative | /ˈledʒ.ɪ.sleɪ.tɪv/ | adj. | (thuộc) lập pháp | Parliament has legislative power. | Quốc hội có quyền lập pháp. | ⚖️
+legislature | /ˈledʒ.ɪ.sleɪ.tʃɚ/ | n. | cơ quan lập pháp | The state legislature passed the bill. | Cơ quan lập pháp của bang đã thông qua dự luật. | 🏛️
+parliamentary | /ˌpɑːr.ləˈmen.tɚ.i/ | adj. | (thuộc) nghị viện | The parliamentary elections are next year. | Bầu cử nghị viện diễn ra vào năm sau. | 🗳️
+congressional | /kəŋˈɡreʃ.ən.əl/ | adj. | (thuộc) Quốc hội Mỹ | There will be a congressional hearing on the issue. | Sẽ có một phiên điều trần của Quốc hội về vấn đề này. | 🇺🇸
+enact | /ɪˈnækt/ | v. | ban hành (luật) | The government plans to enact a new law on plastic. | Chính phủ dự định ban hành luật mới về nhựa. | 🖋️
+amend | /əˈmend/ | v. | sửa đổi (luật, văn bản) | They voted to amend the constitution. | Họ bỏ phiếu sửa đổi hiến pháp. | ✏️
+amendment | /əˈmend.mənt/ | n. | sự sửa đổi, tu chính án | Several amendments were made to the plan. | Kế hoạch đã có nhiều điểm sửa đổi. | 📝
+@lesson Constitution and state | Hiến pháp & nhà nước
+constitution | /ˌkɑːn.stəˈtuː.ʃən/ | n. | hiến pháp; thể trạng | The constitution protects freedom of speech. | Hiến pháp bảo vệ quyền tự do ngôn luận. | 📘
+constitutional | /ˌkɑːn.stəˈtuː.ʃən.əl/ | adj. | (thuộc) hiến pháp | It is a constitutional right. | Đó là quyền được hiến pháp quy định. | ⚖️
+charter | /ˈtʃɑːr.tɚ/ | n. | hiến chương; sự thuê (máy bay) | All members signed the UN Charter. | Tất cả thành viên đã ký Hiến chương Liên Hợp Quốc. | 📜
+liberty | /ˈlɪb.ɚ.ti/ | n. | sự tự do | They fought for liberty and independence. | Họ chiến đấu vì tự do và độc lập. | 🗽
+sovereignty | /ˈsɑːv.rən.ti/ | n. | chủ quyền | Every nation must respect the sovereignty of others. | Mọi quốc gia phải tôn trọng chủ quyền của nhau. | 🏳️
+republic | /rɪˈpʌb.lɪk/ | n. | nước cộng hòa | Vietnam is a socialist republic. | Việt Nam là một nước cộng hòa xã hội chủ nghĩa. | 🇻🇳
+kingdom | /ˈkɪŋ.dəm/ | n. | vương quốc | The United Kingdom has a king. | Vương quốc Anh có vua. | 👑
+reign | /reɪn/ | n., v. | triều đại; trị vì | The king's reign lasted forty years. | Triều đại của nhà vua kéo dài bốn mươi năm. | 🏯
+@lesson In government | Trong bộ máy nhà nước
+cabinet | /ˈkæb.ə.nət/ | n. | nội các; tủ | The cabinet meets every week. | Nội các họp hằng tuần. | 🗄️
+ministry | /ˈmɪn.ə.stri/ | n. | bộ (trong chính phủ) | She works for the Ministry of Health. | Cô ấy làm việc ở Bộ Y tế. | 🏢
+deputy | /ˈdep.jə.ti/ | n. | phó, cấp phó | He is the deputy head of the school. | Ông ấy là phó hiệu trưởng. | 🥈
+councillor | /ˈkaʊn.səl.ɚ/ | n. | ủy viên hội đồng | Local councillors discussed the new park. | Các ủy viên hội đồng địa phương thảo luận về công viên mới. | 👥
+commissioner | /kəˈmɪʃ.ən.ɚ/ | n. | ủy viên; người đứng đầu cơ quan | The police commissioner spoke to the press. | Người đứng đầu ngành cảnh sát phát biểu với báo chí. | 👮
+administrator | /ədˈmɪn.ə.streɪ.tɚ/ | n. | người quản trị | Ask the system administrator for a password. | Hỏi người quản trị hệ thống để lấy mật khẩu. | 🖥️
+administrative | /ədˈmɪn.ə.streɪ.tɪv/ | adj. | (thuộc) hành chính | She does administrative work in a hospital. | Cô ấy làm công việc hành chính ở bệnh viện. | 🗂️
+municipal | /mjuːˈnɪs.ə.pəl/ | adj. | (thuộc) thành phố | The municipal government built a new library. | Chính quyền thành phố xây một thư viện mới. | 🏙️
+@lesson Power | Quyền lực
+regime | /reɪˈʒiːm/ | n. | chế độ; chế độ (ăn, tập) | The old regime lasted for decades. | Chế độ cũ tồn tại hàng chục năm. | 🏰
+coup | /kuː/ | n. | cuộc đảo chính | The army took power in a coup. | Quân đội nắm quyền bằng một cuộc đảo chính. | 🪖
+governance | /ˈɡʌv.ɚ.nəns/ | n. | sự quản trị | Good governance needs openness and honesty. | Quản trị tốt cần sự minh bạch và trung thực. | 🧭
+mandate | /ˈmæn.deɪt/ | n. | sự ủy nhiệm; nhiệm vụ | The new president has a strong mandate. | Tân tổng thống được người dân ủng hộ mạnh mẽ. | 📜
+authorize | /ˈɑː.θɚ.aɪz/ | v. | cho phép, ủy quyền | Only the manager can authorize a refund. | Chỉ quản lý mới có quyền cho phép hoàn tiền. | ✍️
+presidency | /ˈprez.ɪ.dən.si/ | n. | nhiệm kỳ tổng thống | During his presidency, the economy grew. | Trong nhiệm kỳ của ông, kinh tế tăng trưởng. | 🗓️
+presidential | /ˌprez.ɪˈden.ʃəl/ | adj. | (thuộc) tổng thống | The presidential election is in November. | Bầu cử tổng thống diễn ra vào tháng Mười Một. | 🇺🇸
+senator | /ˈsen.ə.tɚ/ | n. | thượng nghị sĩ | The senator voted against the bill. | Thượng nghị sĩ bỏ phiếu chống dự luật. | 🏛️
+@lesson Political ideas | Tư tưởng chính trị
+ideology | /ˌaɪ.diˈɑː.lə.dʒi/ | n. | hệ tư tưởng | Each party has its own ideology. | Mỗi đảng có hệ tư tưởng riêng. | 💭
+capitalism | /ˈkæp.ə.təl.ɪ.zəm/ | n. | chủ nghĩa tư bản | Capitalism is based on private business. | Chủ nghĩa tư bản dựa trên kinh doanh tư nhân. | 💹
+capitalist | /ˈkæp.ə.təl.ɪst/ | adj., n. | tư bản; nhà tư bản | The USA is a capitalist country. | Mỹ là một nước tư bản chủ nghĩa. | 🏦
+communist | /ˈkɑːm.jə.nɪst/ | adj., n. | cộng sản; người cộng sản | He has been a communist party member for years. | Ông ấy là đảng viên đảng cộng sản nhiều năm. | ☭
+socialist | /ˈsoʊ.ʃəl.ɪst/ | adj., n. | xã hội chủ nghĩa | Vietnam follows a socialist path. | Việt Nam đi theo con đường xã hội chủ nghĩa. | 🚩
+liberal | /ˈlɪb.ɚ.əl/ | adj. | tự do, phóng khoáng | Her parents have liberal views. | Bố mẹ cô ấy có quan điểm phóng khoáng. | 🕊️
+radical | /ˈræd.ɪ.kəl/ | adj. | căn bản; cấp tiến | The company needs radical changes. | Công ty cần những thay đổi căn bản. | ⚡
+doctrine | /ˈdɑːk.trɪn/ | n. | học thuyết | The government follows a doctrine of peace. | Chính phủ theo đuổi học thuyết hòa bình. | 📖
+@lesson Rules and accountability | Quy định & trách nhiệm
+accountability | /əˌkaʊn.təˈbɪl.ə.ti/ | n. | trách nhiệm giải trình | People want more accountability from leaders. | Người dân muốn lãnh đạo có trách nhiệm giải trình hơn. | 🧾
+accountable | /əˈkaʊn.tə.bəl/ | adj. | chịu trách nhiệm | Managers are accountable for their team's work. | Quản lý chịu trách nhiệm về công việc của nhóm. | ☝️
+enforce | /ɪnˈfɔːrs/ | v. | thi hành, thực thi | The police must enforce the law. | Cảnh sát phải thực thi pháp luật. | 👮
+enforcement | /ɪnˈfɔːrs.mənt/ | n. | sự thực thi | Law enforcement is the job of the police. | Thực thi pháp luật là nhiệm vụ của cảnh sát. | 🚔
+regulator | /ˈreɡ.jə.leɪ.tɚ/ | n. | cơ quan quản lý | The banking regulator fined the bank. | Cơ quan quản lý ngân hàng đã phạt ngân hàng đó. | 🏦
+regulatory | /ˈreɡ.jə.lə.tɔːr.i/ | adj. | (thuộc) quản lý, điều tiết | The new drug needs regulatory approval. | Thuốc mới cần được cơ quan quản lý phê duyệt. | 📋
+levy | /ˈlev.i/ | n., v. | thuế; đánh thuế | The city may levy a tax on tourists. | Thành phố có thể đánh thuế khách du lịch. | 💸
+sanction | /ˈsæŋk.ʃən/ | n. | lệnh trừng phạt; sự cho phép | Many countries put sanctions on the regime. | Nhiều nước áp lệnh trừng phạt lên chế độ đó. | ⛔
+@lesson Changing society | Thay đổi xã hội
+reform | /rɪˈfɔːrm/ | n., v. | sự cải cách; cải cách | The education system needs reform. | Hệ thống giáo dục cần cải cách. | 🔧
+abolish | /əˈbɑː.lɪʃ/ | v. | bãi bỏ | Many countries have voted to abolish the death penalty. | Nhiều nước đã bỏ phiếu bãi bỏ án tử hình. | 🚫
+petition | /pəˈtɪʃ.ən/ | n. | đơn kiến nghị | Thousands of people signed the petition. | Hàng nghìn người đã ký đơn kiến nghị. | 📝
+lobby | /ˈlɑː.bi/ | n., v. | sảnh; vận động hành lang | Wait for me in the hotel lobby. | Đợi tôi ở sảnh khách sạn. | 🛋️
+activist | /ˈæk.tɪ.vɪst/ | n. | nhà hoạt động | She is an environmental activist. | Cô ấy là một nhà hoạt động vì môi trường. | ✊
+advocate | /ˈæd.və.keɪt/ | v., n. | ủng hộ; người ủng hộ | Doctors advocate regular exercise. | Bác sĩ khuyến khích tập thể dục đều đặn. | 📣
+rally | /ˈræl.i/ | n., v. | cuộc mít tinh; tập hợp | Thousands attended the peace rally. | Hàng nghìn người dự cuộc mít tinh vì hòa bình. | 🪧
+uphold | /ʌpˈhoʊld/ | v. | giữ vững, duy trì | Judges must uphold the law. | Thẩm phán phải giữ vững pháp luật. | 🛡️
+@lesson Citizens and regions | Công dân & địa phương
+citizenship | /ˈsɪt.ə.zən.ʃɪp/ | n. | quyền công dân, quốc tịch | She applied for Canadian citizenship. | Cô ấy xin quốc tịch Canada. | 🛂
+civic | /ˈsɪv.ɪk/ | adj. | (thuộc) công dân, đô thị | Voting is a civic duty. | Bầu cử là nghĩa vụ công dân. | 🏙️
+homeland | /ˈhoʊm.lænd/ | n. | quê hương, tổ quốc | He returned to his homeland after thirty years. | Ông trở về quê hương sau ba mươi năm. | 🏡
+nationwide | /ˌneɪ.ʃənˈwaɪd/ | adj., adv. | toàn quốc | The new rule applies nationwide. | Quy định mới áp dụng trên toàn quốc. | 🇻🇳
+province | /ˈprɑː.vɪns/ | n. | tỉnh | Vietnam has many provinces. | Việt Nam có nhiều tỉnh. | 🗺️
+provincial | /prəˈvɪn.ʃəl/ | adj. | (thuộc) tỉnh | She works at the provincial hospital. | Cô ấy làm việc ở bệnh viện tỉnh. | 🏥
+civilian | /səˈvɪl.jən/ | n., adj. | dân thường | Many civilians were hurt in the war. | Nhiều dân thường bị thương trong chiến tranh. | 🧑
+equality | /iˈkwɑː.lə.ti/ | n. | sự bình đẳng | We believe in equality between men and women. | Chúng tôi tin vào sự bình đẳng nam nữ. | 🟰
+
+@topic c1-diplomacy | Nations & Diplomacy | Quốc gia & ngoại giao | 🌐 | 1565C0
+@lesson Diplomacy | Ngoại giao
+diplomat | /ˈdɪp.lə.mæt/ | n. | nhà ngoại giao | She worked as a diplomat in Paris. | Bà ấy từng làm nhà ngoại giao ở Paris. | 🤵
+diplomatic | /ˌdɪp.ləˈmæt.ɪk/ | adj. | (thuộc) ngoại giao; khéo léo | The two countries have good diplomatic relations. | Hai nước có quan hệ ngoại giao tốt. | 🤝
+ambassador | /æmˈbæs.ə.dɚ/ | n. | đại sứ | The ambassador met the president. | Ngài đại sứ đã gặp tổng thống. | 🎩
+embassy | /ˈem.bə.si/ | n. | đại sứ quán | Go to the embassy to get a visa. | Đến đại sứ quán để xin thị thực. | 🏢
+delegate | /ˈdel.ə.ɡət/ | n., v. | đại biểu; ủy thác | Delegates from fifty countries attended the meeting. | Đại biểu từ năm mươi nước dự cuộc họp. | 🎫
+delegation | /ˌdel.əˈɡeɪ.ʃən/ | n. | phái đoàn | A Japanese delegation visited the factory. | Một phái đoàn Nhật Bản thăm nhà máy. | 👥
+treaty | /ˈtriː.ti/ | n. | hiệp ước | The two countries signed a peace treaty. | Hai nước đã ký hiệp ước hòa bình. | 📜
+alliance | /əˈlaɪ.əns/ | n. | liên minh | The countries formed an alliance. | Các nước thành lập một liên minh. | 🔗
+@lesson Working together | Hợp tác
+ally | /ˈæl.aɪ/ | n. | đồng minh | Britain is a close ally of the USA. | Anh là đồng minh thân cận của Mỹ. | 🫱🏼‍🫲🏽
+coalition | /ˌkoʊ.əˈlɪʃ.ən/ | n. | liên minh (chính trị) | Two parties formed a coalition government. | Hai đảng lập chính phủ liên minh. | 🤝
+summit | /ˈsʌm.ɪt/ | n. | hội nghị thượng đỉnh; đỉnh núi | World leaders met at the summit. | Các nhà lãnh đạo thế giới gặp nhau tại hội nghị thượng đỉnh. | 🏔️
+counterpart | /ˈkaʊn.tɚ.pɑːrt/ | n. | người đồng cấp | The minister met his Japanese counterpart. | Bộ trưởng gặp người đồng cấp Nhật Bản. | 👔
+consensus | /kənˈsen.səs/ | n. | sự đồng thuận | We reached a consensus after a long meeting. | Chúng tôi đạt được đồng thuận sau cuộc họp dài. | 👍
+compromise | /ˈkɑːm.prə.maɪz/ | n., v. | sự thỏa hiệp; thỏa hiệp | Both sides had to compromise. | Cả hai bên đều phải nhượng bộ. | ⚖️
+concession | /kənˈseʃ.ən/ | n. | sự nhượng bộ; giảm giá | The company made concessions to the workers. | Công ty đã nhượng bộ công nhân. | 🎟️
+mutual | /ˈmjuː.tʃu.əl/ | adj. | lẫn nhau | Friendship is based on mutual respect. | Tình bạn dựa trên sự tôn trọng lẫn nhau. | 🔄
+@lesson People on the move | Di cư & tị nạn
+asylum | /əˈsaɪ.ləm/ | n. | sự tị nạn chính trị | They asked for asylum in Germany. | Họ xin tị nạn ở Đức. | 🛡️
+migrant | /ˈmaɪ.ɡrənt/ | n. | người di cư | Many migrant workers live in the city. | Nhiều lao động di cư sống ở thành phố. | 🧳
+migration | /maɪˈɡreɪ.ʃən/ | n. | sự di cư | The migration of birds happens every autumn. | Chim di cư vào mỗi mùa thu. | 🕊️
+exile | /ˈeɡ.zaɪl/ | n. | sự lưu đày | The king died in exile. | Nhà vua chết trong cảnh lưu đày. | 🏝️
+refuge | /ˈref.juːdʒ/ | n. | nơi trú ẩn | They took refuge in a church. | Họ trú ẩn trong một nhà thờ. | ⛪
+humanitarian | /hjuːˌmæn.əˈter.i.ən/ | adj. | nhân đạo | The UN sent humanitarian aid. | Liên Hợp Quốc gửi viện trợ nhân đạo. | 🆘
+evacuate | /ɪˈvæk.ju.eɪt/ | v. | sơ tán | People had to evacuate before the storm. | Người dân phải sơ tán trước cơn bão. | 🚨
+displace | /dɪˈspleɪs/ | v. | buộc rời bỏ nơi ở; thay thế | The floods displace thousands of families every year. | Lũ lụt khiến hàng nghìn gia đình mất nhà cửa mỗi năm. | 🌊

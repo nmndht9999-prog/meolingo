@@ -1,0 +1,151 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 13: danh từ & trạng từ còn lại)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-nouns-more | More C1 Nouns | Danh từ C1 khác | 📦 | 795548
+@lesson Making decisions | Ra quyết định
+decision-making | /dɪˈsɪʒ.ənˌmeɪ.kɪŋ/ | n. | việc ra quyết định | Students should be part of decision-making at school. | Học sinh nên được tham gia ra quyết định ở trường. | 🗳️
+dilemma | /dɪˈlem.ə/ | n. | tình thế khó xử | I'm in a dilemma: study or go out? | Tôi đang khó xử: học bài hay đi chơi? | 🤔
+caution | /ˈkɑː.ʃən/ | n. | sự thận trọng | Drive with caution in the rain. | Lái xe thận trọng khi trời mưa. | ⚠️
+clarity | /ˈkler.ə.ti/ | n. | sự rõ ràng | The teacher explained with great clarity. | Thầy giáo giải thích rất rõ ràng. | 🔍
+constraint | /kənˈstreɪnt/ | n. | sự hạn chế | Time is our biggest constraint. | Thời gian là hạn chế lớn nhất của chúng ta. | ⏳
+distinction | /dɪˈstɪŋk.ʃən/ | n. | sự phân biệt; loại giỏi | She passed the exam with distinction. | Cô ấy đỗ kỳ thi loại xuất sắc. | 🏅
+credibility | /ˌkred.əˈbɪl.ə.ti/ | n. | sự đáng tin | The scandal damaged his credibility. | Vụ bê bối làm tổn hại uy tín của ông ta. | 📉
+complexity | /kəmˈplek.sə.ti/ | n. | sự phức tạp | I didn't understand the complexity of the problem. | Tôi đã không hiểu được sự phức tạp của vấn đề. | 🕸️
+@lesson Results and remains | Kết quả & phần còn lại
+aftermath | /ˈæf.tɚ.mæθ/ | n. | hậu quả (sau thảm họa) | In the aftermath of the storm, many people had no homes. | Sau cơn bão, nhiều người không còn nhà cửa. | 🌪️
+accumulation | /əˌkjuː.mjəˈleɪ.ʃən/ | n. | sự tích tụ | The accumulation of rubbish is a problem. | Rác tích tụ là một vấn đề. | 🗑️
+correlation | /ˌkɔːr.əˈleɪ.ʃən/ | n. | mối tương quan | There is a correlation between sleep and health. | Có mối tương quan giữa giấc ngủ và sức khỏe. | 📈
+projection | /prəˈdʒek.ʃən/ | n. | dự báo; sự chiếu | Sales projections for next year are good. | Dự báo doanh số năm sau rất khả quan. | 📊
+indicator | /ˈɪn.də.keɪ.tɚ/ | n. | chỉ số, dấu hiệu; đèn xi-nhan | Use your indicator before you turn. | Bật xi-nhan trước khi rẽ. | 🚥
+remainder | /rɪˈmeɪn.dɚ/ | n. | phần còn lại | I spent the remainder of the day reading. | Tôi dành phần còn lại của ngày để đọc sách. | ➗
+remains | /rɪˈmeɪnz/ | n. | di tích; phần còn lại | We visited the remains of an old castle. | Chúng tôi thăm tàn tích của một lâu đài cổ. | 🏚️
+closure | /ˈkloʊ.ʒɚ/ | n. | sự đóng cửa | The closure of the factory left many people jobless. | Việc nhà máy đóng cửa khiến nhiều người thất nghiệp. | 🚪
+@lesson Starting and stopping | Kích hoạt & đình chỉ
+activation | /ˌæk.təˈveɪ.ʃən/ | n. | sự kích hoạt | Card activation takes a few minutes. | Kích hoạt thẻ mất vài phút. | 🔛
+adoption | /əˈdɑːp.ʃən/ | n. | sự nhận con nuôi; sự áp dụng | The adoption of new technology is fast. | Việc áp dụng công nghệ mới diễn ra nhanh. | 👪
+disruption | /dɪsˈrʌp.ʃən/ | n. | sự gián đoạn | The storm caused disruption to flights. | Cơn bão làm gián đoạn các chuyến bay. | ⚡
+substitution | /ˌsʌb.stəˈtuː.ʃən/ | n. | sự thay thế | The coach made a substitution at half-time. | Huấn luyện viên thay người ở giờ nghỉ giữa hiệp. | 🔄
+suspension | /səˈspen.ʃən/ | n. | sự đình chỉ | He got a two-match suspension. | Anh ấy bị treo giò hai trận. | ⏸️
+execution | /ˌek.səˈkjuː.ʃən/ | n. | sự thực hiện; sự hành quyết | The idea was good but the execution was poor. | Ý tưởng hay nhưng thực hiện kém. | ▶️
+inspection | /ɪnˈspek.ʃən/ | n. | sự kiểm tra | The car needs a safety inspection. | Xe cần kiểm định an toàn. | 🔍
+manipulation | /məˌnɪp.jəˈleɪ.ʃən/ | n. | sự thao túng; sự chỉnh sửa | Photo manipulation is easy with modern apps. | Chỉnh sửa ảnh rất dễ với ứng dụng hiện đại. | 🖼️
+@lesson Office words | Từ ngữ văn phòng
+accordance | /əˈkɔːr.dəns/ | n. | (in accordance with) theo đúng | Please act in accordance with the rules. | Vui lòng hành động theo đúng quy định. | 📏
+behalf | /bɪˈhæf/ | n. | (on behalf of) thay mặt | I'm writing on behalf of my mother. | Tôi viết thay mặt mẹ tôi. | ✍️
+memo | /ˈmem.oʊ/ | n. | bản ghi nhớ | The boss sent a memo to all staff. | Sếp gửi bản ghi nhớ cho toàn bộ nhân viên. | 📝
+listing | /ˈlɪs.tɪŋ/ | n. | danh sách; mục đăng (rao vặt) | Check the TV listings for tonight. | Xem lịch phát sóng tối nay. | 📋
+query | /ˈkwɪr.i/ | n. | câu hỏi, thắc mắc | Please send your query by email. | Vui lòng gửi thắc mắc của bạn qua email. | ❓
+follow-up | /ˈfɑː.loʊ.ʌp/ | n. | sự theo dõi tiếp; lần tái khám | You need a follow-up appointment next week. | Tuần sau bạn cần tái khám. | 🔁
+subscription | /səbˈskrɪp.ʃən/ | n. | sự đăng ký (trả phí) | I have a subscription to a music app. | Tôi đăng ký trả phí một ứng dụng nghe nhạc. | 💳
+subscriber | /səbˈskraɪ.bɚ/ | n. | người đăng ký | The channel has a million subscribers. | Kênh có một triệu người đăng ký. | 🔔
+@lesson Home and life | Nhà ở & đời sống
+residence | /ˈrez.ə.dəns/ | n. | nơi cư trú | The palace was the king's residence. | Cung điện là nơi ở của nhà vua. | 🏰
+settlement | /ˈset.əl.mənt/ | n. | khu định cư; sự dàn xếp | They reached a settlement after a long dispute. | Họ đạt được thỏa thuận sau một cuộc tranh chấp dài. | 🤝
+hospitality | /ˌhɑː.spɪˈtæl.ə.ti/ | n. | lòng hiếu khách; ngành dịch vụ khách sạn | Thank you for your kind hospitality. | Cảm ơn lòng hiếu khách của bạn. | 🏨
+tuition | /tuːˈɪʃ.ən/ | n. | học phí; sự dạy kèm | University tuition is getting more expensive. | Học phí đại học ngày càng đắt. | 🎓
+literacy | /ˈlɪt.ɚ.ə.si/ | n. | khả năng đọc viết | The literacy rate in Vietnam is high. | Tỉ lệ biết chữ ở Việt Nam cao. | 📖
+autonomy | /ɑːˈtɑː.nə.mi/ | n. | quyền tự chủ | Teenagers want more autonomy. | Thanh thiếu niên muốn được tự chủ hơn. | 🗝️
+sexuality | /ˌsek.ʃuˈæl.ə.ti/ | n. | xu hướng tính dục | Everyone deserves respect, whatever their sexuality. | Ai cũng xứng đáng được tôn trọng, dù xu hướng tính dục thế nào. | 🏳️‍🌈
+sake | /seɪk/ | n. | (for the sake of) vì lợi ích của | Stop smoking for the sake of your health. | Hãy bỏ thuốc vì sức khỏe của bạn. | ❤️
+@lesson Looking and appearance | Nhìn & bề ngoài
+gaze | /ɡeɪz/ | n., v. | cái nhìn chăm chú; nhìn chằm chằm | She sat and watched the sea with a calm gaze. | Cô ấy ngồi ngắm biển với ánh mắt bình thản. | 👀
+glimpse | /ɡlɪmps/ | n. | cái nhìn thoáng qua | I caught a glimpse of the singer. | Tôi thoáng thấy ca sĩ. | 👁️
+backdrop | /ˈbæk.drɑːp/ | n. | phông nền, bối cảnh | The mountains made a beautiful backdrop for the photos. | Núi non là phông nền tuyệt đẹp cho những bức ảnh. | 🏔️
+layout | /ˈleɪ.aʊt/ | n. | cách bố trí | I like the layout of your flat. | Tôi thích cách bố trí căn hộ của bạn. | 📐
+composition | /ˌkɑːm.pəˈzɪʃ.ən/ | n. | thành phần; bố cục; tác phẩm | The composition of the photo is excellent. | Bố cục bức ảnh rất tuyệt. | 🖼️
+texture | /ˈteks.tʃɚ/ | n. | kết cấu, cảm giác bề mặt | The cake has a soft texture. | Bánh có độ mềm mịn. | 🍰
+width | /wɪdθ/ | n. | chiều rộng | What is the width of the door? | Cánh cửa rộng bao nhiêu? | ↔️
+rear | /rɪr/ | n., adj. | phía sau | Please use the rear door. | Vui lòng dùng cửa sau. | 🔙
+@lesson Equipment | Thiết bị
+gear | /ɡɪr/ | n. | đồ nghề; số (xe) | Bring your camping gear. | Mang theo đồ cắm trại. | 🎒
+machinery | /məˈʃiː.nɚ.i/ | n. | máy móc | The factory bought new machinery. | Nhà máy mua máy móc mới. | ⚙️
+carriage | /ˈker.ɪdʒ/ | n. | toa tàu; xe ngựa | Our seats are in the third carriage. | Chỗ ngồi của chúng tôi ở toa thứ ba. | 🚃
+fixture | /ˈfɪks.tʃɚ/ | n. | đồ cố định (trong nhà); trận đấu đã lên lịch | The price includes all fixtures and fittings. | Giá đã gồm toàn bộ đồ đạc cố định. | 🚿
+pad | /pæd/ | n. | tập giấy; miếng đệm | Write it down on the note pad. | Ghi vào tập giấy nhớ. | 🗒️
+patch | /pætʃ/ | n. | mảnh vá; mảng | There is a patch of ice on the road. | Có một mảng băng trên đường. | 🩹
+pole | /poʊl/ | n. | cột; cực (Trái Đất) | The flag is on top of a tall pole. | Lá cờ ở trên đỉnh một cột cao. | 🚩
+thread | /θred/ | n. | sợi chỉ; luồng (thảo luận) | I need a needle and thread. | Tôi cần kim và chỉ. | 🧵
+@lesson Sounds and sensations | Âm thanh & cảm giác
+bang | /bæŋ/ | n. | tiếng nổ lớn | We heard a loud bang. | Chúng tôi nghe thấy một tiếng nổ lớn. | 💥
+buzz | /bʌz/ | n., v. | tiếng vo ve; sự náo nhiệt | I love the buzz of the city at night. | Tôi thích sự náo nhiệt của thành phố về đêm. | 🐝
+chill | /tʃɪl/ | n., v. | cái lạnh; làm lạnh | There's a chill in the air this morning. | Sáng nay không khí se lạnh. | 🥶
+charm | /tʃɑːrm/ | n. | sức quyến rũ | The old town has a lot of charm. | Phố cổ có nhiều nét quyến rũ. | ✨
+spark | /spɑːrk/ | n., v. | tia lửa; khơi dậy | A good teacher can spark a love of learning. | Một giáo viên giỏi có thể khơi dậy niềm yêu thích học tập. | ⚡
+stimulus | /ˈstɪm.jə.ləs/ | n. | sự kích thích | The new park was a stimulus for local business. | Công viên mới là động lực cho kinh doanh địa phương. | 🚀
+gut | /ɡʌt/ | n. | ruột; trực giác | My gut feeling says no. | Linh cảm của tôi nói là không. | 🫃
+grip | /ɡrɪp/ | n., v. | sự nắm chặt; nắm chặt | Keep a firm grip on the rope. | Nắm chặt sợi dây. | ✊
+@lesson Places and paths | Địa điểm & lối đi
+pit | /pɪt/ | n. | hố | They dug a deep pit. | Họ đào một cái hố sâu. | 🕳️
+lap | /læp/ | n. | lòng (khi ngồi); vòng (đua) | The cat sat on my lap. | Con mèo ngồi trong lòng tôi. | 🐈
+loop | /luːp/ | n. | vòng; vòng lặp | The bus goes around the lake in a loop. | Xe buýt chạy vòng quanh hồ. | 🔁
+trail | /treɪl/ | n. | đường mòn; dấu vết | We walked along a mountain trail. | Chúng tôi đi bộ theo con đường mòn trên núi. | 🥾
+slot | /slɑːt/ | n. | khe; khung giờ | Put a coin in the slot. | Bỏ đồng xu vào khe. | 🪙
+utility | /juːˈtɪl.ə.ti/ | n. | tiện ích (điện, nước) | Water is a basic utility. | Nước là một tiện ích thiết yếu. | 💡
+toll | /toʊl/ | n. | phí cầu đường; thiệt hại | We paid a toll to use the highway. | Chúng tôi trả phí để đi đường cao tốc. | 🛣️
+set-up | /ˈset.ʌp/ | n. | cách sắp đặt; sự gài bẫy | I like the set-up of your office. | Tôi thích cách bố trí văn phòng của bạn. | 🖥️
+@lesson Stories | Truyện kể
+pirate | /ˈpaɪ.rət/ | n. | cướp biển | The pirates hid their gold on an island. | Bọn cướp biển giấu vàng trên một hòn đảo. | 🏴‍☠️
+quest | /kwest/ | n. | cuộc tìm kiếm | The story is about a quest for a magic sword. | Câu chuyện kể về cuộc tìm kiếm thanh gươm thần. | 🗺️
+revenge | /rɪˈvendʒ/ | n. | sự trả thù | The film is about a man who wants revenge. | Bộ phim kể về một người đàn ông muốn trả thù. | 😠
+rumour | /ˈruː.mɚ/ | n. | tin đồn | Don't believe every rumour you hear. | Đừng tin mọi tin đồn bạn nghe được. | 🗣️
+deed | /diːd/ | n. | việc làm; giấy tờ nhà đất | Try to do a good deed every day. | Hãy cố làm một việc tốt mỗi ngày. | 🤲
+nonsense | /ˈnɑːn.sens/ | n. | điều vô lý | That's complete nonsense! | Thật là vô lý hết sức! | 🙄
+offering | /ˈɑː.fɚ.ɪŋ/ | n. | lễ vật; sản phẩm đưa ra | People bring offerings of fruit to the pagoda. | Người ta mang hoa quả lên chùa làm lễ vật. | 🍊
+vice | /vaɪs/ | n. | thói xấu; phó (chức vụ) | She is the vice president of the club. | Cô ấy là phó chủ tịch câu lạc bộ. | 🥈
+@lesson Other useful nouns | Danh từ hữu ích khác
+blend | /blend/ | n., v. | sự pha trộn; trộn | The coffee is a blend of two kinds of beans. | Cà phê là sự pha trộn của hai loại hạt. | ☕
+bout | /baʊt/ | n. | cơn (bệnh); trận (đấu) | I had a bad bout of flu last week. | Tuần trước tôi bị một trận cúm nặng. | 🤒
+buck | /bʌk/ | n. | đô la (thân mật) | Can you lend me ten bucks? | Cho tôi mượn mười đô được không? | 💵
+buffer | /ˈbʌf.ɚ/ | n. | vùng đệm | The trees act as a buffer against the noise. | Hàng cây đóng vai trò vùng đệm chắn tiếng ồn. | 🌳
+burden | /ˈbɝː.dən/ | n. | gánh nặng | I don't want to be a burden to my children. | Tôi không muốn là gánh nặng cho con cái. | 🎒
+midst | /mɪdst/ | n. | giữa (lúc, nơi) | We are in the midst of exams. | Chúng tôi đang giữa mùa thi. | ⏳
+resistance | /rɪˈzɪs.təns/ | n. | sự kháng cự; sức đề kháng | There was resistance to the new rules. | Quy định mới gặp sự phản đối. | 🛡️
+tobacco | /təˈbæk.oʊ/ | n. | thuốc lá (sợi) | Tobacco is bad for your health. | Thuốc lá có hại cho sức khỏe. | 🚭
+
+@topic c1-adverbs | C1 Adverbs & Linkers | Trạng từ & từ nối C1 | 🔗 | 2F80ED
+@lesson The speaker's view | Quan điểm người nói
+arguably | /ˈɑːrɡ.ju.ə.bli/ | adv. | có thể nói là | Pho is arguably Vietnam's most famous dish. | Có thể nói phở là món nổi tiếng nhất Việt Nam. | 🍜
+frankly | /ˈfræŋk.li/ | adv. | thẳng thắn mà nói | Frankly, I don't like the plan. | Nói thẳng ra, tôi không thích kế hoạch này. | 🗣️
+ironically | /aɪˈrɑː.nɪ.kli/ | adv. | trớ trêu thay | Ironically, the fire started in the fire station. | Trớ trêu thay, đám cháy lại bắt đầu từ trạm cứu hỏa. | 🙃
+presumably | /prɪˈzuː.mə.bli/ | adv. | có lẽ, chắc là | Presumably, he forgot about the meeting. | Chắc là anh ấy quên cuộc họp. | 🤔
+supposedly | /səˈpoʊ.zɪd.li/ | adv. | được cho là | This tea is supposedly good for sleep. | Loại trà này được cho là tốt cho giấc ngủ. | 🍵
+seemingly | /ˈsiː.mɪŋ.li/ | adv. | có vẻ như | It was a seemingly easy question. | Đó là một câu hỏi tưởng chừng dễ. | 🧐
+reportedly | /rɪˈpɔːr.tɪd.li/ | adv. | theo báo cáo, nghe nói | The singer is reportedly getting married. | Nghe nói ca sĩ sắp kết hôn. | 📰
+undoubtedly | /ʌnˈdaʊ.tɪd.li/ | adv. | chắc chắn, không còn nghi ngờ gì | She is undoubtedly the best player. | Cô ấy chắc chắn là cầu thủ giỏi nhất. | 💯
+@lesson Only and completely | Chỉ & hoàn toàn
+merely | /ˈmɪr.li/ | adv. | chỉ, đơn thuần | I was merely asking a question. | Tôi chỉ hỏi một câu thôi. | ☝️
+purely | /ˈpjʊr.li/ | adv. | thuần túy, hoàn toàn | We met purely by chance. | Chúng tôi gặp nhau hoàn toàn tình cờ. | 🍀
+solely | /ˈsoʊl.li/ | adv. | duy nhất, chỉ | The money is solely for food. | Số tiền chỉ dùng để mua thức ăn. | 1️⃣
+exclusively | /ɪkˈskluː.sɪv.li/ | adv. | độc quyền, chỉ riêng | The product is sold exclusively online. | Sản phẩm chỉ bán trên mạng. | 🔐
+wholly | /ˈhoʊl.li/ | adv. | hoàn toàn | I'm not wholly convinced. | Tôi chưa hoàn toàn bị thuyết phục. | 💯
+utterly | /ˈʌt.ɚ.li/ | adv. | hoàn toàn, cực kỳ | I was utterly exhausted. | Tôi mệt rã rời. | 😩
+overly | /ˈoʊ.vɚ.li/ | adv. | quá mức | Don't be overly worried. | Đừng lo lắng quá mức. | 😰
+partially | /ˈpɑːr.ʃəl.i/ | adv. | một phần | The road is partially closed. | Con đường bị chặn một phần. | 🚧
+@lesson Linking ideas | Nối ý
+accordingly | /əˈkɔːr.dɪŋ.li/ | adv. | theo đó, phù hợp | The weather changed, so we changed our plans accordingly. | Thời tiết thay đổi nên chúng tôi đổi kế hoạch cho phù hợp. | 🔄
+albeit | /ɑːlˈbiː.ɪt/ | conj. | mặc dù | He agreed, albeit unwillingly. | Anh ấy đồng ý, dù không mấy sẵn lòng. | 🤷
+nonetheless | /ˌnʌn.ðəˈles/ | adv. | tuy nhiên | The test was hard; nonetheless, she passed. | Bài thi khó; tuy vậy cô ấy vẫn đỗ. | ✅
+regardless | /rɪˈɡɑːrd.ləs/ | adv. | bất kể | We will go regardless of the weather. | Chúng tôi sẽ đi bất kể thời tiết thế nào. | ☔
+thereby | /ˌðerˈbaɪ/ | adv. | nhờ đó, bằng cách đó | He exercised every day, thereby losing ten kilos. | Anh ấy tập thể dục mỗi ngày, nhờ đó giảm được mười cân. | ➡️
+thereafter | /ˌðerˈæf.tɚ/ | adv. | sau đó | She moved to Hanoi and soon thereafter found a job. | Cô ấy chuyển đến Hà Nội và ngay sau đó tìm được việc. | ⏭️
+namely | /ˈneɪm.li/ | adv. | cụ thể là | Two students were late, namely Lan and Minh. | Hai học sinh đến muộn, cụ thể là Lan và Minh. | 👉
+notably | /ˈnoʊ.tə.bli/ | adv. | đáng chú ý là | Many cities, notably Hanoi, have bad air pollution. | Nhiều thành phố, đáng chú ý là Hà Nội, bị ô nhiễm không khí nặng. | 📌
+@lesson Time and manner | Thời gian & cách thức
+continually | /kənˈtɪn.ju.ə.li/ | adv. | liên tục, lặp đi lặp lại | He is continually late for class. | Cậu ấy liên tục đi học muộn. | 🔁
+simultaneously | /ˌsaɪ.məlˈteɪ.ni.əs.li/ | adv. | đồng thời | Two things happened simultaneously. | Hai việc xảy ra cùng một lúc. | ⏱️
+presently | /ˈprez.ənt.li/ | adv. | hiện nay; chẳng bao lâu | The manager is presently on holiday. | Hiện quản lý đang đi nghỉ. | 🏖️
+meantime | /ˈmiːn.taɪm/ | n. | (in the meantime) trong lúc đó | Dinner will be ready soon. In the meantime, have a drink. | Bữa tối sắp xong. Trong lúc chờ, uống chút gì đi. | ⏳
+readily | /ˈred.əl.i/ | adv. | dễ dàng; sẵn lòng | Fresh fruit is readily available at the market. | Trái cây tươi có sẵn ở chợ. | 🍎
+freely | /ˈfriː.li/ | adv. | tự do; thoải mái | You can speak freely here. | Ở đây bạn cứ nói thoải mái. | 🕊️
+substantially | /səbˈstæn.ʃəl.i/ | adv. | đáng kể | Prices have increased substantially. | Giá cả đã tăng đáng kể. | 📈
+predominantly | /prɪˈdɑː.mə.nənt.li/ | adv. | chủ yếu | The workers are predominantly young women. | Công nhân chủ yếu là phụ nữ trẻ. | 👩
+@lesson Little linking words | Từ nối nhỏ
+alongside | /əˌlɔːŋˈsaɪd/ | prep., adv. | bên cạnh; cùng với | She worked alongside famous scientists. | Cô ấy làm việc cùng các nhà khoa học nổi tiếng. | 🤝
+amid | /əˈmɪd/ | prep. | giữa (bối cảnh) | The festival went ahead amid heavy rain. | Lễ hội vẫn diễn ra giữa trời mưa to. | 🌧️
+beneath | /bɪˈniːθ/ | prep. | bên dưới | The cat is sleeping beneath the table. | Con mèo đang ngủ dưới gầm bàn. | 🐈
+forth | /fɔːrθ/ | adv. | về phía trước; (back and forth) qua lại | He walked back and forth in the room. | Anh ấy đi đi lại lại trong phòng. | ↔️
+versus | /ˈvɝː.səs/ | prep. | đấu với | Tonight's match is Vietnam versus Thailand. | Trận đấu tối nay là Việt Nam gặp Thái Lan. | ⚽
+whatsoever | /ˌwɑːt.soʊˈev.ɚ/ | adv. | (nhấn mạnh phủ định) chút nào | I have no idea whatsoever. | Tôi chẳng biết gì cả. | 🤷
+respectively | /rɪˈspek.tɪv.li/ | adv. | lần lượt, tương ứng | Lan and Nam are 10 and 12 respectively. | Lan và Nam lần lượt 10 và 12 tuổi. | 🔢
+thankfully | /ˈθæŋk.fəl.i/ | adv. | may thay | Thankfully, nobody was hurt. | May thay, không ai bị thương. | 🙏

@@ -1,0 +1,115 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 5: thiên nhiên & nông nghiệp, nghệ thuật & truyền thông, giải trí)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-land | Land & Nature | Đất đai & thiên nhiên | 🌾 | 2E7D32
+@lesson Farming | Nông nghiệp
+agricultural | /ˌæɡ.rəˈkʌl.tʃɚ.əl/ | adj. | (thuộc) nông nghiệp | Vietnam exports many agricultural products. | Việt Nam xuất khẩu nhiều nông sản. | 🚜
+cultivate | /ˈkʌl.tə.veɪt/ | v. | canh tác; trau dồi | Farmers in Da Lat cultivate flowers and vegetables. | Nông dân Đà Lạt trồng hoa và rau. | 🌷
+harvest | /ˈhɑːr.vɪst/ | n., v. | vụ thu hoạch; thu hoạch | The rice harvest is in October. | Vụ thu hoạch lúa vào tháng Mười. | 🌾
+cattle | /ˈkæt.əl/ | n. | gia súc (trâu bò) | The farmer has fifty cattle. | Người nông dân có năm mươi con bò. | 🐄
+breed | /briːd/ | n., v. | giống (vật nuôi); sinh sản, nhân giống | What breed of dog is that? | Con chó đó giống gì? | 🐕
+acre | /ˈeɪ.kɚ/ | n. | mẫu Anh (khoảng 4.000 m²) | The farm covers fifty acres. | Trang trại rộng năm mươi mẫu Anh. | 📐
+timber | /ˈtɪm.bɚ/ | n. | gỗ (xây dựng) | The house is built of timber. | Ngôi nhà được xây bằng gỗ. | 🪵
+weed | /wiːd/ | n. | cỏ dại | I spent the morning pulling weeds in the garden. | Tôi dành cả buổi sáng nhổ cỏ dại trong vườn. | 🌿
+@lesson Water and land | Sông nước & đất liền
+pond | /pɑːnd/ | n. | cái ao | There are fish in the pond. | Trong ao có cá. | 🐟
+tide | /taɪd/ | n. | thủy triều | The tide comes in twice a day. | Thủy triều lên hai lần một ngày. | 🌊
+terrain | /təˈreɪn/ | n. | địa hình | The terrain in the north is very hilly. | Địa hình miền Bắc nhiều đồi núi. | ⛰️
+mainland | /ˈmeɪn.lænd/ | n. | đất liền | The ferry goes from the island to the mainland. | Phà đi từ đảo vào đất liền. | ⛴️
+offshore | /ˌɑːfˈʃɔːr/ | adj., adv. | ngoài khơi | There is an offshore wind farm in Bac Lieu. | Bạc Liêu có trang trại điện gió ngoài khơi. | 🌬️
+coastal | /ˈkoʊ.stəl/ | adj. | ven biển | Nha Trang is a coastal city. | Nha Trang là một thành phố ven biển. | 🏖️
+marine | /məˈriːn/ | adj. | (thuộc) biển | Plastic kills marine animals. | Nhựa giết chết sinh vật biển. | 🐳
+dam | /dæm/ | n. | đập nước | The dam provides electricity for the region. | Con đập cung cấp điện cho cả vùng. | 🏞️
+@lesson Animals and the environment | Động vật & môi trường
+predator | /ˈpred.ə.tɚ/ | n. | thú săn mồi | Tigers are dangerous predators. | Hổ là loài săn mồi nguy hiểm. | 🐅
+prey | /preɪ/ | n. | con mồi | The eagle caught its prey. | Con đại bàng bắt được con mồi. | 🦅
+nest | /nest/ | n. | tổ (chim) | There is a bird's nest in the tree. | Trên cây có một cái tổ chim. | 🪺
+beast | /biːst/ | n. | con thú | The beast in the story was really a prince. | Con quái thú trong truyện thực ra là một hoàng tử. | 🦁
+ecological | /ˌiː.kəˈlɑː.dʒɪ.kəl/ | adj. | (thuộc) sinh thái | The oil spill was an ecological disaster. | Vụ tràn dầu là một thảm họa sinh thái. | 🌿
+sustainability | /səˌsteɪ.nəˈbɪl.ə.ti/ | n. | tính bền vững | The company cares about sustainability. | Công ty quan tâm đến phát triển bền vững. | ♻️
+wildfire | /ˈwaɪld.faɪr/ | n. | cháy rừng | The wildfire destroyed many homes. | Cháy rừng thiêu rụi nhiều ngôi nhà. | 🔥
+conserve | /kənˈsɝːv/ | v. | bảo tồn; tiết kiệm | Turn off the lights to conserve energy. | Tắt đèn để tiết kiệm năng lượng. | 💡
+@lesson Industry and weather | Công nghiệp & thời tiết
+mining | /ˈmaɪ.nɪŋ/ | n. | ngành khai mỏ | Coal mining is dangerous work. | Khai thác than là công việc nguy hiểm. | ⛏️
+pipeline | /ˈpaɪp.laɪn/ | n. | đường ống | The gas pipeline runs under the sea. | Đường ống dẫn khí chạy dưới đáy biển. | 🛢️
+mill | /mɪl/ | n. | nhà máy xay; cối xay | The old rice mill is now a café. | Nhà máy xay lúa cũ giờ là quán cà phê. | 🏭
+drain | /dreɪn/ | n., v. | cống; làm cạn | Rain water flows into the drain. | Nước mưa chảy vào cống. | 🕳️
+debris | /dəˈbriː/ | n. | mảnh vỡ, đống đổ nát | The street was full of debris after the storm. | Sau cơn bão, đường phố đầy mảnh vỡ. | 🧱
+ash | /æʃ/ | n. | tro | The volcano covered the town in ash. | Núi lửa phủ tro lên thị trấn. | 🌋
+blaze | /bleɪz/ | n. | đám cháy lớn | Firefighters fought the blaze for hours. | Lính cứu hỏa chiến đấu với đám cháy hàng giờ. | 🔥
+hail | /heɪl/ | n. | mưa đá | Hail damaged the crops. | Mưa đá làm hỏng mùa màng. | 🌨️
+@lesson Light, places and heritage | Bầu trời, địa danh & di sản
+dawn | /dɑːn/ | n. | bình minh | We left at dawn to see the sunrise. | Chúng tôi đi từ tờ mờ sáng để ngắm mặt trời mọc. | 🌅
+noon | /nuːn/ | n. | buổi trưa | The shop closes at noon. | Cửa hàng đóng cửa lúc giữa trưa. | 🕛
+horizon | /həˈraɪ.zən/ | n. | đường chân trời | A ship appeared on the horizon. | Một con tàu xuất hiện ở đường chân trời. | 🌄
+landmark | /ˈlænd.mɑːrk/ | n. | địa danh, cột mốc | The Long Bien Bridge is a famous landmark. | Cầu Long Biên là một địa danh nổi tiếng. | 🌉
+heritage | /ˈher.ə.tɪdʒ/ | n. | di sản | Hue is a World Heritage Site. | Huế là Di sản Thế giới. | 🏯
+scattered | /ˈskæt.ɚd/ | adj. | rải rác | Toys were scattered all over the floor. | Đồ chơi vương vãi khắp sàn nhà. | 🧸
+dense | /dens/ | adj. | dày đặc, rậm rạp | The jungle is very dense. | Khu rừng rất rậm rạp. | 🌳
+vibrant | /ˈvaɪ.brənt/ | adj. | sôi động; rực rỡ | Ho Chi Minh City is a vibrant city. | TP. Hồ Chí Minh là một thành phố sôi động. | 🎉
+
+@topic c1-arts | Arts & Media | Nghệ thuật & truyền thông | 🎭 | 9B59B6
+@lesson Visual arts | Nghệ thuật thị giác
+aesthetic | /esˈθet.ɪk/ | adj., n. | (thuộc) thẩm mỹ | The building has great aesthetic value. | Tòa nhà có giá trị thẩm mỹ cao. | 🖼️
+architectural | /ˌɑːr.kəˈtek.tʃɚ.əl/ | adj. | (thuộc) kiến trúc | Hoi An is famous for its architectural beauty. | Hội An nổi tiếng với vẻ đẹp kiến trúc. | 🏛️
+canvas | /ˈkæn.vəs/ | n. | vải bạt; tranh sơn dầu | The artist painted on canvas. | Họa sĩ vẽ trên vải. | 🎨
+sketch | /sketʃ/ | n., v. | bản phác thảo; phác họa | She drew a quick sketch of the bridge. | Cô ấy phác nhanh hình cây cầu. | ✏️
+portray | /pɔːrˈtreɪ/ | v. | khắc họa, miêu tả | The film tries to portray life in the countryside. | Bộ phim cố gắng khắc họa cuộc sống nông thôn. | 🎬
+depict | /dɪˈpɪkt/ | v. | mô tả, vẽ | The painting will depict a market scene. | Bức tranh sẽ vẽ một cảnh chợ. | 🖌️
+imagery | /ˈɪm.ɪ.dʒri/ | n. | hình ảnh (trong văn, nghệ thuật) | The poem is full of beautiful imagery. | Bài thơ đầy những hình ảnh đẹp. | 🌸
+spectacle | /ˈspek.tə.kəl/ | n. | cảnh tượng ngoạn mục | The fireworks were a wonderful spectacle. | Màn pháo hoa là một cảnh tượng tuyệt vời. | 🎆
+@lesson Film and TV | Phim ảnh & truyền hình
+sequel | /ˈsiː.kwəl/ | n. | phần tiếp theo | The sequel was better than the first film. | Phần tiếp theo hay hơn phim đầu. | 2️⃣
+serial | /ˈsɪr.i.əl/ | n., adj. | phim nhiều tập; nối tiếp | My mum watches a TV serial every evening. | Mẹ tôi xem phim truyền hình dài tập mỗi tối. | 📺
+trailer | /ˈtreɪ.lɚ/ | n. | đoạn giới thiệu phim; rơ-moóc | Have you seen the trailer for the new film? | Bạn đã xem trailer phim mới chưa? | 🎞️
+footage | /ˈfʊt.ɪdʒ/ | n. | đoạn phim (quay được) | The police checked the camera footage. | Cảnh sát kiểm tra đoạn phim từ camera. | 📹
+film-maker | /ˈfɪlmˌmeɪ.kɚ/ | n. | nhà làm phim | He is a young Vietnamese film-maker. | Anh ấy là một nhà làm phim trẻ người Việt. | 🎥
+debut | /deɪˈbjuː/ | n. | buổi ra mắt đầu tiên | The singer made her debut at sixteen. | Ca sĩ ra mắt năm mười sáu tuổi. | 🌟
+comeback | /ˈkʌm.bæk/ | n. | sự trở lại | The band made a comeback after ten years. | Ban nhạc trở lại sau mười năm. | 🔙
+spotlight | /ˈspɑːt.laɪt/ | n. | đèn sân khấu; sự chú ý | She loves being in the spotlight. | Cô ấy thích được chú ý. | 🔦
+@lesson Writing and records | Viết & lưu trữ
+memoir | /ˈmem.wɑːr/ | n. | hồi ký | The general wrote a memoir about the war. | Vị tướng viết hồi ký về chiến tranh. | 📖
+biography | /baɪˈɑː.ɡrə.fi/ | n. | tiểu sử | I'm reading a biography of Steve Jobs. | Tôi đang đọc tiểu sử của Steve Jobs. | 📘
+verse | /vɝːs/ | n. | khổ thơ; lời bài hát | Sing the first verse again. | Hát lại đoạn đầu đi. | 🎶
+archive | /ˈɑːr.kaɪv/ | n. | kho lưu trữ | The library keeps an archive of old newspapers. | Thư viện lưu trữ báo cũ. | 🗄️
+documentation | /ˌdɑː.kjə.menˈteɪ.ʃən/ | n. | tài liệu, giấy tờ | You need documentation to prove your age. | Bạn cần giấy tờ để chứng minh tuổi. | 📂
+transcript | /ˈtræn.skrɪpt/ | n. | bản ghi chép lời nói; bảng điểm | Read the transcript of the podcast. | Đọc bản ghi lời của podcast. | 📝
+newsletter | /ˈnuːzˌlet.ɚ/ | n. | bản tin | Sign up for our monthly newsletter. | Đăng ký nhận bản tin hằng tháng của chúng tôi. | 📰
+columnist | /ˈkɑː.ləm.nɪst/ | n. | người phụ trách chuyên mục báo | She is a food columnist for a newspaper. | Cô ấy phụ trách chuyên mục ẩm thực cho một tờ báo. | ✍️
+@lesson News and music | Bình luận & âm nhạc
+commentary | /ˈkɑː.mən.ter.i/ | n. | lời bình luận | We listened to the football commentary on the radio. | Chúng tôi nghe bình luận bóng đá trên radio. | 🎙️
+commentator | /ˈkɑː.mən.teɪ.tɚ/ | n. | bình luận viên | The commentator got very excited. | Bình luận viên rất phấn khích. | 🗣️
+correspondent | /ˌkɔːr.əˈspɑːn.dənt/ | n. | phóng viên thường trú | She is the BBC's correspondent in Hanoi. | Bà ấy là phóng viên thường trú của BBC tại Hà Nội. | 📡
+melody | /ˈmel.ə.di/ | n. | giai điệu | The song has a beautiful melody. | Bài hát có giai điệu đẹp. | 🎵
+bass | /beɪs/ | n. | đàn bass; giọng trầm | He plays bass in a rock band. | Anh ấy chơi bass trong một ban nhạc rock. | 🎸
+horn | /hɔːrn/ | n. | sừng; còi xe; kèn | The driver blew his horn. | Tài xế bấm còi. | 📯
+solo | /ˈsoʊ.loʊ/ | n., adj. | đơn ca, độc tấu; một mình | She sang a solo at the concert. | Cô ấy hát đơn ca trong buổi hòa nhạc. | 🎤
+duo | /ˈduː.oʊ/ | n. | cặp đôi (biểu diễn) | The comedy duo made everyone laugh. | Cặp đôi hài làm mọi người cười. | 👯
+@lesson Competing and performing | Thi đấu & biểu diễn
+trio | /ˈtriː.oʊ/ | n. | bộ ba | A jazz trio played at the café. | Một nhóm ba người chơi nhạc jazz ở quán cà phê. | 🎷
+line-up | /ˈlaɪn.ʌp/ | n. | đội hình; danh sách nghệ sĩ | The festival has a great line-up this year. | Lễ hội năm nay có dàn nghệ sĩ tuyệt vời. | 📋
+arena | /əˈriː.nə/ | n. | đấu trường, nhà thi đấu | The concert was held in a huge arena. | Buổi hòa nhạc diễn ra ở một nhà thi đấu khổng lồ. | 🏟️
+trophy | /ˈtroʊ.fi/ | n. | cúp | The captain lifted the trophy. | Đội trưởng nâng cao chiếc cúp. | 🏆
+amateur | /ˈæm.ə.tʃɚ/ | adj., n. | nghiệp dư | He is an amateur photographer. | Anh ấy là nhiếp ảnh gia nghiệp dư. | 📷
+contender | /kənˈten.dɚ/ | n. | ứng cử viên, đối thủ | She is a strong contender for the gold medal. | Cô ấy là ứng viên nặng ký cho huy chương vàng. | 🥇
+tribute | /ˈtrɪb.juːt/ | n. | sự tưởng nhớ, tôn vinh | The concert was a tribute to Trinh Cong Son. | Buổi hòa nhạc nhằm tưởng nhớ Trịnh Công Sơn. | 🌹
+cocktail | /ˈkɑːk.teɪl/ | n. | cốc-tai | We had a cocktail by the pool. | Chúng tôi uống cốc-tai bên hồ bơi. | 🍹
+@lesson Fame | Danh tiếng
+legendary | /ˈledʒ.ən.der.i/ | adj. | huyền thoại | He is a legendary football player. | Ông ấy là một cầu thủ huyền thoại. | 🌟
+renowned | /rɪˈnaʊnd/ | adj. | nổi tiếng, lừng danh | The chef is renowned for his pho. | Đầu bếp nổi tiếng với món phở. | 🍜
+prestigious | /presˈtɪdʒ.əs/ | adj. | có uy tín, danh giá | She studied at a prestigious university. | Cô ấy học ở một trường đại học danh giá. | 🎓
+notable | /ˈnoʊ.tə.bəl/ | adj. | đáng chú ý | There are some notable buildings in the old town. | Phố cổ có một số tòa nhà đáng chú ý. | 📌
+high-profile | /ˌhaɪˈproʊ.faɪl/ | adj. | được chú ý nhiều | It was a high-profile case. | Đó là một vụ án được dư luận chú ý. | 📸
+notorious | /noʊˈtɔːr.i.əs/ | adj. | khét tiếng | This road is notorious for traffic jams. | Con đường này nổi tiếng vì hay kẹt xe. | 🚦
+infamous | /ˈɪn.fə.məs/ | adj. | tai tiếng | The prison is infamous for its cruelty. | Nhà tù nổi tiếng tàn ác. | 👎
+festive | /ˈfes.tɪv/ | adj. | (thuộc) lễ hội, vui vẻ | The streets have a festive atmosphere at Tet. | Phố phường rộn ràng không khí lễ hội dịp Tết. | 🏮
+@lesson Free time and friends | Giải trí & bạn bè
+casino | /kəˈsiː.noʊ/ | n. | sòng bạc | The hotel has a casino. | Khách sạn có sòng bạc. | 🎰
+gambling | /ˈɡæm.blɪŋ/ | n. | cờ bạc | Gambling can ruin families. | Cờ bạc có thể làm tan nát gia đình. | 🎲
+outing | /ˈaʊ.tɪŋ/ | n. | chuyến đi chơi | The class went on an outing to the zoo. | Cả lớp đi chơi sở thú. | 🚌
+gathering | /ˈɡæð.ɚ.ɪŋ/ | n. | buổi họp mặt | We have a family gathering every Tet. | Tết nào gia đình tôi cũng họp mặt. | 👨‍👩‍👧‍👦
+buddy | /ˈbʌd.i/ | n. | bạn thân | He's my old school buddy. | Cậu ấy là bạn học cũ của tôi. | 🤜
+lad | /læd/ | n. | chàng trai, cậu bé | He's a friendly lad. | Cậu ấy là một chàng trai thân thiện. | 👦
+youngster | /ˈjʌŋ.stɚ/ | n. | người trẻ | The club is popular with youngsters. | Câu lạc bộ được giới trẻ yêu thích. | 🧒
+companion | /kəmˈpæn.jən/ | n. | bạn đồng hành | Her dog is her best companion. | Con chó là bạn đồng hành thân thiết nhất của cô ấy. | 🐕

@@ -1,0 +1,119 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 4: y học, công nghệ số, khoa học)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-medicine | Medicine & Health | Y học & sức khỏe | 🩺 | E91E63
+@lesson Disease | Bệnh tật
+acute | /əˈkjuːt/ | adj. | cấp tính; gay gắt | He was taken to hospital with acute pain. | Anh ấy được đưa vào viện vì đau dữ dội. | 🚑
+chronic | /ˈkrɑː.nɪk/ | adj. | mãn tính, kinh niên | She has chronic back pain. | Cô ấy bị đau lưng mãn tính. | 🔁
+epidemic | /ˌep.əˈdem.ɪk/ | n. | dịch bệnh | There is an epidemic of flu in the city. | Thành phố đang có dịch cúm. | 🦠
+outbreak | /ˈaʊt.breɪk/ | n. | sự bùng phát | An outbreak of measles closed the school. | Dịch sởi bùng phát khiến trường phải đóng cửa. | ⚠️
+syndrome | /ˈsɪn.droʊm/ | n. | hội chứng | Down syndrome is a genetic condition. | Hội chứng Down là một tình trạng di truyền. | 🧬
+infect | /ɪnˈfekt/ | v. | lây nhiễm | The virus can infect people through the air. | Vi-rút có thể lây nhiễm qua không khí. | 😷
+infectious | /ɪnˈfek.ʃəs/ | adj. | dễ lây; dễ lan truyền | Her laugh is very infectious. | Tiếng cười của cô ấy rất dễ lây. | 😂
+fatal | /ˈfeɪ.təl/ | adj. | gây tử vong; tai hại | The disease can be fatal if not treated. | Căn bệnh có thể gây tử vong nếu không chữa trị. | ☠️
+@lesson Seeing the doctor | Đi khám bệnh
+diagnose | /ˌdaɪ.əɡˈnoʊs/ | v. | chẩn đoán | Doctors can diagnose the illness with a blood test. | Bác sĩ có thể chẩn đoán bệnh bằng xét nghiệm máu. | 🔬
+diagnosis | /ˌdaɪ.əɡˈnoʊ.sɪs/ | n. | sự chẩn đoán | Early diagnosis saves lives. | Chẩn đoán sớm giúp cứu sống nhiều người. | 📋
+clinical | /ˈklɪn.ɪ.kəl/ | adj. | (thuộc) lâm sàng | The drug is still in clinical trials. | Thuốc vẫn đang thử nghiệm lâm sàng. | 🧪
+physician | /fɪˈzɪʃ.ən/ | n. | bác sĩ (nội khoa) | Ask your physician before taking this medicine. | Hỏi bác sĩ trước khi dùng thuốc này. | 👨‍⚕️
+pulse | /pʌls/ | n. | mạch đập | The nurse checked my pulse. | Y tá bắt mạch cho tôi. | 💓
+dose | /doʊs/ | n. | liều lượng | Take one dose every eight hours. | Uống một liều mỗi tám tiếng. | 💊
+prescribe | /prɪˈskraɪb/ | v. | kê đơn | The doctor will prescribe some medicine. | Bác sĩ sẽ kê đơn thuốc. | 📝
+prescription | /prɪˈskrɪp.ʃən/ | n. | đơn thuốc | You need a prescription to buy this drug. | Bạn cần đơn thuốc để mua loại thuốc này. | 🧾
+@lesson Treatment | Điều trị
+inject | /ɪnˈdʒekt/ | v. | tiêm | The nurse will inject the vaccine into your arm. | Y tá sẽ tiêm vắc-xin vào tay bạn. | 💉
+injection | /ɪnˈdʒek.ʃən/ | n. | mũi tiêm | The injection didn't hurt at all. | Mũi tiêm chẳng đau chút nào. | 💉
+pharmaceutical | /ˌfɑːr.məˈsuː.tɪ.kəl/ | adj. | (thuộc) dược phẩm | She works for a pharmaceutical company. | Cô ấy làm cho một công ty dược phẩm. | 💊
+surgical | /ˈsɝː.dʒɪ.kəl/ | adj. | (thuộc) phẫu thuật | Doctors wear surgical masks. | Bác sĩ đeo khẩu trang y tế. | 😷
+remedy | /ˈrem.ə.di/ | n. | phương thuốc; biện pháp | Ginger tea is a good remedy for a cold. | Trà gừng là phương thuốc tốt cho cảm lạnh. | 🫚
+rehabilitation | /ˌriː.həˌbɪl.əˈteɪ.ʃən/ | n. | sự phục hồi chức năng | After the accident, he needed months of rehabilitation. | Sau tai nạn, anh ấy cần nhiều tháng phục hồi chức năng. | 🦽
+prevention | /prɪˈven.ʃən/ | n. | sự phòng ngừa | Prevention is better than cure. | Phòng bệnh hơn chữa bệnh. | 🛡️
+immunity | /ɪˈmjuː.nə.ti/ | n. | khả năng miễn dịch | Vaccines give you immunity to the disease. | Vắc-xin giúp bạn miễn dịch với bệnh. | 💪
+@lesson Inside the body | Bên trong cơ thể
+kidney | /ˈkɪd.ni/ | n. | quả thận | Drink water to keep your kidneys healthy. | Uống nước để thận khỏe mạnh. | 🫘
+liver | /ˈlɪv.ɚ/ | n. | gan | Too much alcohol damages the liver. | Uống quá nhiều rượu làm hại gan. | 🍷
+spine | /spaɪn/ | n. | cột sống | Sit up straight to protect your spine. | Ngồi thẳng lưng để bảo vệ cột sống. | 🦴
+limb | /lɪm/ | n. | chân tay; cành cây lớn | He lost a limb in the war. | Ông ấy mất một chi trong chiến tranh. | 🦿
+vein | /veɪn/ | n. | tĩnh mạch | The nurse took blood from a vein in my arm. | Y tá lấy máu từ tĩnh mạch ở tay tôi. | 🩸
+flesh | /fleʃ/ | n. | thịt (người, quả) | The flesh of a dragon fruit is white or red. | Ruột thanh long có màu trắng hoặc đỏ. | 🐉
+bleed | /bliːd/ | v. | chảy máu | My nose started to bleed. | Mũi tôi bắt đầu chảy máu. | 🩸
+cognitive | /ˈkɑːɡ.nə.tɪv/ | adj. | (thuộc) nhận thức | Puzzles help cognitive development in children. | Trò chơi xếp hình giúp trẻ phát triển nhận thức. | 🧠
+@lesson Life stages | Các giai đoạn cuộc đời
+infant | /ˈɪn.fənt/ | n. | trẻ sơ sinh | Infants sleep most of the day. | Trẻ sơ sinh ngủ gần như cả ngày. | 👶
+adolescent | /ˌæd.əlˈes.ənt/ | n., adj. | thanh thiếu niên | Adolescents need a lot of sleep. | Thanh thiếu niên cần ngủ nhiều. | 🧑
+pregnancy | /ˈpreɡ.nən.si/ | n. | thời kỳ mang thai | She felt tired during her pregnancy. | Cô ấy thấy mệt trong thời gian mang thai. | 🤰
+abortion | /əˈbɔːr.ʃən/ | n. | sự phá thai | Abortion laws differ from country to country. | Luật về phá thai khác nhau giữa các nước. | ⚕️
+nursery | /ˈnɝː.sɚ.i/ | n. | nhà trẻ | My son goes to nursery every morning. | Con trai tôi đi nhà trẻ mỗi sáng. | 🧸
+appetite | /ˈæp.ə.taɪt/ | n. | sự thèm ăn | I lost my appetite when I was ill. | Tôi chán ăn khi bị ốm. | 🍽️
+intake | /ˈɪn.teɪk/ | n. | lượng hấp thụ | Reduce your intake of salt. | Hãy giảm lượng muối ăn vào. | 🧂
+vegan | /ˈviː.ɡən/ | n., adj. | người ăn thuần chay | My sister is vegan, so she doesn't eat eggs. | Chị tôi ăn thuần chay nên không ăn trứng. | 🥗
+@lesson Mind and body | Tâm trí & cơ thể
+trauma | /ˈtrɑː.mə/ | n. | chấn thương (tâm lý) | The children suffered trauma after the flood. | Bọn trẻ bị sang chấn tâm lý sau trận lũ. | 💔
+counselling | /ˈkaʊn.səl.ɪŋ/ | n. | sự tư vấn (tâm lý) | The school offers free counselling. | Trường có dịch vụ tư vấn tâm lý miễn phí. | 🛋️
+counsellor | /ˈkaʊn.səl.ɚ/ | n. | chuyên viên tư vấn | Talk to the school counsellor if you feel sad. | Hãy nói chuyện với chuyên viên tư vấn nếu bạn thấy buồn. | 🧑‍⚕️
+meditation | /ˌmed.əˈteɪ.ʃən/ | n. | thiền | Meditation helps me relax. | Thiền giúp tôi thư giãn. | 🧘
+suicide | /ˈsuː.ə.saɪd/ | n. | sự tự tử | If you have thoughts of suicide, please talk to someone you trust. | Nếu bạn có ý nghĩ tự tử, hãy nói với người bạn tin tưởng. | 🫂
+toxic | /ˈtɑːk.sɪk/ | adj. | độc hại | The factory released toxic gas. | Nhà máy thải ra khí độc. | ☣️
+workout | /ˈwɝːk.aʊt/ | n. | buổi tập luyện | I do a short workout every morning. | Sáng nào tôi cũng tập một bài ngắn. | 🏋️
+distress | /dɪˈstres/ | n. | nỗi đau khổ; tình trạng nguy khốn | The ship sent a distress signal. | Con tàu phát tín hiệu cấp cứu. | 🆘
+
+@topic c1-digital | Digital Technology | Công nghệ số | 💻 | 3949AB
+@lesson Computers | Máy tính
+algorithm | /ˈæl.ɡə.rɪ.ðəm/ | n. | thuật toán | The app uses an algorithm to choose videos for you. | Ứng dụng dùng thuật toán để chọn video cho bạn. | 🤖
+browser | /ˈbraʊ.zɚ/ | n. | trình duyệt | Open the link in your browser. | Mở đường link trong trình duyệt. | 🌐
+broadband | /ˈbrɑːd.bænd/ | n. | mạng băng thông rộng | We have fast broadband at home. | Nhà tôi có mạng tốc độ cao. | 📶
+connectivity | /ˌkɑː.nekˈtɪv.ə.ti/ | n. | khả năng kết nối | The village has poor internet connectivity. | Ngôi làng có kết nối internet kém. | 🔌
+desktop | /ˈdesk.tɑːp/ | n. | máy tính bàn; màn hình nền | Save the file on your desktop. | Lưu tệp ra màn hình nền. | 🖥️
+hardware | /ˈhɑːrd.wer/ | n. | phần cứng | The hardware is fine, but the software has bugs. | Phần cứng ổn, nhưng phần mềm có lỗi. | 🔧
+interface | /ˈɪn.tɚ.feɪs/ | n. | giao diện | The app has a simple interface. | Ứng dụng có giao diện đơn giản. | 📱
+processor | /ˈprɑː.ses.ɚ/ | n. | bộ vi xử lý | This laptop has a fast processor. | Máy tính xách tay này có bộ xử lý nhanh. | ⚙️
+@lesson Data | Dữ liệu
+processing | /ˈprɑː.ses.ɪŋ/ | n. | sự xử lý | Data processing takes a few minutes. | Việc xử lý dữ liệu mất vài phút. | 🔄
+storage | /ˈstɔːr.ɪdʒ/ | n. | sự lưu trữ; kho chứa | My phone is running out of storage. | Điện thoại của tôi sắp hết bộ nhớ. | 💾
+backup | /ˈbæk.ʌp/ | n. | bản sao lưu; dự phòng | Always make a backup of your photos. | Luôn sao lưu ảnh của bạn. | 🗄️
+streaming | /ˈstriː.mɪŋ/ | n. | phát trực tuyến | Music streaming is very popular. | Nghe nhạc trực tuyến rất phổ biến. | 🎧
+upgrade | /ˈʌp.ɡreɪd/ | n., v. | sự nâng cấp; nâng cấp | I need to upgrade my phone. | Tôi cần nâng cấp điện thoại. | ⬆️
+viral | /ˈvaɪ.rəl/ | adj. | lan truyền nhanh; do vi-rút | The video went viral overnight. | Video lan truyền chóng mặt chỉ sau một đêm. | 🔥
+configuration | /kənˌfɪɡ.jəˈreɪ.ʃən/ | n. | cấu hình | Check the configuration of your computer. | Kiểm tra cấu hình máy tính của bạn. | 🛠️
+specification | /ˌspes.ə.fəˈkeɪ.ʃən/ | n. | thông số kỹ thuật | The phone's specifications are on the box. | Thông số kỹ thuật của điện thoại ghi trên hộp. | 📋
+@lesson High-tech devices | Thiết bị công nghệ cao
+drone | /droʊn/ | n. | máy bay không người lái | They used a drone to film the rice fields. | Họ dùng flycam để quay ruộng lúa. | 🛸
+laser | /ˈleɪ.zɚ/ | n. | tia la-de | The doctor used a laser to treat my eyes. | Bác sĩ dùng tia la-de để chữa mắt cho tôi. | 🔦
+radar | /ˈreɪ.dɑːr/ | n. | ra-đa | The plane disappeared from the radar. | Chiếc máy bay biến mất khỏi màn hình ra-đa. | 📡
+simulation | /ˌsɪm.jəˈleɪ.ʃən/ | n. | sự mô phỏng | Pilots train using a flight simulation. | Phi công tập luyện bằng mô phỏng bay. | 🎮
+optical | /ˈɑːp.tɪ.kəl/ | adj. | (thuộc) quang học | The internet uses optical fibre cables. | Internet dùng cáp quang. | 👓
+magnetic | /mæɡˈnet.ɪk/ | adj. | có từ tính; lôi cuốn | The fridge door has a magnetic strip. | Cửa tủ lạnh có một dải nam châm. | 🧲
+vacuum | /ˈvæk.juːm/ | n., v. | chân không; hút bụi | Can you vacuum the living room? | Bạn hút bụi phòng khách giúp được không? | 🧹
+beam | /biːm/ | n. | tia sáng; xà nhà | A beam of light came through the window. | Một tia sáng chiếu qua cửa sổ. | 🔦
+
+@topic c1-science | Science & Maths | Khoa học & toán học | 🔬 | 8E44AD
+@lesson Matter and energy | Vật chất & năng lượng
+hydrogen | /ˈhaɪ.drə.dʒən/ | n. | khí hy-đrô | Water is made of hydrogen and oxygen. | Nước được tạo thành từ hy-đrô và ô-xi. | 💧
+aluminium | /ˌæl.jəˈmɪn.i.əm/ | n. | nhôm | Drink cans are made of aluminium. | Lon nước làm bằng nhôm. | 🥫
+copper | /ˈkɑː.pɚ/ | n. | đồng (kim loại) | Electric wires are made of copper. | Dây điện làm bằng đồng. | 🟠
+crystal | /ˈkrɪs.təl/ | n. | pha lê; tinh thể | Salt forms small crystals. | Muối tạo thành những tinh thể nhỏ. | 💎
+fibre | /ˈfaɪ.bɚ/ | n. | chất xơ; sợi | Vegetables contain a lot of fibre. | Rau có nhiều chất xơ. | 🥦
+ray | /reɪ/ | n. | tia | The sun's rays can burn your skin. | Tia nắng mặt trời có thể làm bỏng da. | ☀️
+gravity | /ˈɡræv.ə.ti/ | n. | trọng lực; tính nghiêm trọng | Gravity makes things fall to the ground. | Trọng lực làm mọi vật rơi xuống đất. | 🍎
+density | /ˈden.sə.ti/ | n. | mật độ; tỉ trọng | Hanoi has a high population density. | Hà Nội có mật độ dân số cao. | 🏙️
+sphere | /sfɪr/ | n. | hình cầu; lĩnh vực | The Earth is almost a sphere. | Trái Đất gần như là một hình cầu. | 🌐
+spectrum | /ˈspek.trəm/ | n. | quang phổ; dải, phạm vi | The club has members from across the age spectrum. | Câu lạc bộ có thành viên ở mọi lứa tuổi. | 🌈
+@lesson Maths | Toán học
+equation | /ɪˈkweɪ.ʒən/ | n. | phương trình | Solve this equation for x. | Giải phương trình này để tìm x. | ✏️
+formula | /ˈfɔːr.mjə.lə/ | n. | công thức | Learn the formula for the area of a circle. | Học thuộc công thức tính diện tích hình tròn. | 📐
+variable | /ˈver.i.ə.bəl/ | n., adj. | biến số; hay thay đổi | The weather here is very variable. | Thời tiết ở đây rất hay thay đổi. | 🔀
+parameter | /pəˈræm.ə.tɚ/ | n. | tham số; giới hạn | We must work within the parameters of the budget. | Chúng ta phải làm trong giới hạn ngân sách. | 🎚️
+linear | /ˈlɪn.i.ɚ/ | adj. | tuyến tính, thẳng | The story is not told in a linear way. | Câu chuyện không được kể theo trình tự thẳng. | 📏
+mathematical | /ˌmæθ.əˈmæt.ɪ.kəl/ | adj. | (thuộc) toán học | He has a mathematical mind. | Anh ấy có đầu óc toán học. | ➗
+ratio | /ˈreɪ.ʃi.oʊ/ | n. | tỉ lệ | The ratio of students to teachers is 20 to 1. | Tỉ lệ học sinh trên giáo viên là 20:1. | ⚖️
+dimension | /daɪˈmen.ʃən/ | n. | kích thước; khía cạnh | What are the dimensions of the room? | Căn phòng có kích thước bao nhiêu? | 📦
+@lesson Research methods | Phương pháp nghiên cứu
+theoretical | /ˌθiː.əˈret.ɪ.kəl/ | adj. | (thuộc) lý thuyết | The course is too theoretical. | Khóa học quá nặng về lý thuyết. | 📚
+experimental | /ɪkˌsper.əˈmen.təl/ | adj. | (thuộc) thí nghiệm; thử nghiệm | The new drug is still experimental. | Thuốc mới vẫn đang trong giai đoạn thử nghiệm. | 🧪
+specimen | /ˈspes.ə.mən/ | n. | mẫu vật | The museum has specimens of rare insects. | Bảo tàng có mẫu vật các loài côn trùng hiếm. | 🦋
+probe | /proʊb/ | v., n. | điều tra kỹ; tàu thăm dò | A space probe was sent to Mars. | Một tàu thăm dò được phóng lên sao Hỏa. | 🛰️
+detection | /dɪˈtek.ʃən/ | n. | sự phát hiện | Early detection of cancer is important. | Phát hiện sớm ung thư là rất quan trọng. | 🔍
+methodology | /ˌmeθ.əˈdɑː.lə.dʒi/ | n. | phương pháp luận | Explain the methodology of your research. | Giải thích phương pháp nghiên cứu của bạn. | 📐
+statistical | /stəˈtɪs.tɪ.kəl/ | adj. | (thuộc) thống kê | The report includes statistical data. | Báo cáo có dữ liệu thống kê. | 📊
+magnitude | /ˈmæɡ.nə.tuːd/ | n. | độ lớn, tầm cỡ | We didn't understand the magnitude of the problem. | Chúng tôi không hiểu được tầm cỡ của vấn đề. | 🌋

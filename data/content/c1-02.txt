@@ -1,0 +1,117 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 2: pháp luật, tội phạm, chiến tranh)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-law | Law & the Courts | Pháp luật & tòa án | ⚖️ | 455A64
+@lesson In court | Tại tòa
+attorney | /əˈtɝː.ni/ | n. | luật sư (Mỹ) | Her attorney spoke to the judge. | Luật sư của cô ấy nói chuyện với thẩm phán. | 👩‍⚖️
+solicitor | /səˈlɪs.ə.tɚ/ | n. | luật sư tư vấn (Anh) | You should ask a solicitor for advice. | Bạn nên hỏi ý kiến một luật sư. | 💼
+magistrate | /ˈmædʒ.ə.streɪt/ | n. | thẩm phán (tòa cấp thấp) | He appeared before a magistrate. | Anh ta ra trình diện trước thẩm phán. | 🧑‍⚖️
+tribunal | /traɪˈbjuː.nəl/ | n. | tòa án đặc biệt, hội đồng xét xử | An international tribunal will hear the case. | Một tòa án quốc tế sẽ xét xử vụ việc. | 🏛️
+judicial | /dʒuːˈdɪʃ.əl/ | adj. | (thuộc) tư pháp | The judicial system must be fair. | Hệ thống tư pháp phải công bằng. | ⚖️
+jurisdiction | /ˌdʒʊr.ɪsˈdɪk.ʃən/ | n. | quyền tài phán | This case is outside our jurisdiction. | Vụ việc này nằm ngoài thẩm quyền của chúng tôi. | 🗺️
+verdict | /ˈvɝː.dɪkt/ | n. | phán quyết | The jury gave a verdict of not guilty. | Bồi thẩm đoàn đưa ra phán quyết vô tội. | 📜
+proceedings | /proʊˈsiː.dɪŋz/ | n. | thủ tục tố tụng | Legal proceedings started last month. | Thủ tục pháp lý bắt đầu từ tháng trước. | 📂
+@lesson Going to court | Kiện tụng
+lawsuit | /ˈlɑː.suːt/ | n. | vụ kiện | The customer filed a lawsuit against the company. | Khách hàng đã kiện công ty. | 📑
+sue | /suː/ | v. | kiện | She plans to sue the hospital. | Cô ấy định kiện bệnh viện. | ⚖️
+testify | /ˈtes.tə.faɪ/ | v. | làm chứng | Two witnesses will testify in court. | Hai nhân chứng sẽ làm chứng trước tòa. | 🙋
+testimony | /ˈtes.tə.moʊ.ni/ | n. | lời khai | His testimony helped the police. | Lời khai của anh ấy giúp ích cho cảnh sát. | 🗣️
+plea | /pliː/ | n. | lời bào chữa; lời khẩn cầu | He entered a plea of not guilty. | Hắn khai mình vô tội. | 🙏
+plead | /pliːd/ | v. | biện hộ, khẩn nài | She will plead guilty to the charge. | Cô ấy sẽ nhận tội. | 🤲
+prosecute | /ˈprɑː.sə.kjuːt/ | v. | truy tố | Shoplifters will be prosecuted. | Kẻ trộm đồ trong cửa hàng sẽ bị truy tố. | 🚨
+prosecution | /ˌprɑː.səˈkjuː.ʃən/ | n. | sự truy tố; bên nguyên | The prosecution showed new evidence. | Bên công tố đưa ra bằng chứng mới. | 📁
+@lesson Accusations | Cáo buộc
+prosecutor | /ˈprɑː.sə.kjuː.tɚ/ | n. | công tố viên | The prosecutor asked for a long sentence. | Công tố viên đề nghị mức án dài. | 👨‍💼
+allegation | /ˌæl.əˈɡeɪ.ʃən/ | n. | lời cáo buộc | He denied all the allegations. | Ông ta bác bỏ mọi cáo buộc. | ❗
+allege | /əˈledʒ/ | v. | cáo buộc, cho là | Some people allege that the test was unfair. | Một số người cho rằng bài thi không công bằng. | 🗯️
+allegedly | /əˈledʒ.ɪd.li/ | adv. | được cho là | The man allegedly stole a car. | Người đàn ông bị cho là đã trộm một chiếc xe. | 🚗
+accusation | /ˌæk.jəˈzeɪ.ʃən/ | n. | sự buộc tội | She made a serious accusation against him. | Cô ấy đưa ra một lời buộc tội nghiêm trọng với anh ta. | 👉
+accused | /əˈkjuːzd/ | n., adj. | bị cáo | The accused said nothing in court. | Bị cáo không nói gì trước tòa. | 🧍
+indictment | /ɪnˈdaɪt.mənt/ | n. | bản cáo trạng; sự phản ánh tiêu cực | The report is an indictment of the school system. | Bản báo cáo là sự lên án hệ thống giáo dục. | 📄
+convict | /kənˈvɪkt/ | v. | kết án | The court may convict him of fraud. | Tòa có thể kết án hắn tội lừa đảo. | 🔨
+@lesson Punishment | Hình phạt
+conviction | /kənˈvɪk.ʃən/ | n. | sự kết án; niềm tin chắc | She spoke with deep conviction. | Cô ấy nói với niềm tin sâu sắc. | 💯
+custody | /ˈkʌs.tə.di/ | n. | sự tạm giam; quyền nuôi con | The mother got custody of the children. | Người mẹ được quyền nuôi con. | 👩‍👧
+detain | /dɪˈteɪn/ | v. | giam giữ; giữ lại | The police can detain a suspect for 24 hours. | Cảnh sát có thể tạm giữ nghi phạm 24 giờ. | 🚓
+detention | /dɪˈten.ʃən/ | n. | sự giam giữ; phạt ở lại trường | He got detention for being late. | Cậu ấy bị phạt ở lại trường vì đi muộn. | ⏳
+inmate | /ˈɪn.meɪt/ | n. | phạm nhân | The prison has 500 inmates. | Nhà tù có 500 phạm nhân. | 🔒
+imprisonment | /ɪmˈprɪz.ən.mənt/ | n. | sự bỏ tù | He faced ten years' imprisonment. | Hắn đối mặt với mười năm tù. | ⛓️
+bail | /beɪl/ | n. | tiền bảo lãnh | He was released on bail. | Anh ta được tại ngoại nhờ tiền bảo lãnh. | 💰
+warrant | /ˈwɔːr.ənt/ | n. | lệnh (bắt, khám xét) | The police had a warrant to search the house. | Cảnh sát có lệnh khám xét ngôi nhà. | 📋
+@lesson Right and wrong | Đúng & sai
+legitimate | /ləˈdʒɪt.ə.mət/ | adj. | hợp pháp; chính đáng | Being ill is a legitimate reason to miss school. | Bị ốm là lý do chính đáng để nghỉ học. | ✅
+liable | /ˈlaɪ.ə.bəl/ | adj. | chịu trách nhiệm pháp lý; dễ bị | The company is liable for the damage. | Công ty phải chịu trách nhiệm về thiệt hại. | 🧾
+violate | /ˈvaɪ.ə.leɪt/ | v. | vi phạm | Don't violate the traffic rules. | Đừng vi phạm luật giao thông. | 🚫
+violation | /ˌvaɪ.əˈleɪ.ʃən/ | n. | sự vi phạm | Parking here is a violation of the rules. | Đỗ xe ở đây là vi phạm quy định. | 🅿️
+breach | /briːtʃ/ | n., v. | sự vi phạm; sự rò rỉ | There was a data breach at the bank. | Ngân hàng bị rò rỉ dữ liệu. | 🔓
+injustice | /ɪnˈdʒʌs.tɪs/ | n. | sự bất công | They fought against injustice. | Họ đấu tranh chống bất công. | ✊
+justification | /ˌdʒʌs.tə.fəˈkeɪ.ʃən/ | n. | lý do biện minh | There is no justification for violence. | Không có lý do gì biện minh cho bạo lực. | ⚖️
+guilt | /ɡɪlt/ | n. | cảm giác tội lỗi; tội | She felt guilt for lying to her mother. | Cô ấy thấy tội lỗi vì đã nói dối mẹ. | 😔
+@lesson Watching and suspecting | Theo dõi & nghi ngờ
+confess | /kənˈfes/ | v. | thú nhận | He decided to confess to the crime. | Hắn quyết định thú nhận tội. | 🙇
+confession | /kənˈfeʃ.ən/ | n. | lời thú tội | The police got a confession from the thief. | Cảnh sát có được lời thú tội của tên trộm. | 📝
+suspicion | /səˈspɪʃ.ən/ | n. | sự nghi ngờ | He was arrested on suspicion of theft. | Anh ta bị bắt vì bị tình nghi trộm cắp. | 🤨
+suspicious | /səˈspɪʃ.əs/ | adj. | khả nghi; nghi ngờ | Call the police if you see anything suspicious. | Gọi cảnh sát nếu bạn thấy điều gì khả nghi. | 🕵️
+cop | /kɑːp/ | n. | cảnh sát (thân mật) | A cop stopped our car. | Một anh cảnh sát dừng xe chúng tôi. | 👮
+spy | /spaɪ/ | n., v. | gián điệp; do thám | The film is about a famous spy. | Bộ phim kể về một điệp viên nổi tiếng. | 🕶️
+surveillance | /sɚˈveɪ.ləns/ | n. | sự giám sát | The shop has surveillance cameras. | Cửa hàng có camera giám sát. | 📹
+safeguard | /ˈseɪf.ɡɑːrd/ | v., n. | bảo vệ; biện pháp bảo vệ | We must safeguard children online. | Chúng ta phải bảo vệ trẻ em trên mạng. | 🛡️
+
+@topic c1-crime | Serious Crime | Tội phạm nghiêm trọng | 🚨 | 6D4C41
+@lesson Crimes | Các loại tội phạm
+assault | /əˈsɑːlt/ | n., v. | sự hành hung | He was arrested for assault. | Hắn bị bắt vì tội hành hung. | 👊
+kidnap | /ˈkɪd.næp/ | v. | bắt cóc | They tried to kidnap a rich businessman. | Chúng định bắt cóc một doanh nhân giàu có. | 🚐
+hostage | /ˈhɑː.stɪdʒ/ | n. | con tin | The hostages were freed after two days. | Các con tin được thả sau hai ngày. | 🔗
+scam | /skæm/ | n. | trò lừa đảo | Don't click on that link, it's a scam. | Đừng bấm vào đường link đó, lừa đảo đấy. | 🎣
+corruption | /kəˈrʌp.ʃən/ | n. | sự tham nhũng | The government is fighting corruption. | Chính phủ đang chống tham nhũng. | 💸
+corrupt | /kəˈrʌpt/ | adj. | tham nhũng, thối nát | The corrupt official was sent to prison. | Viên quan chức tham nhũng bị đi tù. | 🤑
+trafficking | /ˈtræf.ɪ.kɪŋ/ | n. | sự buôn lậu (ma túy, người) | Drug trafficking is punished severely. | Buôn bán ma túy bị trừng phạt nghiêm khắc. | 🚫
+stab | /stæb/ | v. | đâm (bằng dao) | Be careful not to stab yourself with the knife. | Cẩn thận kẻo dao đâm vào tay. | 🔪
+@lesson Abuse and violence | Lạm dụng & bạo lực
+abuse | /əˈbjuːs/ | n., v. | sự lạm dụng; ngược đãi | Child abuse is a terrible crime. | Ngược đãi trẻ em là một tội ác khủng khiếp. | 🚸
+harassment | /həˈræs.mənt/ | n. | sự quấy rối | The company has strict rules against harassment. | Công ty có quy định nghiêm ngặt chống quấy rối. | ⛔
+torture | /ˈtɔːr.tʃɚ/ | n. | sự tra tấn; nỗi khổ | Torture is against international law. | Tra tấn là vi phạm luật quốc tế. | ⛓️
+rape | /reɪp/ | n. | tội hiếp dâm | Rape is a very serious crime. | Hiếp dâm là một tội rất nghiêm trọng. | 🚨
+massacre | /ˈmæs.ə.kɚ/ | n. | cuộc thảm sát | The My Lai massacre happened in 1968. | Vụ thảm sát Mỹ Lai xảy ra năm 1968. | 🕯️
+genocide | /ˈdʒen.ə.saɪd/ | n. | tội diệt chủng | The world must never forget the genocide in Cambodia. | Thế giới không bao giờ được quên nạn diệt chủng ở Campuchia. | 🕊️
+assassination | /əˌsæs.əˈneɪ.ʃən/ | n. | vụ ám sát | The assassination of the president shocked the world. | Vụ ám sát tổng thống làm cả thế giới bàng hoàng. | 🎯
+riot | /ˈraɪ.ət/ | n. | cuộc bạo loạn | The police stopped the riot. | Cảnh sát dập tắt cuộc bạo loạn. | 🔥
+
+@topic c1-war | War & Conflict | Chiến tranh & xung đột | 🪖 | 607D8B
+@lesson Fighters | Lực lượng chiến đấu
+rebel | /ˈreb.əl/ | n. | quân nổi dậy; người nổi loạn | The rebels took control of the city. | Quân nổi dậy kiểm soát thành phố. | 🏴
+rebellion | /rɪˈbel.jən/ | n. | cuộc nổi dậy | The rebellion lasted three years. | Cuộc nổi dậy kéo dài ba năm. | ⚔️
+militant | /ˈmɪl.ɪ.tənt/ | adj., n. | hiếu chiến; phần tử vũ trang | Militant groups attacked the town. | Các nhóm vũ trang tấn công thị trấn. | 💣
+militia | /məˈlɪʃ.ə/ | n. | dân quân | Village militia guarded the roads. | Dân quân làng canh gác các con đường. | 🪖
+extremist | /ɪkˈstriː.mɪst/ | n., adj. | phần tử cực đoan | Extremist ideas spread quickly online. | Tư tưởng cực đoan lan nhanh trên mạng. | ⚠️
+warrior | /ˈwɔːr.i.ɚ/ | n. | chiến binh | The Trung Sisters were brave warriors. | Hai Bà Trưng là những nữ chiến binh dũng cảm. | 🗡️
+veteran | /ˈvet.ɚ.ən/ | n. | cựu chiến binh; người kỳ cựu | My grandfather is a war veteran. | Ông tôi là cựu chiến binh. | 🎖️
+squad | /skwɑːd/ | n. | đội, tiểu đội | The national squad trained for the World Cup. | Đội tuyển quốc gia tập luyện cho World Cup. | ⚽
+@lesson In battle | Trên chiến trường
+warfare | /ˈwɔːr.fer/ | n. | chiến tranh, cách tác chiến | Modern warfare uses a lot of technology. | Chiến tranh hiện đại dùng nhiều công nghệ. | 🛰️
+battlefield | /ˈbæt.əl.fiːld/ | n. | chiến trường | Many soldiers died on the battlefield. | Nhiều người lính đã hy sinh trên chiến trường. | 🏞️
+combat | /ˈkɑːm.bæt/ | n., v. | trận chiến; chống lại | We must combat climate change. | Chúng ta phải chống biến đổi khí hậu. | 🥊
+raid | /reɪd/ | n. | cuộc đột kích | Police carried out a raid on the building. | Cảnh sát đột kích tòa nhà. | 🚔
+patrol | /pəˈtroʊl/ | n., v. | cuộc tuần tra; tuần tra | Soldiers patrol the border every day. | Binh lính tuần tra biên giới mỗi ngày. | 🔦
+deploy | /dɪˈplɔɪ/ | v. | triển khai, điều động | The army will deploy more troops. | Quân đội sẽ điều thêm binh lính. | 🚁
+deployment | /dɪˈplɔɪ.mənt/ | n. | sự triển khai | The deployment of new software took a week. | Việc triển khai phần mềm mới mất một tuần. | 🖥️
+surrender | /səˈren.dɚ/ | v., n. | đầu hàng | The enemy decided to surrender. | Kẻ địch quyết định đầu hàng. | 🏳️
+@lesson Weapons | Vũ khí
+missile | /ˈmɪs.əl/ | n. | tên lửa | The missile hit the target. | Tên lửa trúng mục tiêu. | 🚀
+firearm | /ˈfaɪr.ɑːrm/ | n. | súng | It is illegal to own a firearm here. | Sở hữu súng ở đây là bất hợp pháp. | 🔫
+rifle | /ˈraɪ.fəl/ | n. | súng trường | The soldier carried a rifle. | Người lính mang một khẩu súng trường. | 🪖
+sword | /sɔːrd/ | n. | thanh kiếm | The legend tells of a magic sword. | Truyền thuyết kể về một thanh gươm thần. | ⚔️
+explosive | /ɪkˈsploʊ.sɪv/ | n., adj. | chất nổ; dễ nổ | The police found explosives in the car. | Cảnh sát tìm thấy chất nổ trong xe. | 💥
+blast | /blæst/ | n. | vụ nổ; luồng (gió) | The blast broke all the windows. | Vụ nổ làm vỡ hết cửa kính. | 💨
+fleet | /fliːt/ | n. | hạm đội; đội xe | The company has a fleet of taxis. | Công ty có một đội xe taxi. | 🚕
+vessel | /ˈves.əl/ | n. | tàu thuyền; mạch máu | A fishing vessel sank in the storm. | Một chiếc tàu cá bị chìm trong bão. | 🚢
+@lesson Results of war | Hậu quả chiến tranh
+casualty | /ˈkæʒ.u.əl.ti/ | n. | thương vong | Every casualty was taken to hospital quickly. | Mọi người bị thương đều được đưa nhanh đến bệnh viện. | 🚑
+hostile | /ˈhɑː.stəl/ | adj. | thù địch | The people in the village were not hostile. | Người dân trong làng không hề thù địch. | 😠
+aggression | /əˈɡreʃ.ən/ | n. | sự gây hấn | The country condemned the act of aggression. | Đất nước lên án hành động gây hấn. | ⚡
+conquer | /ˈkɑːŋ.kɚ/ | v. | chinh phục | She wants to conquer her fear of heights. | Cô ấy muốn chinh phục nỗi sợ độ cao. | 🏔️
+triumph | /ˈtraɪ.ʌmf/ | n. | chiến thắng lớn | The final was a triumph for the young team. | Trận chung kết là một chiến thắng vang dội của đội trẻ. | 🏆
+retreat | /rɪˈtriːt/ | v., n. | rút lui; nơi nghỉ dưỡng yên tĩnh | The soldiers had to retreat. | Binh lính buộc phải rút lui. | 🔙
+protective | /prəˈtek.tɪv/ | adj. | bảo vệ, che chở | Wear protective glasses in the laboratory. | Đeo kính bảo hộ trong phòng thí nghiệm. | 🥽
+lethal | /ˈliː.θəl/ | adj. | gây chết người | Some mushrooms are lethal. | Một số loại nấm có thể gây chết người. | ☠️

@@ -1,0 +1,135 @@
+# MeoLingo – nội dung từ vựng C1 (đợt 8: thêm động từ, con người, đồ vật & nơi chốn)
+# Danh sách từ theo Oxford 5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level C1
+
+@topic c1-more-verbs | More C1 Verbs | Động từ C1 khác | 🧰 | 1565C0
+@lesson Reaching goals | Đạt mục tiêu
+aspire | /əˈspaɪr/ | v. | khao khát, mong muốn đạt | Many young people aspire to work abroad. | Nhiều người trẻ khao khát được làm việc ở nước ngoài. | 🌠
+attain | /əˈteɪn/ | v. | đạt được | Students must attain a score of 7.0 to enter. | Học sinh phải đạt 7.0 điểm mới được vào. | 🎯
+embark | /ɪmˈbɑːrk/ | v. | bắt đầu (việc mới); lên tàu | She is about to embark on a new career. | Cô ấy sắp bắt đầu một sự nghiệp mới. | 🚢
+opt | /ɑːpt/ | v. | chọn | Many students opt to study online. | Nhiều sinh viên chọn học trực tuyến. | ☑️
+prioritize | /praɪˈɔːr.ə.taɪz/ | v. | ưu tiên | You need to prioritize your health. | Bạn cần ưu tiên sức khỏe của mình. | 🥇
+surpass | /sɚˈpæs/ | v. | vượt qua, hơn | Sales this year will surpass last year's. | Doanh số năm nay sẽ vượt năm ngoái. | 📈
+utilize | /ˈjuː.təl.aɪz/ | v. | tận dụng | We should utilize the space under the stairs. | Chúng ta nên tận dụng khoảng trống dưới cầu thang. | 🪜
+enrol | /ɪnˈroʊl/ | v. | ghi danh | I want to enrol in a cooking class. | Tôi muốn đăng ký một lớp nấu ăn. | 📝
+@lesson Facing problems | Đối mặt khó khăn
+confront | /kənˈfrʌnt/ | v. | đối mặt | You need to confront your fears. | Bạn cần đối mặt với nỗi sợ của mình. | 🥊
+tolerate | /ˈtɑː.lə.reɪt/ | v. | chịu đựng, dung thứ | I can't tolerate rude people. | Tôi không chịu được người thô lỗ. | 😤
+neglect | /nɪˈɡlekt/ | v., n. | bỏ bê; sự bỏ bê | Don't neglect your studies. | Đừng sao nhãng việc học. | 🥀
+overlook | /ˌoʊ.vɚˈlʊk/ | v. | bỏ qua; nhìn ra | Our hotel room will overlook the sea. | Phòng khách sạn của chúng tôi nhìn ra biển. | 🌊
+interfere | /ˌɪn.tɚˈfɪr/ | v. | can thiệp, xen vào | Don't interfere in other people's business. | Đừng xen vào chuyện của người khác. | 🙅
+intervene | /ˌɪn.tɚˈviːn/ | v. | can thiệp | The teacher had to intervene in the fight. | Giáo viên phải can thiệp vào vụ đánh nhau. | ✋
+overwhelm | /ˌoʊ.vɚˈwelm/ | v. | áp đảo; làm choáng ngợp | Too much homework can overwhelm students. | Quá nhiều bài tập có thể làm học sinh quá tải. | 🌊
+haunt | /hɑːnt/ | v. | ám ảnh; (ma) ám | People say a ghost will haunt the old house. | Người ta nói có ma ám ngôi nhà cũ. | 👻
+@lesson Holding together | Gắn kết & bao gồm
+embed | /ɪmˈbed/ | v. | gắn chặt, nhúng vào | You can embed a video in your website. | Bạn có thể nhúng video vào trang web. | 🔗
+embody | /ɪmˈbɑː.di/ | v. | là hiện thân của | The ao dai seems to embody Vietnamese beauty. | Áo dài như là hiện thân của vẻ đẹp Việt Nam. | 👘
+encompass | /ɪnˈkʌm.pəs/ | v. | bao gồm, bao quát | The course will encompass all four skills. | Khóa học sẽ bao gồm cả bốn kỹ năng. | ⭕
+bind | /baɪnd/ | v. | buộc, ràng buộc | Shared memories bind the family together. | Những kỷ niệm chung gắn kết cả gia đình. | 🔗
+cling | /klɪŋ/ | v. | bám chặt | The baby monkey will cling to its mother. | Khỉ con sẽ bám chặt lấy mẹ. | 🐒
+consolidate | /kənˈsɑː.lə.deɪt/ | v. | củng cố; hợp nhất | Do the exercises to consolidate what you learned. | Làm bài tập để củng cố những gì đã học. | 🧱
+circulate | /ˈsɝː.kjə.leɪt/ | v. | lưu thông; lan truyền | Open the window to let air circulate. | Mở cửa sổ cho không khí lưu thông. | 🌬️
+weave | /wiːv/ | v. | dệt | Women in the village weave silk by hand. | Phụ nữ trong làng dệt lụa bằng tay. | 🧵
+@lesson Getting rid of things | Loại bỏ
+discard | /dɪˈskɑːrd/ | v. | vứt bỏ | Discard any food that smells bad. | Bỏ đi thức ăn có mùi lạ. | 🗑️
+discharge | /dɪsˈtʃɑːrdʒ/ | v. | cho ra viện; thải ra | The hospital will discharge her tomorrow. | Ngày mai bệnh viện sẽ cho cô ấy xuất viện. | 🏥
+dispose | /dɪˈspoʊz/ | v. | (dispose of) vứt bỏ, xử lý | How should we dispose of old batteries? | Chúng ta nên xử lý pin cũ thế nào? | 🔋
+scrap | /skræp/ | v., n. | hủy bỏ; mẩu vụn | The council decided to scrap the plan. | Hội đồng quyết định hủy bỏ kế hoạch. | ❌
+strip | /strɪp/ | v., n. | lột bỏ; dải | Strip the old paint off the door. | Cạo bỏ lớp sơn cũ trên cánh cửa. | 🎨
+slash | /slæʃ/ | v. | cắt giảm mạnh; rạch | The shop will slash prices next week. | Tuần sau cửa hàng sẽ giảm giá mạnh. | ✂️
+sack | /sæk/ | v., n. | sa thải; bao tải | The boss threatened to sack him. | Sếp dọa đuổi việc anh ta. | 👋
+skip | /skɪp/ | v. | bỏ qua; nhảy chân sáo | Don't skip breakfast. | Đừng bỏ bữa sáng. | 🍳
+@lesson Wanting and waiting | Mong muốn & chờ đợi
+tempt | /tempt/ | v. | cám dỗ, lôi kéo | The smell of fresh bread will tempt you. | Mùi bánh mì mới ra lò sẽ quyến rũ bạn. | 🥖
+indulge | /ɪnˈdʌldʒ/ | v. | nuông chiều; thỏa thích | Let's indulge in some ice cream tonight. | Tối nay mình ăn kem thả ga đi. | 🍨
+obsess | /əbˈses/ | v. | ám ảnh, quá bận tâm | Don't obsess about small mistakes. | Đừng quá bận tâm về những lỗi nhỏ. | 🌀
+await | /əˈweɪt/ | v. | chờ đợi | We await your reply. | Chúng tôi chờ hồi âm của bạn. | ⏳
+loom | /luːm/ | v. | hiện ra lờ mờ, đe dọa | Dark clouds loom over the city. | Mây đen lù lù trên thành phố. | ☁️
+ensue | /ɪnˈsuː/ | v. | xảy ra sau đó | If the dam breaks, chaos will ensue. | Nếu đập vỡ, hỗn loạn sẽ xảy ra. | 🌊
+evoke | /ɪˈvoʊk/ | v. | gợi lên | The song will evoke memories of childhood. | Bài hát sẽ gợi lại ký ức tuổi thơ. | 🎶
+stun | /stʌn/ | v. | làm sửng sốt | The news will stun the fans. | Tin tức sẽ làm người hâm mộ sửng sốt. | 😲
+@lesson Checking and doing | Kiểm tra & thực hiện
+inspect | /ɪnˈspekt/ | v. | kiểm tra, thanh tra | Officials will inspect the restaurant kitchen. | Cán bộ sẽ kiểm tra bếp nhà hàng. | 🔍
+verify | /ˈver.ə.faɪ/ | v. | xác minh | Please verify your email address. | Vui lòng xác minh địa chỉ email. | ✅
+filter | /ˈfɪl.tɚ/ | v., n. | lọc; bộ lọc | Filter the water before you drink it. | Lọc nước trước khi uống. | 🚰
+execute | /ˈek.sə.kjuːt/ | v. | thực hiện; xử tử | The team will execute the plan next week. | Nhóm sẽ thực hiện kế hoạch vào tuần sau. | ▶️
+preside | /prɪˈzaɪd/ | v. | chủ trì | The president will preside over the meeting. | Chủ tịch sẽ chủ trì cuộc họp. | 🧑‍⚖️
+invoke | /ɪnˈvoʊk/ | v. | viện dẫn; khẩn cầu | The lawyer may invoke an old law. | Luật sư có thể viện dẫn một đạo luật cũ. | 📜
+oblige | /əˈblaɪdʒ/ | v. | bắt buộc; giúp đỡ | The law will oblige drivers to wear seat belts. | Luật sẽ bắt buộc tài xế thắt dây an toàn. | 🚗
+originate | /əˈrɪdʒ.ən.eɪt/ | v. | bắt nguồn | Pho is said to originate in northern Vietnam. | Phở được cho là bắt nguồn từ miền Bắc Việt Nam. | 🍜
+@lesson Direction and similarity | Hướng đi & sự giống nhau
+steer | /stɪr/ | v. | lái; hướng (câu chuyện) | Try to steer the boat away from the rocks. | Cố lái thuyền tránh xa những tảng đá. | ⛵
+divert | /daɪˈvɝːt/ | v. | chuyển hướng | Police had to divert traffic after the accident. | Cảnh sát phải phân luồng giao thông sau vụ tai nạn. | ↪️
+drift | /drɪft/ | v. | trôi dạt | The boat began to drift out to sea. | Con thuyền bắt đầu trôi ra biển. | 🛶
+disrupt | /dɪsˈrʌpt/ | v. | làm gián đoạn | The storm may disrupt flights. | Cơn bão có thể làm gián đoạn các chuyến bay. | ⚡
+ease | /iːz/ | v., n. | làm dịu; sự dễ dàng | This medicine will ease the pain. | Thuốc này sẽ làm dịu cơn đau. | 😌
+echo | /ˈek.oʊ/ | v., n. | vang vọng; tiếng vang | Our voices echo in the cave. | Tiếng chúng tôi vang vọng trong hang. | 🔊
+stem | /stem/ | v., n. | bắt nguồn từ; thân cây | Many problems stem from a lack of sleep. | Nhiều vấn đề bắt nguồn từ việc thiếu ngủ. | 🌱
+resemble | /rɪˈzem.bəl/ | v. | giống | You resemble your mother. | Bạn giống mẹ. | 👩‍👧
+@lesson Making and fixing | Chế tạo & sửa chữa
+forge | /fɔːrdʒ/ | v. | tạo dựng; rèn; làm giả | Sport can help forge strong friendships. | Thể thao có thể giúp tạo dựng tình bạn bền chặt. | ⚒️
+erect | /ɪˈrekt/ | v. | dựng lên | The city will erect a statue in the park. | Thành phố sẽ dựng một bức tượng trong công viên. | 🗽
+hammer | /ˈhæm.ɚ/ | n. | cái búa | I need a hammer and some nails. | Tôi cần một cái búa và vài cây đinh. | 🔨
+screw | /skruː/ | v., n. | vặn vít; con vít | Screw the lid on tightly. | Vặn chặt nắp lại. | 🔩
+plug | /plʌɡ/ | v., n. | cắm điện; phích cắm | Plug in the charger. | Cắm sạc vào. | 🔌
+seal | /siːl/ | v., n. | dán kín; con dấu; hải cẩu | Seal the envelope before you post it. | Dán kín phong bì trước khi gửi. | ✉️
+mask | /mæsk/ | n., v. | mặt nạ, khẩu trang; che giấu | Wear a mask when the air is dirty. | Đeo khẩu trang khi không khí ô nhiễm. | 😷
+hack | /hæk/ | v. | xâm nhập (máy tính) trái phép | Someone tried to hack my email account. | Có người cố hack tài khoản email của tôi. | 💻
+@lesson Other useful verbs | Động từ hữu ích khác
+attribute | /əˈtrɪb.juːt/ | v., n. | quy cho; thuộc tính | She will attribute her success to hard work. | Cô ấy cho rằng thành công là nhờ chăm chỉ. | 🏅
+reside | /rɪˈzaɪd/ | v. | cư trú | Foreigners who reside in Vietnam need a visa. | Người nước ngoài cư trú ở Việt Nam cần thị thực. | 🏠
+dub | /dʌb/ | v. | lồng tiếng; đặt biệt danh | They will dub the film into Vietnamese. | Họ sẽ lồng tiếng Việt cho bộ phim. | 🎙️
+subscribe | /səbˈskraɪb/ | v. | đăng ký (theo dõi) | Subscribe to our channel for more videos. | Đăng ký kênh của chúng tôi để xem thêm video. | 🔔
+grasp | /ɡræsp/ | v., n. | nắm bắt; nắm chặt | It's hard to grasp this idea at first. | Lúc đầu khó nắm bắt ý này. | ✊
+crown | /kraʊn/ | n. | vương miện | The queen wore a gold crown. | Nữ hoàng đội vương miện bằng vàng. | 👑
+bow | /baʊ/ | v., n. | cúi chào | In Japan, people bow to say hello. | Ở Nhật, người ta cúi chào khi gặp nhau. | 🙇
+anchor | /ˈæŋ.kɚ/ | n. | mỏ neo | The ship dropped anchor in the bay. | Con tàu thả neo trong vịnh. | ⚓
+
+@topic c1-roles | People & Roles | Con người & vai trò | 👥 | D9468A
+@lesson Experts and pioneers | Chuyên gia & người tiên phong
+philosopher | /fɪˈlɑː.sə.fɚ/ | n. | triết gia | Confucius was a Chinese philosopher. | Khổng Tử là một triết gia Trung Hoa. | 🧔
+pioneer | /ˌpaɪ.əˈnɪr/ | n. | người tiên phong | She was a pioneer in women's education. | Bà là người tiên phong trong giáo dục nữ giới. | 🚀
+predecessor | /ˈpred.ə.ses.ɚ/ | n. | người tiền nhiệm | The new phone is faster than its predecessor. | Điện thoại mới nhanh hơn đời trước. | ⏮️
+successor | /səkˈses.ɚ/ | n. | người kế nhiệm | Who will be the successor to the head teacher? | Ai sẽ kế nhiệm thầy hiệu trưởng? | ⏭️
+investigator | /ɪnˈves.tə.ɡeɪ.tɚ/ | n. | điều tra viên | The investigator looked at the camera footage. | Điều tra viên xem đoạn phim từ camera. | 🕵️
+educator | /ˈedʒ.ə.keɪ.tɚ/ | n. | nhà giáo dục | Educators met to discuss the new curriculum. | Các nhà giáo dục họp bàn về chương trình mới. | 👩‍🏫
+enthusiast | /ɪnˈθuː.zi.æst/ | n. | người say mê | He is a football enthusiast. | Anh ấy là người mê bóng đá. | ⚽
+contributor | /kənˈtrɪb.jə.tɚ/ | n. | người đóng góp | She is a regular contributor to the magazine. | Cô ấy là cộng tác viên thường xuyên của tạp chí. | ✍️
+@lesson Groups | Nhóm người
+creator | /kriˈeɪ.tɚ/ | n. | người tạo ra | The creator of the game is only twenty. | Người tạo ra trò chơi mới hai mươi tuổi. | 🎮
+insider | /ˌɪnˈsaɪ.dɚ/ | n. | người trong cuộc | An insider told the newspaper about the plan. | Một người trong cuộc đã tiết lộ kế hoạch cho tờ báo. | 🕴️
+outsider | /ˌaʊtˈsaɪ.dɚ/ | n. | người ngoài cuộc | I felt like an outsider at the party. | Tôi thấy mình như người ngoài ở bữa tiệc. | 🚶
+elite | /ɪˈliːt/ | n., adj. | giới tinh hoa; ưu tú | She trains with elite athletes. | Cô ấy tập luyện cùng các vận động viên hàng đầu. | 🏅
+faction | /ˈfæk.ʃən/ | n. | phe phái | The party split into two factions. | Đảng chia thành hai phe. | ⚔️
+faculty | /ˈfæk.əl.ti/ | n. | khoa (đại học); khả năng | She teaches in the Faculty of Law. | Cô ấy dạy ở khoa Luật. | 🏫
+congregation | /ˌkɑːŋ.ɡrəˈɡeɪ.ʃən/ | n. | giáo đoàn (người đi lễ) | The priest spoke to the congregation. | Linh mục nói chuyện với giáo dân. | ⛪
+mob | /mɑːb/ | n. | đám đông (hỗn loạn) | An angry mob gathered outside. | Một đám đông giận dữ tụ tập bên ngoài. | 👥
+@lesson People in our lives | Người quanh ta
+spouse | /spaʊs/ | n. | vợ/chồng | You can bring your spouse to the party. | Bạn có thể đưa vợ/chồng đến bữa tiệc. | 💑
+widow | /ˈwɪd.oʊ/ | n. | góa phụ | She has been a widow for ten years. | Bà ấy góa chồng đã mười năm. | 🖤
+villager | /ˈvɪl.ɪ.dʒɚ/ | n. | dân làng | The villagers built a new bridge together. | Dân làng cùng nhau xây một cây cầu mới. | 🏘️
+motorist | /ˈmoʊ.tɚ.ɪst/ | n. | người lái xe | Motorists should slow down near schools. | Người lái xe nên đi chậm gần trường học. | 🚗
+trustee | /trʌsˈtiː/ | n. | người được ủy thác | The trustees manage the charity's money. | Những người được ủy thác quản lý tiền của quỹ từ thiện. | 🗝️
+patron | /ˈpeɪ.trən/ | n. | người bảo trợ; khách quen | The princess is a patron of the hospital. | Công chúa là người bảo trợ của bệnh viện. | 👸
+pastor | /ˈpæs.tɚ/ | n. | mục sư | The pastor married the young couple. | Mục sư làm lễ cưới cho đôi vợ chồng trẻ. | ⛪
+bishop | /ˈbɪʃ.əp/ | n. | giám mục; quân tượng (cờ vua) | The bishop visited the church. | Giám mục đến thăm nhà thờ. | ♝
+
+@topic c1-objects | Objects & Places | Đồ vật & nơi chốn | 📦 | 795548
+@lesson Objects | Đồ vật
+accessory | /əkˈses.ɚ.i/ | n. | phụ kiện | A phone case is a useful accessory. | Ốp điện thoại là một phụ kiện hữu ích. | 🎧
+banner | /ˈbæn.ɚ/ | n. | băng rôn, biểu ngữ | They put up a big banner for the festival. | Họ treo một tấm băng rôn lớn cho lễ hội. | 🎌
+barrel | /ˈber.əl/ | n. | thùng tròn; thùng (dầu) | The price of oil went up to 90 dollars a barrel. | Giá dầu lên 90 đô la một thùng. | 🛢️
+bench | /bentʃ/ | n. | ghế dài | We sat on a bench in the park. | Chúng tôi ngồi trên ghế đá công viên. | 🪑
+blade | /bleɪd/ | n. | lưỡi (dao, kéo) | The knife has a very sharp blade. | Con dao có lưỡi rất sắc. | 🔪
+chunk | /tʃʌŋk/ | n. | khúc, miếng to | Cut the pineapple into chunks. | Cắt dứa thành miếng to. | 🍍
+handful | /ˈhænd.fʊl/ | n. | một nắm; số ít | Only a handful of people came. | Chỉ có một số ít người đến. | ✋
+gallon | /ˈɡæl.ən/ | n. | ga-lông (khoảng 3,8 lít) | The tank holds ten gallons of water. | Bể chứa được mười ga-lông nước. | 🪣
+@lesson Places | Nơi chốn
+cemetery | /ˈsem.ə.ter.i/ | n. | nghĩa trang | They visit the cemetery every year. | Năm nào họ cũng đi viếng nghĩa trang. | 🪦
+chamber | /ˈtʃeɪm.bɚ/ | n. | phòng, buồng | The king's chamber was full of gold. | Phòng của nhà vua đầy vàng. | 🚪
+junction | /ˈdʒʌŋk.ʃən/ | n. | ngã ba, giao lộ | Turn left at the next junction. | Rẽ trái ở ngã ba tiếp theo. | 🔀
+lawn | /lɑːn/ | n. | bãi cỏ | Please keep off the lawn. | Vui lòng không giẫm lên cỏ. | 🌱
+pathway | /ˈpæθ.weɪ/ | n. | lối đi; con đường (sự nghiệp) | A stone pathway leads to the temple. | Một lối đi lát đá dẫn đến ngôi đền. | 🪨
+suite | /swiːt/ | n. | phòng hạng sang (khách sạn) | They stayed in a suite with a sea view. | Họ ở phòng hạng sang nhìn ra biển. | 🛏️
+ward | /wɔːrd/ | n. | khu (bệnh viện); phường | My grandfather is in the heart ward. | Ông tôi đang nằm ở khoa tim. | 🏥
+parish | /ˈper.ɪʃ/ | n. | giáo xứ | The parish church is very old. | Nhà thờ giáo xứ rất cổ. | ⛪
