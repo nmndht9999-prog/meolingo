@@ -131,7 +131,7 @@ try | /traɪ/ | v. | thử; cố gắng | Try this cake. It's very good. | Thử
 turn | /tɝːn/ | v. | rẽ; xoay; bật/tắt | Turn left at the bank. | Rẽ trái ở chỗ ngân hàng. | ↪️
 @lesson Open and close | Mở và đóng
 open | /ˈoʊ.pən/ | v., adj. | mở; đang mở | Open the window, please. | Làm ơn mở cửa sổ. | 🔓
-close | /kloʊz/ | v. | đóng | Close the door, please. | Làm ơn đóng cửa. | 🚪
+close | /kloʊz/ | v., adj. | đóng; gần (tính từ, đọc /kloʊs/) | Close the door, please. | Làm ơn đóng cửa. | 🚪
 sit | /sɪt/ | v. | ngồi | Please sit down. | Mời ngồi. | 🪑
 stand | /stænd/ | v. | đứng | Stand up, please. | Mời đứng dậy. | 🧍
 move | /muːv/ | v. | di chuyển; chuyển nhà | We moved to a new flat. | Chúng tôi đã chuyển sang căn hộ mới. | 📦

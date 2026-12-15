@@ -1,0 +1,142 @@
+# MeoLingo – nội dung từ vựng A2 (đợt 3: thể thao, du lịch, giao thông, thiên nhiên)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level A2
+
+@topic a2-sport | Sport & Fitness | Thể thao & rèn luyện | 🏀 | 22B35E
+@lesson Ball games | Môn bóng
+baseball | /ˈbeɪs.bɑːl/ | n. | bóng chày | Baseball is very popular in Japan. | Bóng chày rất phổ biến ở Nhật Bản. | ⚾
+basketball | /ˈbæs.kət.bɑːl/ | n. | bóng rổ | He is tall, so he is good at basketball. | Cậu ấy cao nên chơi bóng rổ giỏi. | 🏀
+soccer | /ˈsɑː.kɚ/ | n. | bóng đá (Mỹ) | Americans call football soccer. | Người Mỹ gọi bóng đá là soccer. | ⚽
+hockey | /ˈhɑː.ki/ | n. | khúc côn cầu | They play hockey on ice in Canada. | Ở Canada người ta chơi khúc côn cầu trên băng. | 🏒
+golf | /ɡɑːlf/ | n. | gôn | My uncle plays golf every Sunday. | Chú tôi chơi gôn mỗi Chủ nhật. | ⛳
+goal | /ɡoʊl/ | n. | bàn thắng; khung thành; mục tiêu | He scored two goals in the match. | Anh ấy ghi hai bàn trong trận đấu. | 🥅
+score | /skɔːr/ | v., n. | ghi điểm; tỉ số | What's the score? – Two–one. | Tỉ số bao nhiêu rồi? – Hai–một. | 🔢
+winner | /ˈwɪn.ɚ/ | n. | người thắng cuộc | The winner gets a cup and some money. | Người thắng nhận được cúp và một ít tiền. | 🏆
+@lesson Outdoor sports | Thể thao ngoài trời
+ski | /skiː/ | v., n. | trượt tuyết; ván trượt | Can you ski? | Bạn có biết trượt tuyết không? | ⛷️
+skiing | /ˈskiː.ɪŋ/ | n. | môn trượt tuyết | We go skiing in the Alps every winter. | Mùa đông nào chúng tôi cũng đi trượt tuyết ở dãy Alps. | 🎿
+sailing | /ˈseɪ.lɪŋ/ | n. | môn đua thuyền buồm, đi thuyền buồm | Sailing is fun when it's windy. | Đi thuyền buồm vui khi trời có gió. | ⛵
+fishing | /ˈfɪʃ.ɪŋ/ | n. | việc câu cá | My grandfather loves fishing in the river. | Ông tôi thích câu cá ở sông. | 🎣
+hike | /haɪk/ | n., v. | chuyến đi bộ đường dài; đi bộ đường dài | We went for a long hike in the mountains. | Chúng tôi đi bộ đường dài trên núi. | 🥾
+camp | /kæmp/ | n., v. | trại; cắm trại | We camped by the lake for two nights. | Chúng tôi cắm trại bên hồ hai đêm. | ⛺
+cycle | /ˈsaɪ.kəl/ | v., n. | đạp xe; chu kỳ | I cycle to work when the weather is nice. | Khi trời đẹp tôi đạp xe đi làm. | 🚴
+running | /ˈrʌn.ɪŋ/ | n. | việc chạy bộ | Running in the morning makes me feel great. | Chạy bộ buổi sáng làm tôi thấy rất khỏe. | 🏃
+runner | /ˈrʌn.ɚ/ | n. | người chạy, vận động viên chạy | She is the fastest runner in our class. | Cô ấy là người chạy nhanh nhất lớp tôi. | 🏃‍♀️
+@lesson Competing and training | Thi đấu & tập luyện
+athlete | /ˈæθ.liːt/ | n. | vận động viên | Athletes train for many hours every day. | Vận động viên tập luyện nhiều giờ mỗi ngày. | 🤾
+compete | /kəmˈpiːt/ | v. | thi đấu, cạnh tranh | Twenty teams will compete in the cup. | Hai mươi đội sẽ thi đấu tranh cúp. | 🤼
+competition | /ˌkɑːm.pəˈtɪʃ.ən/ | n. | cuộc thi, sự cạnh tranh | She won a singing competition. | Cô ấy thắng một cuộc thi hát. | 🎖️
+race | /reɪs/ | n., v. | cuộc đua; đua | Who won the race? | Ai thắng cuộc đua? | 🏁
+track | /træk/ | n., v. | đường chạy, đường mòn; theo dõi | The runners are on the track. | Các vận động viên đang ở trên đường chạy. | 🛤️
+coach | /koʊtʃ/ | n., v. | huấn luyện viên; xe khách; huấn luyện | Our coach makes us run every morning. | Huấn luyện viên bắt chúng tôi chạy mỗi sáng. | 📋
+active | /ˈæk.tɪv/ | adj. | năng động, tích cực | My grandmother is still very active at 80. | Bà tôi 80 tuổi mà vẫn rất năng động. | 🤸
+fit | /fɪt/ | adj., v. | khỏe mạnh, cân đối; vừa (cỡ) | I go to the gym to stay fit. | Tôi đi tập gym để giữ dáng. | 💪
+trainer | /ˈtreɪ.nɚ/ | n. | huấn luyện viên; giày thể thao | I need new trainers for running. | Tôi cần giày thể thao mới để chạy. | 👟
+training | /ˈtreɪ.nɪŋ/ | n. | sự tập luyện, đào tạo | Football training is on Tuesday. | Buổi tập bóng đá vào thứ Ba. | 🏋️‍♀️
+equipment | /ɪˈkwɪp.mənt/ | n. | thiết bị, dụng cụ | You need special equipment to go diving. | Bạn cần thiết bị đặc biệt để đi lặn. | 🤿
+
+@topic a2-travel | Travel & Holidays | Du lịch & kỳ nghỉ | 🧳 | F08A0C
+@lesson Going abroad | Ra nước ngoài
+abroad | /əˈbrɑːd/ | adv. | ở nước ngoài, ra nước ngoài | She wants to study abroad next year. | Năm sau cô ấy muốn đi du học. | 🌐
+foreign | /ˈfɔːr.ən/ | adj. | thuộc nước ngoài | Do you speak any foreign languages? | Bạn có nói được ngoại ngữ nào không? | 🗺️
+traveller | /ˈtræv.əl.ɚ/ | n. | người đi du lịch, lữ khách | Many young travellers visit Hoi An. | Nhiều du khách trẻ đến Hội An. | 🎒
+tourism | /ˈtʊr.ɪ.zəm/ | n. | ngành du lịch | Tourism is important for Vietnam. | Du lịch quan trọng đối với Việt Nam. | 🏝️
+tour | /tʊr/ | n., v. | chuyến tham quan; đi tham quan | We took a boat tour of Ha Long Bay. | Chúng tôi đi tham quan vịnh Hạ Long bằng thuyền. | 🚤
+guide | /ɡaɪd/ | n., v. | hướng dẫn viên; hướng dẫn | Our guide told us about the old town. | Hướng dẫn viên kể cho chúng tôi về phố cổ. | 🧑‍🏫
+adventure | /ədˈven.tʃɚ/ | n. | cuộc phiêu lưu | Our trip to the jungle was a real adventure. | Chuyến đi vào rừng là một cuộc phiêu lưu thật sự. | 🧭
+pack | /pæk/ | v., n. | xếp đồ, đóng gói; gói | Have you packed your suitcase yet? | Bạn xếp vali chưa? | 🧳
+camping | /ˈkæm.pɪŋ/ | n. | việc cắm trại | We go camping every summer. | Mùa hè nào chúng tôi cũng đi cắm trại. | 🏕️
+@lesson Places to visit | Điểm tham quan
+castle | /ˈkæs.əl/ | n. | lâu đài | There is an old castle on the hill. | Có một lâu đài cổ trên đồi. | 🏰
+palace | /ˈpæl.əs/ | n. | cung điện | The king lived in this palace. | Nhà vua từng sống trong cung điện này. | 👑
+tower | /ˈtaʊ.ɚ/ | n. | tòa tháp | You can see the whole city from the tower. | Từ trên tháp có thể nhìn thấy cả thành phố. | 🗼
+bridge | /brɪdʒ/ | n. | cây cầu | We walked across the bridge. | Chúng tôi đi bộ qua cầu. | 🌉
+pub | /pʌb/ | n. | quán rượu (Anh) | Let's meet at the pub after work. | Tan làm gặp nhau ở quán nhé. | 🍺
+reception | /rɪˈsep.ʃən/ | n. | quầy lễ tân; tiệc chiêu đãi | Please leave your key at reception. | Vui lòng để chìa khóa ở quầy lễ tân. | 🛎️
+tip | /tɪp/ | n., v. | tiền boa; mẹo; boa | Here is a useful tip for travellers. | Đây là một mẹo hữu ích cho du khách. | 💡
+@lesson Flying and sailing | Đi máy bay & tàu thủy
+airline | /ˈer.laɪn/ | n. | hãng hàng không | Which airline are you flying with? | Bạn bay hãng nào? | 🛫
+flying | /ˈflaɪ.ɪŋ/ | n., adj. | việc đi máy bay; bay | I don't like flying. | Tôi không thích đi máy bay. | ✈️
+pilot | /ˈpaɪ.lət/ | n. | phi công | The pilot told us to fasten our seat belts. | Phi công bảo chúng tôi thắt dây an toàn. | 👨‍✈️
+passenger | /ˈpæs.ən.dʒɚ/ | n. | hành khách | The plane has 200 passengers. | Máy bay có 200 hành khách. | 🧑‍🤝‍🧑
+seat | /siːt/ | n., v. | chỗ ngồi; ngồi | Is this seat free? | Ghế này có ai ngồi chưa? | 💺
+ship | /ʃɪp/ | n., v. | tàu thủy; gửi hàng | The ship sails to Singapore. | Con tàu đi Singapore. | 🚢
+sail | /seɪl/ | v., n. | đi thuyền, chạy (tàu); cánh buồm | We sailed around the island. | Chúng tôi đi thuyền quanh đảo. | ⛵
+
+@topic a2-transport | On the Road | Giao thông & đường sá | 🚦 | 2F80ED
+@lesson Vehicles | Phương tiện
+vehicle | /ˈviː.ə.kəl/ | n. | xe cộ, phương tiện | No vehicles are allowed in the old town. | Không xe cộ nào được vào phố cổ. | 🚙
+transport | /ˈtræn.spɔːrt/ | n., v. | giao thông, vận tải; chuyên chở | Public transport in the city is cheap. | Giao thông công cộng ở thành phố rẻ. | 🚌
+motorcycle | /ˈmoʊ.t̬ɚˌsaɪ.kəl/ | n. | xe máy, mô tô | Most people in Hanoi ride a motorcycle. | Phần lớn người Hà Nội đi xe máy. | 🏍️
+lorry | /ˈlɔːr.i/ | n. | xe tải (Anh) | A big lorry stopped in front of our house. | Một chiếc xe tải lớn đỗ trước nhà chúng tôi. | 🚛
+truck | /trʌk/ | n. | xe tải (Mỹ) | The truck is full of fruit. | Chiếc xe tải chở đầy hoa quả. | 🚚
+van | /væn/ | n. | xe tải nhỏ, xe thùng | The delivery van comes every morning. | Xe giao hàng đến mỗi sáng. | 🚐
+engine | /ˈen.dʒɪn/ | n. | động cơ | The car engine won't start. | Động cơ xe không nổ. | ⚙️
+wheel | /wiːl/ | n. | bánh xe; vô lăng | A bicycle has two wheels. | Xe đạp có hai bánh. | 🛞
+@lesson Driving | Lái xe
+driving | /ˈdraɪ.vɪŋ/ | n. | việc lái xe | He failed his driving test. | Anh ấy trượt bài thi lái xe. | 🚗
+petrol | /ˈpet.rəl/ | n. | xăng | We need to stop for petrol. | Chúng ta cần dừng lại đổ xăng. | ⛽
+parking | /ˈpɑːr.kɪŋ/ | n. | việc đỗ xe; chỗ đỗ xe | Parking is difficult in the city centre. | Đỗ xe ở trung tâm thành phố rất khó. | 🅿️
+speed | /spiːd/ | n., v. | tốc độ; chạy nhanh | Slow down, you're going over the speed limit! | Chậm lại, bạn đang chạy quá tốc độ! | 🏎️
+accident | /ˈæk.sə.dənt/ | n. | tai nạn; sự tình cờ | There was a car accident on the bridge. | Có một vụ tai nạn ô tô trên cầu. | 💥
+sign | /saɪn/ | n., v. | biển báo, dấu hiệu; ký tên | The sign says "No parking". | Biển ghi "Cấm đỗ xe". | 🪧
+corner | /ˈkɔːr.nɚ/ | n. | góc, góc phố | The bank is on the corner of the street. | Ngân hàng ở góc phố. | 📐
+@lesson Finding the way | Tìm đường
+direction | /dəˈrek.ʃən/ | n. | hướng; (số nhiều) chỉ dẫn | Can you give me directions to the station? | Bạn chỉ đường đến nhà ga giúp tôi được không? | 🧭
+distance | /ˈdɪs.təns/ | n. | khoảng cách | The beach is a short distance from the hotel. | Bãi biển cách khách sạn một quãng ngắn. | 📏
+route | /ruːt/ | n. | tuyến đường, lộ trình | Which is the fastest route to the airport? | Đường nào ra sân bay nhanh nhất? | 🗺️
+lost | /lɑːst/ | adj. | bị lạc; bị mất | We got lost in the old town. | Chúng tôi bị lạc trong phố cổ. | 😵‍💫
+railway | /ˈreɪl.weɪ/ | n. | đường sắt | The railway runs along the coast. | Tuyến đường sắt chạy dọc bờ biển. | 🛤️
+platform | /ˈplæt.fɔːrm/ | n. | sân ga; nền tảng | The train leaves from platform 3. | Tàu chạy từ sân ga số 3. | 🚉
+underground | /ˈʌn.dɚ.ɡraʊnd/ | adj., adv., n. | dưới mặt đất; tàu điện ngầm | There is an underground car park. | Có một bãi đỗ xe ngầm. | 🚇
+
+@topic a2-nature | Nature & Environment | Thiên nhiên & môi trường | 🌍 | 0F8B8D
+@lesson Landscape | Cảnh quan
+hill | /hɪl/ | n. | đồi | Our village is at the bottom of the hill. | Làng chúng tôi ở dưới chân đồi. | ⛰️
+valley | /ˈvæl.i/ | n. | thung lũng | A river runs through the valley. | Một con sông chảy qua thung lũng. | 🏞️
+field | /fiːld/ | n. | cánh đồng; sân (thể thao); lĩnh vực | The cows are in the field. | Đàn bò đang ở ngoài đồng. | 🌾
+forest | /ˈfɔːr.ɪst/ | n. | rừng | Many animals live in the forest. | Nhiều con vật sống trong rừng. | 🌲
+lake | /leɪk/ | n. | hồ | We went swimming in the lake. | Chúng tôi đi bơi ở hồ. | 🛶
+ocean | /ˈoʊ.ʃən/ | n. | đại dương | The Pacific is the biggest ocean. | Thái Bình Dương là đại dương lớn nhất. | 🌊
+coast | /koʊst/ | n. | bờ biển | Nha Trang is on the coast. | Nha Trang nằm ven biển. | 🏖️
+desert | /ˈdez.ɚt/ | n. | sa mạc | It hardly ever rains in the desert. | Ở sa mạc hầu như không bao giờ mưa. | 🏜️
+view | /vjuː/ | n., v. | cảnh, tầm nhìn; quan điểm; xem | Our room has a view of the sea. | Phòng chúng tôi nhìn ra biển. | 🌅
+@lesson Weather and seasons | Thời tiết & mùa
+season | /ˈsiː.zən/ | n. | mùa | The rainy season starts in May. | Mùa mưa bắt đầu vào tháng Năm. | 🍁
+cloud | /klaʊd/ | n. | đám mây | There isn't a cloud in the sky. | Bầu trời không một gợn mây. | ☁️
+wind | /wɪnd/ | n. | gió | The wind is very strong today. | Hôm nay gió rất mạnh. | 🌬️
+storm | /stɔːrm/ | n. | cơn bão | The storm broke many trees. | Cơn bão làm gãy nhiều cây. | ⛈️
+wet | /wet/ | adj. | ướt; có mưa | Don't go out, it's wet and cold. | Đừng ra ngoài, trời mưa ướt và lạnh. | 💦
+heat | /hiːt/ | n., v. | sức nóng; làm nóng | I can't sleep in this heat. | Nóng thế này tôi không ngủ được. | 🥵
+temperature | /ˈtem.pɚ.ə.tʃɚ/ | n. | nhiệt độ | The temperature is 35 degrees today. | Hôm nay nhiệt độ là 35 độ. | 🌡️
+climate | /ˈklaɪ.mət/ | n. | khí hậu | Da Lat has a cool climate. | Đà Lạt có khí hậu mát mẻ. | 🌦️
+@lesson Animals | Con vật
+bear | /ber/ | n. | con gấu | We saw a brown bear in the forest. | Chúng tôi thấy một con gấu nâu trong rừng. | 🐻
+monkey | /ˈmʌŋ.ki/ | n. | con khỉ | The monkeys are eating bananas. | Lũ khỉ đang ăn chuối. | 🐒
+frog | /frɑːɡ/ | n. | con ếch | You can hear frogs after the rain. | Sau mưa có thể nghe tiếng ếch kêu. | 🐸
+spider | /ˈspaɪ.dɚ/ | n. | con nhện | There's a big spider in the bathroom! | Có một con nhện to trong phòng tắm! | 🕷️
+insect | /ˈɪn.sekt/ | n. | côn trùng | Bees and ants are insects. | Ong và kiến là côn trùng. | 🐜
+pet | /pet/ | n. | thú cưng | Do you have any pets? | Bạn có nuôi thú cưng nào không? | 🐶
+wild | /waɪld/ | adj. | hoang dã | Elephants still live wild in the forest. | Voi vẫn sống hoang dã trong rừng. | 🐘
+@lesson Our planet | Hành tinh của chúng ta
+earth | /ɝːθ/ | n. | Trái Đất; đất | The Earth goes around the sun. | Trái Đất quay quanh Mặt Trời. | 🌎
+planet | /ˈplæn.ɪt/ | n. | hành tinh | Mars is a red planet. | Sao Hỏa là hành tinh màu đỏ. | 🪐
+moon | /muːn/ | n. | mặt trăng | The moon is very bright tonight. | Đêm nay trăng rất sáng. | 🌕
+sky | /skaɪ/ | n. | bầu trời | The sky is blue and clear. | Bầu trời xanh và trong. | 🌌
+continent | /ˈkɑːn.t̬ən.ənt/ | n. | châu lục | Asia is the biggest continent. | Châu Á là châu lục lớn nhất. | 🗺️
+region | /ˈriː.dʒən/ | n. | vùng, khu vực | It is cold in the mountain regions. | Ở vùng núi trời lạnh. | 📍
+nature | /ˈneɪ.tʃɚ/ | n. | thiên nhiên; bản chất | I love walking in nature. | Tôi thích đi dạo giữa thiên nhiên. | 🍃
+wave | /weɪv/ | n., v. | con sóng; vẫy tay | The waves are too big for swimming today. | Hôm nay sóng to quá không bơi được. | 🌊
+@lesson Protecting the environment | Bảo vệ môi trường
+environment | /ɪnˈvaɪ.rən.mənt/ | n. | môi trường | We must protect the environment. | Chúng ta phải bảo vệ môi trường. | ♻️
+pollution | /pəˈluː.ʃən/ | n. | sự ô nhiễm | Air pollution is a big problem in cities. | Ô nhiễm không khí là vấn đề lớn ở các thành phố. | 🏭
+recycle | /ˌriːˈsaɪ.kəl/ | v. | tái chế | We recycle paper and bottles. | Chúng tôi tái chế giấy và chai lọ. | ♻️
+energy | /ˈen.ɚ.dʒi/ | n. | năng lượng | Solar energy comes from the sun. | Năng lượng mặt trời đến từ mặt trời. | ⚡
+gas | /ɡæs/ | n. | khí, ga; xăng (Mỹ) | We cook with gas at home. | Ở nhà chúng tôi nấu bằng ga. | 🔥
+disaster | /dɪˈzæs.tɚ/ | n. | thảm họa | The flood was a terrible disaster. | Trận lũ là một thảm họa khủng khiếp. | 🌪️
+@lesson Rocks, stones and wood | Đất, đá & gỗ
+ground | /ɡraʊnd/ | n. | mặt đất | The apple fell to the ground. | Quả táo rơi xuống đất. | 🟫
+grass | /ɡræs/ | n. | cỏ | Please don't walk on the grass. | Vui lòng không giẫm lên cỏ. | 🌱
+rock | /rɑːk/ | n. | đá, tảng đá; nhạc rock | We sat on a big rock by the sea. | Chúng tôi ngồi trên một tảng đá lớn bên bờ biển. | 🪨
+stone | /stoʊn/ | n. | đá, hòn đá | The old house is made of stone. | Ngôi nhà cổ được xây bằng đá. | 🧱
+wood | /wʊd/ | n. | gỗ; (số nhiều) khu rừng nhỏ | The table is made of wood. | Cái bàn làm bằng gỗ. | 🪵

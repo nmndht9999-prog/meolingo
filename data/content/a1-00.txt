@@ -93,7 +93,7 @@ January | /ˈdʒæn.ju.er.i/ | n. | tháng Một | It is very cold in January. |
 February | /ˈfeb.ru.er.i/ | n. | tháng Hai | February is a short month. | Tháng Hai là tháng ngắn. | 💝
 March | /mɑːrtʃ/ | n. | tháng Ba | My birthday is in March. | Sinh nhật tôi vào tháng Ba. | 🌱
 April | /ˈeɪ.prəl/ | n. | tháng Tư | It often rains in April. | Tháng Tư trời hay mưa. | 🌧️
-May | /meɪ/ | n. | tháng Năm | The flowers open in May. | Hoa nở vào tháng Năm. | 🌷
+May | /meɪ/ | n., modal v. | tháng Năm; (may) có thể, có lẽ | The flowers open in May. | Hoa nở vào tháng Năm. | 🌷
 June | /dʒuːn/ | n. | tháng Sáu | School ends in June. | Năm học kết thúc vào tháng Sáu. | 🎓
 month | /mʌnθ/ | n. | tháng | I visit my grandparents every month. | Tháng nào tôi cũng thăm ông bà. | 🗓️
 year | /jɪr/ | n. | năm | I started learning English last year. | Tôi bắt đầu học tiếng Anh năm ngoái. | 🎆
@@ -142,4 +142,4 @@ purple | /ˈpɝː.pəl/ | adj., n. | màu tím | Purple is my favourite colour. 
 cream | /kriːm/ | adj., n. | màu kem; kem (sữa) | The walls are cream. | Tường màu kem. | 🍦
 colour | /ˈkʌl.ɚ/ | n. | màu sắc | What colour is your bike? | Xe đạp của bạn màu gì? | 🎨
 dark | /dɑːrk/ | adj. | tối; sẫm màu | It is dark outside. | Bên ngoài trời tối. | 🌑
-light | /laɪt/ | n., adj. | ánh sáng; đèn; nhạt màu | Please turn on the light. | Làm ơn bật đèn lên. | 💡
+light | /laɪt/ | n., adj. | ánh sáng; đèn; nhạt màu; nhẹ | Please turn on the light. | Làm ơn bật đèn lên. | 💡

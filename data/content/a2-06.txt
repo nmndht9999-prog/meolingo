@@ -1,0 +1,251 @@
+# MeoLingo – nội dung từ vựng A2 (đợt 6: nói & nghĩ, thay đổi, trạng từ, từ ngữ pháp, ý tưởng)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level A2
+
+@topic a2-talking | Talking & Thinking | Nói & nghĩ | 💬 | 6D3FE0
+@lesson Talking to people | Trò chuyện
+chat | /tʃæt/ | v., n. | tán gẫu, trò chuyện | We chatted for hours on the phone. | Chúng tôi tán gẫu hàng giờ qua điện thoại. | 💬
+greet | /ɡriːt/ | v. | chào, đón chào | She greeted us with a big smile. | Cô ấy chào chúng tôi với nụ cười tươi. | 👋
+joke | /dʒoʊk/ | n., v. | câu chuyện cười; nói đùa | He told a funny joke. | Anh ấy kể một câu chuyện cười rất buồn cười. | 🃏
+mention | /ˈmen.ʃən/ | v., n. | nhắc đến | She didn't mention her new job. | Cô ấy không nhắc gì đến công việc mới. | 🗨️
+comment | /ˈkɑː.ment/ | n., v. | lời bình luận; bình luận | Thanks for all your nice comments! | Cảm ơn tất cả những bình luận dễ thương của bạn! | 💭
+communicate | /kəˈmjuː.nə.keɪt/ | v. | giao tiếp, liên lạc | We communicate by email. | Chúng tôi liên lạc qua email. | 📡
+speech | /spiːtʃ/ | n. | bài phát biểu; lời nói | He gave a speech at the wedding. | Anh ấy phát biểu tại đám cưới. | 🎤
+express | /ɪkˈspres/ | v. | bày tỏ, diễn đạt | It's hard to express my feelings in English. | Thật khó diễn đạt cảm xúc bằng tiếng Anh. | 🗯️
+expression | /ɪkˈspreʃ.ən/ | n. | thành ngữ, cách diễn đạt; vẻ mặt | "Break a leg" is an English expression. | "Break a leg" là một thành ngữ tiếng Anh. | 😶
+@lesson Agreeing and arguing | Đồng ý & tranh cãi
+argue | /ˈɑːrɡ.juː/ | v. | cãi nhau; lập luận | My brother and I often argue about small things. | Anh tôi và tôi hay cãi nhau vì chuyện nhỏ. | 😠
+argument | /ˈɑːrɡ.jə.mənt/ | n. | cuộc cãi vã; lý lẽ | They had an argument about money. | Họ cãi nhau về tiền bạc. | 💢
+disagree | /ˌdɪs.əˈɡriː/ | v. | không đồng ý | I disagree with you. | Tôi không đồng ý với bạn. | 🙅
+discussion | /dɪˈskʌʃ.ən/ | n. | cuộc thảo luận | We had a long discussion about the plan. | Chúng tôi thảo luận lâu về kế hoạch. | 🗣️
+complain | /kəmˈpleɪn/ | v. | phàn nàn, khiếu nại | He always complains about the food. | Anh ấy lúc nào cũng phàn nàn về đồ ăn. | 😒
+explanation | /ˌek.spləˈneɪ.ʃən/ | n. | lời giải thích | Thank you for your clear explanation. | Cảm ơn lời giải thích rõ ràng của bạn. | 🧑‍🏫
+reply | /rɪˈplaɪ/ | v., n. | trả lời; câu trả lời | Please reply to my message soon. | Hãy sớm trả lời tin nhắn của tôi nhé. | ↩️
+respond | /rɪˈspɑːnd/ | v. | phản hồi, đáp lại | Please respond to this email by Friday. | Vui lòng phản hồi email này trước thứ Sáu. | 📨
+response | /rɪˈspɑːns/ | n. | câu trả lời, phản hồi | We got a quick response from the shop. | Cửa hàng phản hồi chúng tôi rất nhanh. | 📩
+@lesson Asking and offering | Đề nghị & yêu cầu
+request | /rɪˈkwest/ | n., v. | lời yêu cầu; yêu cầu | I have a small request. | Tôi có một yêu cầu nhỏ. | 🙏
+suggest | /səɡˈdʒest/ | v. | gợi ý, đề nghị | I suggest we take a taxi. | Tôi đề nghị chúng ta đi taxi. | 💡
+suggestion | /səɡˈdʒes.tʃən/ | n. | lời gợi ý | Do you have any suggestions? | Bạn có gợi ý gì không? | 📝
+recommend | /ˌrek.əˈmend/ | v. | giới thiệu, khuyên | Can you recommend a good restaurant? | Bạn giới thiệu giúp một nhà hàng ngon được không? | 👍
+promise | /ˈprɑː.mɪs/ | v., n. | hứa; lời hứa | I promise I will call you tomorrow. | Tôi hứa mai sẽ gọi cho bạn. | 🤞
+refuse | /rɪˈfjuːz/ | v. | từ chối | He refused to help me. | Anh ấy từ chối giúp tôi. | ✋
+accept | /əkˈsept/ | v. | chấp nhận, nhận | Do you accept credit cards? | Bạn có nhận thẻ tín dụng không? | ✅
+allow | /əˈlaʊ/ | v. | cho phép | My parents don't allow me to stay out late. | Bố mẹ không cho tôi đi chơi khuya. | 🆗
+permission | /pɚˈmɪʃ.ən/ | n. | sự cho phép | You need permission to take photos here. | Bạn cần được phép mới được chụp ảnh ở đây. | 📜
+@lesson Thinking | Suy nghĩ
+thinking | /ˈθɪŋ.kɪŋ/ | n. | suy nghĩ, cách nghĩ | This problem needs careful thinking. | Vấn đề này cần suy nghĩ kỹ. | 🤔
+thought | /θɑːt/ | n. | ý nghĩ | That's a nice thought. | Đó là một ý nghĩ hay. | 💭
+consider | /kənˈsɪd.ɚ/ | v. | cân nhắc, xem xét | I'm considering a new job. | Tôi đang cân nhắc một công việc mới. | 🧐
+decision | /dɪˈsɪʒ.ən/ | n. | quyết định | It was a difficult decision. | Đó là một quyết định khó khăn. | ⚖️
+suppose | /səˈpoʊz/ | v. | cho rằng; giả sử | I suppose you're right. | Tôi cho là bạn đúng. | 🤷
+seem | /siːm/ | v. | có vẻ như | You seem tired today. | Hôm nay trông bạn có vẻ mệt. | 😐
+expect | /ɪkˈspekt/ | v. | mong đợi, nghĩ là sẽ | I expect it will rain later. | Tôi nghĩ lát nữa trời sẽ mưa. | ⏳
+predict | /prɪˈdɪkt/ | v. | dự đoán | Nobody can predict the future. | Không ai có thể dự đoán tương lai. | 🔮
+wish | /wɪʃ/ | v., n. | ước; điều ước, lời chúc | Best wishes for the new year! | Chúc năm mới mọi điều tốt đẹp! | 🌠
+understanding | /ˌʌn.dɚˈstæn.dɪŋ/ | n. | sự hiểu biết, thông cảm | Thank you for your understanding. | Cảm ơn sự thông cảm của bạn. | 🤗
+@lesson Noticing | Nhận ra
+notice | /ˈnoʊ.t̬ɪs/ | v., n. | để ý, nhận thấy; thông báo | Did you notice her new haircut? | Bạn có để ý kiểu tóc mới của cô ấy không? | 👀
+realize | /ˈriː.ə.laɪz/ | v. | nhận ra | I didn't realize it was so late. | Tôi không nhận ra đã muộn thế. | 💡
+recognize | /ˈrek.əɡ.naɪz/ | v. | nhận ra (người, vật quen) | I didn't recognize you with short hair! | Tóc ngắn làm tôi không nhận ra bạn! | 🫣
+identify | /aɪˈden.t̬ə.faɪ/ | v. | xác định, nhận diện | Can you identify the man in the photo? | Bạn có nhận ra người đàn ông trong ảnh không? | 🪪
+react | /riˈækt/ | v. | phản ứng | How did your parents react to the news? | Bố mẹ bạn phản ứng thế nào trước tin đó? | 😮
+refer | /rɪˈfɝː/ | v. | nhắc đến, ám chỉ; tham khảo | Which book are you referring to? | Bạn đang nhắc đến quyển sách nào? | 📌
+
+@topic a2-change | Making Things Happen | Làm cho điều gì xảy ra | 🔄 | F08A0C
+@lesson More or less | Tăng & giảm
+increase | /ɪnˈkriːs/ | v., n. | tăng; sự tăng | The price of petrol increased again. | Giá xăng lại tăng. | 📈
+reduce | /rɪˈduːs/ | v. | giảm | We should reduce the amount of plastic we use. | Chúng ta nên giảm lượng nhựa sử dụng. | 📉
+rise | /raɪz/ | v., n. | tăng lên, mọc lên; sự tăng | The sun rises in the east. | Mặt trời mọc ở phía đông. | 🌄
+develop | /dɪˈvel.əp/ | v. | phát triển | The city is developing very fast. | Thành phố đang phát triển rất nhanh. | 🌱
+produce | /prəˈduːs/ | v. | sản xuất, tạo ra | Vietnam produces a lot of coffee. | Việt Nam sản xuất nhiều cà phê. | ☕
+continue | /kənˈtɪn.juː/ | v. | tiếp tục | Please continue, I'm listening. | Bạn cứ nói tiếp, tôi đang nghe. | ▶️
+appear | /əˈpɪr/ | v. | xuất hiện; có vẻ | A rainbow appeared after the rain. | Cầu vồng xuất hiện sau cơn mưa. | 🌈
+disappear | /ˌdɪs.əˈpɪr/ | v. | biến mất | My keys have disappeared again! | Chùm chìa khóa của tôi lại biến mất rồi! | 🫥
+@lesson Help or stop | Giúp đỡ hay ngăn chặn
+support | /səˈpɔːrt/ | v., n. | ủng hộ, hỗ trợ; sự ủng hộ | My family always supports me. | Gia đình luôn ủng hộ tôi. | 🫶
+protect | /prəˈtekt/ | v. | bảo vệ | Sunglasses protect your eyes. | Kính râm bảo vệ mắt bạn. | 🛡️
+provide | /prəˈvaɪd/ | v. | cung cấp | The hotel provides free breakfast. | Khách sạn cung cấp bữa sáng miễn phí. | 📦
+prevent | /prɪˈvent/ | v. | ngăn chặn, phòng ngừa | Washing your hands can prevent illness. | Rửa tay có thể phòng bệnh. | 🚧
+avoid | /əˈvɔɪd/ | v. | tránh | Try to avoid the city centre at rush hour. | Cố tránh trung tâm thành phố vào giờ cao điểm. | ↪️
+destroy | /dɪˈstrɔɪ/ | v. | phá hủy | The fire destroyed the old market. | Ngọn lửa đã thiêu rụi khu chợ cũ. | 💣
+control | /kənˈtroʊl/ | n., v. | sự kiểm soát; điều khiển | The driver lost control of the car. | Tài xế mất lái. | 🎮
+@lesson Cause and effect | Nguyên nhân & kết quả
+cause | /kɑːz/ | n., v. | nguyên nhân; gây ra | Heavy rain caused the flood. | Mưa lớn gây ra lũ lụt. | ⛈️
+affect | /əˈfekt/ | v. | ảnh hưởng đến | The weather affects my mood. | Thời tiết ảnh hưởng đến tâm trạng của tôi. | 🌦️
+lead | /liːd/ | v., n. | dẫn đến, dẫn đầu; vị trí dẫn đầu | This road leads to the beach. | Con đường này dẫn ra bãi biển. | 🧭
+depend | /dɪˈpend/ | v. | phụ thuộc | It depends on the weather. | Còn tùy vào thời tiết. | 🔗
+involve | /ɪnˈvɑːlv/ | v. | bao gồm, liên quan | The job involves a lot of travel. | Công việc này phải đi lại nhiều. | 🧩
+exist | /ɪɡˈzɪst/ | v. | tồn tại | Do you think aliens exist? | Bạn có nghĩ người ngoài hành tinh tồn tại không? | 👽
+belong | /bɪˈlɑːŋ/ | v. | thuộc về | Does this bag belong to you? | Cái túi này có phải của bạn không? | 🏷️
+contain | /kənˈteɪn/ | v. | chứa, đựng | This drink contains a lot of sugar. | Đồ uống này chứa nhiều đường. | 🫙
+@lesson Getting things done | Hoàn thành việc
+achieve | /əˈtʃiːv/ | v. | đạt được | She achieved her dream of becoming a doctor. | Cô ấy đã đạt được ước mơ trở thành bác sĩ. | 🏅
+succeed | /səkˈsiːd/ | v. | thành công | If you work hard, you will succeed. | Nếu chăm chỉ, bạn sẽ thành công. | 🏆
+arrange | /əˈreɪndʒ/ | v. | sắp xếp, thu xếp | I arranged to meet her at six. | Tôi hẹn gặp cô ấy lúc sáu giờ. | 📆
+arrangement | /əˈreɪndʒ.mənt/ | n. | sự sắp xếp, kế hoạch | We made arrangements for the trip. | Chúng tôi đã sắp xếp cho chuyến đi. | 🗂️
+collect | /kəˈlekt/ | v. | sưu tầm; thu gom; đón | He collects old coins. | Anh ấy sưu tầm tiền xu cổ. | 🪙
+remove | /rɪˈmuːv/ | v. | lấy đi, cởi, xóa bỏ | Please remove your shoes before you go in. | Vui lòng cởi giày trước khi vào. | 🧽
+replace | /rɪˈpleɪs/ | v. | thay thế | I need to replace the batteries. | Tôi cần thay pin. | 🔄
+
+@topic a2-adverbs | How and When | Cách thức & thời điểm | ⏱️ | 7C4DEB
+@lesson How? | Như thế nào?
+carefully | /ˈker.fəl.i/ | adv. | một cách cẩn thận | Drive carefully, the road is wet. | Lái xe cẩn thận, đường ướt đấy. | 🐢
+correctly | /kəˈrekt.li/ | adv. | một cách chính xác | Did I pronounce your name correctly? | Tôi phát âm tên bạn đúng chưa? | ✔️
+badly | /ˈbæd.li/ | adv. | tồi, kém; nặng | I slept badly last night. | Đêm qua tôi ngủ không ngon. | 😖
+easily | /ˈiː.zəl.i/ | adv. | một cách dễ dàng | She won the race easily. | Cô ấy thắng cuộc đua dễ dàng. | 🍰
+happily | /ˈhæp.əl.i/ | adv. | một cách vui vẻ | The children played happily in the park. | Bọn trẻ vui vẻ chơi trong công viên. | 😄
+sadly | /ˈsæd.li/ | adv. | một cách buồn bã; đáng tiếc là | Sadly, the shop closed last year. | Đáng tiếc là cửa hàng đã đóng cửa năm ngoái. | 😔
+loudly | /ˈlaʊd.li/ | adv. | to, ầm ĩ | He laughed loudly at the joke. | Anh ấy cười to khi nghe chuyện cười. | 📣
+quietly | /ˈkwaɪ.ət.li/ | adv. | một cách yên lặng, nhẹ nhàng | She closed the door quietly. | Cô ấy khẽ đóng cửa. | 🤫
+slowly | /ˈsloʊ.li/ | adv. | một cách chậm rãi | Could you speak more slowly, please? | Bạn nói chậm hơn được không? | 🐌
+differently | /ˈdɪf.ɚ.ənt.li/ | adv. | một cách khác | Everyone learns differently. | Mỗi người học một cách khác nhau. | 🔀
+@lesson When and in what order? | Khi nào & theo thứ tự nào?
+already | /ɑːlˈred.i/ | adv. | đã, rồi | I've already eaten, thanks. | Tôi ăn rồi, cảm ơn. | ✅
+yet | /jet/ | adv., conj. | chưa, vẫn chưa; tuy nhiên | Have you finished your homework yet? | Con làm bài tập xong chưa? | ⏳
+recently | /ˈriː.sənt.li/ | adv. | gần đây | I've been very busy recently. | Gần đây tôi rất bận. | 🕐
+immediately | /ɪˈmiː.di.ət.li/ | adv. | ngay lập tức | Call me immediately if there's a problem. | Có vấn đề gì thì gọi tôi ngay. | ⚡
+suddenly | /ˈsʌd.ən.li/ | adv. | đột nhiên | Suddenly, all the lights went out. | Đột nhiên tất cả đèn tắt. | 💡
+finally | /ˈfaɪ.nəl.i/ | adv. | cuối cùng | After two hours, the bus finally came. | Sau hai tiếng, xe buýt cuối cùng cũng đến. | 🏁
+daily | /ˈdeɪ.li/ | adj., adv. | hằng ngày | I read the daily news on my phone. | Tôi đọc tin tức hằng ngày trên điện thoại. | 📰
+everyday | /ˈev.ri.deɪ/ | adj. | thường ngày | Learn English for everyday life. | Học tiếng Anh cho cuộc sống thường ngày. | 🗓️
+any more | /ˌen.i ˈmɔːr/ | adv. | nữa (dùng trong câu phủ định) | I don't live there any more. | Tôi không sống ở đó nữa. | 🚫
+firstly | /ˈfɝːst.li/ | adv. | thứ nhất, trước hết | Firstly, I'd like to thank my family. | Trước hết, tôi muốn cảm ơn gia đình mình. | 1️⃣
+secondly | /ˈsek.ənd.li/ | adv. | thứ hai, thứ đến | Secondly, we need more time. | Thứ hai, chúng ta cần thêm thời gian. | 2️⃣
+@lesson How much? | Bao nhiêu?
+almost | /ˈɑːl.moʊst/ | adv. | gần như, suýt | It's almost time for dinner. | Sắp đến giờ ăn tối rồi. | 🔜
+nearly | /ˈnɪr.li/ | adv. | gần như, suýt | I nearly missed the train. | Tôi suýt lỡ chuyến tàu. | 😅
+completely | /kəmˈpliːt.li/ | adv. | hoàn toàn | I completely forgot about the meeting! | Tôi quên béng cuộc họp! | 💯
+extremely | /ɪkˈstriːm.li/ | adv. | cực kỳ | It's extremely hot today. | Hôm nay nóng kinh khủng. | 🔥
+especially | /ɪˈspeʃ.əl.i/ | adv. | đặc biệt là | I love fruit, especially mangoes. | Tôi thích hoa quả, đặc biệt là xoài. | 🥭
+mostly | /ˈmoʊst.li/ | adv. | phần lớn, chủ yếu | The students are mostly from Hanoi. | Học sinh chủ yếu đến từ Hà Nội. | 📊
+rather | /ˈræð.ɚ/ | adv. | khá; thà, thích hơn | It's rather cold today. | Hôm nay trời khá lạnh. | 🌡️
+exactly | /ɪɡˈzækt.li/ | adv. | chính xác | That's exactly what I wanted! | Đó chính xác là thứ tôi muốn! | 🎯
+@lesson What I really think | Điều tôi thực sự nghĩ
+actually | /ˈæk.tʃu.ə.li/ | adv. | thực ra | Actually, I don't like coffee. | Thực ra tôi không thích cà phê. | 🤔
+certainly | /ˈsɝː.tən.li/ | adv. | chắc chắn; tất nhiên | Can you help me? – Certainly! | Bạn giúp tôi được không? – Tất nhiên rồi! | 👌
+definitely | /ˈdef.ən.ət.li/ | adv. | chắc chắn | I will definitely come to your party. | Chắc chắn tôi sẽ đến dự tiệc của bạn. | ✅
+clearly | /ˈklɪr.li/ | adv. | rõ ràng | Please speak clearly. | Làm ơn nói rõ ràng. | 🔊
+perhaps | /pɚˈhæps/ | adv. | có lẽ | Perhaps it will be sunny tomorrow. | Có lẽ mai trời sẽ nắng. | 🌤️
+normally | /ˈnɔːr.mə.li/ | adv. | thường thì, bình thường | I normally get up at six. | Tôi thường dậy lúc sáu giờ. | ⏰
+fortunately | /ˈfɔːr.tʃən.ət.li/ | adv. | may mắn là | Fortunately, nobody was hurt. | May mắn là không ai bị thương. | 🍀
+unfortunately | /ʌnˈfɔːr.tʃən.ət.li/ | adv. | không may là | Unfortunately, I can't come tonight. | Tiếc là tối nay tôi không đến được. | 😕
+anyway | /ˈen.i.weɪ/ | adv. | dù sao đi nữa | It was raining, but we went out anyway. | Trời mưa nhưng dù sao chúng tôi vẫn ra ngoài. | 🤷‍♀️
+instead | /ɪnˈsted/ | adv. | thay vào đó | There was no tea, so I had coffee instead. | Không có trà nên tôi uống cà phê thay thế. | 🔁
+
+@topic a2-little-words | More Little Words | Thêm từ ngữ pháp | 🧩 | 0F8B8D
+@lesson Mine and yours | Của tôi, của bạn
+mine | /maɪn/ | pron. | của tôi | This book is mine. | Quyển sách này là của tôi. | 🙋
+yours | /jʊrz/ | pron. | của bạn | Is this pen yours? | Cái bút này có phải của bạn không? | 🫵
+hers | /hɝːz/ | pron. | của cô ấy | The red bag is hers. | Cái túi đỏ là của cô ấy. | 👩
+whose | /huːz/ | det., pron. | của ai | Whose phone is this? | Điện thoại này của ai? | ❔
+myself | /maɪˈself/ | pron. | chính tôi, tự tôi | I made this cake myself. | Tôi tự làm cái bánh này. | 🙋‍♂️
+himself | /hɪmˈself/ | pron. | chính anh ấy, tự anh ấy | He hurt himself playing football. | Anh ấy tự làm mình bị thương khi đá bóng. | 🧍‍♂️
+herself | /hɝːˈself/ | pron. | chính cô ấy, tự cô ấy | She taught herself to play the piano. | Cô ấy tự học chơi piano. | 🧍‍♀️
+itself | /ɪtˈself/ | pron. | chính nó, tự nó | The door closed by itself. | Cánh cửa tự đóng lại. | 🚪
+ourselves | /ˌaʊ.ɚˈselvz/ | pron. | chính chúng tôi, chúng ta | We enjoyed ourselves at the party. | Chúng tôi chơi rất vui ở bữa tiệc. | 👨‍👩‍👦
+themselves | /ðəmˈselvz/ | pron. | chính họ, tự họ | The children cooked dinner themselves. | Bọn trẻ tự nấu bữa tối. | 👥
+@lesson Somewhere and nowhere | Nơi nào đó
+anywhere | /ˈen.i.wer/ | adv., pron. | bất cứ đâu; ở đâu đó | I can't find my keys anywhere. | Tôi không tìm thấy chìa khóa ở đâu cả. | 🔎
+somewhere | /ˈsʌm.wer/ | adv., pron. | ở đâu đó | Let's go somewhere quiet. | Mình đi đâu đó yên tĩnh đi. | 📍
+nowhere | /ˈnoʊ.wer/ | adv. | không nơi nào | There is nowhere to park. | Không có chỗ nào để đỗ xe. | 🚫
+everywhere | /ˈev.ri.wer/ | adv. | khắp nơi | I looked everywhere for you! | Tôi tìm bạn khắp nơi! | 🌏
+anybody | /ˈen.iˌbɑː.di/ | pron. | bất kỳ ai, ai đó | Is anybody home? | Có ai ở nhà không? | 🙋
+none | /nʌn/ | pron. | không ai, không cái nào | None of my friends can come. | Không người bạn nào của tôi đến được. | 0️⃣
+either | /ˈiː.ðɚ/ | det., pron., adv. | một trong hai; cũng (không) | You can sit on either side. | Bạn có thể ngồi bên nào cũng được. | ↔️
+neither | /ˈniː.ðɚ/ | det., pron., adv. | không cái nào (trong hai) | Neither of them speaks English. | Cả hai người đều không nói tiếng Anh. | 🙅‍♂️
+@lesson Where to? | Đi đâu?
+along | /əˈlɑːŋ/ | prep., adv. | dọc theo | We walked along the beach. | Chúng tôi đi dọc bãi biển. | 🏖️
+among | /əˈmʌŋ/ | prep. | ở giữa (nhiều) | The house is hidden among the trees. | Ngôi nhà khuất giữa những hàng cây. | 🌳
+against | /əˈɡenst/ | prep. | chống lại; dựa vào | We played against a very good team. | Chúng tôi đấu với một đội rất mạnh. | 🆚
+towards | /təˈwɔːrdz/ | prep. | về phía | The dog ran towards me. | Con chó chạy về phía tôi. | ➡️
+onto | /ˈɑːn.tuː/ | prep. | lên trên | The cat jumped onto the sofa. | Con mèo nhảy lên ghế sô-pha. | ⤴️
+inside | /ɪnˈsaɪd/ | prep., adv., n., adj. | bên trong | Let's go inside, it's raining. | Vào trong đi, trời đang mưa. | 🏠
+forward | /ˈfɔːr.wɚd/ | adv., adj. | về phía trước | Please move forward. | Vui lòng tiến lên phía trước. | ⏩
+further | /ˈfɝː.ðɚ/ | adj., adv. | xa hơn; thêm | The station is further than I thought. | Nhà ga xa hơn tôi nghĩ. | 🔭
+@lesson Linking words | Từ nối
+although | /ɑːlˈðoʊ/ | conj. | mặc dù | Although it was late, we went for a walk. | Mặc dù đã muộn, chúng tôi vẫn đi dạo. | 🔗
+while | /waɪl/ | conj., n. | trong khi; một lúc | I listen to music while I cook. | Tôi nghe nhạc trong khi nấu ăn. | ⏲️
+since | /sɪns/ | prep., conj., adv. | từ khi; vì | I have lived here since 2015. | Tôi sống ở đây từ năm 2015. | 📅
+except | /ɪkˈsept/ | prep., conj. | ngoại trừ | Everyone came except Nam. | Mọi người đều đến trừ Nam. | ➖
+including | /ɪnˈkluː.dɪŋ/ | prep. | bao gồm | There were ten people, including me. | Có mười người, kể cả tôi. | ➕
+instead of | /ɪnˈsted əv/ | prep. | thay vì | Let's walk instead of taking a taxi. | Mình đi bộ thay vì đi taxi nhé. | 🔄
+according to | /əˈkɔːr.dɪŋ tuː/ | prep. | theo (ai, cái gì) | According to the news, it will rain tomorrow. | Theo bản tin, mai trời sẽ mưa. | 📻
+following | /ˈfɑː.loʊ.ɪŋ/ | adj., n., prep. | tiếp theo; sau | We met again the following year. | Chúng tôi gặp lại nhau vào năm sau đó. | ⏭️
+@lesson How much and how many | Bao nhiêu
+less | /les/ | det., pron., adv. | ít hơn | You should eat less sugar. | Bạn nên ăn ít đường hơn. | ➖
+least | /liːst/ | det., pron., adv. | ít nhất | I have the least money of all my friends. | Tôi có ít tiền nhất trong đám bạn. | 🔻
+several | /ˈsev.ɚ.əl/ | det., pron. | vài, một số | I've been to Da Nang several times. | Tôi đã đến Đà Nẵng vài lần. | 🔢
+such | /sʌtʃ/ | det., pron. | như vậy, đến thế | It was such a beautiful day! | Đó là một ngày thật đẹp! | ✨
+whole | /hoʊl/ | adj., n. | toàn bộ, cả | He ate the whole pizza! | Anh ấy ăn hết cả cái pizza! | 🍕
+per | /pɝː/ | prep. | mỗi, cho mỗi | The tickets are 50,000 dong per person. | Vé 50.000 đồng mỗi người. | 🧾
+@lesson Useful little words | Từ nhỏ hữu ích
+might | /maɪt/ | modal v. | có thể, có lẽ | It might rain this afternoon. | Chiều nay có thể trời mưa. | 🌦️
+shall | /ʃæl/ | modal v. | nhé (đề nghị); sẽ | Shall we go to the cinema? | Mình đi xem phim nhé? | 🎬
+used to | /ˈjuːs.tə/ | modal v. | đã từng (nay không còn) | I used to live in Hue. | Tôi từng sống ở Huế. | 🕰️
+all right | /ˌɑːl ˈraɪt/ | adj., adv., exclam. | ổn, được | Are you all right? | Bạn có ổn không? | 👌
+ah | /ɑː/ | exclam. | à, a (ngạc nhiên, hiểu ra) | Ah, now I understand! | À, giờ thì tôi hiểu rồi! | 😯
+wow | /waʊ/ | exclam. | ồ, chà (thán phục) | Wow, your house is beautiful! | Chà, nhà bạn đẹp quá! | 🤩
+
+@topic a2-ideas | Ideas & Situations | Ý tưởng & tình huống | 💡 | D9468A
+@lesson Choices | Lựa chọn
+choice | /tʃɔɪs/ | n. | sự lựa chọn | You made the right choice. | Bạn đã lựa chọn đúng. | ☑️
+option | /ˈɑːp.ʃən/ | n. | lựa chọn, phương án | We have two options: bus or train. | Chúng ta có hai lựa chọn: xe buýt hoặc tàu. | 🔀
+alternative | /ɑːlˈtɝː.nə.t̬ɪv/ | n., adj. | sự thay thế; khác | Is there an alternative to driving? | Có cách nào khác ngoài lái xe không? | 🔁
+chance | /tʃæns/ | n. | cơ hội; khả năng | This is your last chance. | Đây là cơ hội cuối cùng của bạn. | 🎲
+opportunity | /ˌɑː.pɚˈtuː.nə.t̬i/ | n. | cơ hội | Studying abroad is a great opportunity. | Du học là một cơ hội tuyệt vời. | 🚪
+possibility | /ˌpɑː.səˈbɪl.ə.t̬i/ | n. | khả năng | There is a possibility of rain tonight. | Tối nay có khả năng mưa. | 🌧️
+likely | /ˈlaɪ.kli/ | adj. | có khả năng, có thể | It's likely to be hot tomorrow. | Mai có lẽ trời sẽ nóng. | 📈
+certain | /ˈsɝː.tən/ | adj. | chắc chắn; nhất định | Are you certain about the time? | Bạn có chắc về giờ giấc không? | 💯
+@lesson Good and bad sides | Mặt tốt & mặt xấu
+advantage | /ədˈvæn.t̬ɪdʒ/ | n. | lợi thế, ưu điểm | One advantage of city life is good transport. | Một ưu điểm của cuộc sống thành phố là giao thông tốt. | ➕
+benefit | /ˈben.ə.fɪt/ | n., v. | lợi ích; có lợi | Exercise has many health benefits. | Tập thể dục có nhiều lợi ích cho sức khỏe. | 🎁
+effect | /ɪˈfekt/ | n. | tác động, ảnh hưởng | Too much sugar has a bad effect on your teeth. | Quá nhiều đường ảnh hưởng xấu đến răng. | 💫
+danger | /ˈdeɪn.dʒɚ/ | n. | sự nguy hiểm | Danger! Do not swim here. | Nguy hiểm! Không bơi ở đây. | ☢️
+trouble | /ˈtrʌb.əl/ | n., v. | rắc rối, khó khăn | I had trouble finding your house. | Tôi đã gặp khó khăn khi tìm nhà bạn. | 😩
+luck | /lʌk/ | n. | sự may mắn | Good luck with your exam! | Chúc bạn thi tốt! | 🍀
+matter | /ˈmæt̬.ɚ/ | n., v. | vấn đề; quan trọng | What's the matter? You look sad. | Có chuyện gì vậy? Trông bạn buồn thế. | ❓
+case | /keɪs/ | n. | trường hợp; cái hộp, va li | In that case, I'll call you later. | Trong trường hợp đó, tôi sẽ gọi bạn sau. | 💼
+@lesson Ways of doing things | Cách làm
+method | /ˈmeθ.əd/ | n. | phương pháp | What's the best method for learning new words? | Phương pháp học từ mới tốt nhất là gì? | 🧪
+process | /ˈprɑː.ses/ | n., v. | quá trình; xử lý | Learning a language is a slow process. | Học ngôn ngữ là một quá trình chậm. | ⚙️
+system | /ˈsɪs.təm/ | n. | hệ thống | The school has a new computer system. | Trường có hệ thống máy tính mới. | 🖧
+structure | /ˈstrʌk.tʃɚ/ | n., v. | cấu trúc; sắp xếp | Look at the structure of this sentence. | Hãy nhìn cấu trúc của câu này. | 🏗️
+solution | /səˈluː.ʃən/ | n. | giải pháp | We need to find a solution quickly. | Chúng ta cần nhanh chóng tìm ra giải pháp. | 🔑
+purpose | /ˈpɝː.pəs/ | n. | mục đích | What is the purpose of your visit? | Mục đích chuyến thăm của bạn là gì? | 🎯
+source | /sɔːrs/ | n. | nguồn | Fish is a good source of protein. | Cá là nguồn đạm tốt. | 🚰
+factor | /ˈfæk.tɚ/ | n. | yếu tố | Price is an important factor when I buy a phone. | Giá là một yếu tố quan trọng khi tôi mua điện thoại. | 🔣
+@lesson Kinds and amounts | Loại & mức độ
+sort | /sɔːrt/ | n., v. | loại; sắp xếp | What sort of music do you like? | Bạn thích loại nhạc nào? | 🗃️
+variety | /vəˈraɪ.ə.t̬i/ | n. | sự đa dạng; nhiều loại | The market sells a variety of fruit. | Chợ bán nhiều loại hoa quả. | 🍱
+level | /ˈlev.əl/ | n., adj., v. | trình độ, mức; bằng phẳng | What level of English are you? | Bạn đang ở trình độ tiếng Anh nào? | 📶
+rate | /reɪt/ | n., v. | tỷ lệ, mức; đánh giá | The hotel has a special rate for students. | Khách sạn có giá ưu đãi cho sinh viên. | 💹
+average | /ˈæv.ɚ.ɪdʒ/ | adj., n., v. | trung bình | The average temperature in July is 30 degrees. | Nhiệt độ trung bình tháng Bảy là 30 độ. | ⚖️
+bit | /bɪt/ | n. | một chút, mẩu | Can I have a bit of cake? | Cho tôi một chút bánh nhé? | 🤏
+gap | /ɡæp/ | n. | khoảng trống, khoảng cách | Fill in the gaps with the right words. | Điền từ đúng vào chỗ trống. | ⬜
+figure | /ˈfɪɡ.jɚ/ | n., v. | con số; hình dáng; nhân vật | Sales figures are up this month. | Số liệu bán hàng tháng này tăng. | 📊
+symbol | /ˈsɪm.bəl/ | n. | biểu tượng, ký hiệu | The dove is a symbol of peace. | Chim bồ câu là biểu tượng của hòa bình. | ☮️
+@lesson In your head | Trong đầu bạn
+mind | /maɪnd/ | n., v. | tâm trí; phiền, ngại | Do you mind if I open the window? | Bạn có phiền nếu tôi mở cửa sổ không? | 🧠
+memory | /ˈmem.ɚ.i/ | n. | trí nhớ; kỷ niệm | My grandfather has a very good memory. | Ông tôi có trí nhớ rất tốt. | 📸
+dream | /driːm/ | n., v. | giấc mơ, ước mơ; mơ | My dream is to travel around the world. | Ước mơ của tôi là đi vòng quanh thế giới. | 🌙
+sense | /sens/ | n., v. | giác quan; ý nghĩa; cảm thấy | She has a good sense of humour. | Cô ấy rất có khiếu hài hước. | 👁️
+secret | /ˈsiː.krət/ | adj., n. | bí mật | Can you keep a secret? | Bạn giữ bí mật được không? | 🤫
+experience | /ɪkˈspɪr.i.əns/ | n., v. | kinh nghiệm, trải nghiệm; trải qua | Do you have any experience with children? | Bạn có kinh nghiệm làm việc với trẻ em không? | 🧳
+ability | /əˈbɪl.ə.t̬i/ | n. | khả năng | She has the ability to learn languages quickly. | Cô ấy có khả năng học ngôn ngữ rất nhanh. | 💪
+able | /ˈeɪ.bəl/ | adj. | có thể, có khả năng | Will you be able to come tomorrow? | Mai bạn có đến được không? | 👍
+power | /ˈpaʊ.ɚ/ | n., v. | sức mạnh, quyền lực; điện | There was a power cut last night. | Tối qua bị cúp điện. | 🔌
+@lesson Important or not? | Quan trọng hay không?
+major | /ˈmeɪ.dʒɚ/ | adj. | chính, quan trọng, lớn | Traffic is a major problem in big cities. | Giao thông là vấn đề lớn ở các thành phố lớn. | 🔺
+general | /ˈdʒen.ɚ.əl/ | adj. | chung, tổng quát | In general, I like my job. | Nói chung tôi thích công việc của mình. | 🌐
+particular | /pɚˈtɪk.jə.lɚ/ | adj. | cụ thể, đặc biệt | Is there a particular book you want? | Bạn có muốn một quyển sách cụ thể nào không? | 🔎
+specific | /spəˈsɪf.ɪk/ | adj. | cụ thể, riêng | Can you give me a specific example? | Bạn cho tôi một ví dụ cụ thể được không? | 📌
+necessary | /ˈnes.ə.ser.i/ | adj. | cần thiết | Is it necessary to book a table? | Có cần đặt bàn trước không? | ❗
+ideal | /aɪˈdiː.əl/ | adj., n. | lý tưởng | This is the ideal place for a holiday. | Đây là nơi lý tưởng cho kỳ nghỉ. | 🌴
+@lesson Where things stand | Hoàn cảnh
+position | /pəˈzɪʃ.ən/ | n., v. | vị trí; tư thế | What position does he play in the team? | Anh ấy chơi ở vị trí nào trong đội? | 📍
+background | /ˈbæk.ɡraʊnd/ | n. | phông nền; xuất thân | There are mountains in the background of the photo. | Phía sau bức ảnh là những ngọn núi. | 🏞️
+based | /beɪst/ | adj. | dựa trên; có trụ sở | The film is based on a true story. | Bộ phim dựa trên một câu chuyện có thật. | 📚
+condition | /kənˈdɪʃ.ən/ | n. | tình trạng; điều kiện | The car is old but in good condition. | Chiếc xe cũ nhưng còn tốt. | 🛠️
+context | /ˈkɑːn.tekst/ | n. | ngữ cảnh, bối cảnh | You can guess the meaning from the context. | Bạn có thể đoán nghĩa từ ngữ cảnh. | 🧩
+feature | /ˈfiː.tʃɚ/ | n., v. | đặc điểm, tính năng | The new phone has some great features. | Điện thoại mới có vài tính năng tuyệt vời. | ✨

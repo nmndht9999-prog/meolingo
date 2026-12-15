@@ -1,0 +1,127 @@
+# MeoLingo – nội dung từ vựng A2 (đợt 1: con người, sức khỏe, cảm xúc)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+#
+# @topic  id | English title | Tên tiếng Việt | emoji | màu (hex)
+# @lesson English title | Tên tiếng Việt
+# từ | IPA (Mỹ) | từ loại | nghĩa tiếng Việt | câu ví dụ | dịch câu ví dụ | emoji
+@level A2
+
+@topic a2-people | People & Relationships | Con người & các mối quan hệ | 👫 | D9468A
+@lesson Life events | Những dấu mốc cuộc đời
+birth | /bɝːθ/ | n. | sự ra đời, sự sinh ra | What is your date of birth? | Ngày sinh của bạn là ngày nào? | 👶
+death | /deθ/ | n. | cái chết | The death of his dog made him very sad. | Cái chết của chú chó làm anh ấy rất buồn. | 🥀
+alive | /əˈlaɪv/ | adj. | còn sống | My grandmother is still alive and very healthy. | Bà tôi vẫn còn sống và rất khỏe. | 💓
+dead | /ded/ | adj. | chết, đã chết | The plant is dead because I forgot to water it. | Cái cây chết rồi vì tôi quên tưới. | 🍂
+marry | /ˈmer.i/ | v. | kết hôn, cưới | They are going to marry next spring. | Mùa xuân tới họ sẽ cưới nhau. | 💍
+wedding | /ˈwed.ɪŋ/ | n. | đám cưới | We danced all night at the wedding. | Chúng tôi nhảy suốt đêm ở đám cưới. | 💒
+divorced | /dɪˈvɔːrst/ | adj. | đã ly hôn | Her parents are divorced, but they are still friends. | Bố mẹ cô ấy đã ly hôn nhưng vẫn là bạn. | 💔
+couple | /ˈkʌp.əl/ | n. | cặp đôi; vài, một ít | The young couple live next door. | Cặp đôi trẻ sống ở nhà bên cạnh. | 💑
+single | /ˈsɪŋ.ɡəl/ | adj. | độc thân; đơn, một | Is he married or single? | Anh ấy đã có vợ hay còn độc thân? | 🙋‍♂️
+@lesson Who's who | Ai là ai
+guy | /ɡaɪ/ | n. | anh chàng, gã (thân mật) | He is a really nice guy. | Anh ấy là một anh chàng rất tốt. | 🧔
+lady | /ˈleɪ.di/ | n. | quý bà, người phụ nữ | An old lady asked me the way. | Một bà cụ hỏi đường tôi. | 👩‍🦳
+kid | /kɪd/ | n. | đứa trẻ (thân mật) | The kids are playing in the garden. | Bọn trẻ đang chơi trong vườn. | 🧒
+sir | /sɝː/ | n. | thưa ông, thưa ngài | Can I help you, sir? | Tôi có thể giúp gì ạ, thưa ông? | 🎩
+teenage | /ˈtiːn.eɪdʒ/ | adj. | tuổi thiếu niên (13–19) | They have two teenage sons. | Họ có hai cậu con trai tuổi mới lớn. | 🧑‍🎤
+twin | /twɪn/ | n., adj. | trẻ sinh đôi; sinh đôi | Lan and Mai are twins. | Lan và Mai là chị em sinh đôi. | 👯
+male | /meɪl/ | adj., n. | nam, giống đực | Most of the male students play football. | Phần lớn học sinh nam chơi bóng đá. | ♂️
+female | /ˈfiː.meɪl/ | adj., n. | nữ, giống cái | The female lion is hunting. | Con sư tử cái đang săn mồi. | ♀️
+human | /ˈhjuː.mən/ | adj., n. | thuộc con người; con người | Dogs can hear things that humans can't. | Chó nghe được những thứ con người không nghe được. | 🧍
+individual | /ˌɪn.dəˈvɪdʒ.u.əl/ | n., adj. | cá nhân; riêng lẻ | Every student is an individual with different needs. | Mỗi học sinh là một cá nhân với nhu cầu khác nhau. | 👤
+@lesson Looks and personality | Ngoại hình & tính cách
+appearance | /əˈpɪr.əns/ | n. | vẻ bề ngoài; sự xuất hiện | She cares a lot about her appearance. | Cô ấy rất quan tâm đến vẻ bề ngoài. | 🪞
+attractive | /əˈtræk.tɪv/ | adj. | hấp dẫn, ưa nhìn | He has an attractive smile. | Anh ấy có nụ cười cuốn hút. | 😍
+curly | /ˈkɝː.li/ | adj. | xoăn | My sister has long curly hair. | Chị tôi có mái tóc dài xoăn. | 👩‍🦱
+height | /haɪt/ | n. | chiều cao | What is your height? | Bạn cao bao nhiêu? | 📏
+personality | /ˌpɝː.sənˈæl.ə.t̬i/ | n. | tính cách | She has a warm and friendly personality. | Cô ấy có tính cách ấm áp, thân thiện. | 🌟
+character | /ˈker.ək.tɚ/ | n. | tính cách; nhân vật | Who is your favourite character in the film? | Nhân vật bạn thích nhất trong phim là ai? | 🎭
+behave | /bɪˈheɪv/ | v. | cư xử | The children behaved very well today. | Hôm nay bọn trẻ cư xử rất ngoan. | 😇
+behaviour | /bɪˈheɪ.vjɚ/ | n. | cách cư xử, hành vi | His behaviour in class is getting better. | Cách cư xử của cậu ấy trong lớp đang tốt lên. | 🙇
+manner | /ˈmæn.ɚ/ | n. | cách, thái độ; (số nhiều) phép lịch sự | It is bad manners to talk with your mouth full. | Vừa nhai vừa nói là bất lịch sự. | 🎩
+@lesson Social life | Đời sống xã hội
+guest | /ɡest/ | n. | khách | We have fifty guests at the party. | Bữa tiệc có năm mươi khách. | 🛎️
+invite | /ɪnˈvaɪt/ | v. | mời | I want to invite you to my birthday party. | Tôi muốn mời bạn đến tiệc sinh nhật của tôi. | 💌
+invitation | /ˌɪn.vəˈteɪ.ʃən/ | n. | lời mời, thiệp mời | Thank you for the invitation. | Cảm ơn bạn đã mời. | ✉️
+celebrate | /ˈsel.ə.breɪt/ | v. | ăn mừng, kỷ niệm | How do you celebrate Tet in your family? | Gia đình bạn đón Tết thế nào? | 🎉
+relationship | /rɪˈleɪ.ʃən.ʃɪp/ | n. | mối quan hệ | I have a good relationship with my parents. | Tôi có quan hệ tốt với bố mẹ. | 🤝
+care | /ker/ | n., v. | sự chăm sóc; quan tâm | Take care of yourself! | Hãy giữ gìn sức khỏe nhé! | 🤲
+habit | /ˈhæb.ɪt/ | n. | thói quen | Reading before bed is a good habit. | Đọc sách trước khi ngủ là thói quen tốt. | 🔁
+lifestyle | /ˈlaɪf.staɪl/ | n. | lối sống | Eating well is part of a healthy lifestyle. | Ăn uống tốt là một phần của lối sống lành mạnh. | 🧘
+
+@topic a2-health | Body & Health | Cơ thể & sức khỏe | 🩺 | 22B35E
+@lesson Parts of the body | Các bộ phận cơ thể
+ankle | /ˈæŋ.kəl/ | n. | mắt cá chân | I hurt my ankle when I fell. | Tôi bị đau mắt cá chân khi ngã. | 🦶
+knee | /niː/ | n. | đầu gối | He has a pain in his left knee. | Anh ấy bị đau đầu gối trái. | 🦵
+finger | /ˈfɪŋ.ɡɚ/ | n. | ngón tay | She wears a ring on her finger. | Cô ấy đeo nhẫn trên ngón tay. | ☝️
+shoulder | /ˈʃoʊl.dɚ/ | n. | vai | He carried the bag on his shoulder. | Anh ấy vác cái túi trên vai. | 🤷
+neck | /nek/ | n. | cổ | Giraffes have very long necks. | Hươu cao cổ có cái cổ rất dài. | 🦒
+stomach | /ˈstʌm.ək/ | n. | dạ dày, bụng | I have a stomach ache. | Tôi bị đau bụng. | 🤰
+skin | /skɪn/ | n. | da | Wear a hat to protect your skin from the sun. | Đội mũ để bảo vệ da khỏi nắng. | 🧴
+bone | /boʊn/ | n. | xương | He broke a bone in his arm. | Anh ấy bị gãy xương tay. | 🦴
+blood | /blʌd/ | n. | máu | There was blood on his shirt. | Có máu trên áo anh ấy. | 🩸
+@lesson Inside the body | Bên trong cơ thể
+brain | /breɪn/ | n. | não, bộ óc | Sleep is important for your brain. | Ngủ rất quan trọng cho não bộ. | 🧠
+heart | /hɑːrt/ | n. | tim; trái tim | My heart was beating fast. | Tim tôi đập nhanh. | ❤️
+weight | /weɪt/ | n. | cân nặng, trọng lượng | He wants to lose weight before summer. | Anh ấy muốn giảm cân trước mùa hè. | ⚖️
+physical | /ˈfɪz.ɪ.kəl/ | adj. | thuộc thể chất | Swimming is good physical exercise. | Bơi là bài tập thể chất tốt. | 🏋️
+asleep | /əˈsliːp/ | adj. | đang ngủ | The baby is asleep, so please be quiet. | Em bé đang ngủ, làm ơn giữ yên lặng. | 😴
+rest | /rest/ | n., v. | sự nghỉ ngơi; nghỉ; phần còn lại | You need some rest after a long day. | Bạn cần nghỉ ngơi sau một ngày dài. | 🛋️
+stress | /stres/ | n., v. | căng thẳng; nhấn mạnh | Exams cause a lot of stress. | Thi cử gây nhiều căng thẳng. | 😫
+pain | /peɪn/ | n. | cơn đau | I have a pain in my back. | Tôi bị đau lưng. | 🤕
+@lesson Getting ill | Bị ốm
+ill | /ɪl/ | adj. | ốm, bệnh | She stayed at home because she was ill. | Cô ấy ở nhà vì bị ốm. | 🤒
+illness | /ˈɪl.nəs/ | n. | bệnh tật, sự ốm đau | He missed school because of illness. | Cậu ấy nghỉ học vì ốm. | 🛌
+flu | /fluː/ | n. | bệnh cúm | I have the flu and a high temperature. | Tôi bị cúm và sốt cao. | 🤧
+virus | /ˈvaɪ.rəs/ | n. | vi-rút | Wash your hands to stop the virus. | Rửa tay để ngăn vi-rút. | 🦠
+disease | /dɪˈziːz/ | n. | bệnh, dịch bệnh | Heart disease is very common. | Bệnh tim rất phổ biến. | 🧫
+headache | /ˈhed.eɪk/ | n. | đau đầu | Too much screen time gives me a headache. | Nhìn màn hình nhiều làm tôi đau đầu. | 🤯
+hurt | /hɝːt/ | v., adj. | làm đau, bị đau; bị thương | My feet hurt after the long walk. | Chân tôi đau sau chuyến đi bộ dài. | 😣
+injury | /ˈɪn.dʒɚ.i/ | n. | vết thương, chấn thương | He can't play because of a knee injury. | Anh ấy không thể thi đấu vì chấn thương đầu gối. | 🩹
+@lesson Seeing a doctor | Đi khám bệnh
+patient | /ˈpeɪ.ʃənt/ | n., adj. | bệnh nhân; kiên nhẫn | The doctor has ten patients this morning. | Sáng nay bác sĩ có mười bệnh nhân. | 🧑‍⚕️
+medical | /ˈmed.ɪ.kəl/ | adj. | thuộc y tế | She is a medical student. | Cô ấy là sinh viên y. | ⚕️
+medicine | /ˈmed.ɪ.sən/ | n. | thuốc; y học | Take this medicine three times a day. | Uống thuốc này ba lần mỗi ngày. | 💊
+drug | /drʌɡ/ | n. | thuốc; ma túy | This new drug helps people with heart problems. | Loại thuốc mới này giúp người bị bệnh tim. | 💉
+dentist | /ˈden.t̬ɪst/ | n. | nha sĩ | I go to the dentist twice a year. | Tôi đi nha sĩ hai lần một năm. | 🦷
+smoke | /smoʊk/ | n., v. | khói; hút thuốc | Please don't smoke in the house. | Làm ơn đừng hút thuốc trong nhà. | 💨
+smoking | /ˈsmoʊ.kɪŋ/ | n. | việc hút thuốc | Smoking is not allowed in the hospital. | Không được hút thuốc trong bệnh viện. | 🚭
+cigarette | /ˌsɪɡ.əˈret/ | n. | điếu thuốc lá | He put out his cigarette. | Anh ấy dập tắt điếu thuốc. | 🚬
+
+@topic a2-feelings | Feelings & Character | Cảm xúc & tính cách | 😊 | F08A0C
+@lesson How do you feel? | Bạn thấy thế nào?
+pleased | /pliːzd/ | adj. | hài lòng, vui | I am pleased with my exam results. | Tôi hài lòng với kết quả thi. | 😌
+unhappy | /ʌnˈhæp.i/ | adj. | không vui, buồn | She looks unhappy today. | Hôm nay trông cô ấy không vui. | 😞
+worried | /ˈwɝː.id/ | adj. | lo lắng | I am worried about my test tomorrow. | Tôi lo về bài kiểm tra ngày mai. | 😟
+worry | /ˈwɝː.i/ | v., n. | lo lắng; mối lo | Don't worry, everything will be fine. | Đừng lo, mọi chuyện sẽ ổn thôi. | 😰
+nervous | /ˈnɝː.vəs/ | adj. | hồi hộp, lo lắng | I always feel nervous before an interview. | Tôi luôn hồi hộp trước buổi phỏng vấn. | 😬
+scared | /skerd/ | adj. | sợ hãi | My little brother is scared of the dark. | Em trai tôi sợ bóng tối. | 😨
+fear | /fɪr/ | n., v. | nỗi sợ; sợ | She has a fear of flying. | Cô ấy sợ đi máy bay. | 😱
+alone | /əˈloʊn/ | adj., adv. | một mình | He lives alone in a small flat. | Anh ấy sống một mình trong căn hộ nhỏ. | 🧍‍♂️
+@lesson Surprises | Bất ngờ
+surprise | /sɚˈpraɪz/ | n., v. | sự bất ngờ; làm ngạc nhiên | We planned a surprise party for her. | Chúng tôi lên kế hoạch một bữa tiệc bất ngờ cho cô ấy. | 🎁
+surprised | /sɚˈpraɪzd/ | adj. | ngạc nhiên | I was surprised to see him at the station. | Tôi ngạc nhiên khi gặp anh ấy ở nhà ga. | 😲
+surprising | /sɚˈpraɪ.zɪŋ/ | adj. | đáng ngạc nhiên | The ending of the story was surprising. | Kết thúc câu chuyện thật bất ngờ. | 😮
+scary | /ˈsker.i/ | adj. | đáng sợ | That was a really scary film. | Đó là một bộ phim thật đáng sợ. | 👻
+awful | /ˈɑː.fəl/ | adj. | tồi tệ, kinh khủng | The weather was awful yesterday. | Hôm qua thời tiết thật tệ. | 🤢
+incredible | /ɪnˈkred.ə.bəl/ | adj. | không thể tin được, tuyệt vời | The view from the top was incredible. | Cảnh nhìn từ trên đỉnh tuyệt vời không tưởng. | 🤩
+brilliant | /ˈbrɪl.jənt/ | adj. | tuyệt vời; rất thông minh | What a brilliant idea! | Ý tưởng tuyệt quá! | 💡
+lovely | /ˈlʌv.li/ | adj. | đáng yêu, dễ chịu | We had a lovely day at the beach. | Chúng tôi đã có một ngày thật dễ chịu ở bãi biển. | 🥰
+excellent | /ˈek.səl.ənt/ | adj. | xuất sắc | Your English is excellent! | Tiếng Anh của bạn xuất sắc thật! | 🏅
+@lesson Good qualities | Tính cách tốt
+clever | /ˈklev.ɚ/ | adj. | thông minh, khéo | She is a clever girl and learns fast. | Cô bé thông minh và học rất nhanh. | 🦉
+intelligent | /ɪnˈtel.ə.dʒənt/ | adj. | thông minh | Dolphins are very intelligent animals. | Cá heo là loài vật rất thông minh. | 🐬
+creative | /kriˈeɪ.t̬ɪv/ | adj. | sáng tạo | My brother is very creative and loves drawing. | Anh tôi rất sáng tạo và mê vẽ. | 🎨
+careful | /ˈker.fəl/ | adj. | cẩn thận | Be careful, the floor is wet. | Cẩn thận, sàn nhà ướt đấy. | ⚠️
+helpful | /ˈhelp.fəl/ | adj. | hay giúp đỡ; có ích | The staff were very helpful. | Nhân viên rất nhiệt tình giúp đỡ. | 🙌
+polite | /pəˈlaɪt/ | adj. | lịch sự | It is polite to say thank you. | Nói cảm ơn là lịch sự. | 🙇‍♀️
+independent | /ˌɪn.dɪˈpen.dənt/ | adj. | độc lập, tự lập | She has been independent since she was eighteen. | Cô ấy tự lập từ năm mười tám tuổi. | 🦅
+fair | /fer/ | adj. | công bằng; (tóc) vàng nhạt | It is not fair that he gets more cake! | Thật không công bằng khi cậu ấy được nhiều bánh hơn! | ⚖️
+@lesson Not so good | Tính cách chưa tốt
+lazy | /ˈleɪ.zi/ | adj. | lười | I feel lazy on Sunday mornings. | Sáng Chủ nhật tôi thấy lười. | 🦥
+rude | /ruːd/ | adj. | thô lỗ, bất lịch sự | It is rude to look at your phone during dinner. | Xem điện thoại trong bữa tối là bất lịch sự. | 😤
+stupid | /ˈstuː.pɪd/ | adj. | ngốc nghếch, ngớ ngẩn | That was a stupid mistake. | Đó là một lỗi ngớ ngẩn. | 🤦
+crazy | /ˈkreɪ.zi/ | adj. | điên rồ; mê mẩn | My friends are crazy about football. | Bạn bè tôi mê bóng đá như điên. | 🤪
+serious | /ˈsɪr.i.əs/ | adj. | nghiêm túc; nghiêm trọng | Are you serious or joking? | Bạn nói thật hay đùa vậy? | 🧐
+lucky | /ˈlʌk.i/ | adj. | may mắn | You are lucky to have such good friends. | Bạn thật may mắn khi có những người bạn tốt như vậy. | 🍀
+successful | /səkˈses.fəl/ | adj. | thành công | Her new business is very successful. | Việc kinh doanh mới của cô ấy rất thành công. | 🏆
+laughter | /ˈlæf.tɚ/ | n. | tiếng cười | The room was full of laughter. | Căn phòng tràn ngập tiếng cười. | 😂

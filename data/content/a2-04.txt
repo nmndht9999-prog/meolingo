@@ -1,0 +1,184 @@
+# MeoLingo – nội dung từ vựng A2 (đợt 4: công việc, học tập, nghệ thuật, công nghệ)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level A2
+
+@topic a2-work | Work & Business | Công việc & kinh doanh | 💼 | F08A0C
+@lesson People at work | Mọi người ở chỗ làm
+boss | /bɑːs/ | n. | sếp, ông chủ | My boss lets me work from home on Fridays. | Sếp cho tôi làm việc ở nhà vào thứ Sáu. | 🧑‍💼
+manager | /ˈmæn.ə.dʒɚ/ | n. | người quản lý | I'd like to speak to the manager, please. | Tôi muốn nói chuyện với quản lý. | 👔
+colleague | /ˈkɑː.liːɡ/ | n. | đồng nghiệp | I have lunch with my colleagues every day. | Tôi ăn trưa với đồng nghiệp mỗi ngày. | 👥
+assistant | /əˈsɪs.tənt/ | n., adj. | trợ lý; phụ tá | The shop assistant helped me find a dress. | Nhân viên bán hàng giúp tôi tìm váy. | 🙋‍♀️
+secretary | /ˈsek.rə.ter.i/ | n. | thư ký | Please call my secretary to make an appointment. | Hãy gọi thư ký của tôi để đặt lịch hẹn. | 📞
+employee | /ɪmˈplɔɪ.iː/ | n. | nhân viên, người làm thuê | The company has 500 employees. | Công ty có 500 nhân viên. | 🧑‍🔧
+employer | /ɪmˈplɔɪ.ɚ/ | n. | chủ, người tuyển dụng | My employer pays for my English lessons. | Công ty tôi trả tiền học tiếng Anh cho tôi. | 🏢
+businessman | /ˈbɪz.nɪs.mən/ | n. | doanh nhân (nam) | He is a successful businessman. | Ông ấy là một doanh nhân thành đạt. | 🕴️
+@lesson Jobs | Nghề nghiệp
+architect | /ˈɑːr.kə.tekt/ | n. | kiến trúc sư | An architect designed our new house. | Một kiến trúc sư đã thiết kế ngôi nhà mới của chúng tôi. | 📐
+engineer | /ˌen.dʒɪˈnɪr/ | n. | kỹ sư | My brother is a software engineer. | Anh tôi là kỹ sư phần mềm. | 👷
+designer | /dɪˈzaɪ.nɚ/ | n. | nhà thiết kế | She wants to be a fashion designer. | Cô ấy muốn trở thành nhà thiết kế thời trang. | 🎨
+expert | /ˈek.spɝːt/ | n., adj. | chuyên gia; thành thạo | He is an expert on Vietnamese history. | Ông ấy là chuyên gia về lịch sử Việt Nam. | 🎓
+professional | /prəˈfeʃ.ən.əl/ | adj., n. | chuyên nghiệp; người chuyên nghiệp | She is a professional dancer. | Cô ấy là vũ công chuyên nghiệp. | 🥇
+farming | /ˈfɑːr.mɪŋ/ | n. | nghề nông | Farming is hard work. | Làm nông là công việc vất vả. | 🚜
+factory | /ˈfæk.tɚ.i/ | n. | nhà máy | My uncle works in a shoe factory. | Chú tôi làm ở một nhà máy giày. | 🏭
+industry | /ˈɪn.də.stri/ | n. | ngành công nghiệp | The car industry is very big in Japan. | Ngành công nghiệp ô tô rất lớn ở Nhật. | ⚙️
+@lesson Getting a job | Tìm việc
+apply | /əˈplaɪ/ | v. | nộp đơn, xin; áp dụng | I'm going to apply for a job at the bank. | Tôi định nộp đơn xin việc ở ngân hàng. | 📝
+employ | /ɪmˈplɔɪ/ | v. | thuê, tuyển dụng | The hotel employs fifty people. | Khách sạn thuê năm mươi người. | 🤝
+earn | /ɝːn/ | v. | kiếm (tiền) | She earns a lot of money as a doctor. | Làm bác sĩ cô ấy kiếm được nhiều tiền. | 💸
+salary | /ˈsæl.ɚ.i/ | n. | lương (tháng, năm) | The job has a good salary. | Công việc này lương tốt. | 💰
+working | /ˈwɝː.kɪŋ/ | adj. | đang làm việc; thuộc công việc | Working hours are from 8 to 5. | Giờ làm việc từ 8 đến 5 giờ. | 🕗
+department | /dɪˈpɑːrt.mənt/ | n. | phòng, ban; khu (cửa hàng) | She works in the sales department. | Cô ấy làm ở phòng kinh doanh. | 🗂️
+organization | /ˌɔːr.ɡən.əˈzeɪ.ʃən/ | n. | tổ chức | She works for an organization that helps children. | Cô ấy làm cho một tổ chức giúp đỡ trẻ em. | 🏛️
+@lesson A busy day | Một ngày bận rộn
+task | /tæsk/ | n. | nhiệm vụ, việc | My first task today is to answer emails. | Việc đầu tiên hôm nay của tôi là trả lời email. | ✅
+schedule | /ˈskedʒ.uːl/ | n., v. | lịch trình; lên lịch | I have a busy schedule this week. | Tuần này lịch của tôi kín. | 🗓️
+conference | /ˈkɑːn.fɚ.əns/ | n. | hội nghị | He is at a conference in Singapore. | Anh ấy đang dự hội nghị ở Singapore. | 🎤
+document | /ˈdɑː.kjə.mənt/ | n., v. | tài liệu; ghi lại | Please sign this document. | Vui lòng ký vào tài liệu này. | 📄
+organize | /ˈɔːr.ɡən.aɪz/ | v. | tổ chức, sắp xếp | Who will organize the party? | Ai sẽ tổ chức bữa tiệc? | 🗃️
+manage | /ˈmæn.ədʒ/ | v. | quản lý; xoay xở được | She manages a team of ten people. | Cô ấy quản lý một nhóm mười người. | 🧭
+@lesson Selling | Bán hàng
+deal | /diːl/ | n., v. | thỏa thuận, giao dịch; giải quyết | We made a deal with a company in Korea. | Chúng tôi ký thỏa thuận với một công ty Hàn Quốc. | 🤝
+target | /ˈtɑːr.ɡɪt/ | n., v. | mục tiêu, chỉ tiêu; nhắm tới | Our sales target is 1,000 phones a month. | Chỉ tiêu bán hàng của chúng tôi là 1.000 điện thoại mỗi tháng. | 🎯
+strategy | /ˈstræt̬.ə.dʒi/ | n. | chiến lược | We need a new strategy to sell more. | Chúng ta cần chiến lược mới để bán được nhiều hơn. | ♟️
+advertise | /ˈæd.vɚ.taɪz/ | v. | quảng cáo | They advertise their shop on Facebook. | Họ quảng cáo cửa hàng trên Facebook. | 📢
+advertisement | /ˌæd.vɚˈtaɪz.mənt/ | n. | mẩu quảng cáo | I saw an advertisement for a new phone. | Tôi thấy một mẩu quảng cáo điện thoại mới. | 📰
+advertising | /ˈæd.vɚ.taɪ.zɪŋ/ | n. | ngành quảng cáo, việc quảng cáo | She works in advertising. | Cô ấy làm trong ngành quảng cáo. | 📺
+
+@topic a2-study | Study & Science | Học tập & khoa học | 🔬 | 2F80ED
+@lesson School subjects | Môn học
+biology | /baɪˈɑː.lə.dʒi/ | n. | sinh học | In biology we learn about plants and animals. | Trong môn sinh học chúng tôi học về cây cối và động vật. | 🧬
+chemistry | /ˈkem.ə.stri/ | n. | hóa học | Chemistry is my favourite subject. | Hóa học là môn tôi thích nhất. | ⚗️
+physics | /ˈfɪz.ɪks/ | n. | vật lý | Physics helps us understand how things move. | Vật lý giúp ta hiểu các vật chuyển động thế nào. | 🧲
+mathematics | /ˌmæθˈmæt̬.ɪks/ | n. | toán học | She has a degree in mathematics. | Cô ấy có bằng toán học. | ➗
+maths | /mæθs/ | n. | môn toán (Anh) | We have maths every morning. | Sáng nào chúng tôi cũng có tiết toán. | 🔢
+education | /ˌedʒ.əˈkeɪ.ʃən/ | n. | giáo dục | Education is very important to my parents. | Giáo dục rất quan trọng với bố mẹ tôi. | 🏫
+teaching | /ˈtiː.tʃɪŋ/ | n. | việc giảng dạy | She loves teaching young children. | Cô ấy thích dạy trẻ nhỏ. | 👩‍🏫
+learning | /ˈlɝː.nɪŋ/ | n. | việc học | Learning a language takes time. | Học một ngôn ngữ cần thời gian. | 📚
+@lesson In class | Trong lớp
+attend | /əˈtend/ | v. | tham dự, đi (học) | All students must attend the meeting. | Tất cả học sinh phải dự buổi họp. | 🙋
+attention | /əˈten.ʃən/ | n. | sự chú ý | Please pay attention to the teacher. | Hãy chú ý nghe thầy cô giảng. | 👀
+board | /bɔːrd/ | n., v. | bảng; ban; lên (tàu, xe) | The teacher wrote the answer on the board. | Cô giáo viết đáp án lên bảng. | 🧑‍🏫
+lecture | /ˈlek.tʃɚ/ | n., v. | bài giảng; giảng bài | The lecture starts at nine. | Bài giảng bắt đầu lúc chín giờ. | 🎙️
+instruction | /ɪnˈstrʌk.ʃən/ | n. | lời hướng dẫn | Read the instructions carefully. | Đọc kỹ hướng dẫn. | 📋
+instructor | /ɪnˈstrʌk.tɚ/ | n. | người hướng dẫn, huấn luyện viên | My driving instructor is very patient. | Thầy dạy lái xe của tôi rất kiên nhẫn. | 🧑‍🏫
+professor | /prəˈfes.ɚ/ | n. | giáo sư | Professor Nam teaches history at the university. | Giáo sư Nam dạy sử ở trường đại học. | 👨‍🎓
+term | /tɝːm/ | n. | học kỳ; thuật ngữ | The new term starts in September. | Học kỳ mới bắt đầu vào tháng Chín. | 🗓️
+unit | /ˈjuː.nɪt/ | n. | bài (trong sách); đơn vị | Open your books to Unit 5. | Mở sách đến Bài 5. | 📖
+@lesson Homework and exams | Bài tập & thi cử
+essay | /ˈes.eɪ/ | n. | bài luận | I have to write an essay about my town. | Tôi phải viết bài luận về thị trấn của mình. | 📝
+diary | /ˈdaɪ.ɚ.i/ | n. | nhật ký; sổ lịch hẹn | She writes in her diary every night. | Tối nào cô ấy cũng viết nhật ký. | 📔
+copy | /ˈkɑː.pi/ | n., v. | bản sao; chép, sao chép | Don't copy your friend's homework. | Đừng chép bài tập của bạn. | 📑
+count | /kaʊnt/ | v., n. | đếm; tính | Can you count to ten in English? | Bạn đếm được đến mười bằng tiếng Anh không? | 🔟
+mark | /mɑːrk/ | v., n. | chấm điểm; điểm số; vết | I got good marks in my English test. | Tôi được điểm cao bài kiểm tra tiếng Anh. | 💯
+fail | /feɪl/ | v. | trượt, thất bại | He failed his maths exam. | Cậu ấy trượt bài thi toán. | ❌
+focus | /ˈfoʊ.kəs/ | v., n. | tập trung; trọng tâm | I can't focus when it's noisy. | Ồn ào là tôi không tập trung được. | 🎯
+progress | /ˈprɑː.ɡres/ | n., v. | sự tiến bộ; tiến triển | You are making good progress in English. | Bạn đang tiến bộ tốt trong tiếng Anh. | 📈
+pronounce | /prəˈnaʊns/ | v. | phát âm | How do you pronounce this word? | Từ này phát âm thế nào? | 🗣️
+introduction | /ˌɪn.trəˈdʌk.ʃən/ | n. | phần giới thiệu, mở bài | Start your essay with a short introduction. | Mở đầu bài luận bằng một đoạn giới thiệu ngắn. | 🔰
+@lesson Science | Khoa học
+lab | /læb/ | n. | phòng thí nghiệm | We do experiments in the science lab. | Chúng tôi làm thí nghiệm trong phòng thí nghiệm. | 🧪
+experiment | /ɪkˈsper.ə.mənt/ | n., v. | thí nghiệm; thử nghiệm | Today we did an experiment with water and salt. | Hôm nay chúng tôi làm thí nghiệm với nước và muối. | ⚗️
+research | /ˈriː.sɝːtʃ/ | n., v. | nghiên cứu | She is doing research on climate change. | Cô ấy đang nghiên cứu về biến đổi khí hậu. | 🔎
+researcher | /ˈriː.sɝː.tʃɚ/ | n. | nhà nghiên cứu | Researchers found a new kind of frog. | Các nhà nghiên cứu tìm ra một loài ếch mới. | 👩‍🔬
+survey | /ˈsɝː.veɪ/ | n., v. | cuộc khảo sát; khảo sát | We did a survey of 100 students. | Chúng tôi khảo sát 100 học sinh. | 📊
+solve | /sɑːlv/ | v. | giải quyết, giải (bài) | Can you solve this problem? | Bạn giải được bài này không? | 🧩
+@lesson Inventions | Phát minh
+discover | /dɪˈskʌv.ɚ/ | v. | khám phá, phát hiện | Who discovered America? | Ai đã khám phá ra châu Mỹ? | 🔭
+discovery | /dɪˈskʌv.ɚ.i/ | n. | sự khám phá, phát hiện | It was an important scientific discovery. | Đó là một phát hiện khoa học quan trọng. | 💎
+invent | /ɪnˈvent/ | v. | phát minh | Who invented the telephone? | Ai đã phát minh ra điện thoại? | 💡
+invention | /ɪnˈven.ʃən/ | n. | phát minh, sáng chế | The internet is a great invention. | Internet là một phát minh tuyệt vời. | 🛠️
+knowledge | /ˈnɑː.lɪdʒ/ | n. | kiến thức, hiểu biết | He has a good knowledge of computers. | Anh ấy hiểu biết nhiều về máy tính. | 🧠
+degree | /dɪˈɡriː/ | n. | bằng cấp; độ | She has a degree in physics. | Cô ấy có bằng vật lý. | 🎓
+
+@topic a2-arts | Arts & Entertainment | Nghệ thuật & giải trí | 🎭 | D9468A
+@lesson Films and TV | Phim & truyền hình
+comedy | /ˈkɑː.mə.di/ | n. | hài kịch, phim hài | Let's watch a comedy tonight. | Tối nay xem phim hài đi. | 🤣
+drama | /ˈdrɑː.mə/ | n. | phim truyền hình, kịch | She loves Korean dramas. | Cô ấy mê phim truyền hình Hàn Quốc. | 🎬
+cartoon | /kɑːrˈtuːn/ | n. | phim hoạt hình; tranh biếm họa | My little sister watches cartoons every morning. | Em gái tôi sáng nào cũng xem phim hoạt hình. | 🐭
+series | /ˈsɪr.iːz/ | n. | loạt phim; chuỗi | I watched the whole series in one weekend. | Tôi xem hết cả loạt phim trong một cuối tuần. | 📺
+detective | /dɪˈtek.tɪv/ | n. | thám tử | The detective found the thief. | Thám tử đã tìm ra tên trộm. | 🕵️
+scene | /siːn/ | n. | cảnh (phim); hiện trường | The last scene of the film made me cry. | Cảnh cuối của bộ phim làm tôi khóc. | 🎞️
+ending | /ˈen.dɪŋ/ | n. | đoạn kết | I love films with a happy ending. | Tôi thích phim có kết thúc có hậu. | 🔚
+hero | /ˈhɪr.oʊ/ | n. | anh hùng; nhân vật chính | The hero of the story is a young farmer. | Nhân vật chính của câu chuyện là một chàng nông dân trẻ. | 🦸
+role | /roʊl/ | n. | vai, vai trò | She plays the role of a teacher in the film. | Cô ấy đóng vai một giáo viên trong phim. | 🎭
+@lesson On stage | Trên sân khấu
+act | /ækt/ | v., n. | diễn, hành động; màn kịch | He acts in a lot of films. | Anh ấy đóng nhiều phim. | 🎬
+perform | /pɚˈfɔːrm/ | v. | biểu diễn; thực hiện | The band will perform in the park on Saturday. | Ban nhạc sẽ biểu diễn ở công viên vào thứ Bảy. | 🎸
+stage | /steɪdʒ/ | n., v. | sân khấu; giai đoạn | The singer walked onto the stage. | Ca sĩ bước lên sân khấu. | 🎪
+audience | /ˈɑː.di.əns/ | n. | khán giả | The audience loved the show. | Khán giả rất thích buổi biểu diễn. | 👏
+crowd | /kraʊd/ | n. | đám đông | A big crowd was waiting outside the stadium. | Một đám đông lớn đang đợi bên ngoài sân vận động. | 👥
+director | /dəˈrek.tɚ/ | n. | đạo diễn; giám đốc | Who is the director of this film? | Ai là đạo diễn bộ phim này? | 🎥
+celebrity | /səˈleb.rə.t̬i/ | n. | người nổi tiếng | A famous celebrity came to the party. | Một người nổi tiếng đến dự tiệc. | 🌟
+fan | /fæn/ | n. | người hâm mộ; cái quạt | I'm a big fan of this band. | Tôi là fan cuồng của ban nhạc này. | 🙌
+@lesson Music | Âm nhạc
+musician | /mjuːˈzɪʃ.ən/ | n. | nhạc sĩ, nhạc công | My uncle is a musician in a jazz band. | Chú tôi là nhạc công trong một ban nhạc jazz. | 🎷
+musical | /ˈmjuː.zɪ.kəl/ | adj., n. | thuộc âm nhạc; nhạc kịch | Can you play a musical instrument? | Bạn có chơi được nhạc cụ nào không? | 🎼
+instrument | /ˈɪn.strə.mənt/ | n. | nhạc cụ; dụng cụ | The guitar is my favourite instrument. | Ghi-ta là nhạc cụ tôi thích nhất. | 🎻
+jazz | /dʒæz/ | n. | nhạc jazz | My dad listens to jazz in the car. | Bố tôi nghe nhạc jazz trên xe. | 🎺
+pop | /pɑːp/ | n., adj. | nhạc pop; thịnh hành | She sings pop songs. | Cô ấy hát nhạc pop. | 🎤
+classical | /ˈklæs.ɪ.kəl/ | adj. | cổ điển | I listen to classical music when I study. | Tôi nghe nhạc cổ điển khi học. | 🎹
+singing | /ˈsɪŋ.ɪŋ/ | n. | việc ca hát | Singing makes me happy. | Ca hát làm tôi vui. | 🎶
+voice | /vɔɪs/ | n. | giọng nói, giọng hát | She has a beautiful voice. | Cô ấy có giọng hát rất hay. | 🗣️
+listener | /ˈlɪs.ən.ɚ/ | n. | người nghe, thính giả | The radio show has millions of listeners. | Chương trình phát thanh có hàng triệu thính giả. | 🎧
+speaker | /ˈspiː.kɚ/ | n. | người nói, diễn giả; loa | Turn up the speakers, I can't hear the music. | Vặn to loa lên, tôi không nghe thấy nhạc. | 🔊
+@lesson Books and art | Sách & nghệ thuật
+author | /ˈɑː.θɚ/ | n. | tác giả | Who is the author of this book? | Ai là tác giả quyển sách này? | ✍️
+novel | /ˈnɑː.vəl/ | n. | tiểu thuyết | I'm reading a novel about a girl in Hanoi. | Tôi đang đọc một cuốn tiểu thuyết về một cô gái ở Hà Nội. | 📕
+fiction | /ˈfɪk.ʃən/ | n. | tiểu thuyết, truyện hư cấu | I prefer fiction to history books. | Tôi thích truyện hư cấu hơn sách lịch sử. | 🐉
+publish | /ˈpʌb.lɪʃ/ | v. | xuất bản, đăng | Her first book was published last year. | Cuốn sách đầu tay của cô ấy được xuất bản năm ngoái. | 🖨️
+painter | /ˈpeɪn.t̬ɚ/ | n. | họa sĩ; thợ sơn | Van Gogh was a famous painter. | Van Gogh là một họa sĩ nổi tiếng. | 🧑‍🎨
+drawing | /ˈdrɑː.ɪŋ/ | n. | bức vẽ; việc vẽ | My son gave me a drawing of our cat. | Con trai tặng tôi bức vẽ con mèo nhà mình. | ✏️
+gallery | /ˈɡæl.ɚ.i/ | n. | phòng trưng bày tranh | We visited an art gallery in Hanoi. | Chúng tôi tham quan một phòng tranh ở Hà Nội. | 🖼️
+architecture | /ˈɑːr.kə.tek.tʃɚ/ | n. | kiến trúc | I love the old French architecture in Hanoi. | Tôi thích kiến trúc Pháp cổ ở Hà Nội. | 🏛️
+poster | /ˈpoʊ.stɚ/ | n. | áp phích | He has a football poster on his wall. | Cậu ấy dán áp phích bóng đá trên tường. | 🖼️
+@lesson News and awards | Tin tức & giải thưởng
+media | /ˈmiː.di.ə/ | n. | truyền thông | The story was all over the media. | Câu chuyện tràn ngập trên các phương tiện truyền thông. | 📡
+journalist | /ˈdʒɝː.nə.lɪst/ | n. | nhà báo | She works as a journalist for a newspaper. | Cô ấy làm nhà báo cho một tờ báo. | 📰
+reporter | /rɪˈpɔːr.t̬ɚ/ | n. | phóng viên | Reporters were waiting outside the hospital. | Các phóng viên đang đợi bên ngoài bệnh viện. | 🎙️
+column | /ˈkɑː.ləm/ | n. | cột; chuyên mục (báo) | He writes a weekly column about food. | Anh ấy viết một chuyên mục ẩm thực hằng tuần. | 🗞️
+review | /rɪˈvjuː/ | n., v. | bài đánh giá; ôn lại, xem lại | The film got very good reviews. | Bộ phim được đánh giá rất tốt. | ⭐
+award | /əˈwɔːrd/ | n., v. | giải thưởng; trao giải | The film won three awards. | Bộ phim giành được ba giải thưởng. | 🏆
+prize | /praɪz/ | n. | giải thưởng | She won first prize in the drawing competition. | Cô ấy giành giải nhất cuộc thi vẽ. | 🎖️
+
+@topic a2-tech | Technology & Communication | Công nghệ & liên lạc | 📱 | 7C4DEB
+@lesson Devices | Thiết bị
+device | /dɪˈvaɪs/ | n. | thiết bị | Please turn off all electronic devices. | Vui lòng tắt mọi thiết bị điện tử. | 📟
+smartphone | /ˈsmɑːrt.foʊn/ | n. | điện thoại thông minh | Almost everyone has a smartphone now. | Giờ hầu như ai cũng có điện thoại thông minh. | 📱
+mobile | /ˈmoʊ.bəl/ | adj., n. | di động; điện thoại di động | What's your mobile number? | Số di động của bạn là gì? | 📲
+tablet | /ˈtæb.lət/ | n. | máy tính bảng; viên thuốc | My son reads books on his tablet. | Con trai tôi đọc sách trên máy tính bảng. | 💻
+laptop | /ˈlæp.tɑːp/ | n. | máy tính xách tay | I take my laptop to the café. | Tôi mang máy tính xách tay ra quán cà phê. | 💻
+screen | /skriːn/ | n., v. | màn hình; chiếu | The screen on my phone is broken. | Màn hình điện thoại của tôi bị vỡ. | 🖥️
+printer | /ˈprɪn.t̬ɚ/ | n. | máy in | The printer has no paper. | Máy in hết giấy. | 🖨️
+print | /prɪnt/ | v., n. | in; bản in | Can you print this page for me? | Bạn in trang này giúp tôi được không? | 📃
+@lesson Online | Trên mạng
+web | /web/ | n. | mạng (Internet); mạng nhện | I found the recipe on the web. | Tôi tìm được công thức trên mạng. | 🕸️
+site | /saɪt/ | n. | trang web; địa điểm | This site has lots of free English lessons. | Trang này có nhiều bài học tiếng Anh miễn phí. | 🌐
+link | /lɪŋk/ | n., v. | đường dẫn; mối liên hệ; kết nối | Click on the link to watch the video. | Bấm vào đường dẫn để xem video. | 🔗
+search | /sɝːtʃ/ | n., v. | sự tìm kiếm; tìm kiếm | I searched online for cheap flights. | Tôi tìm vé máy bay giá rẻ trên mạng. | 🔍
+download | /ˈdaʊn.loʊd/ | v., n. | tải xuống; bản tải xuống | You can download the app for free. | Bạn có thể tải ứng dụng miễn phí. | ⬇️
+app | /æp/ | n. | ứng dụng | I learn English with an app on my phone. | Tôi học tiếng Anh bằng ứng dụng trên điện thoại. | 📲
+user | /ˈjuː.zɚ/ | n. | người dùng | The app has two million users. | Ứng dụng có hai triệu người dùng. | 👤
+profile | /ˈproʊ.faɪl/ | n. | hồ sơ, trang cá nhân | Update your profile picture. | Cập nhật ảnh đại diện của bạn đi. | 🪪
+network | /ˈnet.wɝːk/ | n. | mạng lưới, mạng | The phone network is down. | Mạng điện thoại đang bị sập. | 📶
+@lesson Computer words | Từ ngữ máy tính
+data | /ˈdeɪ.t̬ə/ | n. | dữ liệu | The app keeps your data safe. | Ứng dụng giữ an toàn dữ liệu của bạn. | 💾
+code | /koʊd/ | n. | mã; mật mã | Enter the code we sent to your phone. | Nhập mã chúng tôi đã gửi tới điện thoại của bạn. | 🔢
+program | /ˈproʊ.ɡræm/ | n., v. | chương trình; lập trình | This program helps you edit photos. | Chương trình này giúp bạn chỉnh ảnh. | 🖱️
+error | /ˈer.ɚ/ | n. | lỗi | There is an error in your email address. | Địa chỉ email của bạn có lỗi. | ⚠️
+connect | /kəˈnekt/ | v. | kết nối | I can't connect to the Wi-Fi. | Tôi không kết nối được Wi-Fi. | 🔌
+connected | /kəˈnek.tɪd/ | adj. | được kết nối, có liên quan | Is your phone connected to the internet? | Điện thoại của bạn có kết nối internet không? | 🛜
+@lesson Electricity | Điện
+electric | /iˈlek.trɪk/ | adj. | chạy bằng điện | He drives an electric car. | Anh ấy lái xe điện. | 🔋
+electrical | /iˈlek.trɪ.kəl/ | adj. | thuộc về điện | The shop sells electrical goods. | Cửa hàng bán đồ điện. | 🔌
+electricity | /iˌlekˈtrɪs.ə.t̬i/ | n. | điện | There was no electricity during the storm. | Mất điện trong cơn bão. | ⚡
+electronic | /iˌlekˈtrɑː.nɪk/ | adj. | điện tử | Electronic books are lighter than paper books. | Sách điện tử nhẹ hơn sách giấy. | 📟
+technology | /tekˈnɑː.lə.dʒi/ | n. | công nghệ | Technology is changing the way we learn. | Công nghệ đang thay đổi cách chúng ta học. | 🤖
+digital | /ˈdɪdʒ.ə.t̬əl/ | adj. | kỹ thuật số | I bought a digital camera. | Tôi mua một chiếc máy ảnh kỹ thuật số. | 📷
+@lesson Sound, pictures and mail | Âm thanh, hình ảnh & thư từ
+audio | /ˈɑː.di.oʊ/ | n., adj. | âm thanh | Listen to the audio and answer the questions. | Nghe đoạn âm thanh và trả lời câu hỏi. | 🎧
+record | /rɪˈkɔːrd/ | v., n. | ghi âm, ghi lại; kỷ lục; hồ sơ | I recorded the lecture on my phone. | Tôi ghi âm bài giảng bằng điện thoại. | ⏺️
+recording | /rɪˈkɔːr.dɪŋ/ | n. | bản ghi âm, ghi hình | Listen to the recording again. | Nghe lại bản ghi âm nhé. | 📼
+image | /ˈɪm.ɪdʒ/ | n. | hình ảnh | The image on the screen is not clear. | Hình ảnh trên màn hình không rõ. | 🖼️
+ring | /rɪŋ/ | v., n. | reo; gọi điện; chiếc nhẫn | Your phone is ringing. | Điện thoại của bạn đang reo. | 🔔
+mail | /meɪl/ | n., v. | thư từ; gửi thư | Is there any mail for me today? | Hôm nay có thư cho tôi không? | 📬
+stamp | /stæmp/ | n. | tem | I need a stamp for this letter. | Tôi cần một con tem cho lá thư này. | 📮

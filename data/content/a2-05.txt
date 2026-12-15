@@ -1,0 +1,151 @@
+# MeoLingo – nội dung từ vựng A2 (đợt 5: xã hội, miêu tả, hành động)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level A2
+
+@topic a2-society | Society & the Law | Xã hội & pháp luật | 🏛️ | 0F8B8D
+@lesson Government | Nhà nước
+government | /ˈɡʌv.ɚn.mənt/ | n. | chính phủ | The government is building a new airport. | Chính phủ đang xây sân bay mới. | 🏛️
+president | /ˈprez.ɪ.dənt/ | n. | tổng thống, chủ tịch | The president will visit Japan next week. | Tổng thống sẽ thăm Nhật Bản vào tuần tới. | 🎖️
+king | /kɪŋ/ | n. | vua | The king lived in a big palace. | Nhà vua sống trong một cung điện lớn. | 🤴
+queen | /kwiːn/ | n. | nữ hoàng, hoàng hậu | The queen waved to the crowd. | Nữ hoàng vẫy tay chào đám đông. | 👸
+leader | /ˈliː.dɚ/ | n. | người lãnh đạo, trưởng nhóm | She is the leader of our team. | Cô ấy là trưởng nhóm của chúng tôi. | 🧑‍✈️
+state | /steɪt/ | n., adj., v. | bang, nhà nước; tình trạng; tuyên bố | Texas is a big state in the USA. | Texas là một bang lớn ở Mỹ. | 🗺️
+national | /ˈnæʃ.ən.əl/ | adj., n. | thuộc quốc gia | September 2 is Vietnam's National Day. | Ngày 2 tháng 9 là Quốc khánh Việt Nam. | 🇻🇳
+international | /ˌɪn.t̬ɚˈnæʃ.ən.əl/ | adj. | quốc tế | She goes to an international school. | Cô bé học ở một trường quốc tế. | 🌐
+united | /juˈnaɪ.t̬ɪd/ | adj. | thống nhất, đoàn kết | The team was united after the win. | Cả đội đoàn kết sau chiến thắng. | 🤝
+@lesson Crime and the law | Tội phạm & pháp luật
+crime | /kraɪm/ | n. | tội ác, tội phạm | Crime in our city is going down. | Tội phạm ở thành phố chúng tôi đang giảm. | 🚨
+criminal | /ˈkrɪm.ə.nəl/ | n., adj. | kẻ phạm tội; thuộc hình sự | The police caught the criminal. | Cảnh sát đã bắt được kẻ phạm tội. | 🦹
+thief | /θiːf/ | n. | kẻ trộm | A thief took my bike. | Một tên trộm đã lấy xe đạp của tôi. | 🥷
+steal | /stiːl/ | v. | ăn trộm, lấy cắp | Someone tried to steal my wallet on the bus. | Có người định lấy cắp ví của tôi trên xe buýt. | 👛
+kill | /kɪl/ | v. | giết | The storm killed ten people. | Cơn bão làm chết mười người. | ☠️
+law | /lɑː/ | n. | luật | It's against the law to drive without a licence. | Lái xe không có bằng là phạm luật. | 📜
+lawyer | /ˈlɑː.jɚ/ | n. | luật sư | You should talk to a lawyer. | Bạn nên nói chuyện với luật sư. | ⚖️
+evidence | /ˈev.ə.dəns/ | n. | bằng chứng | The police have no evidence. | Cảnh sát không có bằng chứng. | 🔍
+prison | /ˈprɪz.ən/ | n. | nhà tù | He spent five years in prison. | Hắn ở tù năm năm. | ⛓️
+officer | /ˈɑː.fɪ.sɚ/ | n. | sĩ quan, cảnh sát, cán bộ | A police officer helped us find the way. | Một cảnh sát giúp chúng tôi tìm đường. | 👮
+@lesson War and peace | Chiến tranh & hòa bình
+war | /wɔːr/ | n. | chiến tranh | My grandfather told me stories about the war. | Ông kể cho tôi nghe chuyện về chiến tranh. | 🪖
+peace | /piːs/ | n. | hòa bình; sự yên tĩnh | Everyone wants to live in peace. | Ai cũng muốn sống trong hòa bình. | 🕊️
+army | /ˈɑːr.mi/ | n. | quân đội | He joined the army at eighteen. | Anh ấy vào quân đội năm mười tám tuổi. | 🎖️
+soldier | /ˈsoʊl.dʒɚ/ | n. | người lính | The soldiers walked through the town. | Những người lính đi qua thị trấn. | 💂
+attack | /əˈtæk/ | n., v. | cuộc tấn công; tấn công | The dog attacked the cat. | Con chó tấn công con mèo. | ⚔️
+fight | /faɪt/ | v., n. | đánh nhau, chiến đấu; trận đánh | My two brothers often fight over the TV. | Hai anh em tôi hay tranh nhau cái TV. | 🥊
+gun | /ɡʌn/ | n. | súng | Police officers in the UK don't usually carry guns. | Cảnh sát ở Anh thường không mang súng. | 🔫
+@lesson Society | Xã hội
+society | /səˈsaɪ.ə.t̬i/ | n. | xã hội; hội | Old people are important in our society. | Người già quan trọng trong xã hội chúng ta. | 🏘️
+social | /ˈsoʊ.ʃəl/ | adj. | thuộc xã hội; giao tiếp | She spends hours on social media. | Cô ấy dành hàng giờ trên mạng xã hội. | 🗨️
+community | /kəˈmjuː.nə.t̬i/ | n. | cộng đồng | Our community helped the families after the flood. | Cộng đồng chúng tôi giúp các gia đình sau trận lũ. | 🫂
+public | /ˈpʌb.lɪk/ | adj., n. | công cộng; công chúng | The library is open to the public. | Thư viện mở cửa cho công chúng. | 🚏
+population | /ˌpɑː.pjəˈleɪ.ʃən/ | n. | dân số | Vietnam has a population of about 100 million. | Việt Nam có dân số khoảng 100 triệu người. | 👨‍👩‍👧‍👦
+charity | /ˈtʃer.ə.t̬i/ | n. | hội từ thiện; lòng từ thiện | We gave our old clothes to charity. | Chúng tôi tặng quần áo cũ cho hội từ thiện. | 💝
+church | /tʃɝːtʃ/ | n. | nhà thờ | There is a beautiful old church in the city centre. | Có một nhà thờ cổ rất đẹp ở trung tâm thành phố. | ⛪
+god | /ɡɑːd/ | n. | Chúa, thần | Many people believe in God. | Nhiều người tin vào Chúa. | 🙏
+tradition | /trəˈdɪʃ.ən/ | n. | truyền thống | Giving lucky money at Tet is an old tradition. | Lì xì ngày Tết là một truyền thống lâu đời. | 🧧
+traditional | /trəˈdɪʃ.ən.əl/ | adj. | truyền thống | The ao dai is a traditional Vietnamese dress. | Áo dài là trang phục truyền thống của Việt Nam. | 👘
+
+@topic a2-describing | Describing Things | Miêu tả sự vật | 📏 | 14A3B8
+@lesson Size | Kích cỡ
+huge | /hjuːdʒ/ | adj. | khổng lồ, rất lớn | They live in a huge house. | Họ sống trong một ngôi nhà rất lớn. | 🐋
+enormous | /ɪˈnɔːr.məs/ | adj. | to lớn, khổng lồ | An elephant is an enormous animal. | Voi là một loài vật khổng lồ. | 🐘
+wide | /waɪd/ | adj. | rộng | The river is very wide here. | Ở đây sông rất rộng. | ↔️
+narrow | /ˈner.oʊ/ | adj., v. | hẹp; thu hẹp | The streets in the old town are narrow. | Đường phố trong phố cổ rất hẹp. | 🛣️
+deep | /diːp/ | adj., adv. | sâu | Be careful, the water is deep. | Cẩn thận, nước sâu đấy. | 🕳️
+thick | /θɪk/ | adj. | dày; đặc | This book is very thick. | Quyển sách này rất dày. | 📚
+thin | /θɪn/ | adj. | mỏng; gầy | He is tall and thin. | Anh ấy cao và gầy. | 📄
+heavy | /ˈhev.i/ | adj. | nặng; (mưa) to | This bag is too heavy for me. | Cái túi này quá nặng với tôi. | 🏋️
+low | /loʊ/ | adj., adv., n. | thấp | The prices here are very low. | Giá ở đây rất thấp. | ⬇️
+@lesson Shapes and positions | Hình dạng & vị trí
+shape | /ʃeɪp/ | n., v. | hình dạng; tạo hình | The cake is in the shape of a heart. | Cái bánh có hình trái tim. | 🔷
+circle | /ˈsɝː.kəl/ | n., v. | hình tròn, vòng tròn; khoanh tròn | Draw a circle around the right answer. | Khoanh tròn đáp án đúng. | ⭕
+square | /skwer/ | adj., n. | vuông; hình vuông; quảng trường | We sat at a square table. | Chúng tôi ngồi ở một cái bàn vuông. | 🟦
+round | /raʊnd/ | adj., adv., prep., n. | tròn; xung quanh; vòng | The Earth is round. | Trái Đất hình tròn. | 🔵
+straight | /streɪt/ | adv., adj. | thẳng | Go straight on, then turn left. | Đi thẳng rồi rẽ trái. | ⬆️
+pattern | /ˈpæt̬.ɚn/ | n. | hoa văn; khuôn mẫu | I like the flower pattern on your dress. | Tôi thích hoa văn hình hoa trên váy của bạn. | 🔲
+top | /tɑːp/ | n., adj. | đỉnh, phía trên; hàng đầu | Write your name at the top of the page. | Viết tên ở đầu trang. | 🔝
+bottom | /ˈbɑː.t̬əm/ | n., adj. | đáy, phía dưới | The answer is at the bottom of the page. | Đáp án ở cuối trang. | ⬇️
+middle | /ˈmɪd.əl/ | n., adj. | giữa | There's a table in the middle of the room. | Có một cái bàn ở giữa phòng. | ⏺️
+side | /saɪd/ | n. | bên, phía, cạnh | Cars drive on the right side of the road in Vietnam. | Ở Việt Nam xe đi bên phải đường. | ↔️
+@lesson What's it like? | Nó thế nào?
+bright | /braɪt/ | adj. | sáng, tươi; thông minh | The sun is very bright today. | Hôm nay mặt trời rất chói. | 🔆
+clear | /klɪr/ | adj., v. | rõ ràng, trong; dọn sạch | The water in the lake is very clear. | Nước hồ rất trong. | 💧
+soft | /sɑːft/ | adj. | mềm; nhẹ nhàng | The bed is soft and comfortable. | Giường mềm và êm. | 🧸
+dry | /draɪ/ | adj., v. | khô; làm khô | My hair is still not dry. | Tóc tôi vẫn chưa khô. | 🏜️
+empty | /ˈemp.ti/ | adj., v. | trống, rỗng; đổ hết ra | The fridge is empty. | Tủ lạnh trống trơn. | 🫙
+broken | /ˈbroʊ.kən/ | adj. | bị vỡ, bị hỏng | My phone is broken. | Điện thoại của tôi bị hỏng. | 💔
+closed | /kloʊzd/ | adj. | đóng cửa | The museum is closed on Mondays. | Bảo tàng đóng cửa vào thứ Hai. | 🚫
+missing | /ˈmɪs.ɪŋ/ | adj. | bị mất, thất lạc | One of the pieces is missing. | Thiếu mất một miếng. | ❓
+hole | /hoʊl/ | n. | lỗ, hố | There is a hole in my sock. | Tất của tôi bị thủng một lỗ. | 🕳️
+crowded | /ˈkraʊ.dɪd/ | adj. | đông đúc | The market is always crowded at the weekend. | Chợ lúc nào cũng đông vào cuối tuần. | 👥
+comfortable | /ˈkʌm.fɚ.t̬ə.bəl/ | adj. | thoải mái, dễ chịu | These shoes are really comfortable. | Đôi giày này thật thoải mái. | 🛏️
+
+@topic a2-qualities | More Describing Words | Thêm từ miêu tả | 🔍 | 2F80ED
+@lesson Normal or strange? | Bình thường hay lạ?
+normal | /ˈnɔːr.məl/ | adj., n. | bình thường | It's normal to feel nervous before an exam. | Hồi hộp trước kỳ thi là bình thường. | 🙂
+usual | /ˈjuː.ʒu.əl/ | adj. | thông thường | Let's meet at the usual place. | Gặp nhau ở chỗ cũ nhé. | 🔁
+unusual | /ʌnˈjuː.ʒu.əl/ | adj. | khác thường, lạ | It's unusual to see snow here. | Thấy tuyết ở đây là chuyện lạ. | 🦄
+ordinary | /ˈɔːr.dən.er.i/ | adj. | bình thường, thông thường | It was just an ordinary day. | Đó chỉ là một ngày bình thường. | 📆
+typical | /ˈtɪp.ɪ.kəl/ | adj. | điển hình, tiêu biểu | Rice is a typical Vietnamese food. | Cơm là món ăn tiêu biểu của người Việt. | 🍚
+strange | /streɪndʒ/ | adj. | lạ, kỳ lạ | I heard a strange noise in the night. | Đêm qua tôi nghe thấy một tiếng động lạ. | 👽
+regular | /ˈreɡ.jə.lɚ/ | adj. | đều đặn, thường xuyên | Regular exercise is good for you. | Tập thể dục đều đặn tốt cho bạn. | 📅
+simple | /ˈsɪm.pəl/ | adj. | đơn giản | The instructions are very simple. | Hướng dẫn rất đơn giản. | ✔️
+loud | /laʊd/ | adj., adv. | to, ầm ĩ | The music is too loud! | Nhạc to quá! | 📢
+noise | /nɔɪz/ | n. | tiếng ồn | Please don't make so much noise. | Làm ơn đừng làm ồn như vậy. | 🔊
+noisy | /ˈnɔɪ.zi/ | adj. | ồn ào | The street outside is very noisy. | Con phố bên ngoài rất ồn ào. | 🚧
+@lesson Old and new | Cũ & mới
+ancient | /ˈeɪn.ʃənt/ | adj. | cổ xưa | We visited an ancient temple. | Chúng tôi thăm một ngôi đền cổ. | 🏯
+recent | /ˈriː.sənt/ | adj. | gần đây | Is this a recent photo? | Đây là ảnh gần đây phải không? | 🆕
+original | /əˈrɪdʒ.ən.əl/ | adj., n. | ban đầu, nguyên bản; độc đáo | I prefer the original version of the song. | Tôi thích bản gốc của bài hát hơn. | 🖼️
+double | /ˈdʌb.əl/ | adj., det., v. | đôi, gấp đôi; tăng gấp đôi | I'd like a double room, please. | Cho tôi một phòng đôi. | ✌️
+separate | /ˈsep.ɚ.ət/ | adj., v. | riêng, tách biệt; tách ra | The children sleep in separate rooms. | Bọn trẻ ngủ ở các phòng riêng. | ✂️
+direct | /daɪˈrekt/ | adj., v., adv. | trực tiếp, thẳng; chỉ đường | Is there a direct flight to London? | Có chuyến bay thẳng đến London không? | ➡️
+exact | /ɪɡˈzækt/ | adj. | chính xác | What is the exact time? | Chính xác bây giờ là mấy giờ? | 🎯
+extreme | /ɪkˈstriːm/ | adj., n. | cực độ, khắc nghiệt | The north has extreme weather in winter. | Miền Bắc có thời tiết khắc nghiệt vào mùa đông. | 🌋
+@lesson Good or bad? | Tốt hay xấu?
+safe | /seɪf/ | adj. | an toàn | Is it safe to swim here? | Bơi ở đây có an toàn không? | 🦺
+weak | /wiːk/ | adj. | yếu | I felt weak after the flu. | Tôi thấy yếu sau trận cúm. | 🥀
+impossible | /ɪmˈpɑː.sə.bəl/ | adj. | không thể | It's impossible to finish this today. | Không thể làm xong việc này trong hôm nay. | 🚫
+formal | /ˈfɔːr.məl/ | adj. | trang trọng | Wear formal clothes to the interview. | Hãy mặc trang phục lịch sự khi đi phỏng vấn. | 🤵
+informal | /ɪnˈfɔːr.məl/ | adj. | thân mật, không trang trọng | "Hi" is more informal than "Hello". | "Hi" thân mật hơn "Hello". | 👋
+worse | /wɝːs/ | adj., adv. | tệ hơn | The weather is worse than yesterday. | Thời tiết tệ hơn hôm qua. | 📉
+worst | /wɝːst/ | adj., adv. | tệ nhất | That was the worst film I've ever seen. | Đó là bộ phim tệ nhất tôi từng xem. | 👎
+
+@topic a2-actions | Actions | Hành động | 🤸 | E5484D
+@lesson Moving your body | Cử động cơ thể
+jump | /dʒʌmp/ | v., n. | nhảy; cú nhảy | The cat jumped onto the table. | Con mèo nhảy lên bàn. | 🦘
+step | /step/ | n., v. | bước; bậc; bước đi | Take a step back, please. | Lùi lại một bước nhé. | 👣
+movement | /ˈmuːv.mənt/ | n. | sự chuyển động; phong trào | Dancing is all about movement. | Nhảy múa là chuyển động. | 💃
+shake | /ʃeɪk/ | v., n. | lắc, rung; bắt (tay) | Shake the bottle before you open it. | Lắc chai trước khi mở. | 🤝
+smile | /smaɪl/ | v., n. | mỉm cười; nụ cười | She smiled when she saw me. | Cô ấy mỉm cười khi thấy tôi. | 😊
+cry | /kraɪ/ | v., n. | khóc; kêu la | The baby started to cry. | Em bé bắt đầu khóc. | 😢
+shout | /ʃaʊt/ | v., n. | hét; tiếng hét | Don't shout, I can hear you. | Đừng hét, tôi nghe thấy mà. | 🗣️
+smell | /smel/ | v., n. | ngửi, có mùi; mùi | The kitchen smells of fresh bread. | Căn bếp thơm mùi bánh mì mới nướng. | 👃
+@lesson Using your hands | Dùng tay
+hold | /hoʊld/ | v., n. | cầm, giữ; tổ chức | Can you hold my bag for a minute? | Bạn cầm túi giúp tôi một lát được không? | ✋
+touch | /tʌtʃ/ | v., n. | chạm, sờ; sự chạm | Please don't touch the paintings. | Vui lòng không chạm vào tranh. | 👆
+pick | /pɪk/ | v., n. | hái, nhặt; chọn | We picked some apples in the garden. | Chúng tôi hái ít táo trong vườn. | 🍎
+lift | /lɪft/ | v., n. | nâng, nhấc; thang máy; đi nhờ xe | Can you help me lift this box? | Bạn giúp tôi nhấc cái hộp này được không? | 🏋️
+raise | /reɪz/ | v. | giơ lên, nâng lên; quyên góp | Raise your hand if you know the answer. | Ai biết đáp án thì giơ tay. | 🙋
+throw | /θroʊ/ | v. | ném | Throw the ball to me! | Ném bóng cho tôi đi! | 🤾
+catch | /kætʃ/ | v., n. | bắt, chụp; bắt kịp | I ran but I didn't catch the bus. | Tôi chạy nhưng không kịp xe buýt. | 🧤
+drop | /drɑːp/ | v., n. | đánh rơi, làm rơi; giọt | Be careful, don't drop the plates! | Cẩn thận, đừng làm rơi đĩa! | 💧
+@lesson Push and pull | Đẩy & kéo
+push | /pʊʃ/ | v., n. | đẩy; ấn | Push the door to open it. | Đẩy cửa để mở. | 👐
+pull | /pʊl/ | v., n. | kéo | Pull the rope as hard as you can. | Kéo dây hết sức có thể. | 🪢
+hit | /hɪt/ | v., n. | đánh, đâm vào; bản hit | The car hit a tree. | Chiếc xe đâm vào một cái cây. | 💥
+knock | /nɑːk/ | v., n. | gõ (cửa); va | Please knock before you come in. | Vui lòng gõ cửa trước khi vào. | 🚪
+blow | /bloʊ/ | v. | thổi | Blow out the candles on your cake! | Thổi nến trên bánh đi! | 🎂
+reach | /riːtʃ/ | v., n. | với tới; đến nơi | I can't reach the top shelf. | Tôi không với tới ngăn trên cùng. | 🙆
+pass | /pæs/ | v., n. | đưa; đi qua; thi đỗ | Can you pass me the salt, please? | Bạn đưa giúp tôi lọ muối nhé? | 🧂
+cross | /krɑːs/ | v., n. | băng qua; dấu chéo | Look both ways before you cross the road. | Nhìn hai bên trước khi sang đường. | 🚸
+enter | /ˈen.t̬ɚ/ | v. | đi vào; nhập (dữ liệu) | Please enter your password. | Vui lòng nhập mật khẩu. | 🚪
+@lesson Doing things at home | Việc làm ở nhà
+brush | /brʌʃ/ | v., n. | chải, đánh (răng); bàn chải | Brush your teeth before bed. | Đánh răng trước khi đi ngủ. | 🪥
+burn | /bɝːn/ | v., n. | đốt, cháy, làm bỏng; vết bỏng | I burned my hand on the hot pan. | Tôi bị bỏng tay vì cái chảo nóng. | 🔥
+cover | /ˈkʌv.ɚ/ | v., n. | che, phủ; vỏ bọc, bìa | Cover the pot and cook for ten minutes. | Đậy nắp nồi và nấu mười phút. | 📕
+feed | /fiːd/ | v., n. | cho ăn | Can you feed the cat while I'm away? | Bạn cho mèo ăn giúp khi tôi đi vắng được không? | 🐈
+fix | /fɪks/ | v., n. | sửa chữa; cố định | My dad can fix anything. | Bố tôi sửa được mọi thứ. | 🔧
+repair | /rɪˈper/ | v., n. | sửa chữa; sự sửa chữa | We need to repair the roof. | Chúng ta cần sửa mái nhà. | 🛠️
+hide | /haɪd/ | v. | trốn, giấu | The children like to hide behind the door. | Bọn trẻ thích trốn sau cánh cửa. | 🙈
+shut | /ʃʌt/ | v., adj. | đóng; đóng kín | Shut the window, it's cold. | Đóng cửa sổ lại, lạnh quá. | 🪟
+tie | /taɪ/ | v., n. | buộc, thắt; cà vạt | Can you tie your shoes? | Con tự buộc dây giày được không? | 👔

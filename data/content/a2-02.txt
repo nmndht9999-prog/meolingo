@@ -1,0 +1,106 @@
+# MeoLingo – nội dung từ vựng A2 (đợt 2: nhà cửa, ăn uống, mua sắm, tiền bạc)
+# Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level A2
+
+@topic a2-house | Around the House | Đồ đạc trong nhà | 🛋️ | 6D3FE0
+@lesson Rooms and furniture | Phòng & đồ nội thất
+furniture | /ˈfɝː.nɪ.tʃɚ/ | n. | đồ đạc, đồ nội thất | We bought some new furniture for the living room. | Chúng tôi mua ít đồ nội thất mới cho phòng khách. | 🛋️
+carpet | /ˈkɑːr.pət/ | n. | thảm | There is a red carpet in the bedroom. | Có một tấm thảm đỏ trong phòng ngủ. | 🟥
+lamp | /læmp/ | n. | đèn (bàn, ngủ) | Turn on the lamp, it's getting dark. | Bật đèn lên, trời đang tối dần. | 🪔
+mirror | /ˈmɪr.ɚ/ | n. | gương | She looked at herself in the mirror. | Cô ấy soi mình trong gương. | 🪞
+cupboard | /ˈkʌb.ɚd/ | n. | tủ (có ngăn, cửa) | The cups are in the cupboard. | Cốc ở trong tủ. | 🗄️
+hall | /hɑːl/ | n. | hành lang, sảnh; hội trường | Leave your shoes in the hall. | Để giày ở hành lang nhé. | 🚪
+stair | /ster/ | n. | bậc thang; (số nhiều) cầu thang | He ran up the stairs. | Cậu ấy chạy lên cầu thang. | 🪜
+roof | /ruːf/ | n. | mái nhà | There is a cat on the roof. | Có một con mèo trên mái nhà. | 🏠
+@lesson In the kitchen | Trong bếp
+cooker | /ˈkʊk.ɚ/ | n. | bếp nấu | Put the pot on the cooker. | Đặt nồi lên bếp. | 🔥
+oven | /ˈʌv.ən/ | n. | lò nướng | The bread is in the oven. | Bánh mì đang ở trong lò. | ♨️
+fridge | /frɪdʒ/ | n. | tủ lạnh | There is some milk in the fridge. | Có ít sữa trong tủ lạnh. | 🧊
+bin | /bɪn/ | n. | thùng rác | Please put your rubbish in the bin. | Làm ơn bỏ rác vào thùng. | 🗑️
+rubbish | /ˈrʌb.ɪʃ/ | n. | rác; điều vớ vẩn | Can you take the rubbish out? | Bạn đổ rác giúp được không? | 🚮
+washing | /ˈwɑː.ʃɪŋ/ | n. | việc giặt giũ; quần áo cần giặt | I do the washing on Saturdays. | Tôi giặt đồ vào thứ Bảy. | 🧺
+soap | /soʊp/ | n. | xà phòng | Wash your hands with soap and water. | Rửa tay bằng xà phòng và nước. | 🧼
+towel | /ˈtaʊ.əl/ | n. | khăn tắm, khăn lau | Don't forget your towel when you go swimming. | Đi bơi đừng quên mang khăn nhé. | 🧻
+@lesson Around the house | Quanh nhà
+gate | /ɡeɪt/ | n. | cổng | Please close the gate behind you. | Đi qua nhớ đóng cổng giúp nhé. | ⛩️
+lock | /lɑːk/ | v., n. | khóa; ổ khóa | Did you lock the door? | Bạn đã khóa cửa chưa? | 🔒
+button | /ˈbʌt.ən/ | n. | cái nút, cúc áo | Press the green button to start. | Nhấn nút xanh để bắt đầu. | 🔘
+sheet | /ʃiːt/ | n. | ga trải giường; tờ (giấy) | Can I have a sheet of paper? | Cho tôi xin một tờ giấy được không? | 📄
+tool | /tuːl/ | n. | dụng cụ | My dad keeps his tools in the garage. | Bố tôi để dụng cụ trong gara. | 🔧
+toy | /tɔɪ/ | n. | đồ chơi | The children's toys are everywhere! | Đồ chơi của bọn trẻ ở khắp nơi! | 🧸
+tidy | /ˈtaɪ.di/ | adj., v. | gọn gàng; dọn dẹp | Please tidy your room before dinner. | Dọn phòng của con trước bữa tối nhé. | 🧹
+
+@topic a2-cooking | Food & Cooking | Ăn uống & nấu nướng | 🍳 | E5484D
+@lesson Food we eat | Món ăn
+bean | /biːn/ | n. | hạt đậu | I like rice with black beans. | Tôi thích cơm với đậu đen. | 🫘
+beef | /biːf/ | n. | thịt bò | Pho with beef is my favourite breakfast. | Phở bò là bữa sáng tôi thích nhất. | 🥩
+biscuit | /ˈbɪs.kɪt/ | n. | bánh quy | Would you like a biscuit with your tea? | Bạn có muốn ăn bánh quy với trà không? | 🍪
+chip | /tʃɪp/ | n. | khoai tây chiên | We had fish and chips for lunch. | Bữa trưa chúng tôi ăn cá với khoai tây chiên. | 🍟
+jam | /dʒæm/ | n. | mứt | I put strawberry jam on my bread. | Tôi phết mứt dâu lên bánh mì. | 🍓
+lemon | /ˈlem.ən/ | n. | quả chanh vàng | Add some lemon to the fish. | Vắt thêm ít chanh vào cá. | 🍋
+nut | /nʌt/ | n. | hạt (lạc, điều…) | Some people can't eat nuts. | Một số người không ăn được các loại hạt. | 🥜
+dessert | /dɪˈzɝːt/ | n. | món tráng miệng | What's for dessert? | Tráng miệng có món gì vậy? | 🍮
+@lesson Cooking | Nấu ăn
+chef | /ʃef/ | n. | đầu bếp | The chef at this restaurant is from Hue. | Đầu bếp ở nhà hàng này là người Huế. | 👨‍🍳
+recipe | /ˈres.ə.pi/ | n. | công thức nấu ăn | Can you give me the recipe for this soup? | Bạn cho tôi công thức món canh này nhé? | 📖
+boil | /bɔɪl/ | v. | đun sôi, luộc | Boil the eggs for ten minutes. | Luộc trứng mười phút. | 🥚
+oil | /ɔɪl/ | n. | dầu | Heat some oil in the pan. | Đun nóng ít dầu trong chảo. | 🫗
+sauce | /sɑːs/ | n. | nước sốt | Vietnamese food often comes with fish sauce. | Món ăn Việt thường đi kèm nước mắm. | 🥫
+fresh | /freʃ/ | adj. | tươi | I buy fresh vegetables at the market. | Tôi mua rau tươi ở chợ. | 🥬
+sweet | /swiːt/ | adj., n. | ngọt; kẹo | This cake is too sweet for me. | Cái bánh này quá ngọt với tôi. | 🍬
+taste | /teɪst/ | n., v. | vị; nếm, có vị | This soup tastes great! | Món canh này ngon quá! | 👅
+@lesson On the table | Trên bàn ăn
+bowl | /boʊl/ | n. | cái bát, tô | I ate a big bowl of noodles. | Tôi ăn một tô mì lớn. | 🥣
+plate | /pleɪt/ | n. | cái đĩa | Put the chicken on a plate. | Đặt thịt gà lên đĩa. | 🍽️
+fork | /fɔːrk/ | n. | cái nĩa | Most people in England eat with a knife and fork. | Phần lớn người Anh ăn bằng dao và nĩa. | 🍴
+knife | /naɪf/ | n. | con dao | Be careful, that knife is sharp. | Cẩn thận, con dao đó sắc đấy. | 🔪
+spoon | /spuːn/ | n. | cái thìa | Can I have a spoon for my soup? | Cho tôi xin một cái thìa để ăn canh. | 🥄
+serve | /sɝːv/ | v. | phục vụ, dọn (món) | Breakfast is served from seven to ten. | Bữa sáng được phục vụ từ bảy đến mười giờ. | 🛎️
+
+@topic a2-shopping | Shopping & Clothes | Mua sắm & quần áo | 🛍️ | 7C4DEB
+@lesson Clothes and fashion | Quần áo & thời trang
+clothing | /ˈkloʊ.ðɪŋ/ | n. | quần áo (nói chung) | Bring warm clothing for the mountains. | Mang theo quần áo ấm khi lên núi. | 🧥
+fashion | /ˈfæʃ.ən/ | n. | thời trang | She works in the fashion industry. | Cô ấy làm trong ngành thời trang. | 👠
+suit | /suːt/ | n., v. | bộ com-lê; hợp với | He wore a dark suit to the wedding. | Anh ấy mặc bộ com-lê tối màu đi đám cưới. | 🤵
+uniform | /ˈjuː.nə.fɔːrm/ | n. | đồng phục | Students wear a uniform at my school. | Học sinh trường tôi mặc đồng phục. | 👔
+pants | /pænts/ | n. | quần dài (Mỹ); quần lót (Anh) | These pants are too long for me. | Cái quần này quá dài với tôi. | 👖
+sock | /sɑːk/ | n. | tất, vớ | I can't find my other sock. | Tôi không tìm thấy chiếc tất còn lại. | 🧦
+belt | /belt/ | n. | thắt lưng; dây an toàn | Please fasten your seat belt. | Vui lòng thắt dây an toàn. | 🪢
+pocket | /ˈpɑː.kɪt/ | n. | túi (quần, áo) | He put the keys in his pocket. | Anh ấy bỏ chìa khóa vào túi. | 👖
+jewellery | /ˈdʒuː.əl.ri/ | n. | đồ trang sức | She doesn't wear much jewellery. | Cô ấy không đeo nhiều trang sức. | 💎
+@lesson In the shop | Ở cửa hàng
+store | /stɔːr/ | n., v. | cửa hàng; cất giữ | Is there a shoe store near here? | Gần đây có cửa hàng giày không? | 🏬
+sale | /seɪl/ | n. | sự bán; đợt giảm giá | Everything is 30% off in the sale. | Mọi thứ giảm 30% trong đợt giảm giá. | 🏷️
+item | /ˈaɪ.t̬əm/ | n. | món đồ, mục | You can only take ten items into the changing room. | Bạn chỉ được mang mười món đồ vào phòng thử. | 📦
+size | /saɪz/ | n. | cỡ, kích thước | Do you have this shirt in a bigger size? | Áo này có cỡ lớn hơn không? | 📐
+quality | /ˈkwɑː.lə.t̬i/ | n. | chất lượng | These shoes are cheap but the quality is good. | Đôi giày này rẻ mà chất lượng tốt. | ⭐
+quantity | /ˈkwɑːn.t̬ə.t̬i/ | n. | số lượng | We need a large quantity of rice for the party. | Chúng ta cần lượng gạo lớn cho bữa tiệc. | 🔢
+available | /əˈveɪ.lə.bəl/ | adj. | có sẵn; rảnh | Is this dress available in blue? | Váy này có màu xanh không? | ✅
+included | /ɪnˈkluː.dɪd/ | adj. | được bao gồm | Breakfast is included in the price. | Bữa sáng đã bao gồm trong giá. | ➕
+offer | /ˈɑː.fɚ/ | v., n. | đề nghị, mời; ưu đãi | The shop is offering two for the price of one. | Cửa hàng đang có ưu đãi mua một tặng một. | 🎯
+service | /ˈsɝː.vɪs/ | n. | dịch vụ, sự phục vụ | The service in this hotel is excellent. | Dịch vụ ở khách sạn này rất tuyệt. | 🤵‍♀️
+@lesson What is it made of? | Làm bằng gì?
+material | /məˈtɪr.i.əl/ | n. | chất liệu, vật liệu | What material is this jacket made of? | Áo khoác này làm bằng chất liệu gì? | 🧵
+metal | /ˈmet̬.əl/ | n. | kim loại | The chair is made of metal. | Cái ghế làm bằng kim loại. | 🔩
+plastic | /ˈplæs.tɪk/ | n., adj. | nhựa | Try not to use plastic bags. | Cố gắng đừng dùng túi ni-lông. | 🛍️
+wooden | /ˈwʊd.ən/ | adj. | bằng gỗ | We have a big wooden table in the kitchen. | Chúng tôi có cái bàn gỗ lớn trong bếp. | 🪵
+gold | /ɡoʊld/ | n., adj. | vàng (kim loại) | She got a gold necklace for her birthday. | Cô ấy được tặng sợi dây chuyền vàng nhân sinh nhật. | 🥇
+silver | /ˈsɪl.vɚ/ | n., adj. | bạc; màu bạc | He won a silver medal. | Anh ấy giành huy chương bạc. | 🥈
+
+@topic a2-money | Money & Numbers | Tiền bạc & con số | 💰 | 14A3B8
+@lesson Money | Tiền bạc
+cash | /kæʃ/ | n. | tiền mặt | Can I pay in cash? | Tôi trả bằng tiền mặt được không? | 💵
+credit | /ˈkred.ɪt/ | n. | tín dụng; trả sau | I paid by credit card. | Tôi trả bằng thẻ tín dụng. | 💳
+penny | /ˈpen.i/ | n. | đồng xu penny (Anh) | It costs ninety-nine pence, not a penny more. | Nó giá chín mươi chín xu, không hơn một xu. | 🪙
+save | /seɪv/ | v. | tiết kiệm; cứu; lưu | I want to save money for a new bike. | Tôi muốn tiết kiệm tiền mua xe đạp mới. | 🐷
+borrow | /ˈbɑːr.oʊ/ | v. | mượn, vay | Can I borrow your pen? | Cho tôi mượn bút được không? | 🤲
+lend | /lend/ | v. | cho mượn, cho vay | Could you lend me some money? | Bạn cho tôi vay ít tiền được không? | 🫴
+receive | /rɪˈsiːv/ | v. | nhận | Did you receive my email? | Bạn đã nhận được email của tôi chưa? | 📥
+gift | /ɡɪft/ | n. | quà tặng; năng khiếu | This book was a gift from my teacher. | Quyển sách này là quà của cô giáo tôi. | 🎁
+@lesson Numbers and amounts | Con số & số lượng
+zero | /ˈzɪr.oʊ/ | number | số không | It's zero degrees outside! | Ngoài trời không độ! | 0️⃣
+billion | /ˈbɪl.jən/ | number | một tỷ | There are about eight billion people in the world. | Thế giới có khoảng tám tỷ người. | 🌏
+per cent | /pɚ ˈsent/ | n., adj., adv. | phần trăm | Fifty per cent of the students walk to school. | Năm mươi phần trăm học sinh đi bộ đến trường. | 💯
+amount | /əˈmaʊnt/ | n., v. | lượng, số lượng | He spends a large amount of time online. | Anh ấy dành rất nhiều thời gian lên mạng. | 📊
+owner | /ˈoʊ.nɚ/ | n. | chủ sở hữu | Who is the owner of this car? | Ai là chủ chiếc xe này? | 🔑
+possession | /pəˈzeʃ.ən/ | n. | tài sản, đồ sở hữu | She lost all her possessions in the fire. | Cô ấy mất hết tài sản trong vụ cháy. | 🧳
