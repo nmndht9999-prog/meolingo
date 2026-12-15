@@ -1,0 +1,146 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 2: sức khỏe, cơ thể, khoa học, môi trường)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-health | Health & Medicine | Sức khỏe & y tế | 🏥 | E91E63
+@lesson Illnesses | Bệnh tật
+cancer | /ˈkæn.sɚ/ | n. | bệnh ung thư | Smoking can cause lung cancer. | Hút thuốc có thể gây ung thư phổi. | 🎗️
+diabetes | /ˌdaɪ.əˈbiː.tiːz/ | n. | bệnh tiểu đường | Too much sugar can lead to diabetes. | Ăn quá nhiều đường có thể dẫn đến tiểu đường. | 🩸
+fever | /ˈfiː.vɚ/ | n. | cơn sốt | The baby has a high fever. | Em bé bị sốt cao. | 🤒
+infection | /ɪnˈfek.ʃən/ | n. | sự nhiễm trùng | Clean the cut to stop an infection. | Rửa sạch vết cắt để tránh nhiễm trùng. | 🦠
+pandemic | /pænˈdem.ɪk/ | n. | đại dịch | Schools closed during the pandemic. | Trường học đóng cửa trong đại dịch. | 😷
+obesity | /oʊˈbiː.sə.ti/ | n. | bệnh béo phì | Obesity is a growing problem among children. | Béo phì là vấn đề ngày càng tăng ở trẻ em. | 🍔
+addiction | /əˈdɪk.ʃən/ | n. | sự nghiện | Phone addiction is common among teenagers. | Nghiện điện thoại phổ biến ở thanh thiếu niên. | 📱
+disorder | /dɪˈsɔːr.dɚ/ | n. | rối loạn (bệnh) | She has a sleep disorder. | Cô ấy bị rối loạn giấc ngủ. | 🌀
+@lesson Treatment | Điều trị
+cure | /kjʊr/ | n., v. | cách chữa; chữa khỏi | There is no cure for the common cold. | Chưa có thuốc chữa cảm lạnh thông thường. | 💉
+heal | /hiːl/ | v. | lành (vết thương); chữa lành | The cut will heal in a few days. | Vết cắt sẽ lành sau vài ngày. | 🩹
+medication | /ˌmed.əˈkeɪ.ʃən/ | n. | thuốc men | Are you taking any medication? | Bạn có đang dùng thuốc gì không? | 💊
+pill | /pɪl/ | n. | viên thuốc | Take one pill after each meal. | Uống một viên sau mỗi bữa ăn. | 💊
+pharmacy | /ˈfɑːr.mə.si/ | n. | hiệu thuốc | Is there a pharmacy near here? | Gần đây có hiệu thuốc không? | ⚕️
+therapy | /ˈθer.ə.pi/ | n. | liệu pháp | Music therapy can help people relax. | Liệu pháp âm nhạc có thể giúp người ta thư giãn. | 🎶
+therapist | /ˈθer.ə.pɪst/ | n. | nhà trị liệu | She sees a therapist once a week. | Cô ấy gặp nhà trị liệu mỗi tuần một lần. | 🧑‍⚕️
+clinic | /ˈklɪn.ɪk/ | n. | phòng khám | Take your child to the clinic for a check-up. | Đưa con bạn đến phòng khám để kiểm tra sức khỏe. | 🏨
+@lesson At the hospital | Ở bệnh viện
+ambulance | /ˈæm.bjə.ləns/ | n. | xe cứu thương | Call an ambulance! | Gọi xe cứu thương đi! | 🚑
+surgeon | /ˈsɝː.dʒən/ | n. | bác sĩ phẫu thuật | My uncle is a heart surgeon. | Chú tôi là bác sĩ phẫu thuật tim. | 👨‍⚕️
+surgery | /ˈsɝː.dʒɚ.i/ | n. | ca phẫu thuật | She needs surgery on her knee. | Cô ấy cần phẫu thuật đầu gối. | 🔪
+nursing | /ˈnɝː.sɪŋ/ | n. | nghề điều dưỡng | My sister wants to study nursing. | Em gái tôi muốn học ngành điều dưỡng. | 👩‍⚕️
+healthcare | /ˈhelθ.ker/ | n. | chăm sóc sức khỏe | Everyone should have good healthcare. | Ai cũng nên được chăm sóc sức khỏe tốt. | 🩺
+recovery | /rɪˈkʌv.ɚ.i/ | n. | sự hồi phục | We wish you a quick recovery. | Chúc bạn mau bình phục. | 🌼
+recover | /rɪˈkʌv.ɚ/ | v. | hồi phục | It will take two weeks to recover from the operation. | Sẽ mất hai tuần để hồi phục sau ca mổ. | 🛌
+wound | /wuːnd/ | n. | vết thương | The nurse cleaned the wound. | Y tá rửa vết thương. | 🩹
+@lesson Vaccines and diet | Vắc-xin & dinh dưỡng
+vaccine | /vækˈsiːn/ | n. | vắc-xin | Scientists made a new vaccine. | Các nhà khoa học đã tạo ra một loại vắc-xin mới. | 💉
+vaccinate | /ˈvæk.sə.neɪt/ | v. | tiêm phòng | Doctors vaccinate babies against many diseases. | Bác sĩ tiêm phòng nhiều bệnh cho trẻ sơ sinh. | 👶
+vaccination | /ˌvæk.səˈneɪ.ʃən/ | n. | sự tiêm chủng | Vaccination is free for children. | Tiêm chủng miễn phí cho trẻ em. | 🗓️
+immune | /ɪˈmjuːn/ | adj. | miễn dịch | Sleep helps your immune system. | Giấc ngủ giúp hệ miễn dịch của bạn. | 🛡️
+nutrition | /nuːˈtrɪʃ.ən/ | n. | dinh dưỡng | Good nutrition is important for growing children. | Dinh dưỡng tốt rất quan trọng với trẻ đang lớn. | 🥦
+protein | /ˈproʊ.tiːn/ | n. | chất đạm | Eggs and fish are full of protein. | Trứng và cá giàu chất đạm. | 🥚
+vitamin | /ˈvaɪ.tə.mɪn/ | n. | vitamin | Oranges contain a lot of vitamin C. | Cam chứa nhiều vitamin C. | 🍊
+hunger | /ˈhʌŋ.ɡɚ/ | n. | cơn đói; nạn đói | Millions of people still suffer from hunger. | Hàng triệu người vẫn chịu cảnh đói. | 🍽️
+@lesson Mind and ability | Tâm lý & khả năng
+psychology | /saɪˈkɑː.lə.dʒi/ | n. | tâm lý học | She studies psychology at university. | Cô ấy học ngành tâm lý học ở đại học. | 🧠
+psychological | /ˌsaɪ.kəˈlɑː.dʒɪ.kəl/ | adj. | (thuộc) tâm lý | Stress can cause psychological problems. | Căng thẳng có thể gây ra vấn đề tâm lý. | 💭
+psychologist | /saɪˈkɑː.lə.dʒɪst/ | n. | nhà tâm lý học | The school has a psychologist to help students. | Trường có chuyên viên tâm lý để giúp học sinh. | 🛋️
+well-being | /ˌwelˈbiː.ɪŋ/ | n. | hạnh phúc, sức khỏe tốt | Exercise is good for your well-being. | Tập thể dục tốt cho sức khỏe và tinh thần. | 🌞
+disability | /ˌdɪs.əˈbɪl.ə.ti/ | n. | khuyết tật | People with a disability can play many sports. | Người khuyết tật có thể chơi nhiều môn thể thao. | ♿
+disabled | /dɪˈseɪ.bəld/ | adj. | bị khuyết tật | The building has a lift for disabled people. | Tòa nhà có thang máy cho người khuyết tật. | 🦽
+blind | /blaɪnd/ | adj. | mù | The blind man walked with a white stick. | Người đàn ông khiếm thị đi với cây gậy trắng. | 🦯
+hearing | /ˈhɪr.ɪŋ/ | n. | thính giác | My grandfather's hearing is not very good. | Thính giác của ông tôi không tốt lắm. | 👂
+
+@topic b2-body | The Human Body | Cơ thể người | 🫀 | C2185B
+@lesson Parts of the body | Các bộ phận cơ thể
+cheek | /tʃiːk/ | n. | má | She kissed the baby on the cheek. | Cô ấy hôn lên má em bé. | 😊
+elbow | /ˈel.boʊ/ | n. | khuỷu tay | I hit my elbow on the door. | Tôi va khuỷu tay vào cửa. | 💪
+heel | /hiːl/ | n. | gót chân; gót giày | These shoes hurt my heel. | Đôi giày này làm đau gót chân tôi. | 👠
+hip | /hɪp/ | n. | hông | She stood with her hands on her hips. | Cô ấy đứng chống nạnh. | 🕺
+skull | /skʌl/ | n. | hộp sọ | The skull protects the brain. | Hộp sọ bảo vệ bộ não. | 💀
+thumb | /θʌm/ | n. | ngón tay cái | He gave me a thumbs up. | Anh ấy giơ ngón cái với tôi. | 👍
+wrist | /rɪst/ | n. | cổ tay | She wears a watch on her left wrist. | Cô ấy đeo đồng hồ ở cổ tay trái. | ⌚
+palm | /pɑːm/ | n. | lòng bàn tay; cây cọ | He held the bird in the palm of his hand. | Cậu ấy giữ con chim trong lòng bàn tay. | 🤲
+@lesson Inside the body | Bên trong cơ thể
+lung | /lʌŋ/ | n. | phổi | Smoking damages your lungs. | Hút thuốc làm hại phổi. | 🫁
+breast | /brest/ | n. | ngực; ức (gà) | I'd like chicken breast with rice. | Cho tôi ức gà với cơm. | 🍗
+nerve | /nɝːv/ | n. | dây thần kinh; sự can đảm | The exam really got on my nerves. | Kỳ thi làm tôi căng thẳng thần kinh. | ⚡
+organ | /ˈɔːr.ɡən/ | n. | cơ quan (cơ thể); đàn organ | The heart is an important organ. | Tim là một cơ quan quan trọng. | 🫀
+breath | /breθ/ | n. | hơi thở | Take a deep breath. | Hít một hơi thật sâu. | 🌬️
+swallow | /ˈswɑː.loʊ/ | v. | nuốt | This pill is hard to swallow. | Viên thuốc này khó nuốt. | 😮
+stroke | /stroʊk/ | n. | đột quỵ; cú đánh; kiểu bơi | My grandfather had a stroke last year. | Ông tôi bị đột quỵ năm ngoái. | 🧠
+tissue | /ˈtɪʃ.uː/ | n. | khăn giấy; mô (cơ thể) | Can I have a tissue, please? | Cho tôi xin một tờ khăn giấy. | 🧻
+
+@topic b2-science | Science | Khoa học | 🔬 | 3949AB
+@lesson Biology | Sinh học
+cell | /sel/ | n. | tế bào; xà lim | The human body has billions of cells. | Cơ thể người có hàng tỉ tế bào. | 🧫
+gene | /dʒiːn/ | n. | gen | You got that gene from your father. | Bạn thừa hưởng gen đó từ bố. | 🧬
+genetic | /dʒəˈnet.ɪk/ | adj. | (thuộc) di truyền | Some diseases are genetic. | Một số bệnh là do di truyền. | 🧬
+biological | /ˌbaɪ.əˈlɑː.dʒɪ.kəl/ | adj. | (thuộc) sinh học | Is he her biological father? | Ông ấy có phải bố ruột của cô ấy không? | 🌱
+bacteria | /bækˈtɪr.i.ə/ | n. | vi khuẩn | Wash your hands to kill bacteria. | Rửa tay để diệt vi khuẩn. | 🦠
+species | /ˈspiː.ʃiːz/ | n. | loài | Many species of birds live in this forest. | Nhiều loài chim sống trong khu rừng này. | 🐦
+evolution | /ˌev.əˈluː.ʃən/ | n. | sự tiến hóa | Darwin wrote about evolution. | Darwin viết về thuyết tiến hóa. | 🐒
+evolve | /ɪˈvɑːlv/ | v. | tiến hóa, phát triển dần | Languages evolve over time. | Ngôn ngữ thay đổi theo thời gian. | 📈
+@lesson Chemistry and materials | Hóa học & vật liệu
+acid | /ˈæs.ɪd/ | n. | axit | Lemon juice contains acid. | Nước chanh có chứa axit. | 🍋
+oxygen | /ˈɑːk.sɪ.dʒən/ | n. | khí ô-xi | Plants produce oxygen. | Cây cối tạo ra khí ô-xi. | 🌳
+radiation | /ˌreɪ.diˈeɪ.ʃən/ | n. | bức xạ | Too much radiation is dangerous. | Quá nhiều bức xạ là nguy hiểm. | ☢️
+carbon | /ˈkɑːr.bən/ | n. | các-bon | Cars produce carbon dioxide. | Ô tô thải ra khí các-bon đi-ô-xít. | 🏭
+mineral | /ˈmɪn.ɚ.əl/ | n. | khoáng chất | Can I have a bottle of mineral water? | Cho tôi một chai nước khoáng. | 💎
+steel | /stiːl/ | n. | thép | The bridge is made of steel. | Cây cầu được làm bằng thép. | 🔩
+rubber | /ˈrʌb.ɚ/ | n. | cao su; cục tẩy | Vietnam exports a lot of rubber. | Việt Nam xuất khẩu nhiều cao su. | 🌳
+sensor | /ˈsen.sɚ/ | n. | cảm biến | The light turns on when the sensor sees you. | Đèn bật sáng khi cảm biến nhận ra bạn. | 📡
+@lesson Research | Nghiên cứu
+hypothesis | /haɪˈpɑː.θə.sɪs/ | n. | giả thuyết | We need more data to test the hypothesis. | Chúng ta cần thêm dữ liệu để kiểm chứng giả thuyết. | ❓
+finding | /ˈfaɪn.dɪŋ/ | n. | phát hiện, kết quả nghiên cứu | The finding was published in a science journal. | Phát hiện được đăng trên một tạp chí khoa học. | 📑
+observation | /ˌɑːb.zɚˈveɪ.ʃən/ | n. | sự quan sát | The patient is under observation in hospital. | Bệnh nhân đang được theo dõi trong bệnh viện. | 👁️
+observe | /əbˈzɝːv/ | v. | quan sát | Children learn by watching and trying to observe adults. | Trẻ em học bằng cách quan sát người lớn. | 🔭
+observer | /əbˈzɝː.vɚ/ | n. | người quan sát | An observer watched the election. | Một quan sát viên theo dõi cuộc bầu cử. | 🧐
+measurement | /ˈmeʒ.ɚ.mənt/ | n. | phép đo; số đo | The tailor took my measurements. | Thợ may lấy số đo của tôi. | 📏
+detect | /dɪˈtekt/ | v. | phát hiện | This machine can detect smoke. | Máy này có thể phát hiện khói. | 🚨
+phenomenon | /fəˈnɑː.mə.nɑːn/ | n. | hiện tượng | A rainbow is a natural phenomenon. | Cầu vồng là một hiện tượng tự nhiên. | 🌈
+
+@topic b2-planet | Our Planet | Trái Đất của chúng ta | 🌏 | 2E7D32
+@lesson Climate change | Biến đổi khí hậu
+greenhouse | /ˈɡriːn.haʊs/ | n. | nhà kính | Greenhouse gases make the Earth warmer. | Khí nhà kính làm Trái Đất nóng lên. | 🏠
+emission | /iˈmɪʃ.ən/ | n. | khí thải, sự thải ra | We must reduce carbon emissions. | Chúng ta phải giảm lượng khí thải các-bon. | 🏭
+warming | /ˈwɔːr.mɪŋ/ | n. | sự ấm lên | Global warming is melting the ice. | Sự nóng lên toàn cầu đang làm băng tan. | 🌡️
+drought | /draʊt/ | n. | hạn hán | The drought killed many crops. | Hạn hán làm chết nhiều cây trồng. | 🏜️
+tsunami | /tsuːˈnɑː.mi/ | n. | sóng thần | The tsunami hit the coast after the earthquake. | Sóng thần ập vào bờ biển sau trận động đất. | 🌊
+erupt | /ɪˈrʌpt/ | v. | phun trào | The volcano could erupt at any time. | Núi lửa có thể phun trào bất cứ lúc nào. | 🌋
+sustainable | /səˈsteɪ.nə.bəl/ | adj. | bền vững | We need a sustainable way to produce energy. | Chúng ta cần một cách sản xuất năng lượng bền vững. | ♻️
+solar | /ˈsoʊ.lɚ/ | adj. | (thuộc) mặt trời | They put solar panels on the roof. | Họ lắp tấm pin mặt trời trên mái nhà. | ☀️
+@lesson Wildlife | Thế giới hoang dã
+ecosystem | /ˈiː.koʊˌsɪs.təm/ | n. | hệ sinh thái | Plastic damages the ocean ecosystem. | Nhựa làm hại hệ sinh thái đại dương. | 🐠
+habitat | /ˈhæb.ə.tæt/ | n. | môi trường sống | Forests are the natural habitat of many animals. | Rừng là môi trường sống tự nhiên của nhiều loài vật. | 🌲
+wildlife | /ˈwaɪld.laɪf/ | n. | động vật hoang dã | Cuc Phuong is rich in wildlife. | Cúc Phương có nhiều động vật hoang dã. | 🦌
+conservation | /ˌkɑːn.sɚˈveɪ.ʃən/ | n. | sự bảo tồn | The group works for the conservation of turtles. | Nhóm hoạt động vì việc bảo tồn rùa biển. | 🐢
+organic | /ɔːrˈɡæn.ɪk/ | adj. | hữu cơ | We buy organic vegetables. | Chúng tôi mua rau hữu cơ. | 🥬
+fossil | /ˈfɑː.səl/ | n. | hóa thạch | They found a dinosaur fossil. | Họ tìm thấy hóa thạch khủng long. | 🦕
+worm | /wɝːm/ | n. | con sâu, giun | The bird caught a worm. | Con chim bắt được một con sâu. | 🪱
+rat | /ræt/ | n. | con chuột (cống) | There is a rat in the kitchen! | Có con chuột trong bếp! | 🐀
+@lesson Land and water | Đất & nước
+cliff | /klɪf/ | n. | vách đá | Don't stand too close to the cliff. | Đừng đứng quá gần vách đá. | 🏔️
+cave | /keɪv/ | n. | hang động | Son Doong is the biggest cave in the world. | Sơn Đoòng là hang động lớn nhất thế giới. | 🕳️
+bay | /beɪ/ | n. | vịnh | Ha Long Bay is famous for its islands. | Vịnh Hạ Long nổi tiếng với các hòn đảo. | 🏝️
+shore | /ʃɔːr/ | n. | bờ (biển, hồ) | We walked along the shore. | Chúng tôi đi dạo dọc bờ biển. | 🏖️
+slope | /sloʊp/ | n. | dốc | They grow tea on the slope of the hill. | Họ trồng chè trên sườn đồi. | ⛰️
+canal | /kəˈnæl/ | n. | kênh đào | Boats travel along the canal. | Thuyền đi dọc con kênh. | 🛶
+stream | /striːm/ | n., v. | dòng suối; phát trực tuyến | A small stream runs behind the house. | Một con suối nhỏ chảy sau nhà. | 🏞️
+harbour | /ˈhɑːr.bɚ/ | n. | bến cảng | The fishing boats are in the harbour. | Thuyền đánh cá đang ở bến cảng. | ⚓
+@lesson Plants and farming | Cây cối & nông nghiệp
+crop | /krɑːp/ | n. | cây trồng; vụ mùa | Rice is the main crop in the Mekong Delta. | Lúa là cây trồng chính ở đồng bằng sông Cửu Long. | 🌾
+wheat | /wiːt/ | n. | lúa mì | Bread is made from wheat. | Bánh mì làm từ lúa mì. | 🌾
+dairy | /ˈder.i/ | adj., n. | (thuộc) bơ sữa | Milk and cheese are dairy products. | Sữa và phô mai là các sản phẩm từ sữa. | 🧀
+agriculture | /ˈæɡ.rə.kʌl.tʃɚ/ | n. | nông nghiệp | Agriculture is important in Vietnam. | Nông nghiệp rất quan trọng ở Việt Nam. | 🚜
+herb | /ɝːb/ | n. | rau thơm; thảo mộc | Vietnamese food uses a lot of fresh herbs. | Món Việt dùng nhiều rau thơm tươi. | 🌿
+root | /ruːt/ | n. | rễ; gốc rễ | The roots of the tree go deep into the ground. | Rễ cây ăn sâu xuống đất. | 🌳
+rose | /roʊz/ | n. | hoa hồng | He gave her a red rose. | Anh ấy tặng cô một bông hồng đỏ. | 🌹
+bush | /bʊʃ/ | n. | bụi cây | The cat is hiding in the bush. | Con mèo đang trốn trong bụi cây. | 🌳
+@lesson Space and the world | Vũ trụ & thế giới
+globe | /ɡloʊb/ | n. | quả địa cầu | People from all over the globe visit Hoi An. | Người từ khắp nơi trên thế giới đến thăm Hội An. | 🌐
+universe | /ˈjuː.nə.vɝːs/ | n. | vũ trụ | Are we alone in the universe? | Liệu chúng ta có đơn độc trong vũ trụ? | 🌌
+satellite | /ˈsæt.əl.aɪt/ | n. | vệ tinh | The TV signal comes from a satellite. | Tín hiệu truyền hình đến từ vệ tinh. | 🛰️
+rocket | /ˈrɑː.kɪt/ | n. | tên lửa | The rocket flew into space. | Tên lửa bay vào vũ trụ. | 🚀
+landscape | /ˈlænd.skeɪp/ | n. | phong cảnh | The landscape in Ha Giang is amazing. | Phong cảnh ở Hà Giang thật tuyệt vời. | 🏞️
+tropical | /ˈtrɑː.pɪ.kəl/ | adj. | (thuộc) nhiệt đới | Vietnam has a tropical climate. | Việt Nam có khí hậu nhiệt đới. | 🌴
+feather | /ˈfeð.ɚ/ | n. | lông vũ | The bird has blue feathers. | Con chim có bộ lông xanh. | 🪶
+bat | /bæt/ | n. | con dơi; gậy (bóng chày) | Bats sleep in the cave during the day. | Dơi ngủ trong hang vào ban ngày. | 🦇

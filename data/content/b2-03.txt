@@ -1,0 +1,126 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 3: nghề nghiệp, tài chính, kinh tế)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-jobs | Jobs & the Workplace | Việc làm & nơi làm việc | 💼 | 5B6B7F
+@lesson Jobs | Nghề nghiệp
+accountant | /əˈkaʊn.tənt/ | n. | kế toán viên | My mother works as an accountant. | Mẹ tôi làm kế toán. | 🧮
+analyst | /ˈæn.əl.ɪst/ | n. | nhà phân tích | She is a data analyst at a bank. | Cô ấy là chuyên viên phân tích dữ liệu ở ngân hàng. | 📊
+clerk | /klɝːk/ | n. | nhân viên văn phòng, thư ký | The hotel clerk gave us our keys. | Nhân viên lễ tân khách sạn đưa chìa khóa cho chúng tôi. | 🗃️
+consultant | /kənˈsʌl.tənt/ | n. | chuyên viên tư vấn | He works as a business consultant. | Anh ấy làm chuyên viên tư vấn kinh doanh. | 💼
+mechanic | /məˈkæn.ɪk/ | n. | thợ máy | The mechanic fixed my motorbike. | Thợ máy đã sửa xe máy của tôi. | 🔧
+miner | /ˈmaɪ.nɚ/ | n. | thợ mỏ | His father was a coal miner. | Bố anh ấy là thợ mỏ than. | ⛏️
+operator | /ˈɑː.pə.reɪ.tɚ/ | n. | người vận hành; tổng đài viên | Ask the operator for help. | Hãy nhờ tổng đài viên giúp đỡ. | ☎️
+specialist | /ˈspeʃ.əl.ɪst/ | n. | chuyên gia; bác sĩ chuyên khoa | The doctor sent me to a heart specialist. | Bác sĩ chuyển tôi đến bác sĩ chuyên khoa tim. | 🩺
+@lesson Getting a job | Tìm việc
+applicant | /ˈæp.lɪ.kənt/ | n. | người nộp đơn | There were fifty applicants for the job. | Có năm mươi người nộp đơn cho công việc này. | 📨
+recruit | /rɪˈkruːt/ | v., n. | tuyển dụng; người mới | The company wants to recruit young engineers. | Công ty muốn tuyển các kỹ sư trẻ. | 🤝
+recruitment | /rɪˈkruːt.mənt/ | n. | việc tuyển dụng | She works in recruitment. | Cô ấy làm trong ngành tuyển dụng. | 📋
+placement | /ˈpleɪs.mənt/ | n. | đợt thực tập; sự sắp xếp | Students do a work placement in their third year. | Sinh viên đi thực tập vào năm thứ ba. | 🎓
+occupation | /ˌɑː.kjəˈpeɪ.ʃən/ | n. | nghề nghiệp; sự chiếm đóng | Please write your name and occupation. | Vui lòng ghi tên và nghề nghiệp. | 🪪
+skilled | /skɪld/ | adj. | lành nghề | We need more skilled workers. | Chúng ta cần thêm công nhân lành nghề. | 🛠️
+expertise | /ˌek.spɝːˈtiːz/ | n. | chuyên môn | We need someone with expertise in computers. | Chúng tôi cần người có chuyên môn về máy tính. | 🎓
+promotion | /prəˈmoʊ.ʃən/ | n. | sự thăng chức; khuyến mãi | She got a promotion at work. | Cô ấy được thăng chức. | 📈
+@lesson Working life | Cuộc sống công sở
+full-time | /ˌfʊlˈtaɪm/ | adj., adv. | toàn thời gian | He has a full-time job at a hotel. | Anh ấy làm toàn thời gian ở một khách sạn. | 🕘
+part-time | /ˌpɑːrtˈtaɪm/ | adj., adv. | bán thời gian | Many students have part-time jobs. | Nhiều sinh viên làm việc bán thời gian. | 🕐
+deadline | /ˈded.laɪn/ | n. | hạn chót | The deadline for the report is Friday. | Hạn nộp báo cáo là thứ Sáu. | ⏰
+assign | /əˈsaɪn/ | v. | giao (việc), phân công | The teacher will assign you a partner. | Cô giáo sẽ xếp bạn cùng cặp cho em. | 📌
+workforce | /ˈwɝːk.fɔːrs/ | n. | lực lượng lao động | Women make up half of the workforce. | Phụ nữ chiếm một nửa lực lượng lao động. | 👷
+workplace | /ˈwɝːk.pleɪs/ | n. | nơi làm việc | Smoking is not allowed in the workplace. | Không được hút thuốc ở nơi làm việc. | 🏢
+labour | /ˈleɪ.bɚ/ | n. | sức lao động; người lao động | The price includes the cost of labour. | Giá đã bao gồm tiền công. | 💪
+wage | /weɪdʒ/ | n. | tiền lương (theo giờ, tuần) | The minimum wage went up this year. | Lương tối thiểu đã tăng trong năm nay. | 💵
+@lesson Leaders and leaving | Lãnh đạo & nghỉ việc
+resign | /rɪˈzaɪn/ | v. | từ chức, xin nghỉ việc | The manager decided to resign. | Người quản lý quyết định từ chức. | 🚪
+retirement | /rɪˈtaɪr.mənt/ | n. | sự nghỉ hưu | My grandparents are enjoying their retirement. | Ông bà tôi đang tận hưởng tuổi hưu. | 🏖️
+pension | /ˈpen.ʃən/ | n. | lương hưu | He lives on a small pension. | Ông ấy sống bằng khoản lương hưu ít ỏi. | 💰
+consult | /kənˈsʌlt/ | v. | hỏi ý kiến, tra cứu | You should consult a doctor. | Bạn nên hỏi ý kiến bác sĩ. | 🗣️
+entrepreneur | /ˌɑːn.trə.prəˈnɝː/ | n. | doanh nhân khởi nghiệp | She is a young entrepreneur with her own café. | Cô ấy là một doanh nhân trẻ có quán cà phê riêng. | 🚀
+executive | /ɪɡˈzek.jə.tɪv/ | n., adj. | giám đốc điều hành; (thuộc) điều hành | He is a senior executive at a bank. | Ông ấy là một giám đốc cấp cao ở ngân hàng. | 👔
+leadership | /ˈliː.dɚ.ʃɪp/ | n. | khả năng lãnh đạo | She showed good leadership in the project. | Cô ấy thể hiện khả năng lãnh đạo tốt trong dự án. | 🧭
+headquarters | /ˈhedˌkwɔːr.tɚz/ | n. | trụ sở chính | The company's headquarters are in Hanoi. | Trụ sở chính của công ty ở Hà Nội. | 🏛️
+@lesson Meetings | Hội họp
+agenda | /əˈdʒen.də/ | n. | chương trình họp | What's on the agenda today? | Hôm nay họp những nội dung gì? | 📋
+seminar | /ˈsem.ə.nɑːr/ | n. | hội thảo chuyên đề | I'm going to a seminar on marketing. | Tôi sẽ đi dự một hội thảo về tiếp thị. | 🎤
+session | /ˈseʃ.ən/ | n. | buổi, phiên | The training session lasts two hours. | Buổi tập huấn kéo dài hai tiếng. | 🕑
+workshop | /ˈwɝːk.ʃɑːp/ | n. | buổi hội thảo thực hành; xưởng | We joined a cooking workshop. | Chúng tôi tham gia một lớp thực hành nấu ăn. | 🧑‍🏫
+committee | /kəˈmɪt.i/ | n. | ủy ban, ban | The committee meets once a month. | Ủy ban họp mỗi tháng một lần. | 👥
+council | /ˈkaʊn.səl/ | n. | hội đồng | The city council plans to build a new park. | Hội đồng thành phố dự định xây một công viên mới. | 🏛️
+panel | /ˈpæn.əl/ | n. | ban (giám khảo, chuyên gia); tấm | A panel of judges chose the winner. | Ban giám khảo chọn ra người thắng cuộc. | 🧑‍⚖️
+commission | /kəˈmɪʃ.ən/ | n. | tiền hoa hồng; ủy ban | The agent gets a ten percent commission. | Người môi giới được mười phần trăm hoa hồng. | 💸
+@lesson Organizations | Tổ chức
+firm | /fɝːm/ | n., adj. | công ty; chắc chắn | He works for a law firm. | Anh ấy làm cho một công ty luật. | 🏢
+corporate | /ˈkɔːr.pɚ.ət/ | adj. | (thuộc) doanh nghiệp | The company has a new corporate logo. | Công ty có biểu tượng doanh nghiệp mới. | 🏬
+corporation | /ˌkɔːr.pəˈreɪ.ʃən/ | n. | tập đoàn | She works for a big American corporation. | Cô ấy làm cho một tập đoàn lớn của Mỹ. | 🌐
+agency | /ˈeɪ.dʒən.si/ | n. | đại lý, cơ quan | We found the flat through an agency. | Chúng tôi tìm được căn hộ qua một công ty môi giới. | 🏢
+administration | /ədˌmɪn.əˈstreɪ.ʃən/ | n. | sự quản lý hành chính | She works in hospital administration. | Cô ấy làm công tác hành chính ở bệnh viện. | 🗂️
+partnership | /ˈpɑːrt.nɚ.ʃɪp/ | n. | sự hợp tác | The two schools work in partnership. | Hai trường hợp tác với nhau. | 🤝
+ownership | /ˈoʊ.nɚ.ʃɪp/ | n. | quyền sở hữu | Home ownership is a dream for many young people. | Sở hữu nhà là ước mơ của nhiều người trẻ. | 🔑
+membership | /ˈmem.bɚ.ʃɪp/ | n. | tư cách hội viên | Gym membership costs 500,000 dong a month. | Thẻ hội viên phòng gym giá 500.000 đồng một tháng. | 🎫
+
+@topic b2-finance | Personal Finance | Tài chính cá nhân | 💰 | 27AE60
+@lesson Borrowing and saving | Vay & tiết kiệm
+budget | /ˈbʌdʒ.ɪt/ | n., v. | ngân sách; lên ngân sách | We are on a tight budget this month. | Tháng này chúng tôi phải chi tiêu dè sẻn. | 📒
+debt | /det/ | n. | món nợ | He is in debt after buying a new car. | Anh ấy mắc nợ sau khi mua xe mới. | 📉
+loan | /loʊn/ | n. | khoản vay | She got a loan from the bank. | Cô ấy vay được một khoản từ ngân hàng. | 🏦
+mortgage | /ˈmɔːr.ɡɪdʒ/ | n. | khoản vay thế chấp (mua nhà) | They took out a mortgage to buy a flat. | Họ vay thế chấp để mua căn hộ. | 🏠
+deposit | /dɪˈpɑː.zɪt/ | n., v. | tiền đặt cọc; gửi tiền | You need to pay a deposit for the room. | Bạn cần đặt cọc tiền phòng. | 💳
+owe | /oʊ/ | v. | nợ | I owe you 50,000 dong. | Tôi nợ bạn 50.000 đồng. | 🤝
+saving | /ˈseɪ.vɪŋ/ | n. | tiền tiết kiệm; sự tiết kiệm | She spent all her savings on the trip. | Cô ấy tiêu hết tiền tiết kiệm cho chuyến đi. | 🐷
+fund | /fʌnd/ | n., v. | quỹ; tài trợ | The school is raising a fund for new computers. | Trường đang gây quỹ mua máy tính mới. | 💵
+@lesson Income and costs | Thu nhập & chi phí
+income | /ˈɪn.kʌm/ | n. | thu nhập | Their family income is quite low. | Thu nhập của gia đình họ khá thấp. | 💴
+revenue | /ˈrev.ə.nuː/ | n. | doanh thu | The company's revenue grew last year. | Doanh thu của công ty tăng năm ngoái. | 📈
+expense | /ɪkˈspens/ | n. | chi phí, phí tổn | Travel expenses are paid by the company. | Chi phí đi lại do công ty trả. | 🧾
+fee | /fiː/ | n. | phí, học phí | University fees are very high. | Học phí đại học rất cao. | 💲
+fare | /fer/ | n. | giá vé (xe, tàu) | The bus fare is 7,000 dong. | Giá vé xe buýt là 7.000 đồng. | 🎫
+refund | /ˈriː.fʌnd/ | n., v. | tiền hoàn lại; hoàn tiền | Can I get a refund on these shoes? | Tôi có thể được hoàn tiền đôi giày này không? | ↩️
+funding | /ˈfʌn.dɪŋ/ | n. | nguồn tài trợ | The project needs more funding. | Dự án cần thêm kinh phí. | 🏗️
+finance | /ˈfaɪ.næns/ | n., v. | tài chính; cấp vốn | She studied finance at university. | Cô ấy học ngành tài chính ở đại học. | 🏦
+@lesson Buying | Mua bán
+purchase | /ˈpɝː.tʃəs/ | n., v. | món hàng đã mua; mua | Keep the receipt for every purchase. | Giữ hóa đơn cho mỗi món hàng đã mua. | 🛍️
+bargain | /ˈbɑːr.ɡɪn/ | n., v. | món hời; mặc cả | This jacket was a real bargain. | Chiếc áo khoác này đúng là món hời. | 🏷️
+auction | /ˈɑːk.ʃən/ | n. | cuộc đấu giá | The painting was sold at auction. | Bức tranh được bán đấu giá. | 🔨
+bid | /bɪd/ | n., v. | sự trả giá; trả giá | He made a bid of ten million dong. | Anh ấy trả giá mười triệu đồng. | ✋
+affordable | /əˈfɔːr.də.bəl/ | adj. | giá phải chăng | We are looking for an affordable flat. | Chúng tôi đang tìm một căn hộ giá phải chăng. | 👌
+grocery | /ˈɡroʊ.sɚ.i/ | n. | (cửa hàng) tạp hóa; thực phẩm | There is a small grocery shop at the end of our street. | Cuối phố nhà tôi có một tiệm tạp hóa nhỏ. | 🛒
+packet | /ˈpæk.ɪt/ | n. | gói | He bought a packet of biscuits. | Cậu ấy mua một gói bánh quy. | 🍪
+booking | /ˈbʊk.ɪŋ/ | n. | sự đặt chỗ | I made a booking at the restaurant. | Tôi đã đặt bàn ở nhà hàng. | 📅
+@lesson Rich and poor | Giàu & nghèo
+wealth | /welθ/ | n. | sự giàu có, của cải | Health is more important than wealth. | Sức khỏe quan trọng hơn của cải. | 💎
+wealthy | /ˈwel.θi/ | adj. | giàu có | They come from a wealthy family. | Họ xuất thân từ một gia đình giàu có. | 🏰
+billionaire | /ˌbɪl.jəˈner/ | n. | tỉ phú | He became a billionaire before he was forty. | Ông ấy thành tỉ phú trước tuổi bốn mươi. | 🤑
+lottery | /ˈlɑː.tɚ.i/ | n. | xổ số | She won the lottery last week. | Tuần trước cô ấy trúng xổ số. | 🎟️
+asset | /ˈæs.et/ | n. | tài sản; điều có giá trị | Her English is a great asset in her job. | Tiếng Anh là lợi thế lớn trong công việc của cô ấy. | 💼
+investment | /ɪnˈvest.mənt/ | n. | sự đầu tư | Buying land is a good investment. | Mua đất là một khoản đầu tư tốt. | 📈
+investor | /ɪnˈves.tɚ/ | n. | nhà đầu tư | Foreign investors are interested in Vietnam. | Các nhà đầu tư nước ngoài quan tâm đến Việt Nam. | 🧑‍💼
+insurance | /ɪnˈʃʊr.əns/ | n. | bảo hiểm | Do you have travel insurance? | Bạn có bảo hiểm du lịch không? | 🛡️
+
+@topic b2-economy | Economy & Industry | Kinh tế & công nghiệp | 🏭 | 795548
+@lesson The economy | Nền kinh tế
+economics | /ˌiː.kəˈnɑː.mɪks/ | n. | kinh tế học | He wants to study economics. | Cậu ấy muốn học kinh tế học. | 📚
+economist | /iˈkɑː.nə.mɪst/ | n. | nhà kinh tế học | Economists say prices will rise. | Các nhà kinh tế nói giá sẽ tăng. | 👨‍🏫
+inflation | /ɪnˈfleɪ.ʃən/ | n. | lạm phát | Inflation makes food more expensive. | Lạm phát làm thực phẩm đắt hơn. | 🎈
+recession | /rɪˈseʃ.ən/ | n. | suy thoái kinh tế | Many people lost their jobs in the recession. | Nhiều người mất việc trong thời kỳ suy thoái. | 📉
+demand | /dɪˈmænd/ | n., v. | nhu cầu; đòi hỏi | There is a big demand for English teachers. | Nhu cầu giáo viên tiếng Anh rất lớn. | 📈
+consumption | /kənˈsʌmp.ʃən/ | n. | sự tiêu thụ | Our electricity consumption is high in summer. | Mùa hè nhà tôi tiêu thụ nhiều điện. | 🔌
+output | /ˈaʊt.pʊt/ | n. | sản lượng | The factory's output has doubled. | Sản lượng của nhà máy đã tăng gấp đôi. | 📦
+sector | /ˈsek.tɚ/ | n. | khu vực, lĩnh vực | Tourism is a growing sector. | Du lịch là một ngành đang phát triển. | 🥧
+@lesson Industry and trade | Công nghiệp & thương mại
+industrial | /ɪnˈdʌs.tri.əl/ | adj. | (thuộc) công nghiệp | There are many factories in the industrial zone. | Khu công nghiệp có nhiều nhà máy. | 🏭
+manufacture | /ˌmæn.jəˈfæk.tʃɚ/ | v. | sản xuất (bằng máy) | The company will manufacture phones in Vietnam. | Công ty sẽ sản xuất điện thoại ở Việt Nam. | ⚙️
+manufacturing | /ˌmæn.jəˈfæk.tʃɚ.ɪŋ/ | n. | ngành sản xuất | Manufacturing is important for the economy. | Ngành sản xuất quan trọng với nền kinh tế. | 🏗️
+retail | /ˈriː.teɪl/ | n. | bán lẻ | She has worked in retail for ten years. | Cô ấy làm ngành bán lẻ mười năm rồi. | 🏬
+trading | /ˈtreɪ.dɪŋ/ | n. | việc buôn bán | Online trading is growing fast. | Buôn bán trực tuyến đang phát triển nhanh. | 💹
+stock | /stɑːk/ | n. | hàng trong kho; cổ phiếu | Sorry, that size is out of stock. | Xin lỗi, cỡ đó hết hàng rồi. | 📦
+dealer | /ˈdiː.lɚ/ | n. | người buôn bán, đại lý | He bought the car from a dealer. | Anh ấy mua xe từ một đại lý. | 🚗
+contract | /ˈkɑːn.trækt/ | n. | hợp đồng | Read the contract before you sign it. | Đọc hợp đồng trước khi ký. | ✍️
+@lesson Brands and promotion | Thương hiệu & quảng bá
+sponsor | /ˈspɑːn.sɚ/ | n., v. | nhà tài trợ; tài trợ | A bank will sponsor the football team. | Một ngân hàng sẽ tài trợ cho đội bóng. | 🏟️
+sponsorship | /ˈspɑːn.sɚ.ʃɪp/ | n. | sự tài trợ | The festival gets sponsorship from local companies. | Lễ hội được các công ty địa phương tài trợ. | 🤝
+rating | /ˈreɪ.tɪŋ/ | n. | sự đánh giá, xếp hạng | The hotel has a five-star rating. | Khách sạn được xếp hạng năm sao. | ⭐
+logo | /ˈloʊ.ɡoʊ/ | n. | biểu tượng, logo | The company changed its logo. | Công ty đã đổi logo. | 🔰
+slogan | /ˈsloʊ.ɡən/ | n. | khẩu hiệu | The shop has a catchy slogan. | Cửa hàng có một khẩu hiệu dễ nhớ. | 💬
+publicity | /pʌbˈlɪs.ə.ti/ | n. | sự quảng bá, sự chú ý của công chúng | The film got a lot of publicity. | Bộ phim được quảng bá rầm rộ. | 📣
+launch | /lɑːntʃ/ | v., n. | ra mắt; phóng | They will launch a new phone next month. | Tháng sau họ sẽ ra mắt điện thoại mới. | 🚀
+rival | /ˈraɪ.vəl/ | n., adj. | đối thủ | The two shops are rivals. | Hai cửa hàng là đối thủ của nhau. | 🥊

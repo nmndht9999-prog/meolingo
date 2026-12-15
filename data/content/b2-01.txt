@@ -1,0 +1,126 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 1: cảm xúc, tính cách, con người)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-emotions | Emotions | Cung bậc cảm xúc | 🎭 | F2994A
+@lesson Happy feelings | Cảm xúc vui
+delight | /dɪˈlaɪt/ | n., v. | niềm vui sướng; làm vui thích | The children screamed with delight. | Bọn trẻ hét lên vì sung sướng. | 🥳
+delighted | /dɪˈlaɪ.tɪd/ | adj. | rất vui mừng | I'm delighted to meet you. | Tôi rất vui được gặp bạn. | 😃
+joy | /dʒɔɪ/ | n. | niềm vui | Her face was full of joy. | Gương mặt cô ấy tràn đầy niềm vui. | 😊
+satisfaction | /ˌsæt.ɪsˈfæk.ʃən/ | n. | sự hài lòng | Helping others gives me great satisfaction. | Giúp đỡ người khác làm tôi rất mãn nguyện. | 😌
+satisfied | /ˈsæt.ɪs.faɪd/ | adj. | hài lòng | Are you satisfied with your new phone? | Bạn có hài lòng với điện thoại mới không? | 👍
+relief | /rɪˈliːf/ | n. | sự nhẹ nhõm; sự cứu trợ | What a relief! The exam is over. | Nhẹ cả người! Thi xong rồi. | 😮‍💨
+relieved | /rɪˈliːvd/ | adj. | thấy nhẹ nhõm | I was relieved to hear that you were safe. | Tôi nhẹ nhõm khi nghe tin bạn an toàn. | 😅
+enthusiasm | /ɪnˈθuː.zi.æz.əm/ | n. | sự nhiệt tình, hăng hái | She talks about her job with great enthusiasm. | Cô ấy nói về công việc với sự nhiệt tình lớn. | 🔥
+@lesson Unhappy feelings | Cảm xúc buồn giận
+anger | /ˈæŋ.ɡɚ/ | n. | sự tức giận | He couldn't hide his anger. | Anh ấy không giấu được cơn giận. | 😡
+furious | /ˈfjʊr.i.əs/ | adj. | giận dữ, điên tiết | Mum was furious when she saw the broken vase. | Mẹ giận điên lên khi thấy cái lọ vỡ. | 🤬
+miserable | /ˈmɪz.ɚ.ə.bəl/ | adj. | khổ sở, buồn thảm | I felt miserable when I had flu. | Tôi thấy khổ sở khi bị cúm. | 😩
+depressed | /dɪˈprest/ | adj. | chán nản, trầm cảm | He has been depressed since he lost his job. | Anh ấy chán nản từ khi mất việc. | 😔
+depressing | /dɪˈpres.ɪŋ/ | adj. | gây chán nản | The news is so depressing today. | Tin tức hôm nay thật ảm đạm. | 🌧️
+depression | /dɪˈpreʃ.ən/ | n. | bệnh trầm cảm; suy thoái | Depression is a serious illness. | Trầm cảm là một căn bệnh nghiêm trọng. | 🩶
+disappointment | /ˌdɪs.əˈpɔɪnt.mənt/ | n. | sự thất vọng | The match was a big disappointment for the fans. | Trận đấu là một nỗi thất vọng lớn với người hâm mộ. | 😞
+disappoint | /ˌdɪs.əˈpɔɪnt/ | v. | làm thất vọng | I don't want to disappoint my parents. | Tôi không muốn làm bố mẹ thất vọng. | 💔
+@lesson Fear and worry | Sợ hãi & lo âu
+anxiety | /æŋˈzaɪ.ə.ti/ | n. | sự lo âu | Many students suffer from anxiety before exams. | Nhiều học sinh bị lo âu trước kỳ thi. | 😰
+anxious | /ˈæŋk.ʃəs/ | adj. | lo lắng; nóng lòng | She was anxious about her mother's health. | Cô ấy lo lắng cho sức khỏe của mẹ. | 😟
+panic | /ˈpæn.ɪk/ | n., v. | sự hoảng loạn; hoảng hốt | Don't panic, the fire is under control. | Đừng hoảng, đám cháy đã được khống chế. | 😱
+scare | /sker/ | v. | làm sợ | Don't scare the baby! | Đừng làm em bé sợ! | 🙀
+terrify | /ˈter.ə.faɪ/ | v. | làm khiếp sợ | Big dogs terrify my little sister. | Chó to làm em gái tôi sợ khiếp vía. | 😨
+nightmare | /ˈnaɪt.mer/ | n. | cơn ác mộng | I had a nightmare last night. | Đêm qua tôi gặp ác mộng. | 👹
+tension | /ˈten.ʃən/ | n. | sự căng thẳng | There was tension in the room before the results. | Trong phòng căng thẳng trước khi có kết quả. | 🧶
+desperate | /ˈdes.pɚ.ət/ | adj. | tuyệt vọng; rất cần | They were desperate for water. | Họ cần nước một cách tuyệt vọng. | 🆘
+@lesson Shame and surprise | Xấu hổ & bất ngờ
+ashamed | /əˈʃeɪmd/ | adj. | xấu hổ | I was ashamed of my bad behaviour. | Tôi xấu hổ vì cách cư xử tệ của mình. | 😳
+shame | /ʃeɪm/ | n. | sự xấu hổ; điều đáng tiếc | It's a shame you can't come. | Tiếc quá bạn không đến được. | 🙁
+pride | /praɪd/ | n. | niềm tự hào; lòng tự trọng | She looked at her son with pride. | Bà nhìn con trai với niềm tự hào. | 🦚
+shock | /ʃɑːk/ | n. | cú sốc | The news came as a shock to everyone. | Tin đó là một cú sốc với mọi người. | ⚡
+shocked | /ʃɑːkt/ | adj. | bị sốc | We were shocked by the price. | Chúng tôi sốc vì giá cả. | 😲
+shocking | /ˈʃɑː.kɪŋ/ | adj. | gây sốc | The film has a shocking ending. | Bộ phim có cái kết gây sốc. | 💥
+astonishing | /əˈstɑː.nɪ.ʃɪŋ/ | adj. | đáng kinh ngạc | She ran at an astonishing speed. | Cô ấy chạy với tốc độ đáng kinh ngạc. | 🤯
+regret | /rɪˈɡret/ | v., n. | hối tiếc; sự hối tiếc | You will regret it if you don't try. | Bạn sẽ hối tiếc nếu không thử. | 😣
+@lesson Kindness | Sự tử tế
+sympathy | /ˈsɪm.pə.θi/ | n. | sự cảm thông | I have a lot of sympathy for her. | Tôi rất cảm thông với cô ấy. | 🫂
+sympathetic | /ˌsɪm.pəˈθet.ɪk/ | adj. | biết cảm thông | My teacher was very sympathetic when I was ill. | Cô giáo rất thông cảm khi tôi bị ốm. | 🤗
+pity | /ˈpɪt.i/ | n. | lòng thương hại; điều đáng tiếc | What a pity it's raining! | Tiếc thật, trời lại mưa! | 🥺
+comfort | /ˈkʌm.fɚt/ | n., v. | sự an ủi, thoải mái; an ủi | She tried to comfort the crying child. | Cô ấy cố dỗ đứa trẻ đang khóc. | 🧸
+cheer | /tʃɪr/ | v., n. | reo hò; cổ vũ | The crowd began to cheer. | Đám đông bắt đầu reo hò. | 📣
+hug | /hʌɡ/ | n., v. | cái ôm; ôm | Give me a hug! | Ôm mình cái nào! | 🤗
+embrace | /ɪmˈbreɪs/ | v., n. | ôm; đón nhận | Young people embrace new technology quickly. | Người trẻ đón nhận công nghệ mới rất nhanh. | 🙌
+forgive | /fɚˈɡɪv/ | v. | tha thứ | Please forgive me for being late. | Xin hãy tha lỗi cho tôi vì đến muộn. | 🕊️
+
+@topic b2-personality | Personality | Tính cách con người | 🧩 | 2F80ED
+@lesson Good qualities | Phẩm chất tốt
+courage | /ˈkɝː.ɪdʒ/ | n. | lòng can đảm | It takes courage to say sorry. | Cần can đảm để nói lời xin lỗi. | 🦁
+confidence | /ˈkɑːn.fə.dəns/ | n. | sự tự tin; sự tin tưởng | Speaking English every day gave me confidence. | Nói tiếng Anh hằng ngày giúp tôi tự tin. | 💪
+patience | /ˈpeɪ.ʃəns/ | n. | sự kiên nhẫn | Teaching small children needs a lot of patience. | Dạy trẻ nhỏ cần rất nhiều kiên nhẫn. | ⏳
+honesty | /ˈɑː.nə.sti/ | n. | sự trung thực | I value honesty in a friend. | Tôi coi trọng sự thật thà ở một người bạn. | 🤝
+loyal | /ˈlɔɪ.əl/ | adj. | trung thành | Dogs are loyal animals. | Chó là loài vật trung thành. | 🐕
+sincere | /sɪnˈsɪr/ | adj. | chân thành | Please accept my sincere thanks. | Xin nhận lời cảm ơn chân thành của tôi. | 💌
+modest | /ˈmɑː.dɪst/ | adj. | khiêm tốn | He is very modest about his success. | Anh ấy rất khiêm tốn về thành công của mình. | 🙇‍♂️
+wise | /waɪz/ | adj. | khôn ngoan, thông thái | My grandfather is a wise old man. | Ông tôi là một cụ già thông thái. | 🦉
+@lesson More qualities | Thêm tính cách
+bold | /boʊld/ | adj. | táo bạo; đậm (màu, chữ) | It was a bold decision to start her own business. | Tự mở công ty là một quyết định táo bạo của cô ấy. | 🦸‍♀️
+curious | /ˈkjʊr.i.əs/ | adj. | tò mò, ham hiểu biết | Children are naturally curious. | Trẻ em vốn rất tò mò. | 🧐
+enthusiastic | /ɪnˌθuː.ziˈæs.tɪk/ | adj. | nhiệt tình | The students were enthusiastic about the trip. | Học sinh rất hào hứng với chuyến đi. | 🙋
+optimistic | /ˌɑːp.təˈmɪs.tɪk/ | adj. | lạc quan | I'm optimistic about the future. | Tôi lạc quan về tương lai. | 🌈
+passionate | /ˈpæʃ.ən.ət/ | adj. | say mê, nồng nhiệt | He is passionate about cooking. | Anh ấy say mê nấu ăn. | ❤️‍🔥
+sensitive | /ˈsen.sə.tɪv/ | adj. | nhạy cảm | My skin is very sensitive to the sun. | Da tôi rất nhạy cảm với ánh nắng. | 🌸
+humorous | /ˈhjuː.mɚ.əs/ | adj. | hài hước | He wrote a humorous story about his cat. | Anh ấy viết một câu chuyện hài hước về con mèo. | 😆
+genius | /ˈdʒiː.ni.əs/ | n. | thiên tài | Einstein was a genius. | Einstein là một thiên tài. | 🧠
+@lesson Bad qualities | Tính cách xấu
+aggressive | /əˈɡres.ɪv/ | adj. | hung hăng; quyết liệt | The dog became aggressive when it was hungry. | Con chó trở nên hung dữ khi đói. | 🐺
+impatient | /ɪmˈpeɪ.ʃənt/ | adj. | thiếu kiên nhẫn | Don't be so impatient, the food is coming. | Đừng sốt ruột thế, đồ ăn sắp ra rồi. | ⏰
+nasty | /ˈnæs.ti/ | adj. | khó chịu, xấu tính | That was a nasty thing to say. | Nói vậy thật là ác ý. | 🤢
+evil | /ˈiː.vəl/ | adj., n. | độc ác; cái ác | The evil queen gave Snow White an apple. | Bà hoàng hậu độc ác đưa Bạch Tuyết một quả táo. | 😈
+weird | /wɪrd/ | adj. | kỳ lạ, quái lạ | I had a weird dream last night. | Đêm qua tôi mơ một giấc mơ kỳ quặc. | 👽
+fool | /fuːl/ | n. | kẻ ngốc | I felt like a fool when I fell over. | Tôi thấy mình như thằng ngốc khi bị ngã. | 🤡
+dishonest | /dɪˈsɑː.nɪst/ | adj. | không trung thực | It is dishonest to copy someone's homework. | Chép bài tập của người khác là không trung thực. | 🤥
+emotional | /ɪˈmoʊ.ʃən.əl/ | adj. | dễ xúc động; (thuộc) cảm xúc | She gets emotional at weddings. | Cô ấy hay xúc động ở đám cưới. | 🥲
+@lesson Fun and looks | Vui tính & ngoại hình
+humour | /ˈhjuː.mɚ/ | n. | sự hài hước | My dad has a great sense of humour. | Bố tôi rất có khiếu hài hước. | 😂
+hilarious | /hɪˈler.i.əs/ | adj. | cực kỳ buồn cười | The film was hilarious. | Bộ phim buồn cười kinh khủng. | 🤣
+amusing | /əˈmjuː.zɪŋ/ | adj. | vui, thú vị | He told us an amusing story. | Anh ấy kể cho chúng tôi một câu chuyện vui. | 😄
+cute | /kjuːt/ | adj. | dễ thương | What a cute puppy! | Con cún dễ thương quá! | 🐶
+gorgeous | /ˈɡɔːr.dʒəs/ | adj. | lộng lẫy, rất đẹp | You look gorgeous in that dress. | Bạn mặc chiếc váy đó trông lộng lẫy quá. | 💃
+elegant | /ˈel.ə.ɡənt/ | adj. | thanh lịch | She wore an elegant ao dai. | Cô ấy mặc một chiếc áo dài thanh lịch. | 👘
+sexy | /ˈsek.si/ | adj. | quyến rũ, gợi cảm | The singer wore a sexy red dress. | Nữ ca sĩ mặc một chiếc váy đỏ quyến rũ. | 💋
+naked | /ˈneɪ.kɪd/ | adj. | trần truồng; trơ trụi | You can't see stars with the naked eye in the city. | Ở thành phố không thể nhìn thấy sao bằng mắt thường. | 👁️
+
+@topic b2-people | People in Our Lives | Con người quanh ta | 👥 | D9468A
+@lesson Family | Gia đình
+sibling | /ˈsɪb.lɪŋ/ | n. | anh chị em ruột | How many siblings do you have? | Bạn có bao nhiêu anh chị em? | 👫
+elderly | /ˈel.dɚ.li/ | adj. | cao tuổi | We should help elderly people cross the road. | Chúng ta nên giúp người già qua đường. | 👵
+ancestor | /ˈæn.ses.tɚ/ | n. | tổ tiên | We worship our ancestors at Tet. | Chúng tôi thờ cúng tổ tiên vào dịp Tết. | 🏮
+divorce | /dɪˈvɔːrs/ | n., v. | sự ly hôn; ly hôn | Her parents got a divorce last year. | Bố mẹ cô ấy ly hôn năm ngoái. | 💔
+pregnant | /ˈpreɡ.nənt/ | adj. | có thai | My sister is pregnant with her first baby. | Chị tôi đang mang thai đứa con đầu lòng. | 🤰
+household | /ˈhaʊs.hoʊld/ | n. | hộ gia đình | Almost every household has a motorbike. | Hầu như hộ gia đình nào cũng có xe máy. | 🏠
+inherit | /ɪnˈher.ɪt/ | v. | thừa kế | She will inherit the house from her grandmother. | Cô ấy sẽ thừa kế ngôi nhà của bà. | 📜
+lifetime | /ˈlaɪf.taɪm/ | n. | cả đời | This is the trip of a lifetime! | Đây là chuyến đi để đời! | ⏳
+@lesson People around us | Những người xung quanh
+mate | /meɪt/ | n. | bạn (thân); bạn đời (động vật) | I'm going out with my mates tonight. | Tối nay tôi đi chơi với mấy đứa bạn. | 🍻
+peer | /pɪr/ | n. | bạn đồng trang lứa | Teenagers often care what their peers think. | Thanh thiếu niên thường để ý bạn bè cùng tuổi nghĩ gì. | 👯‍♂️
+fellow | /ˈfel.oʊ/ | adj., n. | cùng cảnh, đồng (nghiệp, học); anh chàng | She was popular with her fellow students. | Cô ấy được các bạn cùng lớp quý mến. | 🧑‍🤝‍🧑
+junior | /ˈdʒuːn.jɚ/ | adj., n. | cấp dưới; ít tuổi hơn | He is a junior doctor at the hospital. | Anh ấy là bác sĩ trẻ ở bệnh viện. | 🧑‍⚕️
+senior | /ˈsiːn.jɚ/ | adj., n. | cấp cao; lớn tuổi hơn | She is a senior manager in the bank. | Bà ấy là quản lý cấp cao ở ngân hàng. | 👔
+gender | /ˈdʒen.dɚ/ | n. | giới tính | Everyone should get the same pay, whatever their gender. | Ai cũng nên được trả lương như nhau, bất kể giới tính. | ⚧️
+gay | /ɡeɪ/ | adj. | đồng tính | Same-sex marriage between gay couples is legal in some countries. | Hôn nhân giữa các cặp đồng tính là hợp pháp ở một số nước. | 🏳️‍🌈
+self | /self/ | n. | bản thân, con người (thật) | After the holiday he was his old self again. | Sau kỳ nghỉ anh ấy lại là chính mình như xưa. | 🪞
+@lesson Talking and reacting | Lời nói & phản ứng
+apology | /əˈpɑː.lə.dʒi/ | n. | lời xin lỗi | Please accept my apology. | Xin hãy nhận lời xin lỗi của tôi. | 🙏
+blame | /bleɪm/ | v., n. | đổ lỗi; lỗi | Don't blame me, it wasn't my fault! | Đừng đổ cho tôi, đâu phải lỗi của tôi! | 👉
+beg | /beɡ/ | v. | van xin; xin (ăn) | The dog likes to beg for food at dinner. | Con chó hay xin ăn trong bữa tối. | 🐶
+dare | /der/ | v. | dám | I don't dare to tell my mum. | Tôi không dám nói với mẹ. | 😬
+tease | /tiːz/ | v. | trêu chọc | Don't tease your little brother. | Đừng trêu em trai con. | 😜
+scream | /skriːm/ | v., n. | hét lên; tiếng thét | I heard someone scream in the street. | Tôi nghe thấy ai đó hét lên ngoài đường. | 😱
+whisper | /ˈwɪs.pɚ/ | v., n. | thì thầm; lời thì thầm | Please whisper, the baby is sleeping. | Nói nhỏ thôi, em bé đang ngủ. | 🤫
+stare | /ster/ | v. | nhìn chằm chằm | It's rude to stare at people. | Nhìn chằm chằm người khác là bất lịch sự. | 👀
+@lesson Faith and spirit | Niềm tin & tâm linh
+soul | /soʊl/ | n. | linh hồn, tâm hồn | Music is good for the soul. | Âm nhạc tốt cho tâm hồn. | 🕯️
+spiritual | /ˈspɪr.ɪ.tʃu.əl/ | adj. | (thuộc) tinh thần, tâm linh | The pagoda is a spiritual place for many people. | Ngôi chùa là nơi tâm linh với nhiều người. | 🛕
+holy | /ˈhoʊ.li/ | adj. | linh thiêng | Mecca is a holy city for Muslims. | Mecca là thánh địa của người Hồi giáo. | ✨
+heaven | /ˈhev.ən/ | n. | thiên đường | This beach is heaven on earth. | Bãi biển này là thiên đường trên mặt đất. | ☁️
+hell | /hel/ | n. | địa ngục | The traffic in the rain was hell. | Kẹt xe trong mưa đúng là địa ngục. | 🔥
+faith | /feɪθ/ | n. | niềm tin, đức tin | I have faith in you. | Tôi tin tưởng bạn. | 🙏
+being | /ˈbiː.ɪŋ/ | n. | sinh vật, con người | Every human being needs love. | Con người ai cũng cần tình yêu thương. | 🧍
+swear | /swer/ | v. | thề; chửi thề | I swear I didn't take your money. | Tôi thề là tôi không lấy tiền của bạn. | 🤞

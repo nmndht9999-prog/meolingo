@@ -1,0 +1,175 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 11: tính từ miêu tả)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-adjectives | Describing Words | Tính từ miêu tả | 🎨 | F39C12
+@lesson Size and amount | Kích thước & số lượng
+vast | /væst/ | adj. | rộng lớn, bao la | The desert is vast and empty. | Sa mạc rộng mênh mông và trống trải. | 🏜️
+massive | /ˈmæs.ɪv/ | adj. | to lớn, đồ sộ | There was a massive queue at the bank. | Có một hàng người rất dài ở ngân hàng. | 🐋
+broad | /brɑːd/ | adj. | rộng; khái quát | The river is very broad here. | Đoạn này dòng sông rất rộng. | ↔️
+extensive | /ɪkˈsten.sɪv/ | adj. | rộng rãi, bao quát | The storm caused extensive damage. | Cơn bão gây thiệt hại trên diện rộng. | 🗺️
+considerable | /kənˈsɪd.ɚ.ə.bəl/ | adj. | đáng kể | It cost a considerable amount of money. | Nó tốn một khoản tiền đáng kể. | 💰
+numerous | /ˈnuː.mɚ.əs/ | adj. | nhiều, đông đảo | I have tried numerous times to call him. | Tôi đã thử gọi anh ấy rất nhiều lần. | 🔢
+multiple | /ˈmʌl.tə.pəl/ | adj. | nhiều, đa | This is a multiple choice test. | Đây là bài kiểm tra trắc nghiệm. | 🔘
+sufficient | /səˈfɪʃ.ənt/ | adj. | đủ | We have sufficient food for three days. | Chúng ta có đủ thức ăn cho ba ngày. | 🍱
+@lesson How much | Mức độ
+absolute | /ˈæb.sə.luːt/ | adj. | tuyệt đối, hoàn toàn | The party was an absolute disaster. | Bữa tiệc đúng là một thảm họa. | 💯
+slight | /slaɪt/ | adj. | nhẹ, không đáng kể | I have a slight headache. | Tôi hơi nhức đầu. | 🤏
+minor | /ˈmaɪ.nɚ/ | adj. | nhỏ, không quan trọng | It's only a minor problem. | Đó chỉ là vấn đề nhỏ. | 🔹
+excessive | /ɪkˈses.ɪv/ | adj. | quá mức | Excessive use of phones is bad for your eyes. | Dùng điện thoại quá mức có hại cho mắt. | 📵
+adequate | /ˈæd.ə.kwət/ | adj. | đủ, thỏa đáng | Make sure you get adequate sleep. | Hãy đảm bảo bạn ngủ đủ giấc. | 😴
+additional | /əˈdɪʃ.ən.əl/ | adj. | thêm, bổ sung | There is an additional charge for extra bags. | Có phụ phí cho hành lý thêm. | ➕
+overall | /ˌoʊ.vɚˈɑːl/ | adj., adv. | tổng thể, nhìn chung | The overall cost of the trip was quite low. | Tổng chi phí chuyến đi khá thấp. | 🌐
+entire | /ɪnˈtaɪr/ | adj. | toàn bộ | I spent the entire day in bed. | Tôi nằm trên giường cả ngày. | 🛌
+@lesson Wonderful | Tuyệt vời
+fabulous | /ˈfæb.jə.ləs/ | adj. | tuyệt vời | You look fabulous! | Trông bạn tuyệt quá! | 🤩
+magnificent | /mæɡˈnɪf.ə.sənt/ | adj. | tráng lệ | The view from the mountain was magnificent. | Cảnh nhìn từ trên núi thật tráng lệ. | 🏔️
+stunning | /ˈstʌn.ɪŋ/ | adj. | đẹp lộng lẫy | The bride looked stunning. | Cô dâu trông lộng lẫy. | 👰
+spectacular | /spekˈtæk.jə.lɚ/ | adj. | ngoạn mục | The fireworks were spectacular. | Màn pháo hoa thật ngoạn mục. | 🎆
+striking | /ˈstraɪ.kɪŋ/ | adj. | nổi bật, ấn tượng | She has striking green eyes. | Cô ấy có đôi mắt xanh lục nổi bật. | 👁️
+outstanding | /ˌaʊtˈstæn.dɪŋ/ | adj. | xuất sắc | He is an outstanding student. | Cậu ấy là một học sinh xuất sắc. | 🏆
+remarkable | /rɪˈmɑːr.kə.bəl/ | adj. | đáng chú ý, phi thường | She made remarkable progress in a year. | Cô ấy tiến bộ vượt bậc trong một năm. | 🌟
+extraordinary | /ɪkˈstrɔːr.dən.er.i/ | adj. | phi thường, lạ thường | He has an extraordinary memory. | Anh ấy có trí nhớ phi thường. | 🧠
+@lesson Fun and exciting | Vui & hấp dẫn
+enjoyable | /ɪnˈdʒɔɪ.ə.bəl/ | adj. | thú vị, dễ chịu | We had an enjoyable evening. | Chúng tôi có một buổi tối thú vị. | 😊
+entertaining | /ˌen.tɚˈteɪ.nɪŋ/ | adj. | mang tính giải trí | The show was very entertaining. | Chương trình rất vui. | 🎪
+lively | /ˈlaɪv.li/ | adj. | sôi nổi, sinh động | Hoi An is lively at night. | Hội An về đêm rất nhộn nhịp. | 🏮
+memorable | /ˈmem.ɚ.ə.bəl/ | adj. | đáng nhớ | It was a memorable trip. | Đó là một chuyến đi đáng nhớ. | 📸
+moving | /ˈmuː.vɪŋ/ | adj. | cảm động | The film was very moving. | Bộ phim rất cảm động. | 🥹
+colourful | /ˈkʌl.ɚ.fəl/ | adj. | nhiều màu sắc | The market is full of colourful fruit. | Chợ đầy trái cây nhiều màu sắc. | 🌈
+dramatic | /drəˈmæt.ɪk/ | adj. | kịch tính; đột ngột | There has been a dramatic change in the weather. | Thời tiết thay đổi đột ngột. | 🎭
+mysterious | /mɪˈstɪr.i.əs/ | adj. | bí ẩn | A mysterious man was standing outside. | Một người đàn ông bí ẩn đang đứng bên ngoài. | 🕵️
+@lesson Not so good | Không tốt
+dull | /dʌl/ | adj. | buồn tẻ; xỉn màu | The lesson was so dull. | Buổi học thật nhàm chán. | 🥱
+ridiculous | /rɪˈdɪk.jə.ləs/ | adj. | lố bịch | That hat looks ridiculous! | Cái mũ đó trông thật buồn cười! | 🤡
+useless | /ˈjuːs.ləs/ | adj. | vô dụng | This old phone is useless. | Chiếc điện thoại cũ này vô dụng. | 🗑️
+unacceptable | /ˌʌn.əkˈsep.tə.bəl/ | adj. | không thể chấp nhận | This kind of behaviour is unacceptable. | Kiểu cư xử này là không thể chấp nhận. | 🚫
+unfortunate | /ʌnˈfɔːr.tʃən.ət/ | adj. | không may | It was unfortunate that it rained on the wedding day. | Thật không may là hôm cưới trời mưa. | 🌧️
+tragic | /ˈtrædʒ.ɪk/ | adj. | bi thảm | They died in a tragic accident. | Họ mất trong một tai nạn thương tâm. | 🥀
+deadly | /ˈded.li/ | adj. | chết người | Some snakes are deadly. | Một số loài rắn có thể gây chết người. | 🐍
+bitter | /ˈbɪt.ɚ/ | adj. | đắng; cay đắng | This coffee is too bitter. | Cà phê này đắng quá. | ☕
+@lesson Difficult | Khó khăn
+tough | /tʌf/ | adj. | khó khăn; dai, cứng | It was a tough decision. | Đó là một quyết định khó khăn. | 🥩
+challenging | /ˈtʃæl.ɪn.dʒɪŋ/ | adj. | thử thách | Teaching is a challenging job. | Dạy học là một công việc đầy thử thách. | 🧗
+complicated | /ˈkɑːm.plə.keɪ.tɪd/ | adj. | phức tạp | The rules of the game are complicated. | Luật của trò chơi rất phức tạp. | 🕸️
+confusing | /kənˈfjuː.zɪŋ/ | adj. | khó hiểu, gây bối rối | The map was very confusing. | Tấm bản đồ rất khó hiểu. | 😵
+intense | /ɪnˈtens/ | adj. | dữ dội, mãnh liệt | The heat in summer is intense. | Cái nóng mùa hè thật gay gắt. | 🔥
+severe | /səˈvɪr/ | adj. | nghiêm trọng, khắc nghiệt | There was a severe storm last night. | Đêm qua có một cơn bão dữ dội. | ⛈️
+risky | /ˈrɪs.ki/ | adj. | mạo hiểm | It's risky to swim in the sea at night. | Bơi biển ban đêm rất mạo hiểm. | 🎲
+urgent | /ˈɝː.dʒənt/ | adj. | khẩn cấp | I have an urgent message for you. | Tôi có tin khẩn cho bạn. | 🚨
+@lesson Real or not | Thật hay giả
+genuine | /ˈdʒen.ju.ɪn/ | adj. | thật; chân thành | Is this a genuine leather bag? | Đây có phải túi da thật không? | ✅
+fake | /feɪk/ | adj. | giả | Don't buy fake watches. | Đừng mua đồng hồ giả. | ❌
+actual | /ˈæk.tʃu.əl/ | adj. | thực tế, thật sự | What was the actual cost? | Chi phí thực tế là bao nhiêu? | 🧾
+apparent | /əˈper.ənt/ | adj. | rõ ràng; bề ngoài có vẻ | For no apparent reason, the dog started barking. | Chẳng vì lý do gì rõ ràng, con chó bắt đầu sủa. | 🐕
+evident | /ˈev.ə.dənt/ | adj. | hiển nhiên | It was evident that she was tired. | Rõ ràng là cô ấy mệt. | 👁️
+visible | /ˈvɪz.ə.bəl/ | adj. | có thể nhìn thấy | The island is visible from the beach. | Có thể nhìn thấy hòn đảo từ bãi biển. | 🏝️
+hidden | /ˈhɪd.ən/ | adj. | bị giấu, ẩn | There is a hidden camera in the shop. | Có một chiếc camera giấu kín trong cửa hàng. | 📹
+unknown | /ʌnˈnoʊn/ | adj. | chưa biết, vô danh | The cause of the fire is still unknown. | Nguyên nhân vụ cháy vẫn chưa rõ. | ❓
+@lesson Right and correct | Đúng & phù hợp
+accurate | /ˈæk.jɚ.ət/ | adj. | chính xác | Is this clock accurate? | Đồng hồ này có chính xác không? | 🎯
+precise | /prɪˈsaɪs/ | adj. | chính xác, rõ ràng | Can you give me the precise time? | Bạn cho tôi biết giờ chính xác được không? | ⏱️
+incorrect | /ˌɪn.kəˈrekt/ | adj. | không đúng | Your answer is incorrect. | Câu trả lời của bạn không đúng. | ✖️
+valid | /ˈvæl.ɪd/ | adj. | hợp lệ, có hiệu lực | Your ticket is valid for one month. | Vé của bạn có hiệu lực trong một tháng. | 🎫
+relevant | /ˈrel.ə.vənt/ | adj. | có liên quan, thích hợp | Only include relevant information. | Chỉ đưa vào những thông tin liên quan. | 📎
+appropriate | /əˈproʊ.pri.ət/ | adj. | phù hợp | Jeans are not appropriate for the interview. | Quần jean không phù hợp để đi phỏng vấn. | 👔
+acceptable | /əkˈsep.tə.bəl/ | adj. | có thể chấp nhận | Your work is acceptable, but it could be better. | Bài của bạn chấp nhận được, nhưng có thể tốt hơn. | 👌
+reasonable | /ˈriː.zən.ə.bəl/ | adj. | hợp lý; phải chăng | The prices here are reasonable. | Giá ở đây phải chăng. | 💲
+@lesson Very important | Rất quan trọng
+vital | /ˈvaɪ.təl/ | adj. | thiết yếu, sống còn | Water is vital for life. | Nước là thiết yếu cho sự sống. | 💧
+fundamental | /ˌfʌn.dəˈmen.təl/ | adj. | cơ bản, nền tảng | Reading is a fundamental skill. | Đọc là một kỹ năng nền tảng. | 🧱
+significant | /sɪɡˈnɪf.ə.kənt/ | adj. | đáng kể; quan trọng | There has been a significant increase in prices. | Giá cả đã tăng đáng kể. | 📈
+principal | /ˈprɪn.sə.pəl/ | adj., n. | chính; hiệu trưởng | Rice is the principal food in Vietnam. | Gạo là lương thực chính ở Việt Nam. | 🍚
+prime | /praɪm/ | adj. | chủ yếu; hàng đầu | The Prime Minister visited the flood area. | Thủ tướng đến thăm vùng lũ. | 🥇
+ultimate | /ˈʌl.tə.mət/ | adj. | cuối cùng; tột bậc | Our ultimate goal is to win the cup. | Mục tiêu cuối cùng của chúng tôi là giành cúp. | 🏆
+unique | /juːˈniːk/ | adj. | độc nhất | Every person is unique. | Mỗi người là duy nhất. | 🦄
+universal | /ˌjuː.nəˈvɝː.səl/ | adj. | phổ biến, toàn cầu | Music is a universal language. | Âm nhạc là ngôn ngữ chung của nhân loại. | 🌍
+@lesson Opinions | Quan điểm
+convinced | /kənˈvɪnst/ | adj. | tin chắc | I'm convinced that he is telling the truth. | Tôi tin chắc anh ấy đang nói thật. | 💯
+convincing | /kənˈvɪn.sɪŋ/ | adj. | có sức thuyết phục | She gave a convincing answer. | Cô ấy đưa ra câu trả lời đầy thuyết phục. | 👍
+concerned | /kənˈsɝːnd/ | adj. | lo lắng; có liên quan | I'm concerned about my grandmother's health. | Tôi lo cho sức khỏe của bà. | 😟
+realistic | /ˌriː.əˈlɪs.tɪk/ | adj. | thực tế | Set realistic goals. | Hãy đặt mục tiêu thực tế. | 🎯
+promising | /ˈprɑː.mɪ.sɪŋ/ | adj. | đầy hứa hẹn | He is a promising young player. | Cậu ấy là một cầu thủ trẻ đầy triển vọng. | 🌱
+inevitable | /ɪˈnev.ə.tə.bəl/ | adj. | không thể tránh khỏi | Mistakes are inevitable when you learn. | Mắc lỗi là điều khó tránh khi học. | ⏳
+controversial | /ˌkɑːn.trəˈvɝː.ʃəl/ | adj. | gây tranh cãi | It's a controversial decision. | Đó là một quyết định gây tranh cãi. | 🗯️
+neutral | /ˈnuː.trəl/ | adj. | trung lập; trung tính | Switzerland stayed neutral in the war. | Thụy Sĩ giữ thái độ trung lập trong chiến tranh. | ⚪
+@lesson Styles | Phong cách
+abstract | /ˈæb.strækt/ | adj. | trừu tượng | I don't understand abstract art. | Tôi không hiểu nghệ thuật trừu tượng. | 🌀
+conventional | /kənˈven.ʃən.əl/ | adj. | thông thường, truyền thống | They had a conventional wedding. | Họ tổ chức một đám cưới theo kiểu truyền thống. | 💒
+contemporary | /kənˈtem.pə.rer.i/ | adj. | đương đại | The museum shows contemporary art. | Bảo tàng trưng bày nghệ thuật đương đại. | 🖼️
+sophisticated | /səˈfɪs.tə.keɪ.tɪd/ | adj. | tinh vi; sành điệu | This is a very sophisticated machine. | Đây là một cỗ máy rất tinh vi. | 🤖
+dynamic | /daɪˈnæm.ɪk/ | adj. | năng động | We need a dynamic young manager. | Chúng tôi cần một quản lý trẻ năng động. | ⚡
+flexible | /ˈflek.sə.bəl/ | adj. | linh hoạt; dẻo | My working hours are flexible. | Giờ làm việc của tôi linh hoạt. | 🤸
+stable | /ˈsteɪ.bəl/ | adj. | ổn định | She wants a stable job. | Cô ấy muốn có một công việc ổn định. | 🧱
+steady | /ˈsted.i/ | adj. | đều đặn; vững | Prices have been steady this year. | Năm nay giá cả ổn định. | 📊
+@lesson Same or different | Giống hay khác
+identical | /aɪˈden.tɪ.kəl/ | adj. | giống hệt | The twins look identical. | Hai đứa sinh đôi trông giống hệt nhau. | 👯
+distinct | /dɪˈstɪŋkt/ | adj. | khác biệt; rõ ràng | There are three distinct groups. | Có ba nhóm khác biệt rõ rệt. | 🔺
+diverse | /dɪˈvɝːs/ | adj. | đa dạng | Vietnam has a diverse culture. | Việt Nam có nền văn hóa đa dạng. | 🌈
+mixed | /mɪkst/ | adj. | lẫn lộn; hỗn hợp | I have mixed feelings about moving. | Tôi có cảm xúc lẫn lộn về việc chuyển nhà. | 🔀
+matching | /ˈmætʃ.ɪŋ/ | adj. | hợp nhau, đồng bộ | She wore a matching hat and bag. | Cô ấy đội mũ và đeo túi đồng bộ. | 👜
+parallel | /ˈper.ə.lel/ | adj. | song song | Draw two parallel lines. | Vẽ hai đường thẳng song song. | 〰️
+equivalent | /ɪˈkwɪv.əl.ənt/ | adj., n. | tương đương | One US dollar is equivalent to about 25,000 dong. | Một đô la Mỹ tương đương khoảng 25.000 đồng. | 💱
+comparative | /kəmˈper.ə.tɪv/ | adj. | so sánh | "Bigger" is the comparative form of "big". | "Bigger" là dạng so sánh hơn của "big". | 📏
+@lesson How often | Bao lâu một lần
+annual | /ˈæn.ju.əl/ | adj. | hằng năm | The school has an annual sports day. | Trường có ngày hội thể thao hằng năm. | 📅
+monthly | /ˈmʌnθ.li/ | adj., adv. | hằng tháng | What is your monthly rent? | Tiền thuê nhà hằng tháng của bạn là bao nhiêu? | 🗓️
+weekly | /ˈwiːk.li/ | adj., adv. | hằng tuần | We have a weekly meeting on Monday. | Chúng tôi họp hằng tuần vào thứ Hai. | 📆
+overnight | /ˌoʊ.vɚˈnaɪt/ | adj., adv. | qua đêm; chỉ sau một đêm | We took an overnight train to Sa Pa. | Chúng tôi đi tàu đêm lên Sa Pa. | 🌙
+permanent | /ˈpɝː.mə.nənt/ | adj. | lâu dài, vĩnh viễn | She is looking for a permanent job. | Cô ấy đang tìm một công việc lâu dài. | ♾️
+temporary | /ˈtem.pə.rer.i/ | adj. | tạm thời | This is only a temporary solution. | Đây chỉ là giải pháp tạm thời. | ⏳
+long-term | /ˌlɑːŋˈtɝːm/ | adj. | dài hạn | What are your long-term plans? | Kế hoạch dài hạn của bạn là gì? | 🔭
+short-term | /ˌʃɔːrtˈtɝːm/ | adj. | ngắn hạn | He has a short-term contract. | Anh ấy có hợp đồng ngắn hạn. | ⏱️
+@lesson Before and after | Trước & sau
+former | /ˈfɔːr.mɚ/ | adj. | cũ, trước đây | He is a former teacher. | Ông ấy từng là giáo viên. | ⏪
+prior | /praɪr/ | adj. | trước | No prior experience is needed. | Không cần kinh nghiệm trước đó. | ⏮️
+initial | /ɪˈnɪʃ.əl/ | adj. | ban đầu | My initial reaction was surprise. | Phản ứng ban đầu của tôi là ngạc nhiên. | 1️⃣
+subsequent | /ˈsʌb.sɪ.kwənt/ | adj. | tiếp theo, sau đó | The book and its subsequent film were very popular. | Cuốn sách và bộ phim làm sau đó đều rất nổi tiếng. | ⏭️
+ongoing | /ˈɑːn.ɡoʊ.ɪŋ/ | adj. | đang diễn ra | The investigation is ongoing. | Cuộc điều tra vẫn đang tiếp diễn. | 🔄
+instant | /ˈɪn.stənt/ | adj., n. | ngay lập tức; ăn liền | I had instant noodles for lunch. | Bữa trưa tôi ăn mì ăn liền. | 🍜
+rapid | /ˈræp.ɪd/ | adj. | nhanh chóng | The city has seen rapid growth. | Thành phố phát triển nhanh chóng. | ⚡
+frequent | /ˈfriː.kwənt/ | adj. | thường xuyên | There are frequent buses to the airport. | Có xe buýt thường xuyên ra sân bay. | 🚌
+@lesson Character and values | Phẩm chất & giá trị
+decent | /ˈdiː.sənt/ | adj. | tử tế; khá tốt | He is a decent man. | Ông ấy là người tử tế. | 🙂
+moral | /ˈmɔːr.əl/ | adj., n. | (thuộc) đạo đức; bài học | What is the moral of the story? | Bài học rút ra từ câu chuyện là gì? | 📖
+ethical | /ˈeθ.ɪ.kəl/ | adj. | có đạo đức | Is it ethical to test products on animals? | Thử nghiệm sản phẩm trên động vật có đạo đức không? | 🐇
+deliberate | /dɪˈlɪb.ɚ.ət/ | adj. | cố ý | It was a deliberate mistake. | Đó là một lỗi cố ý. | 🎯
+intended | /ɪnˈten.dɪd/ | adj. | dự định, nhằm cho | The book is intended for young children. | Cuốn sách dành cho trẻ nhỏ. | 👶
+willing | /ˈwɪl.ɪŋ/ | adj. | sẵn lòng | Are you willing to help? | Bạn có sẵn lòng giúp không? | 🙋
+capable | /ˈkeɪ.pə.bəl/ | adj. | có khả năng | She is capable of doing better. | Cô ấy có khả năng làm tốt hơn. | 💪
+fond | /fɑːnd/ | adj. | thích, quý mến | I'm very fond of my grandmother. | Tôi rất quý bà tôi. | 💗
+@lesson Places and groups | Nơi chốn & nhóm
+domestic | /dəˈmes.tɪk/ | adj. | trong nước; (thuộc) gia đình | We took a domestic flight to Da Nang. | Chúng tôi đi chuyến bay nội địa đến Đà Nẵng. | 🛫
+regional | /ˈriː.dʒən.əl/ | adj. | (thuộc) vùng | Each area has its own regional food. | Mỗi vùng có món ăn đặc trưng riêng. | 🗺️
+internal | /ɪnˈtɝː.nəl/ | adj. | bên trong, nội bộ | This is an internal company meeting. | Đây là cuộc họp nội bộ công ty. | 🏢
+external | /ɪkˈstɝː.nəl/ | adj. | bên ngoài | The cream is for external use only. | Kem chỉ dùng bôi ngoài da. | 🧴
+distant | /ˈdɪs.tənt/ | adj. | xa xôi | He is a distant relative. | Anh ấy là họ hàng xa. | 🔭
+so-called | /ˌsoʊˈkɑːld/ | adj. | cái gọi là | Her so-called friends left her alone. | Những người được gọi là bạn đã bỏ mặc cô ấy. | 🙄
+dependent | /dɪˈpen.dənt/ | adj. | phụ thuộc | Young children are dependent on their parents. | Trẻ nhỏ phụ thuộc vào cha mẹ. | 👶
+voluntary | /ˈvɑː.lən.ter.i/ | adj. | tình nguyện, tự nguyện | She does voluntary work at the hospital. | Cô ấy làm tình nguyện ở bệnh viện. | 🙌
+@lesson More describing words (1) | Thêm tính từ (1)
+balanced | /ˈbæl.ənst/ | adj. | cân bằng | Eat a balanced diet. | Hãy ăn uống cân bằng. | ⚖️
+beneficial | /ˌben.əˈfɪʃ.əl/ | adj. | có lợi | Exercise is beneficial to health. | Tập thể dục có lợi cho sức khỏe. | 💚
+bound | /baʊnd/ | adj. | chắc chắn (sẽ) | It's bound to rain this afternoon. | Chiều nay chắc chắn sẽ mưa. | 🌧️
+brief | /briːf/ | adj. | ngắn gọn | Please keep your answer brief. | Hãy trả lời ngắn gọn. | ✂️
+casual | /ˈkæʒ.u.əl/ | adj. | thường ngày, thoải mái | I prefer casual clothes. | Tôi thích quần áo thường ngày. | 👕
+comprehensive | /ˌkɑːm.prəˈhen.sɪv/ | adj. | toàn diện | This is a comprehensive guide to Hanoi. | Đây là cuốn hướng dẫn toàn diện về Hà Nội. | 📘
+consistent | /kənˈsɪs.tənt/ | adj. | nhất quán, đều đặn | Be consistent when you study. | Hãy học đều đặn. | 📆
+constant | /ˈkɑːn.stənt/ | adj. | liên tục, không đổi | The constant noise kept me awake. | Tiếng ồn liên tục làm tôi không ngủ được. | 🔊
+@lesson More describing words (2) | Thêm tính từ (2)
+efficient | /ɪˈfɪʃ.ənt/ | adj. | hiệu quả | This is an efficient way to learn words. | Đây là cách học từ hiệu quả. | ⚙️
+detailed | /ˈdiː.teɪld/ | adj. | chi tiết | He gave a detailed description of the man. | Anh ấy mô tả chi tiết về người đàn ông. | 🔍
+thorough | /ˈθɝː.oʊ/ | adj. | kỹ lưỡng | The doctor gave me a thorough check-up. | Bác sĩ khám kỹ lưỡng cho tôi. | 🩺
+strict | /strɪkt/ | adj. | nghiêm khắc | My teacher is very strict. | Thầy giáo tôi rất nghiêm khắc. | 📏
+pure | /pjʊr/ | adj. | tinh khiết, nguyên chất | This shirt is pure cotton. | Chiếc áo này là cotton nguyên chất. | 💧
+raw | /rɑː/ | adj. | sống, chưa nấu | Some people eat raw fish. | Một số người ăn cá sống. | 🍣
+random | /ˈræn.dəm/ | adj. | ngẫu nhiên | The winners are chosen at random. | Người thắng được chọn ngẫu nhiên. | 🎲
+precious | /ˈpreʃ.əs/ | adj. | quý giá | Time with family is precious. | Thời gian bên gia đình rất quý giá. | 💎
+@lesson More describing words (3) | Thêm tính từ (3)
+fortunate | /ˈfɔːr.tʃən.ət/ | adj. | may mắn | We are fortunate to have such good neighbours. | Chúng tôi may mắn có những người hàng xóm tốt như vậy. | 🍀
+fortune | /ˈfɔːr.tʃən/ | n. | vận may; gia tài | He made a fortune selling coffee. | Ông ấy làm giàu nhờ bán cà phê. | 💰
+grand | /ɡrænd/ | adj. | lớn, hoành tráng | The hotel has a grand entrance. | Khách sạn có lối vào hoành tráng. | 🏛️
+spare | /sper/ | adj. | rảnh; dự phòng | What do you do in your spare time? | Lúc rảnh bạn làm gì? | ⏳
+super | /ˈsuː.pɚ/ | adj., adv. | cực kỳ, tuyệt | The new café is super cool. | Quán cà phê mới cực kỳ chất. | 😎
+visual | /ˈvɪʒ.u.əl/ | adj. | (thuộc) thị giác, hình ảnh | Some people are visual learners. | Một số người học tốt qua hình ảnh. | 👀
+unexpected | /ˌʌn.ɪkˈspek.tɪd/ | adj. | bất ngờ | We had an unexpected visitor. | Chúng tôi có một vị khách bất ngờ. | 🎁

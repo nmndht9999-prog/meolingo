@@ -1,0 +1,117 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 6: giáo dục, tư duy, giao tiếp)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-education | Education | Giáo dục | 🎓 | 14A3B8
+@lesson At school | Ở trường
+curriculum | /kəˈrɪk.jə.ləm/ | n. | chương trình học | English is part of the school curriculum. | Tiếng Anh nằm trong chương trình học ở trường. | 📚
+textbook | /ˈtekst.bʊk/ | n. | sách giáo khoa | Open your textbook at page twenty. | Mở sách giáo khoa trang hai mươi. | 📕
+pupil | /ˈpjuː.pəl/ | n. | học sinh; con ngươi | There are forty pupils in my class. | Lớp tôi có bốn mươi học sinh. | 🧒
+notebook | /ˈnoʊt.bʊk/ | n. | quyển vở, sổ tay | Write the new words in your notebook. | Ghi từ mới vào vở. | 📓
+ink | /ɪŋk/ | n. | mực | Please write in blue ink. | Vui lòng viết bằng mực xanh. | 🖋️
+marker | /ˈmɑːr.kɚ/ | n. | bút dạ | The teacher writes on the board with a marker. | Cô giáo viết lên bảng bằng bút dạ. | 🖊️
+compulsory | /kəmˈpʌl.sɚ.i/ | adj. | bắt buộc | Maths is a compulsory subject. | Toán là môn bắt buộc. | ❗
+elementary | /ˌel.əˈmen.tɚ.i/ | adj. | sơ cấp, cơ bản | This book is for elementary learners. | Cuốn sách này dành cho người học trình độ sơ cấp. | 🔤
+@lesson Higher education | Giáo dục đại học
+scholar | /ˈskɑː.lɚ/ | n. | học giả | He is a famous scholar of Vietnamese history. | Ông ấy là một học giả nổi tiếng về lịch sử Việt Nam. | 🧑‍🎓
+scholarship | /ˈskɑː.lɚ.ʃɪp/ | n. | học bổng | She won a scholarship to study in Australia. | Cô ấy giành học bổng du học Úc. | 🏅
+thesis | /ˈθiː.sɪs/ | n. | luận văn, luận án | He is writing his master's thesis. | Anh ấy đang viết luận văn thạc sĩ. | 📑
+institute | /ˈɪn.stə.tuːt/ | n. | viện | She works at a research institute. | Cô ấy làm việc ở một viện nghiên cứu. | 🏛️
+institution | /ˌɪn.stəˈtuː.ʃən/ | n. | tổ chức, cơ sở | Universities are important institutions. | Các trường đại học là những cơ sở quan trọng. | 🏫
+intellectual | /ˌɪn.təlˈek.tʃu.əl/ | adj., n. | (thuộc) trí tuệ; trí thức | Chess is an intellectual game. | Cờ vua là một trò chơi trí tuệ. | ♟️
+discipline | /ˈdɪs.ə.plɪn/ | n. | kỷ luật; môn học | Learning a language needs discipline. | Học ngôn ngữ cần có kỷ luật. | 📏
+certificate | /sɚˈtɪf.ɪ.kət/ | n. | giấy chứng nhận | You will get a certificate at the end of the course. | Cuối khóa bạn sẽ nhận được chứng chỉ. | 📜
+@lesson Tests and assessment | Kiểm tra & đánh giá
+examination | /ɪɡˌzæm.əˈneɪ.ʃən/ | n. | kỳ thi; sự kiểm tra | The final examination is in June. | Kỳ thi cuối kỳ vào tháng Sáu. | 📝
+assessment | /əˈses.mənt/ | n. | sự đánh giá | Teachers use many kinds of assessment. | Giáo viên dùng nhiều hình thức đánh giá. | 📋
+assess | /əˈses/ | v. | đánh giá | The test will assess your speaking skills. | Bài kiểm tra sẽ đánh giá kỹ năng nói của bạn. | 🔎
+evaluate | /ɪˈvæl.ju.eɪt/ | v. | đánh giá, ước lượng | We need to evaluate the results carefully. | Chúng ta cần đánh giá kết quả cẩn thận. | ⚖️
+evaluation | /ɪˌvæl.juˈeɪ.ʃən/ | n. | sự đánh giá | Students fill in a course evaluation at the end. | Cuối khóa học sinh điền phiếu đánh giá khóa học. | 🗒️
+questionnaire | /ˌkwes.tʃəˈner/ | n. | bảng câu hỏi | Please fill in this questionnaire. | Vui lòng điền vào bảng câu hỏi này. | 📄
+criterion | /kraɪˈtɪr.i.ən/ | n. | tiêu chí | Price is not the only criterion. | Giá cả không phải là tiêu chí duy nhất. | ✅
+revision | /rɪˈvɪʒ.ən/ | n. | việc ôn tập; sự sửa đổi | I'm doing revision for my exams. | Tôi đang ôn thi. | 📚
+
+@topic b2-thinking | Thinking | Tư duy | 🧠 | 8E44AD
+@lesson Ideas | Ý niệm
+concept | /ˈkɑːn.sept/ | n. | khái niệm | The concept of time is hard to explain to children. | Khái niệm thời gian khó giải thích cho trẻ em. | 💡
+notion | /ˈnoʊ.ʃən/ | n. | ý niệm, quan niệm | I have no notion of what he means. | Tôi chẳng hiểu anh ta muốn nói gì. | 💭
+principle | /ˈprɪn.sə.pəl/ | n. | nguyên tắc | It's against my principles to lie. | Nói dối là trái với nguyên tắc của tôi. | 📐
+philosophy | /fɪˈlɑː.sə.fi/ | n. | triết học; triết lý | My philosophy is to enjoy every day. | Triết lý của tôi là tận hưởng mỗi ngày. | 🏺
+perspective | /pɚˈspek.tɪv/ | n. | góc nhìn, quan điểm | Travel gives you a new perspective on life. | Du lịch cho bạn góc nhìn mới về cuộc sống. | 🔭
+aspect | /ˈæs.pekt/ | n. | khía cạnh | We discussed every aspect of the plan. | Chúng tôi thảo luận mọi khía cạnh của kế hoạch. | 🔷
+characteristic | /ˌker.ək.təˈrɪs.tɪk/ | n., adj. | đặc điểm; đặc trưng | Kindness is her best characteristic. | Tốt bụng là đặc điểm tốt nhất của cô ấy. | 🧬
+trait | /treɪt/ | n. | nét tính cách | Honesty is an important trait. | Trung thực là một đức tính quan trọng. | 🧩
+@lesson Reasoning | Suy luận
+assume | /əˈsuːm/ | v. | cho rằng, giả định | I assume you have already eaten. | Tôi đoán là bạn ăn rồi. | 🤔
+assumption | /əˈsʌmp.ʃən/ | n. | sự giả định | Don't make assumptions about people. | Đừng vội đánh giá người khác. | ❔
+infer | /ɪnˈfɝː/ | v. | suy ra | What can you infer from the text? | Bạn có thể suy ra điều gì từ đoạn văn? | 🔍
+imply | /ɪmˈplaɪ/ | v. | ngụ ý | Are you trying to imply that I'm lazy? | Bạn đang ngụ ý tôi lười à? | 😏
+implication | /ˌɪm.pləˈkeɪ.ʃən/ | n. | hệ quả; hàm ý | Think about the implications of your decision. | Hãy nghĩ đến hệ quả của quyết định. | 🔗
+interpret | /ɪnˈtɝː.prət/ | v. | giải thích, hiểu; phiên dịch | How do you interpret this poem? | Bạn hiểu bài thơ này thế nào? | 🗣️
+interpretation | /ɪnˌtɝː.prəˈteɪ.ʃən/ | n. | sự diễn giải | There are different interpretations of the dream. | Giấc mơ có nhiều cách diễn giải khác nhau. | 🎭
+reckon | /ˈrek.ən/ | v. | nghĩ, cho là | I reckon it will rain later. | Tôi nghĩ lát nữa trời sẽ mưa. | 🌦️
+@lesson The mind | Tâm trí
+perceive | /pɚˈsiːv/ | v. | nhận thức, cảm nhận | Dogs perceive colours differently from humans. | Chó cảm nhận màu sắc khác với con người. | 👁️
+perception | /pɚˈsep.ʃən/ | n. | nhận thức, cách nhìn | The film changed my perception of war. | Bộ phim thay đổi cách nhìn của tôi về chiến tranh. | 🧿
+conscious | /ˈkɑːn.ʃəs/ | adj. | tỉnh táo; có ý thức | She is very conscious of her health. | Cô ấy rất có ý thức về sức khỏe. | 🧘
+unconscious | /ʌnˈkɑːn.ʃəs/ | adj. | bất tỉnh; vô thức | He was unconscious after the accident. | Anh ấy bất tỉnh sau vụ tai nạn. | 😵
+imagination | /ɪˌmædʒ.əˈneɪ.ʃən/ | n. | trí tưởng tượng | Children have a wonderful imagination. | Trẻ em có trí tưởng tượng tuyệt vời. | 🌈
+insight | /ˈɪn.saɪt/ | n. | sự hiểu biết sâu sắc | The book gives an insight into village life. | Cuốn sách cho thấy cái nhìn sâu sắc về cuộc sống làng quê. | 💡
+illusion | /ɪˈluː.ʒən/ | n. | ảo ảnh, ảo tưởng | The mirror gives the illusion of a bigger room. | Tấm gương tạo cảm giác căn phòng rộng hơn. | 🪞
+recall | /rɪˈkɑːl/ | v. | nhớ lại | I can't recall his name. | Tôi không nhớ ra tên anh ấy. | 🧠
+@lesson Guessing and numbers | Phỏng đoán & tính toán
+speculate | /ˈspek.jə.leɪt/ | v. | suy đoán | It's too early to speculate about the result. | Còn quá sớm để đoán kết quả. | 🔮
+speculation | /ˌspek.jəˈleɪ.ʃən/ | n. | sự suy đoán | There is a lot of speculation about the new phone. | Có nhiều đồn đoán về chiếc điện thoại mới. | 💬
+anticipate | /ænˈtɪs.ə.peɪt/ | v. | đoán trước, lường trước | We didn't anticipate so much traffic. | Chúng tôi không lường trước được tắc đường đến vậy. | 🚦
+estimate | /ˈes.tə.meɪt/ | v., n. | ước tính; sự ước tính | Can you estimate how long it will take? | Bạn ước tính được sẽ mất bao lâu không? | ≈
+calculate | /ˈkæl.kjə.leɪt/ | v. | tính toán | Calculate the total cost. | Tính tổng chi phí. | 🧮
+predictable | /prɪˈdɪk.tə.bəl/ | adj. | có thể đoán trước | The end of the film was very predictable. | Đoạn kết bộ phim quá dễ đoán. | 🥱
+probability | /ˌprɑː.bəˈbɪl.ə.ti/ | n. | xác suất, khả năng | What is the probability of rain tomorrow? | Khả năng mai mưa là bao nhiêu? | 🎲
+probable | /ˈprɑː.bə.bəl/ | adj. | có khả năng xảy ra | It's probable that the flight will be late. | Nhiều khả năng chuyến bay sẽ bị trễ. | 🛫
+@lesson Being sure | Chắc chắn
+certainty | /ˈsɝː.tən.ti/ | n. | sự chắc chắn | I can't say with certainty that he will come. | Tôi không dám chắc anh ấy sẽ đến. | ✔️
+uncertainty | /ʌnˈsɝː.tən.ti/ | n. | sự không chắc chắn | There is a lot of uncertainty about the future. | Tương lai còn nhiều điều bất định. | ❓
+logical | /ˈlɑː.dʒɪ.kəl/ | adj. | hợp lý, logic | That's a logical answer. | Đó là một câu trả lời hợp lý. | 🧩
+regard | /rɪˈɡɑːrd/ | v., n. | coi như; sự quan tâm | I regard her as my best friend. | Tôi coi cô ấy là bạn thân nhất. | 🤝
+consideration | /kənˌsɪd.əˈreɪ.ʃən/ | n. | sự cân nhắc; sự chu đáo | After careful consideration, we chose the red one. | Sau khi cân nhắc kỹ, chúng tôi chọn cái màu đỏ. | ⚖️
+recognition | /ˌrek.əɡˈnɪʃ.ən/ | n. | sự công nhận; sự nhận ra | She got recognition for her hard work. | Cô ấy được ghi nhận vì sự chăm chỉ. | 🏅
+objective | /əbˈdʒek.tɪv/ | n., adj. | mục tiêu; khách quan | Our main objective is to finish by June. | Mục tiêu chính của chúng tôi là xong trước tháng Sáu. | 🎯
+viewpoint | /ˈvjuː.pɔɪnt/ | n. | quan điểm; điểm ngắm cảnh | Try to see it from my viewpoint. | Hãy thử nhìn từ quan điểm của tôi. | 👓
+
+@topic b2-communication | Communication | Giao tiếp | 💬 | 00897B
+@lesson Saying things | Phát biểu
+acknowledge | /əkˈnɑː.lɪdʒ/ | v. | thừa nhận; báo đã nhận | He refused to acknowledge his mistake. | Anh ta không chịu thừa nhận lỗi. | 🙋
+clarify | /ˈkler.ə.faɪ/ | v. | làm rõ | Could you clarify what you mean? | Bạn có thể làm rõ ý bạn không? | 🔍
+convey | /kənˈveɪ/ | v. | truyền đạt | Pictures can convey feelings better than words. | Tranh ảnh có thể truyền tải cảm xúc tốt hơn lời nói. | 📤
+declare | /dɪˈkler/ | v. | tuyên bố; khai báo | Do you have anything to declare at customs? | Bạn có gì cần khai báo hải quan không? | 📢
+deny | /dɪˈnaɪ/ | v. | chối, phủ nhận | He continues to deny that he took the money. | Anh ta tiếp tục chối là không lấy tiền. | 🙅
+emphasize | /ˈem.fə.saɪz/ | v. | nhấn mạnh | The teacher likes to emphasize the importance of reading. | Cô giáo hay nhấn mạnh tầm quan trọng của việc đọc. | ❗
+emphasis | /ˈem.fə.sɪs/ | n. | sự nhấn mạnh | The school puts emphasis on speaking skills. | Trường chú trọng kỹ năng nói. | 🔊
+remark | /rɪˈmɑːrk/ | n., v. | lời nhận xét; nhận xét | He made a rude remark about her hair. | Anh ta có một nhận xét bất lịch sự về tóc cô ấy. | 💬
+@lesson Asking and suggesting | Yêu cầu & đề xuất
+inform | /ɪnˈfɔːrm/ | v. | thông báo | Please inform us if you can't come. | Vui lòng báo cho chúng tôi nếu bạn không đến được. | 📩
+insist | /ɪnˈsɪst/ | v. | khăng khăng, nài nỉ | My mother always insists that we eat breakfast. | Mẹ tôi luôn bắt chúng tôi phải ăn sáng. | ☝️
+urge | /ɝːdʒ/ | v., n. | thúc giục; sự thôi thúc | Doctors urge people to stop smoking. | Bác sĩ khuyên mọi người bỏ thuốc lá. | 📣
+appeal | /əˈpiːl/ | n., v. | lời kêu gọi; hấp dẫn | The police made an appeal for information. | Cảnh sát kêu gọi cung cấp thông tin. | 🙏
+propose | /prəˈpoʊz/ | v. | đề xuất; cầu hôn | I propose that we meet on Monday. | Tôi đề xuất chúng ta gặp nhau vào thứ Hai. | 💍
+proposal | /prəˈpoʊ.zəl/ | n. | đề xuất; lời cầu hôn | The boss accepted our proposal. | Sếp đã chấp nhận đề xuất của chúng tôi. | 📝
+enquiry | /ɪnˈkwaɪr.i/ | n. | sự hỏi thông tin | We received an enquiry about the price. | Chúng tôi nhận được một câu hỏi về giá. | ❓
+inquiry | /ˈɪŋ.kwɚ.i/ | n. | cuộc điều tra; câu hỏi | There will be an inquiry into the accident. | Sẽ có một cuộc điều tra về vụ tai nạn. | 🔎
+@lesson Responding | Phản hồi
+feedback | /ˈfiːd.bæk/ | n. | ý kiến phản hồi | Thanks for your feedback on the app. | Cảm ơn bạn đã góp ý cho ứng dụng. | 🗨️
+disagreement | /ˌdɪs.əˈɡriː.mənt/ | n. | sự bất đồng | We had a small disagreement about money. | Chúng tôi có chút bất đồng về tiền bạc. | ⚡
+accuse | /əˈkjuːz/ | v. | buộc tội | Don't accuse me of lying! | Đừng buộc tội tôi nói dối! | 👉
+excuse | /ɪkˈskjuːs/ | n. | lời bào chữa, cớ | That's not a good excuse for being late. | Đó không phải là lý do chính đáng cho việc đi muộn. | 🙄
+praise | /preɪz/ | n., v. | lời khen; khen ngợi | The teacher gave him a lot of praise. | Cô giáo khen cậu ấy rất nhiều. | 👏
+approve | /əˈpruːv/ | v. | tán thành; phê duyệt | My parents don't approve of my new hairstyle. | Bố mẹ không ưng kiểu tóc mới của tôi. | ✅
+approval | /əˈpruː.vəl/ | n. | sự chấp thuận | You need your manager's approval. | Bạn cần sự chấp thuận của quản lý. | 👍
+cite | /saɪt/ | v. | trích dẫn, viện dẫn | You must cite the books you used. | Bạn phải dẫn nguồn những cuốn sách đã dùng. | 📚
+@lesson Forms and signs | Giấy tờ & cử chỉ
+gesture | /ˈdʒes.tʃɚ/ | n. | cử chỉ | Sending flowers was a kind gesture. | Gửi hoa là một cử chỉ tử tế. | 👋
+tone | /toʊn/ | n. | giọng điệu; thanh điệu | Vietnamese has six tones. | Tiếng Việt có sáu thanh điệu. | 🎵
+accent | /ˈæk.sent/ | n. | giọng (địa phương) | She speaks English with an American accent. | Cô ấy nói tiếng Anh giọng Mỹ. | 🗣️
+signature | /ˈsɪɡ.nə.tʃɚ/ | n. | chữ ký | Put your signature at the bottom. | Ký tên ở cuối trang. | ✍️
+register | /ˈredʒ.ɪ.stɚ/ | v., n. | đăng ký; sổ đăng ký | You need to register before the course starts. | Bạn cần đăng ký trước khi khóa học bắt đầu. | 📝
+registration | /ˌredʒ.ɪˈstreɪ.ʃən/ | n. | sự đăng ký | Online registration closes on Friday. | Đăng ký trực tuyến đóng vào thứ Sáu. | 🖥️
+submit | /səbˈmɪt/ | v. | nộp | Please submit your homework by Monday. | Vui lòng nộp bài tập trước thứ Hai. | 📤
+index | /ˈɪn.deks/ | n. | bảng mục lục; chỉ số | Look up the word in the index at the back of the book. | Tra từ đó trong bảng tra cứu ở cuối sách. | 🔖

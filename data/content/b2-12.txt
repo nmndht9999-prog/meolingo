@@ -1,0 +1,102 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 12: trạng từ & từ nối)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-adverbs | Adverbs & Linking Words | Trạng từ & từ nối | 🔗 | 2F80ED
+@lesson On purpose or not | Cố ý hay vô tình
+accidentally | /ˌæk.səˈden.təl.i/ | adv. | vô tình | I accidentally deleted the photo. | Tôi vô tình xóa mất tấm ảnh. | 😬
+deliberately | /dɪˈlɪb.ɚ.ət.li/ | adv. | cố ý | He deliberately broke the window. | Cậu ta cố tình làm vỡ cửa kính. | 🎯
+apparently | /əˈper.ənt.li/ | adv. | hình như, nghe nói | Apparently, the shop is closed today. | Nghe nói hôm nay cửa hàng đóng cửa. | 🤷
+hopefully | /ˈhoʊp.fəl.i/ | adv. | hy vọng là | Hopefully, it will be sunny tomorrow. | Hy vọng mai trời nắng. | 🤞
+genuinely | /ˈdʒen.ju.ɪn.li/ | adv. | thật lòng | I'm genuinely happy for you. | Tôi thật lòng mừng cho bạn. | 💖
+openly | /ˈoʊ.pən.li/ | adv. | công khai, cởi mở | We can talk openly about our problems. | Chúng ta có thể nói chuyện cởi mở về vấn đề của mình. | 🗣️
+desperately | /ˈdes.pɚ.ət.li/ | adv. | tuyệt vọng; vô cùng | They desperately need help. | Họ vô cùng cần được giúp đỡ. | 🆘
+somehow | /ˈsʌm.haʊ/ | adv. | bằng cách nào đó | We'll finish it somehow. | Bằng cách nào đó chúng ta sẽ làm xong. | 🌀
+@lesson How much (1) | Mức độ (1)
+altogether | /ˌɑːl.təˈɡeð.ɚ/ | adv. | tổng cộng; hoàn toàn | That's 200,000 dong altogether. | Tổng cộng là 200.000 đồng. | 🧮
+entirely | /ɪnˈtaɪr.li/ | adv. | hoàn toàn | I entirely agree with you. | Tôi hoàn toàn đồng ý với bạn. | 💯
+fully | /ˈfʊl.i/ | adv. | đầy đủ, hoàn toàn | The hotel is fully booked. | Khách sạn đã kín phòng. | 🈵
+partly | /ˈpɑːrt.li/ | adv. | một phần | The accident was partly my fault. | Vụ tai nạn một phần là lỗi của tôi. | 🌗
+largely | /ˈlɑːrdʒ.li/ | adv. | phần lớn | The film is largely about family. | Bộ phim phần lớn nói về gia đình. | 🔷
+greatly | /ˈɡreɪt.li/ | adv. | rất nhiều | Your help is greatly appreciated. | Rất cảm kích sự giúp đỡ của bạn. | 🙏
+considerably | /kənˈsɪd.ɚ.ə.bli/ | adv. | đáng kể | Prices have risen considerably. | Giá cả đã tăng đáng kể. | 📈
+significantly | /sɪɡˈnɪf.ə.kənt.li/ | adv. | đáng kể | My English has improved significantly. | Tiếng Anh của tôi đã tiến bộ đáng kể. | 🚀
+@lesson How much (2) | Mức độ (2)
+somewhat | /ˈsʌm.wɑːt/ | adv. | hơi, phần nào | I was somewhat surprised. | Tôi hơi ngạc nhiên. | 🤏
+relatively | /ˈrel.ə.tɪv.li/ | adv. | tương đối | The test was relatively easy. | Bài kiểm tra tương đối dễ. | ⚖️
+reasonably | /ˈriː.zən.ə.bli/ | adv. | khá; hợp lý | The hotel is reasonably priced. | Khách sạn có giá khá phải chăng. | 💲
+roughly | /ˈrʌf.li/ | adv. | khoảng chừng | The trip takes roughly two hours. | Chuyến đi mất chừng hai tiếng. | ≈
+barely | /ˈber.li/ | adv. | vừa đủ, hầu như không | I could barely see in the dark. | Tôi gần như không nhìn thấy gì trong bóng tối. | 🌑
+terribly | /ˈter.ə.bli/ | adv. | cực kỳ; tồi tệ | I'm terribly sorry. | Tôi vô cùng xin lỗi. | 🙇
+deeply | /ˈdiːp.li/ | adv. | sâu sắc | I was deeply moved by the film. | Tôi xúc động sâu sắc vì bộ phim. | 💧
+truly | /ˈtruː.li/ | adv. | thật sự | I truly believe you can do it. | Tôi thật sự tin bạn làm được. | ✨
+@lesson Speed and change | Tốc độ & thay đổi
+gradually | /ˈɡrædʒ.u.ə.li/ | adv. | dần dần | The weather is gradually getting warmer. | Thời tiết đang ấm dần lên. | 🌡️
+rapidly | /ˈræp.ɪd.li/ | adv. | nhanh chóng | The city is growing rapidly. | Thành phố đang phát triển nhanh chóng. | 🏙️
+steadily | /ˈsted.əl.i/ | adv. | đều đặn, vững vàng | Prices have risen steadily. | Giá cả tăng đều đặn. | 📊
+increasingly | /ɪnˈkriː.sɪŋ.li/ | adv. | ngày càng | English is increasingly important. | Tiếng Anh ngày càng quan trọng. | 📈
+dramatically | /drəˈmæt.ɪ.kli/ | adv. | đột ngột, mạnh mẽ | The number of tourists increased dramatically. | Số du khách tăng vọt. | 🚀
+instantly | /ˈɪn.stənt.li/ | adv. | ngay lập tức | She fell asleep instantly. | Cô ấy ngủ thiếp đi ngay lập tức. | ⚡
+shortly | /ˈʃɔːrt.li/ | adv. | chẳng bao lâu nữa | The plane will land shortly. | Máy bay sắp hạ cánh. | 🛬
+efficiently | /ɪˈfɪʃ.ənt.li/ | adv. | hiệu quả | She works quickly and efficiently. | Cô ấy làm việc nhanh và hiệu quả. | ⚙️
+@lesson Time words | Từ chỉ thời gian
+afterwards | /ˈæf.tɚ.wɚdz/ | adv. | sau đó | We had dinner and went for a walk afterwards. | Chúng tôi ăn tối rồi sau đó đi dạo. | 🚶
+lately | /ˈleɪt.li/ | adv. | gần đây | Have you seen Lan lately? | Gần đây bạn có gặp Lan không? | 🕒
+nowadays | /ˈnaʊ.ə.deɪz/ | adv. | ngày nay | Nowadays, everyone has a smartphone. | Ngày nay ai cũng có điện thoại thông minh. | 📱
+formerly | /ˈfɔːr.mɚ.li/ | adv. | trước đây | Ho Chi Minh City was formerly called Saigon. | TP. Hồ Chí Minh trước đây gọi là Sài Gòn. | 🏙️
+initially | /ɪˈnɪʃ.əl.i/ | adv. | lúc đầu | Initially, I didn't like the city. | Lúc đầu tôi không thích thành phố này. | 1️⃣
+subsequently | /ˈsʌb.sɪ.kwənt.li/ | adv. | sau đó | He was arrested and subsequently sent to prison. | Hắn bị bắt và sau đó bị đưa vào tù. | ⏭️
+ultimately | /ˈʌl.tə.mət.li/ | adv. | rốt cuộc, cuối cùng | Ultimately, it's your decision. | Rốt cuộc thì đó là quyết định của bạn. | 🏁
+sometime | /ˈsʌm.taɪm/ | adv. | lúc nào đó | Let's meet for coffee sometime. | Lúc nào đó mình đi cà phê nhé. | ☕
+@lesson How often and how long | Tần suất & thời hạn
+occasionally | /əˈkeɪ.ʒən.əl.i/ | adv. | thỉnh thoảng | I occasionally eat fast food. | Thỉnh thoảng tôi ăn đồ ăn nhanh. | 🍔
+annually | /ˈæn.ju.ə.li/ | adv. | hằng năm | The festival is held annually. | Lễ hội được tổ chức hằng năm. | 📅
+constantly | /ˈkɑːn.stənt.li/ | adv. | liên tục | He is constantly checking his phone. | Anh ấy liên tục kiểm tra điện thoại. | 🔁
+consistently | /kənˈsɪs.tənt.li/ | adv. | đều đặn, nhất quán | She consistently gets good marks. | Cô ấy luôn đạt điểm tốt. | 📈
+permanently | /ˈpɝː.mə.nənt.li/ | adv. | vĩnh viễn | They moved to Australia permanently. | Họ chuyển hẳn sang Úc sống. | ♾️
+temporarily | /ˌtem.pəˈrer.əl.i/ | adv. | tạm thời | The shop is temporarily closed. | Cửa hàng tạm thời đóng cửa. | 🚧
+newly | /ˈnuː.li/ | adv. | mới (vừa) | They live in a newly built house. | Họ sống trong một ngôi nhà mới xây. | 🏡
+commonly | /ˈkɑː.mən.li/ | adv. | thường, phổ biến | This word is commonly used in English. | Từ này thường được dùng trong tiếng Anh. | 🔤
+@lesson Exactly and carefully | Chính xác & cẩn thận
+accurately | /ˈæk.jɚ.ət.li/ | adv. | một cách chính xác | Copy the numbers accurately. | Chép lại các con số thật chính xác. | 🎯
+precisely | /prɪˈsaɪs.li/ | adv. | chính xác | The train arrived at precisely nine o'clock. | Tàu đến đúng chín giờ. | ⏱️
+accuracy | /ˈæk.jɚ.ə.si/ | n. | độ chính xác | Check the accuracy of your answers. | Kiểm tra độ chính xác của câu trả lời. | ✅
+strictly | /ˈstrɪkt.li/ | adv. | nghiêm ngặt | Smoking is strictly forbidden here. | Ở đây nghiêm cấm hút thuốc. | 🚭
+firmly | /ˈfɝːm.li/ | adv. | chắc chắn, kiên quyết | Hold the rope firmly. | Nắm chặt sợi dây. | 🪢
+closely | /ˈkloʊs.li/ | adv. | chặt chẽ, kỹ | Watch closely and you'll see the trick. | Nhìn kỹ là bạn sẽ thấy mánh khóe. | 👀
+thoroughly | /ˈθɝː.oʊ.li/ | adv. | kỹ lưỡng | Wash the vegetables thoroughly. | Rửa rau thật kỹ. | 🥬
+severely | /səˈvɪr.li/ | adv. | nghiêm trọng | The house was severely damaged in the storm. | Ngôi nhà bị hư hại nặng trong cơn bão. | 🏚️
+@lesson Main points | Ý chính
+basically | /ˈbeɪ.sɪ.kli/ | adv. | về cơ bản | Basically, I agree with you. | Về cơ bản tôi đồng ý với bạn. | 🧱
+essentially | /ɪˈsen.ʃəl.i/ | adv. | về bản chất | The two phones are essentially the same. | Hai chiếc điện thoại về cơ bản là giống nhau. | 🔑
+primarily | /praɪˈmer.əl.i/ | adv. | chủ yếu | The course is primarily for beginners. | Khóa học chủ yếu dành cho người mới bắt đầu. | 🎯
+potentially | /pəˈten.ʃəl.i/ | adv. | có khả năng | This could potentially save a lot of money. | Điều này có thể giúp tiết kiệm nhiều tiền. | 🌱
+literally | /ˈlɪt.ɚ.əl.i/ | adv. | theo nghĩa đen; thật sự | The word literally means "white water". | Từ đó theo nghĩa đen là "nước trắng". | 📖
+briefly | /ˈbriːf.li/ | adv. | ngắn gọn; trong chốc lát | Let me explain briefly. | Để tôi giải thích ngắn gọn. | ✂️
+broadly | /ˈbrɑːd.li/ | adv. | nhìn chung | Broadly speaking, the plan is good. | Nhìn chung, kế hoạch là tốt. | 🌐
+widely | /ˈwaɪd.li/ | adv. | rộng rãi | English is widely spoken in Singapore. | Tiếng Anh được dùng rộng rãi ở Singapore. | 🗣️
+widespread | /ˈwaɪd.spred/ | adj. | lan rộng, phổ biến | There was widespread flooding in the south. | Lũ lụt lan rộng ở miền Nam. | 🌊
+@lesson Adding ideas | Bổ sung ý
+furthermore | /ˌfɝː.ðɚˈmɔːr/ | adv. | hơn nữa | The flat is cheap. Furthermore, it's near my office. | Căn hộ rẻ. Hơn nữa, nó gần văn phòng tôi. | ➕
+moreover | /mɔːrˈoʊ.vɚ/ | adv. | hơn nữa, ngoài ra | The plan is too expensive. Moreover, it takes too long. | Kế hoạch quá tốn kém. Hơn nữa, nó mất quá nhiều thời gian. | ➕
+additionally | /əˈdɪʃ.ən.əl.i/ | adv. | thêm vào đó | Additionally, you will get a free T-shirt. | Thêm vào đó, bạn sẽ được một chiếc áo phông miễn phí. | 🎁
+besides | /bɪˈsaɪdz/ | adv., prep. | ngoài ra; bên cạnh | Besides English, she speaks Japanese. | Ngoài tiếng Anh, cô ấy còn nói tiếng Nhật. | 🗾
+likewise | /ˈlaɪk.waɪz/ | adv. | tương tự như vậy | He went home early, and I did likewise. | Anh ấy về sớm, và tôi cũng làm vậy. | 🔁
+consequently | /ˈkɑːn.sə.kwənt.li/ | adv. | do đó | It rained all day; consequently, the match was cancelled. | Trời mưa cả ngày; do đó trận đấu bị hủy. | ➡️
+hence | /hens/ | adv. | vì thế | The fruit is grown locally, hence the low price. | Trái cây trồng tại chỗ, vì thế giá rẻ. | ∴
+thus | /ðʌs/ | adv. | như vậy, do đó | He didn't study and thus failed the test. | Cậu ấy không học, do đó trượt bài kiểm tra. | 📉
+@lesson Contrast and position | Đối lập & vị trí
+nevertheless | /ˌnev.ɚ.ðəˈles/ | adv. | tuy nhiên | It was raining. Nevertheless, we went out. | Trời mưa. Tuy vậy, chúng tôi vẫn ra ngoài. | ☔
+otherwise | /ˈʌð.ɚ.waɪz/ | adv. | nếu không thì | Hurry up, otherwise we'll miss the bus. | Nhanh lên, không thì lỡ xe buýt mất. | ⏰
+whereas | /werˈæz/ | conj. | trong khi (đối lập) | I like tea, whereas my sister likes coffee. | Tôi thích trà, trong khi chị tôi thích cà phê. | ☕
+whilst | /waɪlst/ | conj. | trong khi | Please wait whilst I check. | Vui lòng chờ trong khi tôi kiểm tra. | ⏳
+beyond | /biˈjɑːnd/ | prep. | vượt quá; bên kia | The village is just beyond the hill. | Ngôi làng ở ngay bên kia ngọn đồi. | ⛰️
+beside | /bɪˈsaɪd/ | prep. | bên cạnh | Come and sit beside me. | Lại ngồi cạnh tôi đi. | 🪑
+aside | /əˈsaɪd/ | adv. | sang một bên | Put some money aside every month. | Mỗi tháng để dành ra một ít tiền. | 🐷
+upon | /əˈpɑːn/ | prep. | trên; ngay khi | Once upon a time, there was a poor farmer. | Ngày xửa ngày xưa, có một người nông dân nghèo. | 📖
+@lesson Little words | Từ nhỏ hữu ích
+wherever | /werˈev.ɚ/ | conj. | bất cứ nơi đâu | Sit wherever you like. | Ngồi chỗ nào bạn thích. | 📍
+whoever | /huːˈev.ɚ/ | pron. | bất cứ ai | Whoever wins will get a prize. | Ai thắng sẽ được nhận giải. | 🏆
+whom | /huːm/ | pron. | người mà (tân ngữ) | To whom should I send the letter? | Tôi nên gửi thư cho ai? | ✉️
+via | /ˈvaɪ.ə/ | prep. | qua, bằng cách | Send me the file via email. | Gửi tệp cho tôi qua email. | 📧
+rid | /rɪd/ | adj. | (get rid of) loại bỏ | I need to get rid of these old clothes. | Tôi cần dọn bỏ đống quần áo cũ này. | 🗑️

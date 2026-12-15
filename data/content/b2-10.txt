@@ -1,0 +1,158 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 10: danh từ trừu tượng & đo lường)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-abstract | Abstract Nouns | Danh từ trừu tượng | 💡 | 8E44AD
+@lesson Situations | Tình huống
+affair | /əˈfer/ | n. | sự việc, công việc | The minister is in charge of foreign affairs. | Bộ trưởng phụ trách công tác đối ngoại. | 🌐
+circumstance | /ˈsɝː.kəm.stæns/ | n. | hoàn cảnh | Under no circumstances should you open this door. | Trong bất cứ hoàn cảnh nào cũng không được mở cửa này. | 🚪
+incident | /ˈɪn.sɪ.dənt/ | n. | sự cố, vụ việc | The police are looking into the incident. | Cảnh sát đang điều tra vụ việc. | 🚓
+coincidence | /koʊˈɪn.sɪ.dəns/ | n. | sự trùng hợp | What a coincidence! We have the same birthday. | Trùng hợp quá! Chúng ta cùng ngày sinh. | 🎂
+scenario | /səˈner.i.oʊ/ | n. | kịch bản, tình huống giả định | In the worst scenario, we will have to cancel the trip. | Trong trường hợp xấu nhất, chúng ta sẽ phải hủy chuyến đi. | 🎬
+instance | /ˈɪn.stəns/ | n. | ví dụ, trường hợp | There are many fruits in Vietnam, for instance mango and durian. | Việt Nam có nhiều loại quả, chẳng hạn xoài và sầu riêng. | 🥭
+prospect | /ˈprɑː.spekt/ | n. | triển vọng, khả năng | The prospect of a long holiday makes me happy. | Viễn cảnh kỳ nghỉ dài làm tôi vui. | 🌅
+outcome | /ˈaʊt.kʌm/ | n. | kết quả | We are waiting for the outcome of the election. | Chúng tôi đang chờ kết quả bầu cử. | 🏁
+@lesson Problems | Trở ngại
+barrier | /ˈber.i.ɚ/ | n. | rào cản; hàng rào | Language can be a barrier when you travel. | Ngôn ngữ có thể là rào cản khi đi du lịch. | 🚧
+obstacle | /ˈɑːb.stə.kəl/ | n. | chướng ngại vật, trở ngại | Fear is the biggest obstacle to success. | Nỗi sợ là trở ngại lớn nhất trên đường thành công. | 🪨
+failure | /ˈfeɪl.jɚ/ | n. | sự thất bại; sự hỏng hóc | Failure is part of learning. | Thất bại là một phần của việc học. | ❌
+fault | /fɑːlt/ | n. | lỗi | It's not your fault. | Đó không phải lỗi của bạn. | 🙅
+weakness | /ˈwiːk.nəs/ | n. | điểm yếu | My biggest weakness is chocolate. | Điểm yếu lớn nhất của tôi là sô-cô-la. | 🍫
+shortage | /ˈʃɔːr.tɪdʒ/ | n. | sự thiếu hụt | There is a shortage of teachers in rural areas. | Vùng nông thôn đang thiếu giáo viên. | 📉
+controversy | /ˈkɑːn.trə.vɝː.si/ | n. | cuộc tranh cãi | The new law caused a lot of controversy. | Luật mới gây ra nhiều tranh cãi. | 🗯️
+confusion | /kənˈfjuː.ʒən/ | n. | sự lộn xộn, nhầm lẫn | There was some confusion about the time of the meeting. | Có chút nhầm lẫn về giờ họp. | 😵‍💫
+@lesson Values | Giá trị
+awareness | /əˈwer.nəs/ | n. | nhận thức | The campaign raises awareness of plastic pollution. | Chiến dịch nâng cao nhận thức về ô nhiễm nhựa. | 📢
+concern | /kənˈsɝːn/ | n., v. | mối lo ngại; liên quan | Air pollution is a growing concern. | Ô nhiễm không khí là mối lo ngại ngày càng tăng. | 😟
+determination | /dɪˌtɝː.məˈneɪ.ʃən/ | n. | sự quyết tâm | She finished the race with great determination. | Cô ấy về đích với quyết tâm cao. | 💪
+honour | /ˈɑː.nɚ/ | n. | niềm vinh dự; danh dự | It's an honour to meet you. | Rất vinh dự được gặp ông. | 🎖️
+wisdom | /ˈwɪz.dəm/ | n. | sự thông thái | Old people have a lot of wisdom. | Người già có nhiều sự từng trải. | 🦉
+goodness | /ˈɡʊd.nəs/ | n. | lòng tốt; chất dinh dưỡng | My goodness, look at the time! | Trời ơi, nhìn đồng hồ kìa! | 😇
+fame | /feɪm/ | n. | danh tiếng | The singer found fame at a young age. | Ca sĩ nổi tiếng từ khi còn trẻ. | 🌟
+reputation | /ˌrep.jəˈteɪ.ʃən/ | n. | danh tiếng, uy tín | The restaurant has a good reputation. | Nhà hàng có tiếng tốt. | 🏅
+@lesson Rules and duties | Quy tắc & bổn phận
+obligation | /ˌɑː.bləˈɡeɪ.ʃən/ | n. | nghĩa vụ | You are under no obligation to buy anything. | Bạn không bắt buộc phải mua gì cả. | 📜
+requirement | /rɪˈkwaɪr.mənt/ | n. | yêu cầu, điều kiện | A good level of English is a requirement for this job. | Tiếng Anh tốt là yêu cầu của công việc này. | ✅
+necessity | /nəˈses.ə.ti/ | n. | sự cần thiết; nhu yếu phẩm | A phone is a necessity these days. | Ngày nay điện thoại là thứ thiết yếu. | 📱
+priority | /praɪˈɔːr.ə.ti/ | n. | sự ưu tiên | My family is my first priority. | Gia đình là ưu tiên hàng đầu của tôi. | 🥇
+norm | /nɔːrm/ | n. | chuẩn mực, điều bình thường | Working from home is now the norm. | Làm việc tại nhà giờ đã thành bình thường. | 🏠
+ethic | /ˈeθ.ɪk/ | n. | đạo đức (nghề nghiệp) | She has a strong work ethic. | Cô ấy có tinh thần làm việc nghiêm túc. | 🧭
+guideline | /ˈɡaɪd.laɪn/ | n. | hướng dẫn, nguyên tắc chỉ đạo | Follow the safety guidelines. | Làm theo hướng dẫn an toàn. | 📘
+procedure | /prəˈsiː.dʒɚ/ | n. | thủ tục, quy trình | What is the procedure for getting a passport? | Thủ tục làm hộ chiếu như thế nào? | 📋
+@lesson Plans | Kế hoạch
+approach | /əˈproʊtʃ/ | n., v. | cách tiếp cận; tiến gần | We need a new approach to the problem. | Chúng ta cần cách tiếp cận mới cho vấn đề. | 🛤️
+scheme | /skiːm/ | n. | kế hoạch, chương trình | The city has a bike-sharing scheme. | Thành phố có chương trình xe đạp công cộng. | 🚲
+framework | /ˈfreɪm.wɝːk/ | n. | khuôn khổ, khung | The law gives a framework for protecting children. | Luật đưa ra khuôn khổ để bảo vệ trẻ em. | 🧱
+outline | /ˈaʊt.laɪn/ | n., v. | dàn ý; phác thảo | Write an outline before you start your essay. | Lập dàn ý trước khi bắt đầu viết bài luận. | 📝
+mission | /ˈmɪʃ.ən/ | n. | nhiệm vụ, sứ mệnh | Their mission is to help homeless children. | Sứ mệnh của họ là giúp đỡ trẻ em vô gia cư. | 🎯
+vision | /ˈvɪʒ.ən/ | n. | tầm nhìn; thị lực | The company has a clear vision for the future. | Công ty có tầm nhìn rõ ràng cho tương lai. | 🔭
+preparation | /ˌprep.əˈreɪ.ʃən/ | n. | sự chuẩn bị | The preparation for Tet starts weeks before. | Việc chuẩn bị đón Tết bắt đầu từ nhiều tuần trước. | 🧧
+completion | /kəmˈpliː.ʃən/ | n. | sự hoàn thành | The bridge is near completion. | Cây cầu sắp hoàn thành. | 🏁
+@lesson Parts of a whole | Thành phần
+component | /kəmˈpoʊ.nənt/ | n. | thành phần, linh kiện | The factory makes components for phones. | Nhà máy sản xuất linh kiện điện thoại. | 🔩
+core | /kɔːr/ | n., adj. | lõi; cốt lõi | Respect is at the core of a good friendship. | Tôn trọng là cốt lõi của một tình bạn tốt. | 🍎
+fragment | /ˈfræɡ.mənt/ | n. | mảnh vỡ | They found fragments of old pottery. | Họ tìm thấy những mảnh gốm cổ. | 🏺
+fraction | /ˈfræk.ʃən/ | n. | phân số; phần nhỏ | The phone costs a fraction of the price in the shop. | Chiếc điện thoại chỉ bằng một phần nhỏ giá ở cửa hàng. | ➗
+portion | /ˈpɔːr.ʃən/ | n. | phần, khẩu phần | The portions in this restaurant are very big. | Khẩu phần ở nhà hàng này rất lớn. | 🍛
+proportion | /prəˈpɔːr.ʃən/ | n. | tỉ lệ | A large proportion of students live at home. | Phần lớn sinh viên sống ở nhà. | 📊
+compound | /ˈkɑːm.paʊnd/ | n. | hợp chất; từ ghép | "Bookshop" is a compound word. | "Bookshop" là một từ ghép. | 🧪
+combination | /ˌkɑːm.bəˈneɪ.ʃən/ | n. | sự kết hợp | Pho is a combination of noodles, beef and herbs. | Phở là sự kết hợp giữa bánh phở, thịt bò và rau thơm. | 🍜
+@lesson Amounts | Số lượng
+maximum | /ˈmæk.sə.məm/ | n., adj. | tối đa | The lift holds a maximum of ten people. | Thang máy chở tối đa mười người. | 🔝
+minimum | /ˈmɪn.ə.məm/ | n., adj. | tối thiểu | You need a minimum of 5.0 in the test. | Bạn cần tối thiểu 5.0 trong bài thi. | 🔻
+sum | /sʌm/ | n. | khoản tiền; tổng | He paid a large sum of money for the car. | Anh ấy trả một khoản tiền lớn cho chiếc xe. | ➕
+volume | /ˈvɑːl.juːm/ | n. | âm lượng; khối lượng; tập (sách) | Turn down the volume, please. | Vặn nhỏ âm lượng giúp tôi. | 🔉
+mass | /mæs/ | n., adj. | khối; số đông | A mass of people waited outside. | Một đám đông chờ bên ngoài. | 👥
+dozen | /ˈdʌz.ən/ | n. | tá (mười hai) | I bought a dozen eggs. | Tôi mua một tá trứng. | 🥚
+trillion | /ˈtrɪl.jən/ | number | nghìn tỉ | The company is worth over a trillion dollars. | Công ty trị giá hơn một nghìn tỉ đô la. | 💰
+scale | /skeɪl/ | n. | quy mô; thang đo; cái cân | On a scale of 1 to 10, how happy are you? | Trên thang điểm 1 đến 10, bạn hạnh phúc ở mức nào? | 📏
+@lesson Measurements | Đo lường
+inch | /ɪntʃ/ | n. | in-sơ (2,54 cm) | The TV screen is 55 inches. | Màn hình TV là 55 inch. | 📺
+litre | /ˈliː.tɚ/ | n. | lít | Drink two litres of water a day. | Uống hai lít nước mỗi ngày. | 💧
+ton | /tʌn/ | n. | tấn; (số) rất nhiều | This bag weighs a ton! | Cái túi này nặng cả tấn! | 🏋️
+tonne | /tʌn/ | n. | tấn (1.000 kg) | The truck can carry ten tonnes. | Chiếc xe tải chở được mười tấn. | 🚛
+margin | /ˈmɑːr.dʒɪn/ | n. | lề; chênh lệch | Write your notes in the margin. | Ghi chú vào lề giấy. | 📄
+depth | /depθ/ | n. | độ sâu | What is the depth of the pool? | Bể bơi sâu bao nhiêu? | 🏊
+extent | /ɪkˈstent/ | n. | mức độ, phạm vi | I agree with you to some extent. | Tôi đồng ý với bạn ở một mức độ nào đó. | 📐
+capacity | /kəˈpæs.ə.ti/ | n. | sức chứa; khả năng | The stadium has a capacity of 40,000 people. | Sân vận động có sức chứa 40.000 người. | 🏟️
+@lesson Time | Thời gian
+era | /ˈɪr.ə/ | n. | thời đại, kỷ nguyên | We live in the digital era. | Chúng ta sống trong thời đại số. | 🕰️
+phase | /feɪz/ | n. | giai đoạn | The first phase of the project is finished. | Giai đoạn đầu của dự án đã xong. | 🌓
+interval | /ˈɪn.tɚ.vəl/ | n. | khoảng thời gian; giờ giải lao | Buses leave at ten-minute intervals. | Xe buýt chạy cách nhau mười phút một chuyến. | ⏱️
+duration | /dʊˈreɪ.ʃən/ | n. | khoảng thời gian (kéo dài) | Please stay seated for the duration of the flight. | Vui lòng ngồi yên trong suốt chuyến bay. | ⌛
+timeline | /ˈtaɪm.laɪn/ | n. | dòng thời gian, tiến độ | The timeline for the project is very short. | Tiến độ của dự án rất gấp. | 📅
+timing | /ˈtaɪ.mɪŋ/ | n. | thời điểm, sự canh giờ | Good timing is important in comedy. | Canh thời điểm tốt rất quan trọng trong hài kịch. | ⏰
+pace | /peɪs/ | n. | tốc độ, nhịp độ | Everyone learns at their own pace. | Mỗi người học theo tốc độ riêng. | 🐢
+frequency | /ˈfriː.kwən.si/ | n. | tần suất; tần số | The frequency of buses is better in the morning. | Buổi sáng xe buýt chạy dày hơn. | 📡
+@lesson Society today | Xã hội ngày nay
+globalization | /ˌɡloʊ.bəl.əˈzeɪ.ʃən/ | n. | toàn cầu hóa | Globalization has changed the way we shop. | Toàn cầu hóa đã thay đổi cách chúng ta mua sắm. | 🌍
+diversity | /dɪˈvɝː.sə.ti/ | n. | sự đa dạng | The city is proud of its cultural diversity. | Thành phố tự hào về sự đa dạng văn hóa. | 🌈
+division | /dɪˈvɪʒ.ən/ | n. | sự phân chia; phép chia; bộ phận | She works in the sales division. | Cô ấy làm ở bộ phận kinh doanh. | ➗
+existence | /ɪɡˈzɪs.təns/ | n. | sự tồn tại | Do you believe in the existence of ghosts? | Bạn có tin ma tồn tại không? | 👻
+presence | /ˈprez.əns/ | n. | sự có mặt | Your presence at the meeting is important. | Sự có mặt của bạn ở cuộc họp rất quan trọng. | 🙋
+popularity | /ˌpɑː.pjəˈler.ə.ti/ | n. | sự phổ biến | The popularity of bubble tea keeps growing. | Trà sữa ngày càng được ưa chuộng. | 🧋
+status | /ˈsteɪ.təs/ | n. | địa vị; tình trạng | Check the status of your order online. | Kiểm tra tình trạng đơn hàng trên mạng. | 📶
+stance | /stæns/ | n. | lập trường | What is your stance on school uniforms? | Lập trường của bạn về đồng phục học sinh là gì? | 🧍
+@lesson Help and creativity | Giúp đỡ & sáng tạo
+assistance | /əˈsɪs.təns/ | n. | sự trợ giúp | Can I be of any assistance? | Tôi có thể giúp gì không? | 🙋‍♂️
+donation | /doʊˈneɪ.ʃən/ | n. | khoản quyên góp | Thank you for your donation. | Cảm ơn khoản quyên góp của bạn. | 💝
+delivery | /dɪˈlɪv.ɚ.i/ | n. | sự giao hàng | Delivery is free for orders over 200,000 dong. | Miễn phí giao hàng cho đơn trên 200.000 đồng. | 🛵
+creation | /kriˈeɪ.ʃən/ | n. | sự tạo ra; tác phẩm | The chef is proud of his new creation. | Đầu bếp tự hào về món mới của mình. | 👨‍🍳
+creativity | /ˌkriː.eɪˈtɪv.ə.ti/ | n. | sự sáng tạo | Art classes help children develop creativity. | Lớp mỹ thuật giúp trẻ phát triển óc sáng tạo. | 🎨
+potential | /pəˈten.ʃəl/ | n., adj. | tiềm năng | She has the potential to be a great singer. | Cô ấy có tiềm năng trở thành ca sĩ giỏi. | 🌱
+expectation | /ˌek.spekˈteɪ.ʃən/ | n. | sự kỳ vọng | The film didn't meet my expectations. | Bộ phim không như kỳ vọng của tôi. | 🎯
+preference | /ˈpref.ɚ.əns/ | n. | sự ưa thích hơn | Do you have a preference for tea or coffee? | Bạn thích trà hay cà phê hơn? | ☕
+@lesson People and creatures | Con người & sinh vật
+chief | /tʃiːf/ | n., adj. | người đứng đầu; chính | He is the chief of police. | Ông ấy là trưởng công an. | 👮
+collector | /kəˈlek.tɚ/ | n. | người sưu tầm | My uncle is a stamp collector. | Chú tôi là người sưu tầm tem. | 📮
+historian | /hɪˈstɔːr.i.ən/ | n. | nhà sử học | The historian wrote a book about Hue. | Nhà sử học viết một cuốn sách về Huế. | 📜
+representative | /ˌrep.rɪˈzen.tə.tɪv/ | n. | người đại diện | A representative from the company will call you. | Đại diện công ty sẽ gọi cho bạn. | 🧑‍💼
+receiver | /rɪˈsiː.vɚ/ | n. | ống nghe; người nhận | She picked up the receiver. | Cô ấy nhấc ống nghe lên. | ☎️
+creature | /ˈkriː.tʃɚ/ | n. | sinh vật | Many strange creatures live in the sea. | Nhiều sinh vật lạ sống dưới biển. | 🐙
+teens | /tiːnz/ | n. | tuổi thiếu niên (13–19) | She started playing guitar in her teens. | Cô ấy bắt đầu chơi guitar từ tuổi thiếu niên. | 🧑‍🎤
+bunch | /bʌntʃ/ | n. | bó, chùm, nải | He bought a bunch of flowers. | Anh ấy mua một bó hoa. | 💐
+@lesson Everyday nouns | Danh từ thường gặp
+clip | /klɪp/ | n. | đoạn phim ngắn; cái kẹp | Watch this funny clip! | Xem đoạn clip vui này đi! | 🎞️
+counter | /ˈkaʊn.tɚ/ | n. | quầy | Pay at the counter. | Thanh toán ở quầy. | 🛒
+craft | /kræft/ | n. | nghề thủ công | Bat Trang village is famous for its pottery craft. | Làng Bát Tràng nổi tiếng với nghề gốm. | 🏺
+cue | /kjuː/ | n. | ám hiệu | When I nod, that's your cue to start. | Khi tôi gật đầu là hiệu cho bạn bắt đầu. | 🎬
+opening | /ˈoʊ.pən.ɪŋ/ | n. | sự khai trương; khe hở | We went to the opening of the new shop. | Chúng tôi đến dự khai trương cửa hàng mới. | 🎀
+passage | /ˈpæs.ɪdʒ/ | n. | đoạn văn; lối đi | Read the passage and answer the questions. | Đọc đoạn văn và trả lời câu hỏi. | 📄
+puzzle | /ˈpʌz.əl/ | n. | câu đố, trò xếp hình | My son loves doing puzzles. | Con trai tôi thích chơi xếp hình. | 🧩
+treasure | /ˈtreʒ.ɚ/ | n. | kho báu | The pirates buried their treasure on the island. | Bọn cướp biển chôn kho báu trên đảo. | 💰
+@lesson Relationships and rights | Quan hệ & quyền lợi
+bias | /ˈbaɪ.əs/ | n. | sự thiên vị | The judge must not show any bias. | Thẩm phán không được thiên vị. | ⚖️
+bond | /bɑːnd/ | n. | mối gắn kết | There is a strong bond between the twins. | Hai anh em sinh đôi gắn bó rất chặt chẽ. | 🔗
+attachment | /əˈtætʃ.mənt/ | n. | tệp đính kèm; sự gắn bó | I sent the photos as an attachment. | Tôi gửi ảnh dưới dạng tệp đính kèm. | 📎
+convenience | /kənˈviːn.jəns/ | n. | sự tiện lợi | Online shopping offers great convenience. | Mua sắm trực tuyến rất tiện lợi. | 🏪
+convention | /kənˈven.ʃən/ | n. | quy ước; hội nghị | It's a convention to shake hands when you meet. | Bắt tay khi gặp nhau là một quy ước. | 🤝
+privacy | /ˈpraɪ.və.si/ | n. | sự riêng tư | Teenagers need their privacy. | Thanh thiếu niên cần sự riêng tư. | 🔒
+proof | /pruːf/ | n. | bằng chứng | Do you have any proof? | Bạn có bằng chứng gì không? | 🧾
+silence | /ˈsaɪ.ləns/ | n. | sự im lặng | We walked home in silence. | Chúng tôi lặng lẽ đi bộ về nhà. | 🤐
+@lesson Events and traces | Sự kiện & dấu vết
+tragedy | /ˈtrædʒ.ə.di/ | n. | bi kịch | The accident was a terrible tragedy. | Vụ tai nạn là một bi kịch khủng khiếp. | 🎭
+trace | /treɪs/ | n., v. | dấu vết; truy tìm | The thief left no trace. | Tên trộm không để lại dấu vết. | 🔍
+spite | /spaɪt/ | n. | (in spite of) mặc dù | We enjoyed the trip in spite of the rain. | Chúng tôi vẫn vui dù trời mưa. | ☔
+stall | /stɑːl/ | n. | quầy hàng, sạp | She runs a noodle stall at the market. | Cô ấy bán một sạp mì ở chợ. | 🍜
+footprint | /ˈfʊt.prɪnt/ | n. | dấu chân | There were footprints in the sand. | Có những dấu chân trên cát. | 👣
+forecast | /ˈfɔːr.kæst/ | n., v. | dự báo | The weather forecast says it will rain. | Dự báo thời tiết nói trời sẽ mưa. | 🌦️
+formation | /fɔːrˈmeɪ.ʃən/ | n. | sự hình thành | The caves show interesting rock formations. | Trong hang có những khối đá hình thành rất thú vị. | 🪨
+flavour | /ˈfleɪ.vɚ/ | n. | hương vị | Which flavour of ice cream do you want? | Bạn muốn kem vị gì? | 🍨
+@lesson Ideas about order | Trình tự & ý nghĩa
+exception | /ɪkˈsep.ʃən/ | n. | ngoại lệ | Everyone was there, with the exception of Nam. | Mọi người đều có mặt, trừ Nam. | 🚫
+indication | /ˌɪn.dəˈkeɪ.ʃən/ | n. | dấu hiệu | There is no indication that it will rain. | Không có dấu hiệu nào cho thấy trời sẽ mưa. | 🚥
+sequence | /ˈsiː.kwəns/ | n. | trình tự, chuỗi | Put the pictures in the right sequence. | Sắp xếp các bức tranh theo đúng trình tự. | 🔢
+significance | /sɪɡˈnɪf.ə.kəns/ | n. | ý nghĩa, tầm quan trọng | Do you know the significance of the red envelope? | Bạn có biết ý nghĩa của bao lì xì đỏ không? | 🧧
+tendency | /ˈten.dən.si/ | n. | xu hướng, khuynh hướng | He has a tendency to talk too much. | Anh ấy có xu hướng nói quá nhiều. | 📈
+terms | /tɝːmz/ | n. | điều khoản; về mặt | In terms of price, this phone is the best. | Về mặt giá cả, điện thoại này tốt nhất. | 📃
+origin | /ˈɔːr.ə.dʒɪn/ | n. | nguồn gốc | What is the origin of this word? | Từ này có nguồn gốc từ đâu? | 🌱
+motion | /ˈmoʊ.ʃən/ | n. | sự chuyển động | Some people feel sick from the motion of the boat. | Một số người bị say vì thuyền lắc lư. | 🌀
+@lesson Ways and methods | Cách thức & phương tiện
+means | /miːnz/ | n. | phương tiện, cách thức | The bicycle is a cheap means of transport. | Xe đạp là phương tiện đi lại rẻ tiền. | 🚲
+mode | /moʊd/ | n. | chế độ; phương thức | Put your phone on silent mode. | Để điện thoại ở chế độ im lặng. | 📴
+making | /ˈmeɪ.kɪŋ/ | n. | việc làm ra, sản xuất | The making of the film took three years. | Việc làm bộ phim mất ba năm. | 🎬
+litter | /ˈlɪt.ɚ/ | n., v. | rác (vứt bừa); xả rác | Please don't drop litter on the beach. | Vui lòng không xả rác trên bãi biển. | 🚯
+destruction | /dɪˈstrʌk.ʃən/ | n. | sự phá hủy | The storm caused great destruction. | Cơn bão gây ra sự tàn phá nặng nề. | 🌪️
+concentration | /ˌkɑːn.sənˈtreɪ.ʃən/ | n. | sự tập trung | Noise affects my concentration. | Tiếng ồn ảnh hưởng đến sự tập trung của tôi. | 🎯
+testing | /ˈtes.tɪŋ/ | n. | việc kiểm tra, thử nghiệm | Testing of the new vaccine will start soon. | Việc thử nghiệm vắc-xin mới sẽ sớm bắt đầu. | 🧪
+usage | /ˈjuː.sɪdʒ/ | n. | cách dùng; mức sử dụng | Check your data usage in the settings. | Kiểm tra lượng dữ liệu đã dùng trong phần cài đặt. | 📊

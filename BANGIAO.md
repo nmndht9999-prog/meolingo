@@ -157,7 +157,10 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 - **Từ vựng B1** (15/12/2026, người nhận bàn giao yêu cầu), có giọng đọc:
   - `data/content/b1-01.txt` … `b1-07.txt`: 691 thẻ, 20 chủ đề, 86 bài;
   - 699/699 mục Oxford B1 đã được dạy (8 từ đã có thẻ từ trước).
-- Tổng: 71 chủ đề, 298 bài, 2.384 thẻ từ.
+- **Từ vựng B2** (15/12/2026), có giọng đọc:
+  - `data/content/b2-01.txt` … `b2-12.txt`: 1.296 thẻ, 33 chủ đề, 162 bài;
+  - 1.298/1.298 mục Oxford B2 đã được dạy (2 từ đã có thẻ từ trước).
+- Tổng: 104 chủ đề, 460 bài, 3.680 thẻ từ.
 
 ### Đang dở
 - Không có việc nào dở dang trong code.
@@ -168,7 +171,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 
 ### Việc tiếp theo (chỉ làm khi chủ dự án bảo)
 - **Nguồn chính thống:** chủ dự án mới yêu cầu từ vựng và chương trình học phải có nguồn sách chính thống. Từ vựng đã theo Oxford 3000/5000. Đề xuất đối chiếu 68 bài ngữ pháp với English Grammar Profile (Cambridge), chưa làm.
-- Từ vựng **B2** (1.300), **C1** (1.297): cùng định dạng file `data/content/b2-XX.txt`…, mỗi bài khoảng 8 từ, chủ đề theo nghĩa. Dùng `vocab_coverage.py` để biết còn thiếu từ nào.
+- Từ vựng **C1** (1.297): cùng định dạng file `data/content/c1-XX.txt`…, mỗi bài khoảng 8 từ, chủ đề theo nghĩa. Dùng `vocab_coverage.py` để biết còn thiếu từ nào.
 - **C2:** Oxford 3000/5000 không có từ C2. Cần chủ dự án chọn nguồn khác (thành ngữ, collocation, từ học thuật…) trước khi làm.
 - Dung lượng: mỗi 800 từ thêm khoảng 1.600 file âm thanh, khoảng 12 MB. IPA hiện khoảng 36 MB, đủ tới C1 sẽ khoảng 85 MB. File trên 30 MB không gửi qua giao diện điện thoại hoặc web của Claude được, chỉ hiện trong ứng dụng desktop.
 
@@ -196,7 +199,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 | "Rút gọn mệnh đề quan hệ" là bài riêng ở B2 | Chủ dự án yêu cầu |
 | Mở hết khóa (`unlockAll = true`) | Để bạn bè trải nghiệm toàn bộ app |
 | Từ nhiều nghĩa gộp vào **một thẻ** | Chủ dự án chọn (15/12/2026) |
-| Dừng sau A2 | Chủ dự án cũ yêu cầu. Chủ dự án mới đã cho làm B1 (15/12/2026); B2–C1 làm sau |
+| Dừng sau A2 | Chủ dự án cũ yêu cầu. Chủ dự án mới đã cho làm B1 và B2 (15/12/2026); C1 làm sau |
 | Từ vựng và chương trình phải có nguồn sách chính thống | Chủ dự án mới yêu cầu (15/12/2026). Giao diện thì chỉ cần dễ nhìn |
 | Video giới thiệu phải quay app thật | Chủ dự án từ chối video dựng từ ảnh mockup |
 

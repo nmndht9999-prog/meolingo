@@ -1,0 +1,139 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 4: nhà nước, xã hội, pháp luật, chiến tranh, đô thị)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-government | Government & History | Nhà nước & lịch sử | 🏛️ | C0392B
+@lesson Democracy | Dân chủ
+democracy | /dɪˈmɑː.krə.si/ | n. | nền dân chủ | In a democracy, people choose their leaders. | Trong nền dân chủ, người dân chọn người lãnh đạo. | 🗳️
+democratic | /ˌdem.əˈkræt.ɪk/ | adj. | dân chủ | Every member has a democratic right to vote. | Mỗi thành viên đều có quyền biểu quyết dân chủ. | ✋
+elect | /iˈlekt/ | v. | bầu chọn | The students will elect a class monitor. | Học sinh sẽ bầu lớp trưởng. | 🙋
+voting | /ˈvoʊ.tɪŋ/ | n. | việc bỏ phiếu | Voting starts at seven in the morning. | Việc bỏ phiếu bắt đầu lúc bảy giờ sáng. | 🗳️
+parliament | /ˈpɑːr.lə.mənt/ | n. | nghị viện, quốc hội | Parliament will discuss the new law. | Quốc hội sẽ thảo luận luật mới. | 🏛️
+minister | /ˈmɪn.ɪ.stɚ/ | n. | bộ trưởng | The Minister of Education visited our school. | Bộ trưởng Bộ Giáo dục đến thăm trường chúng tôi. | 👨‍💼
+mayor | /ˈmeɪ.ɚ/ | n. | thị trưởng | The mayor opened the new bridge. | Thị trưởng cắt băng khánh thành cây cầu mới. | 🎗️
+governor | /ˈɡʌv.ɚ.nɚ/ | n. | thống đốc | The governor of the state gave a speech. | Thống đốc bang có bài phát biểu. | 🧑‍⚖️
+@lesson Running a country | Điều hành đất nước
+govern | /ˈɡʌv.ɚn/ | v. | cai trị, điều hành | Who will govern the country after the election? | Ai sẽ điều hành đất nước sau cuộc bầu cử? | 👑
+federal | /ˈfed.ɚ.əl/ | adj. | (thuộc) liên bang | The USA has a federal government. | Hoa Kỳ có chính phủ liên bang. | 🦅
+regulation | /ˌreɡ.jəˈleɪ.ʃən/ | n. | quy định | There are strict safety regulations in the factory. | Nhà máy có các quy định an toàn nghiêm ngặt. | 📜
+regulate | /ˈreɡ.jə.leɪt/ | v. | điều chỉnh, quản lý | The government wants to regulate online games. | Chính phủ muốn quản lý trò chơi trực tuyến. | 🎛️
+welfare | /ˈwel.fer/ | n. | phúc lợi; sự khỏe mạnh | The school cares about the welfare of its students. | Nhà trường quan tâm đến phúc lợi của học sinh. | 🫶
+citizen | /ˈsɪt.ə.zən/ | n. | công dân | Every citizen has the right to vote. | Mọi công dân đều có quyền bầu cử. | 🧑
+civil | /ˈsɪv.əl/ | adj. | (thuộc) dân sự, công dân | Civil rights are important in every country. | Quyền công dân quan trọng ở mọi quốc gia. | ⚖️
+independence | /ˌɪn.dɪˈpen.dəns/ | n. | sự độc lập | Vietnam celebrates Independence Day on 2 September. | Việt Nam kỷ niệm Ngày Độc lập vào 2 tháng 9. | 🇻🇳
+@lesson History and power | Lịch sử & quyền lực
+empire | /ˈem.paɪr/ | n. | đế chế | The Roman Empire lasted for centuries. | Đế chế La Mã tồn tại hàng thế kỷ. | 🏺
+colony | /ˈkɑː.lə.ni/ | n. | thuộc địa; bầy, đàn | Hong Kong was once a British colony. | Hồng Kông từng là thuộc địa của Anh. | 🚩
+civilization | /ˌsɪv.əl.əˈzeɪ.ʃən/ | n. | nền văn minh | Egypt has one of the oldest civilizations. | Ai Cập có một trong những nền văn minh lâu đời nhất. | 🏛️
+revolution | /ˌrev.əˈluː.ʃən/ | n. | cuộc cách mạng | The internet started a revolution in communication. | Internet đã khởi đầu một cuộc cách mạng về liên lạc. | 🔄
+territory | /ˈter.ə.tɔːr.i/ | n. | lãnh thổ | The islands are part of our territory. | Các hòn đảo là một phần lãnh thổ của chúng ta. | 🗺️
+tribe | /traɪb/ | n. | bộ lạc | The tribe lives deep in the forest. | Bộ lạc sống sâu trong rừng. | 🛖
+lord | /lɔːrd/ | n. | lãnh chúa, chúa tể | The lord lived in a big castle. | Lãnh chúa sống trong một tòa lâu đài lớn. | 🏰
+slave | /sleɪv/ | n. | nô lệ | Many people were taken as slaves in the past. | Trong quá khứ nhiều người bị bắt làm nô lệ. | ⛓️
+
+@topic b2-society | Society | Xã hội | 🫂 | 8E44AD
+@lesson Social problems | Vấn đề xã hội
+homeless | /ˈhoʊm.ləs/ | adj. | vô gia cư | They give food to homeless people. | Họ phát thức ăn cho người vô gia cư. | 🏚️
+housing | /ˈhaʊ.zɪŋ/ | n. | nhà ở | Housing in big cities is very expensive. | Nhà ở tại các thành phố lớn rất đắt. | 🏘️
+refugee | /ˌref.juˈdʒiː/ | n. | người tị nạn | Thousands of refugees left the country. | Hàng nghìn người tị nạn đã rời đất nước. | ⛺
+immigration | /ˌɪm.əˈɡreɪ.ʃən/ | n. | sự nhập cư | Go through immigration at the airport. | Làm thủ tục nhập cảnh ở sân bay. | 🛂
+racism | /ˈreɪ.sɪ.zəm/ | n. | sự phân biệt chủng tộc | There is no place for racism in sport. | Không có chỗ cho phân biệt chủng tộc trong thể thao. | 🚫
+racist | /ˈreɪ.sɪst/ | adj., n. | phân biệt chủng tộc | The player was punished for a racist comment. | Cầu thủ bị phạt vì một bình luận phân biệt chủng tộc. | 🟥
+racial | /ˈreɪ.ʃəl/ | adj. | (thuộc) chủng tộc | The law protects people from racial discrimination. | Luật bảo vệ mọi người khỏi sự phân biệt chủng tộc. | 🤝
+ethnic | /ˈeθ.nɪk/ | adj. | (thuộc) dân tộc | Vietnam has 54 ethnic groups. | Việt Nam có 54 dân tộc. | 🎎
+@lesson Groups and values | Nhóm người & giá trị
+minority | /maɪˈnɔːr.ə.ti/ | n. | thiểu số | Only a minority of students failed. | Chỉ một số ít học sinh bị trượt. | 🔹
+majority | /məˈdʒɔːr.ə.ti/ | n. | đa số | The majority of people voted yes. | Đa số mọi người bỏ phiếu đồng ý. | 🔷
+unity | /ˈjuː.nə.ti/ | n. | sự đoàn kết, thống nhất | The team won because of its unity. | Đội thắng nhờ sự đoàn kết. | 🤝
+unite | /juːˈnaɪt/ | v. | đoàn kết, hợp nhất | Football can unite people from different countries. | Bóng đá có thể gắn kết mọi người từ các nước khác nhau. | ⚽
+freedom | /ˈfriː.dəm/ | n. | sự tự do | Children need some freedom to play. | Trẻ em cần một chút tự do để vui chơi. | 🕊️
+justice | /ˈdʒʌs.tɪs/ | n. | công lý, sự công bằng | The victims want justice. | Các nạn nhân muốn có công lý. | ⚖️
+settler | /ˈset.lɚ/ | n. | người định cư | The first settlers arrived by boat. | Những người định cư đầu tiên đến bằng thuyền. | ⛵
+inhabitant | /ɪnˈhæb.ɪ.tənt/ | n. | cư dân | The island has only 200 inhabitants. | Hòn đảo chỉ có 200 cư dân. | 🏝️
+@lesson Debate | Tranh luận
+debate | /dɪˈbeɪt/ | n., v. | cuộc tranh luận; tranh luận | We had a debate about school uniforms. | Chúng tôi tranh luận về đồng phục học sinh. | 🗣️
+conflict | /ˈkɑːn.flɪkt/ | n. | xung đột | There is a conflict between work and family time. | Có sự xung đột giữa công việc và thời gian cho gia đình. | ⚡
+crisis | /ˈkraɪ.sɪs/ | n. | cuộc khủng hoảng | The country is facing an energy crisis. | Đất nước đang đối mặt với khủng hoảng năng lượng. | 🚨
+oppose | /əˈpoʊz/ | v. | phản đối | Many parents oppose the new rule. | Nhiều phụ huynh phản đối quy định mới. | ✋
+opposition | /ˌɑː.pəˈzɪʃ.ən/ | n. | sự phản đối; phe đối lập | There was strong opposition to the plan. | Kế hoạch gặp sự phản đối mạnh mẽ. | 🙅
+opposed | /əˈpoʊzd/ | adj. | phản đối | I am opposed to hunting. | Tôi phản đối việc săn bắn. | 👎
+conservative | /kənˈsɝː.və.tɪv/ | adj. | bảo thủ | My grandparents have conservative ideas. | Ông bà tôi có tư tưởng bảo thủ. | 🧓
+progressive | /prəˈɡres.ɪv/ | adj. | tiến bộ; tăng dần | The city has progressive ideas about transport. | Thành phố có ý tưởng tiến bộ về giao thông. | ➡️
+@lesson Protest and danger | Biểu tình & đe dọa
+protester | /prəˈtes.tɚ/ | n. | người biểu tình | Protesters filled the square. | Người biểu tình lấp đầy quảng trường. | 🪧
+demonstration | /ˌdem.ənˈstreɪ.ʃən/ | n. | cuộc biểu tình; sự trình diễn | The chef gave a cooking demonstration. | Đầu bếp trình diễn cách nấu ăn. | 👨‍🍳
+demonstrate | /ˈdem.ən.streɪt/ | v. | chứng minh; trình diễn | Let me demonstrate how the machine works. | Để tôi trình diễn cách máy hoạt động. | 🧑‍🏫
+scandal | /ˈskæn.dəl/ | n. | vụ bê bối | The scandal was in all the newspapers. | Vụ bê bối xuất hiện trên khắp các mặt báo. | 📰
+conspiracy | /kənˈspɪr.ə.si/ | n. | âm mưu | Some people believe in conspiracy theories. | Một số người tin vào thuyết âm mưu. | 🕵️
+threat | /θret/ | n. | mối đe dọa | Plastic is a threat to sea animals. | Nhựa là mối đe dọa với sinh vật biển. | ⚠️
+threaten | /ˈθret.ən/ | v. | đe dọa | Rising sea levels threaten many coastal cities. | Mực nước biển dâng đe dọa nhiều thành phố ven biển. | 🌊
+terror | /ˈter.ɚ/ | n. | sự kinh hoàng | The children ran away in terror. | Bọn trẻ kinh hoàng bỏ chạy. | 😱
+
+@topic b2-law | Crime & Justice | Tội phạm & công lý | ⚖️ | 455A64
+@lesson Crimes | Tội phạm
+theft | /θeft/ | n. | vụ trộm | Car theft is common in this area. | Trộm ô tô xảy ra nhiều ở khu vực này. | 🚗
+rob | /rɑːb/ | v. | cướp | Two men tried to rob the bank. | Hai người đàn ông định cướp ngân hàng. | 🏦
+robbery | /ˈrɑː.bɚ.i/ | n. | vụ cướp | There was a robbery at the jewellery shop. | Có một vụ cướp ở tiệm vàng. | 💍
+fraud | /frɑːd/ | n. | sự gian lận, lừa đảo | Be careful of online fraud. | Hãy cẩn thận với lừa đảo trực tuyến. | 🎣
+gang | /ɡæŋ/ | n. | băng nhóm | A gang of young men was arrested. | Một băng nhóm thanh niên đã bị bắt. | 👥
+offence | /əˈfens/ | n. | sự phạm tội | Driving without a licence is an offence. | Lái xe không bằng là vi phạm pháp luật. | 🚫
+offender | /əˈfen.dɚ/ | n. | người phạm tội | Young offenders need help to change. | Người phạm tội trẻ tuổi cần được giúp để thay đổi. | 🧑
+suspect | /ˈsʌs.pekt/ | n., v. | nghi phạm; nghi ngờ | The police are looking for a suspect. | Cảnh sát đang truy tìm một nghi phạm. | 🔍
+@lesson Justice | Công lý
+jail | /dʒeɪl/ | n. | nhà tù | He spent two years in jail. | Hắn ngồi tù hai năm. | 🏢
+jury | /ˈdʒʊr.i/ | n. | bồi thẩm đoàn | The jury decided he was guilty. | Bồi thẩm đoàn kết luận anh ta có tội. | 👨‍⚖️
+trial | /ˈtraɪ.əl/ | n. | phiên tòa; sự thử nghiệm | The trial will start next week. | Phiên tòa sẽ bắt đầu vào tuần sau. | 🏛️
+judgement | /ˈdʒʌdʒ.mənt/ | n. | sự phán đoán; phán quyết | Use your own judgement. | Hãy tự mình phán đoán. | 🤔
+witness | /ˈwɪt.nəs/ | n., v. | nhân chứng; chứng kiến | Did anyone witness the accident? | Có ai chứng kiến vụ tai nạn không? | 👁️
+investigation | /ɪnˌves.təˈɡeɪ.ʃən/ | n. | cuộc điều tra | The police started an investigation. | Cảnh sát đã mở cuộc điều tra. | 🔎
+inspector | /ɪnˈspek.tɚ/ | n. | thanh tra | A health inspector checked the restaurant. | Thanh tra y tế kiểm tra nhà hàng. | 📋
+penalty | /ˈpen.əl.ti/ | n. | hình phạt; quả phạt đền | The penalty for littering is a big fine. | Hình phạt cho việc xả rác là một khoản phạt lớn. | ⚽
+@lesson Rules and terror | Luật lệ & khủng bố
+prohibit | /proʊˈhɪb.ɪt/ | v. | cấm (chính thức) | The law will prohibit smoking in public places. | Luật sẽ cấm hút thuốc nơi công cộng. | 🚭
+forbid | /fɚˈbɪd/ | v. | cấm | My parents forbid me to stay out late. | Bố mẹ cấm tôi đi chơi về muộn. | ⛔
+permit | /pɚˈmɪt/ | v., n. | cho phép; giấy phép | Smoking is not permitted here. | Không được phép hút thuốc ở đây. | ✅
+licence | /ˈlaɪ.səns/ | n. | giấy phép, bằng lái | She got her driving licence last month. | Tháng trước cô ấy đã có bằng lái xe. | 🪪
+obey | /oʊˈbeɪ/ | v. | tuân theo | You must obey the traffic rules. | Bạn phải tuân thủ luật giao thông. | 🚦
+terrorism | /ˈter.ɚ.ɪ.zəm/ | n. | chủ nghĩa khủng bố | Countries work together to fight terrorism. | Các nước hợp tác chống khủng bố. | 🛡️
+terrorist | /ˈter.ɚ.ɪst/ | n. | kẻ khủng bố | The terrorist was caught at the border. | Tên khủng bố bị bắt ở biên giới. | 🚨
+bombing | /ˈbɑː.mɪŋ/ | n. | vụ đánh bom | Many people were hurt in the bombing. | Nhiều người bị thương trong vụ đánh bom. | 💣
+
+@topic b2-war | War & Rescue | Chiến tranh & cứu hộ | 🪖 | 607D8B
+@lesson The military | Quân đội
+military | /ˈmɪl.ə.ter.i/ | adj., n. | (thuộc) quân sự; quân đội | He did his military service. | Anh ấy đã đi nghĩa vụ quân sự. | 🪖
+troop | /truːp/ | n. | binh lính, quân đội | Troops were sent to help after the flood. | Bộ đội được cử đến giúp đỡ sau trận lũ. | 💂
+commander | /kəˈmæn.dɚ/ | n. | chỉ huy | The commander gave the order. | Người chỉ huy ra lệnh. | 🎖️
+command | /kəˈmænd/ | n., v. | mệnh lệnh; ra lệnh | The dog follows every command. | Con chó làm theo mọi mệnh lệnh. | 📢
+armed | /ɑːrmd/ | adj. | có vũ trang | Armed police guard the airport. | Cảnh sát có vũ trang canh gác sân bay. | 🔫
+arms | /ɑːrmz/ | n. | vũ khí | The country stopped selling arms. | Đất nước ngừng bán vũ khí. | ⚔️
+bullet | /ˈbʊl.ɪt/ | n. | viên đạn | The bullet missed him. | Viên đạn bắn trượt anh ấy. | 🔹
+shooting | /ˈʃuː.tɪŋ/ | n. | vụ nổ súng; việc quay phim | Shooting for the film starts next week. | Tuần sau bắt đầu quay phim. | 🎬
+@lesson War and peace | Chiến tranh & hòa bình
+defence | /dɪˈfens/ | n. | sự phòng thủ; hàng hậu vệ | Our team has a strong defence. | Đội chúng tôi có hàng phòng ngự vững chắc. | 🛡️
+defend | /dɪˈfend/ | v. | bảo vệ, phòng thủ | Soldiers defend the country. | Người lính bảo vệ đất nước. | 🏰
+invade | /ɪnˈveɪd/ | v. | xâm lược, xâm chiếm | Ants invade the kitchen every summer. | Kiến tràn vào bếp mỗi mùa hè. | 🐜
+invasion | /ɪnˈveɪ.ʒən/ | n. | cuộc xâm lược | The invasion started at night. | Cuộc xâm lược bắt đầu vào ban đêm. | ⚔️
+defeat | /dɪˈfiːt/ | v., n. | đánh bại; thất bại | Can we defeat the champions? | Liệu chúng ta có đánh bại được nhà vô địch? | 🏳️
+victory | /ˈvɪk.tɚ.i/ | n. | chiến thắng | The fans celebrated the victory all night. | Người hâm mộ ăn mừng chiến thắng suốt đêm. | 🏆
+violence | /ˈvaɪ.ə.ləns/ | n. | bạo lực | Violence is never the answer. | Bạo lực không bao giờ là câu trả lời. | 🚫
+shot | /ʃɑːt/ | n. | phát súng; cú sút; bức ảnh | That was a great shot! | Đúng là một cú sút tuyệt vời! | 🥅
+@lesson Helping in disasters | Cứu trợ thiên tai
+rescue | /ˈres.kjuː/ | v., n. | giải cứu; sự cứu hộ | Firefighters came to rescue the family. | Lính cứu hỏa đến giải cứu cả gia đình. | 🛟
+survivor | /sɚˈvaɪ.vɚ/ | n. | người sống sót | There were only three survivors. | Chỉ có ba người sống sót. | 🧍
+survival | /sɚˈvaɪ.vəl/ | n. | sự sống sót | Water is necessary for survival. | Nước cần thiết cho sự sống còn. | 💧
+shelter | /ˈʃel.tɚ/ | n. | chỗ trú ẩn | We found shelter from the rain under a tree. | Chúng tôi trú mưa dưới một gốc cây. | ⛱️
+aid | /eɪd/ | n. | sự cứu trợ | The flood victims need food aid. | Các nạn nhân lũ lụt cần cứu trợ lương thực. | 📦
+firefighter | /ˈfaɪrˌfaɪ.tɚ/ | n. | lính cứu hỏa | The firefighters put out the fire. | Lính cứu hỏa đã dập tắt đám cháy. | 🧑‍🚒
+helmet | /ˈhel.mət/ | n. | mũ bảo hiểm | Always wear a helmet on a motorbike. | Luôn đội mũ bảo hiểm khi đi xe máy. | ⛑️
+suffering | /ˈsʌf.ɚ.ɪŋ/ | n. | sự đau khổ | The war caused great suffering. | Chiến tranh gây ra nhiều đau khổ. | 😢
+
+@topic b2-places | Towns & Cities | Đô thị & khu vực | 🏙️ | 00ACC1
+@lesson Where people live | Nơi người ta sống
+resident | /ˈrez.ɪ.dənt/ | n. | cư dân | Local residents complained about the noise. | Cư dân địa phương phàn nàn về tiếng ồn. | 🏘️
+urban | /ˈɝː.bən/ | adj. | (thuộc) đô thị | Traffic is a big problem in urban areas. | Giao thông là vấn đề lớn ở khu đô thị. | 🌆
+rural | /ˈrʊr.əl/ | adj. | (thuộc) nông thôn | Life in rural areas is quieter. | Cuộc sống ở nông thôn yên tĩnh hơn. | 🌾
+suburb | /ˈsʌb.ɝːb/ | n. | vùng ngoại ô | They live in a suburb of Hanoi. | Họ sống ở vùng ngoại ô Hà Nội. | 🏡
+district | /ˈdɪs.trɪkt/ | n. | quận, huyện; khu vực | District 1 is the centre of Ho Chi Minh City. | Quận 1 là trung tâm TP. Hồ Chí Minh. | 🗺️
+county | /ˈkaʊn.ti/ | n. | hạt, quận (ở Anh, Mỹ) | Kent is a county in England. | Kent là một hạt của nước Anh. | 🏞️
+downtown | /ˌdaʊnˈtaʊn/ | adv., adj. | (ở) trung tâm thành phố | Let's go downtown for dinner. | Mình vào trung tâm thành phố ăn tối nhé. | 🌃
+zone | /zoʊn/ | n. | khu vực, vùng | This is a no-parking zone. | Đây là khu vực cấm đỗ xe. | 🚧

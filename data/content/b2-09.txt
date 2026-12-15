@@ -1,0 +1,95 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 9: động từ học thuật thông dụng)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-verbs | Useful Verbs | Động từ hữu ích | 🧰 | 00897B
+@lesson Showing and revealing | Thể hiện & tiết lộ
+reveal | /rɪˈviːl/ | v. | tiết lộ | She refused to reveal her age. | Cô ấy không chịu tiết lộ tuổi. | 🤫
+display | /dɪˈspleɪ/ | v., n. | trưng bày; sự trưng bày | The shop likes to display new phones in the window. | Cửa hàng thích bày điện thoại mới ở tủ kính. | 🪟
+exhibit | /ɪɡˈzɪb.ɪt/ | v., n. | triển lãm; hiện vật | The museum will exhibit old photos of Hanoi. | Bảo tàng sẽ trưng bày ảnh cũ về Hà Nội. | 🖼️
+illustrate | /ˈɪl.ə.streɪt/ | v. | minh họa | Let me illustrate my point with an example. | Để tôi minh họa ý mình bằng một ví dụ. | ✏️
+illustration | /ˌɪl.əˈstreɪ.ʃən/ | n. | hình minh họa | The book has beautiful illustrations. | Cuốn sách có hình minh họa rất đẹp. | 🎨
+expose | /ɪkˈspoʊz/ | v. | phơi bày; để lộ ra | Don't expose your skin to the sun for too long. | Đừng để da phơi nắng quá lâu. | ☀️
+exposure | /ɪkˈspoʊ.ʒɚ/ | n. | sự tiếp xúc; sự phơi bày | Too much exposure to noise can damage your hearing. | Tiếp xúc quá nhiều với tiếng ồn có thể làm hại thính giác. | 🔊
+specify | /ˈspes.ə.faɪ/ | v. | nêu rõ | Please specify the size you want. | Vui lòng ghi rõ cỡ bạn muốn. | 📝
+@lesson Choosing and sorting | Lựa chọn & phân loại
+select | /səˈlekt/ | v. | chọn lọc | Select the correct answer. | Chọn đáp án đúng. | ☑️
+selection | /səˈlek.ʃən/ | n. | sự lựa chọn; tập hợp (hàng) | The shop has a good selection of books. | Cửa hàng có nhiều sách để lựa chọn. | 📚
+classify | /ˈklæs.ə.faɪ/ | v. | phân loại | Scientists classify animals into groups. | Các nhà khoa học phân loại động vật thành từng nhóm. | 🗂️
+distinguish | /dɪˈstɪŋ.ɡwɪʃ/ | v. | phân biệt | Can you distinguish between the two sounds? | Bạn có phân biệt được hai âm này không? | 👂
+differ | /ˈdɪf.ɚ/ | v. | khác nhau | Customs differ from country to country. | Phong tục mỗi nước một khác. | ⚖️
+rank | /ræŋk/ | v., n. | xếp hạng; cấp bậc | The university is ranked among the top ten. | Trường đại học được xếp trong nhóm mười trường hàng đầu. | 🥇
+comprise | /kəmˈpraɪz/ | v. | gồm có | The course will comprise twenty lessons. | Khóa học sẽ gồm hai mươi bài. | 🧩
+incorporate | /ɪnˈkɔːr.pɚ.eɪt/ | v. | kết hợp, đưa vào | The new design will incorporate your ideas. | Thiết kế mới sẽ kết hợp các ý tưởng của bạn. | 🔗
+@lesson Connecting | Kết nối
+associate | /əˈsoʊ.si.eɪt/ | v. | liên tưởng; giao du | I always associate the smell of rice with home. | Mùi cơm luôn làm tôi nhớ đến nhà. | 🍚
+associated | /əˈsoʊ.si.eɪ.tɪd/ | adj. | có liên quan | Smoking is associated with many diseases. | Hút thuốc có liên quan đến nhiều bệnh. | 🔗
+association | /əˌsoʊ.siˈeɪ.ʃən/ | n. | hiệp hội; sự liên kết | She is a member of the teachers' association. | Cô ấy là thành viên hiệp hội giáo viên. | 🏢
+integrate | /ˈɪn.tə.ɡreɪt/ | v. | hòa nhập; tích hợp | It takes time to integrate into a new country. | Cần thời gian để hòa nhập vào một đất nước mới. | 🧩
+interaction | /ˌɪn.tɚˈæk.ʃən/ | n. | sự tương tác | Children need interaction with other children. | Trẻ em cần tương tác với những đứa trẻ khác. | 👫
+derive | /dɪˈraɪv/ | v. | bắt nguồn từ; nhận được | Many English words derive from Latin. | Nhiều từ tiếng Anh bắt nguồn từ tiếng La-tinh. | 🌱
+transfer | /trænsˈfɝː/ | v., n. | chuyển; sự chuyển | You can transfer money with your phone. | Bạn có thể chuyển tiền bằng điện thoại. | 💸
+distribute | /dɪˈstrɪb.juːt/ | v. | phân phát | Volunteers distribute food to poor families. | Tình nguyện viên phát thực phẩm cho các gia đình nghèo. | 📦
+@lesson Power and control | Quyền lực & kiểm soát
+dominate | /ˈdɑː.mə.neɪt/ | v. | chiếm ưu thế, chi phối | Big companies dominate the market. | Các công ty lớn chi phối thị trường. | 👑
+dominant | /ˈdɑː.mə.nənt/ | adj. | chiếm ưu thế | Red is the dominant colour in the picture. | Màu đỏ là màu chủ đạo trong bức tranh. | 🟥
+impose | /ɪmˈpoʊz/ | v. | áp đặt | The government will impose a new tax. | Chính phủ sẽ áp một loại thuế mới. | 📜
+occupy | /ˈɑː.kjə.paɪ/ | v. | chiếm (chỗ, thời gian) | The bed seems to occupy half the room. | Cái giường dường như chiếm nửa căn phòng. | 🛏️
+exploit | /ɪkˈsplɔɪt/ | v. | khai thác; bóc lột | Some companies exploit their workers. | Một số công ty bóc lột công nhân. | ⛏️
+monitor | /ˈmɑː.nə.tɚ/ | v., n. | theo dõi; màn hình | Doctors monitor the patient's heart. | Bác sĩ theo dõi tim của bệnh nhân. | 🖥️
+equip | /ɪˈkwɪp/ | v. | trang bị | The school will equip every class with a computer. | Trường sẽ trang bị máy tính cho mỗi lớp. | 🧰
+enable | /ɪˈneɪ.bəl/ | v. | cho phép, giúp có thể | The app will enable you to learn anywhere. | Ứng dụng giúp bạn học ở bất cứ đâu. | 🔓
+@lesson Feelings and reactions | Cảm xúc & phản ứng
+desire | /dɪˈzaɪr/ | n., v. | mong muốn; khao khát | She has a strong desire to travel. | Cô ấy rất khao khát được đi du lịch. | 💭
+hesitate | /ˈhez.ə.teɪt/ | v. | do dự | Don't hesitate to ask me. | Đừng ngại hỏi tôi. | 🤔
+assure | /əˈʃʊr/ | v. | cam đoan, trấn an | I assure you that everything is fine. | Tôi cam đoan với bạn mọi thứ đều ổn. | 🤝
+discourage | /dɪˈskɝː.ɪdʒ/ | v. | làm nản lòng; ngăn cản | Bad weather may discourage people from coming. | Thời tiết xấu có thể khiến mọi người ngại đến. | 🌧️
+dismiss | /dɪˈsmɪs/ | v. | gạt bỏ; sa thải; cho về | The teacher will dismiss the class at five. | Cô giáo sẽ cho lớp về lúc năm giờ. | 👋
+offend | /əˈfend/ | v. | xúc phạm, làm phật lòng | I didn't mean to offend you. | Tôi không có ý xúc phạm bạn. | 😠
+offensive | /əˈfen.sɪv/ | adj. | xúc phạm, khó chịu | That joke was offensive. | Câu đùa đó thật xúc phạm. | 🚫
+satisfy | /ˈsæt.ɪs.faɪ/ | v. | làm hài lòng | It's hard to satisfy everyone. | Thật khó làm vừa lòng tất cả mọi người. | 😌
+@lesson Causing problems | Gây ra vấn đề
+harm | /hɑːrm/ | n., v. | sự tổn hại; làm hại | Too much sun can do harm to your skin. | Nắng quá nhiều có thể gây hại cho da. | ⚠️
+harmful | /ˈhɑːrm.fəl/ | adj. | có hại | Smoking is harmful to your health. | Hút thuốc có hại cho sức khỏe. | 🚭
+ruin | /ˈruː.ɪn/ | v., n. | làm hỏng; tàn tích | The rain didn't ruin our holiday. | Mưa không làm hỏng kỳ nghỉ của chúng tôi. | 🏚️
+spoil | /spɔɪl/ | v. | làm hỏng; nuông chiều | Grandparents often spoil their grandchildren. | Ông bà thường chiều cháu. | 🧸
+resist | /rɪˈzɪst/ | v. | cưỡng lại, chống lại | I can't resist chocolate. | Tôi không cưỡng lại được sô-cô-la. | 🍫
+relieve | /rɪˈliːv/ | v. | làm dịu, giảm bớt | This medicine will relieve the pain. | Thuốc này sẽ làm giảm cơn đau. | 💊
+rely | /rɪˈlaɪ/ | v. | dựa vào, tin cậy | You can rely on me. | Bạn có thể tin cậy tôi. | 🤝
+trigger | /ˈtrɪɡ.ɚ/ | v., n. | gây ra; cò súng | Stress can trigger a headache. | Căng thẳng có thể gây đau đầu. | 🔫
+@lesson Discussing and judging | Thảo luận & đánh giá
+negotiate | /nəˈɡoʊ.ʃi.eɪt/ | v. | đàm phán | We need to negotiate a better price. | Chúng ta cần thương lượng giá tốt hơn. | 🤝
+negotiation | /nəˌɡoʊ.ʃiˈeɪ.ʃən/ | n. | cuộc đàm phán | After long negotiations, they signed the contract. | Sau nhiều cuộc đàm phán, họ đã ký hợp đồng. | 📝
+justify | /ˈdʒʌs.tə.faɪ/ | v. | biện minh | How can you justify spending so much money? | Bạn biện minh thế nào cho việc tiêu nhiều tiền như vậy? | ⚖️
+criticize | /ˈkrɪt.ə.saɪz/ | v. | chỉ trích, phê bình | Don't criticize others in public. | Đừng chỉ trích người khác nơi đông người. | 👎
+criticism | /ˈkrɪt.ə.sɪ.zəm/ | n. | lời phê bình | He can't accept criticism. | Anh ấy không chịu được lời phê bình. | 🗯️
+critic | /ˈkrɪt.ɪk/ | n. | nhà phê bình | The film critic loved the movie. | Nhà phê bình điện ảnh rất thích bộ phim. | 🎬
+grant | /ɡrænt/ | n., v. | khoản trợ cấp; cấp, cho | She got a grant to study abroad. | Cô ấy nhận được trợ cấp để du học. | 💵
+prompt | /prɑːmpt/ | v., adj. | thúc đẩy; nhanh chóng | Thank you for your prompt reply. | Cảm ơn bạn đã trả lời nhanh chóng. | ⚡
+@lesson Things that happen | Sự việc xảy ra
+arise | /əˈraɪz/ | v. | nảy sinh | Call me if any problems arise. | Gọi tôi nếu có vấn đề gì phát sinh. | ❗
+encounter | /ɪnˈkaʊn.tɚ/ | v., n. | bắt gặp; cuộc chạm trán | You may encounter some problems at first. | Lúc đầu bạn có thể gặp vài trục trặc. | 🚧
+unfold | /ʌnˈfoʊld/ | v. | mở ra; diễn ra | We watched the story unfold on TV. | Chúng tôi xem câu chuyện diễn ra trên TV. | 🗺️
+exceed | /ɪkˈsiːd/ | v. | vượt quá | Don't exceed the speed limit. | Đừng chạy quá tốc độ cho phép. | 🚀
+precede | /priˈsiːd/ | v. | đi trước, đến trước | A short speech will precede the concert. | Một bài phát biểu ngắn sẽ diễn ra trước buổi hòa nhạc. | ⏮️
+multiply | /ˈmʌl.tə.plaɪ/ | v. | nhân (toán); tăng lên | Multiply five by three. | Năm nhân ba. | ✖️
+isolate | /ˈaɪ.sə.leɪt/ | v. | cách ly, cô lập | Doctors isolate patients with the virus. | Bác sĩ cách ly bệnh nhân nhiễm vi-rút. | 🚷
+isolated | /ˈaɪ.sə.leɪ.tɪd/ | adj. | biệt lập, hẻo lánh | They live in an isolated village. | Họ sống ở một ngôi làng biệt lập. | 🏝️
+@lesson Taking action | Hành động
+adopt | /əˈdɑːpt/ | v. | nhận nuôi; áp dụng | They want to adopt a cat. | Họ muốn nhận nuôi một con mèo. | 🐈
+accompany | /əˈkʌm.pə.ni/ | v. | đi cùng | Children must accompany an adult in the pool. | Trẻ em phải có người lớn đi cùng ở bể bơi. | 👨‍👧
+activate | /ˈæk.tə.veɪt/ | v. | kích hoạt | You need to activate your new card. | Bạn cần kích hoạt thẻ mới. | 🔛
+advance | /ədˈvæns/ | n., v. | sự tiến bộ; tiến lên | Please book your tickets in advance. | Vui lòng đặt vé trước. | ⏩
+trust | /trʌst/ | v., n. | tin tưởng; niềm tin | I trust my best friend completely. | Tôi hoàn toàn tin tưởng bạn thân. | 🫂
+reserve | /rɪˈzɝːv/ | v. | đặt trước; dành riêng | I'd like to reserve a table for four. | Tôi muốn đặt bàn cho bốn người. | 🍽️
+draft | /dræft/ | n., v. | bản nháp; phác thảo | This is only the first draft of my essay. | Đây mới là bản nháp đầu tiên của bài luận. | 📝
+master | /ˈmæs.tɚ/ | v., n. | thành thạo; bậc thầy | It takes years to master a language. | Cần nhiều năm để thành thạo một ngôn ngữ. | 🥋
+@lesson More useful words | Thêm từ hữu ích
+bet | /bet/ | v., n. | cá cược; dám chắc | I bet you can't eat ten spring rolls! | Cá là bạn không ăn nổi mười cái nem! | 🎲
+surround | /səˈraʊnd/ | v. | bao quanh | Mountains surround the valley. | Núi non bao quanh thung lũng. | ⛰️
+surrounding | /səˈraʊn.dɪŋ/ | adj. | xung quanh | We explored the town and the surrounding villages. | Chúng tôi khám phá thị trấn và các làng xung quanh. | 🗺️
+distribution | /ˌdɪs.trəˈbjuː.ʃən/ | n. | sự phân phối | The distribution of food took all day. | Việc phân phát lương thực mất cả ngày. | 🚚
+exploration | /ˌek.spləˈreɪ.ʃən/ | n. | sự thám hiểm | Space exploration is very expensive. | Thám hiểm vũ trụ rất tốn kém. | 🚀
+critical | /ˈkrɪt.ɪ.kəl/ | adj. | phê phán; quan trọng; nguy kịch | The next few days are critical. | Mấy ngày tới rất quan trọng. | ❗
+critically | /ˈkrɪt.ɪ.kli/ | adv. | một cách nguy kịch; một cách phê phán | Two people are critically ill in hospital. | Hai người đang nguy kịch trong bệnh viện. | 🏥
+crucial | /ˈkruː.ʃəl/ | adj. | then chốt, cực kỳ quan trọng | Sleep is crucial for good health. | Giấc ngủ cực kỳ quan trọng cho sức khỏe. | 🔑

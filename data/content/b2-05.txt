@@ -1,0 +1,129 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 5: truyền thông, nghệ thuật, công nghệ, thể thao & sự kiện)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-media | Media & the Internet | Truyền thông & Internet | 📡 | 3949AB
+@lesson News | Tin tức
+broadcast | /ˈbrɑːd.kæst/ | v., n. | phát sóng; chương trình phát sóng | VTV will broadcast the match live. | VTV sẽ phát trực tiếp trận đấu. | 📺
+broadcaster | /ˈbrɑːd.kæs.tɚ/ | n. | đài phát thanh/truyền hình; phát thanh viên | She is a well-known radio broadcaster. | Bà ấy là một phát thanh viên nổi tiếng. | 🎙️
+coverage | /ˈkʌv.ɚ.ɪdʒ/ | n. | sự đưa tin; vùng phủ sóng | The news gave a lot of coverage to the storm. | Bản tin đưa tin rất nhiều về cơn bão. | 🗞️
+journalism | /ˈdʒɝː.nə.lɪ.zəm/ | n. | nghề báo | She wants to study journalism. | Cô ấy muốn học ngành báo chí. | ✍️
+reporting | /rɪˈpɔːr.tɪŋ/ | n. | việc đưa tin | The newspaper is known for honest reporting. | Tờ báo nổi tiếng vì đưa tin trung thực. | 📰
+editorial | /ˌed.əˈtɔːr.i.əl/ | n., adj. | bài xã luận; (thuộc) biên tập | I read the editorial in today's paper. | Tôi đã đọc bài xã luận trên báo hôm nay. | 🖋️
+edition | /ɪˈdɪʃ.ən/ | n. | ấn bản, số (báo) | This is the first edition of the book. | Đây là ấn bản đầu tiên của cuốn sách. | 📘
+edit | /ˈed.ɪt/ | v. | biên tập, chỉnh sửa | Can you edit my essay before I send it? | Bạn sửa giúp bài luận của tôi trước khi tôi gửi được không? | ✂️
+@lesson Publishing | Xuất bản & phát ngôn
+publication | /ˌpʌb.ləˈkeɪ.ʃən/ | n. | sự xuất bản; ấn phẩm | The book is ready for publication. | Cuốn sách đã sẵn sàng để xuất bản. | 📚
+publishing | /ˈpʌb.lɪ.ʃɪŋ/ | n. | ngành xuất bản | She works in publishing. | Cô ấy làm trong ngành xuất bản. | 🏢
+caption | /ˈkæp.ʃən/ | n. | chú thích ảnh | Write a funny caption for this photo. | Viết một chú thích vui cho tấm ảnh này. | 🖼️
+spokesman | /ˈspoʊks.mən/ | n. | người phát ngôn (nam) | A spokesman for the police answered questions. | Người phát ngôn của cảnh sát trả lời câu hỏi. | 🎤
+spokesperson | /ˈspoʊksˌpɝː.sən/ | n. | người phát ngôn | The company spokesperson apologized. | Người phát ngôn của công ty đã xin lỗi. | 🗣️
+spokeswoman | /ˈspoʊksˌwʊm.ən/ | n. | người phát ngôn (nữ) | A spokeswoman for the hospital spoke to reporters. | Nữ phát ngôn viên của bệnh viện trả lời phóng viên. | 👩‍💼
+forum | /ˈfɔːr.əm/ | n. | diễn đàn | I asked my question on an online forum. | Tôi đặt câu hỏi trên một diễn đàn trực tuyến. | 💬
+follower | /ˈfɑː.loʊ.ɚ/ | n. | người theo dõi | The singer has ten million followers. | Ca sĩ có mười triệu người theo dõi. | 👣
+@lesson Online | Trên mạng
+icon | /ˈaɪ.kɑːn/ | n. | biểu tượng; thần tượng | Click on the icon to open the app. | Nhấp vào biểu tượng để mở ứng dụng. | 🔣
+info | /ˈɪn.foʊ/ | n. | thông tin | For more info, visit our website. | Muốn biết thêm thông tin, hãy vào trang web của chúng tôi. | ℹ️
+password | /ˈpæs.wɝːd/ | n. | mật khẩu | Never share your password with anyone. | Đừng bao giờ chia sẻ mật khẩu với ai. | 🔑
+delete | /dɪˈliːt/ | v. | xóa | Don't delete that file! | Đừng xóa tệp đó! | 🗑️
+install | /ɪnˈstɑːl/ | v. | cài đặt; lắp đặt | You need to install the app first. | Bạn cần cài ứng dụng trước. | ⬇️
+installation | /ˌɪn.stəˈleɪ.ʃən/ | n. | sự cài đặt, lắp đặt | The installation takes five minutes. | Việc cài đặt mất năm phút. | ⚙️
+database | /ˈdeɪ.tə.beɪs/ | n. | cơ sở dữ liệu | All the words are stored in a database. | Tất cả các từ được lưu trong một cơ sở dữ liệu. | 🗄️
+programming | /ˈproʊ.ɡræm.ɪŋ/ | n. | lập trình | He is learning computer programming. | Cậu ấy đang học lập trình máy tính. | 💻
+
+@topic b2-arts | Stories & the Arts | Truyện & nghệ thuật | 🎨 | 9B59B6
+@lesson Stories | Truyện kể
+tale | /teɪl/ | n. | câu chuyện, truyện cổ | My grandmother told us old folk tales. | Bà kể cho chúng tôi nghe những câu chuyện dân gian xưa. | 📖
+legend | /ˈledʒ.ənd/ | n. | truyền thuyết; huyền thoại | The legend of Hoan Kiem Lake is about a turtle and a sword. | Truyền thuyết hồ Hoàn Kiếm kể về rùa và thanh gươm. | 🐢
+myth | /mɪθ/ | n. | thần thoại; quan niệm sai lầm | It's a myth that carrots help you see in the dark. | Cà rốt giúp nhìn trong bóng tối chỉ là quan niệm sai. | 🥕
+genre | /ˈʒɑːn.rə/ | n. | thể loại | What genre of music do you like? | Bạn thích thể loại nhạc nào? | 🎼
+fantasy | /ˈfæn.tə.si/ | n. | sự tưởng tượng; truyện giả tưởng | Harry Potter is a fantasy story. | Harry Potter là một truyện giả tưởng. | 🧙
+romance | /roʊˈmæns/ | n. | chuyện tình; tiểu thuyết tình cảm | Their romance started in Da Lat. | Chuyện tình của họ bắt đầu ở Đà Lạt. | 💕
+villain | /ˈvɪl.ən/ | n. | kẻ phản diện | The villain in the film is very scary. | Kẻ phản diện trong phim rất đáng sợ. | 🦹
+monster | /ˈmɑːn.stɚ/ | n. | quái vật | The child thinks there is a monster under the bed. | Đứa bé nghĩ có quái vật dưới gầm giường. | 👾
+@lesson Writers and comedy | Nhà văn & hài kịch
+novelist | /ˈnɑː.vəl.ɪst/ | n. | tiểu thuyết gia | Nguyen Nhat Anh is a popular novelist. | Nguyễn Nhật Ánh là một nhà văn được yêu thích. | ✒️
+literary | /ˈlɪt.ə.rer.i/ | adj. | (thuộc) văn chương | She won a literary prize. | Cô ấy đoạt một giải thưởng văn học. | 🏅
+metaphor | /ˈmet.ə.fɔːr/ | n. | phép ẩn dụ | "Life is a journey" is a metaphor. | "Cuộc đời là một hành trình" là một phép ẩn dụ. | 🔀
+lyric | /ˈlɪr.ɪk/ | n. | lời bài hát | I can't remember the lyrics of this song. | Tôi không nhớ lời bài hát này. | 🎵
+comic | /ˈkɑː.mɪk/ | n., adj. | truyện tranh; hài hước | My brother loves reading comics. | Em trai tôi mê đọc truyện tranh. | 💥
+comedian | /kəˈmiː.di.ən/ | n. | diễn viên hài | Tran Thanh is a famous comedian. | Trấn Thành là một danh hài nổi tiếng. | 🎙️
+animation | /ˌæn.əˈmeɪ.ʃən/ | n. | phim hoạt hình | Japanese animation is popular around the world. | Phim hoạt hình Nhật Bản được yêu thích khắp thế giới. | 🎞️
+alien | /ˈeɪ.li.ən/ | n., adj. | người ngoài hành tinh; xa lạ | The film is about an alien who visits Earth. | Bộ phim kể về một người ngoài hành tinh đến Trái Đất. | 👽
+@lesson Music and the stage | Âm nhạc & sân khấu
+ballet | /bæˈleɪ/ | n. | múa ba lê | My sister takes ballet classes. | Em gái tôi học múa ba lê. | 🩰
+opera | /ˈɑː.pɚ.ə/ | n. | nhạc kịch opera | We went to the Hanoi Opera House. | Chúng tôi đến Nhà hát Lớn Hà Nội. | 🎭
+orchestra | /ˈɔːr.kɪ.strə/ | n. | dàn nhạc | She plays the violin in an orchestra. | Cô ấy chơi vĩ cầm trong một dàn nhạc. | 🎻
+choir | /kwaɪr/ | n. | dàn hợp xướng | He sings in the school choir. | Cậu ấy hát trong đội hợp xướng của trường. | 🎶
+composer | /kəmˈpoʊ.zɚ/ | n. | nhà soạn nhạc | Trinh Cong Son was a great composer. | Trịnh Công Sơn là một nhạc sĩ lớn. | 🎼
+compose | /kəmˈpoʊz/ | v. | sáng tác (nhạc); soạn | She likes to compose songs on the piano. | Cô ấy thích sáng tác nhạc bằng đàn piano. | 🎹
+rhythm | /ˈrɪð.əm/ | n. | nhịp điệu | Clap your hands to the rhythm. | Vỗ tay theo nhịp. | 🥁
+tune | /tuːn/ | n. | giai điệu | He was whistling a happy tune. | Anh ấy huýt sáo một giai điệu vui tươi. | 🎶
+punk | /pʌŋk/ | n. | nhạc punk; người theo phong cách punk | My uncle played in a punk band. | Chú tôi từng chơi trong một ban nhạc punk. | 🎸
+@lesson Art and film | Mỹ thuật & điện ảnh
+artwork | /ˈɑːrt.wɝːk/ | n. | tác phẩm nghệ thuật | The museum has artwork from many countries. | Bảo tàng có tác phẩm nghệ thuật từ nhiều nước. | 🖼️
+artistic | /ɑːrˈtɪs.tɪk/ | adj. | có khiếu nghệ thuật | Her children are very artistic. | Các con cô ấy rất có khiếu nghệ thuật. | 🎨
+graphic | /ˈɡræf.ɪk/ | adj. | (thuộc) đồ họa | He is a graphic designer. | Anh ấy là một nhà thiết kế đồ họa. | 🖌️
+graphics | /ˈɡræf.ɪks/ | n. | hình ảnh đồ họa | The game has amazing graphics. | Trò chơi có đồ họa tuyệt đẹp. | 🎮
+classic | /ˈklæs.ɪk/ | adj., n. | kinh điển | "Titanic" is a classic film. | "Titanic" là một bộ phim kinh điển. | 🎬
+cast | /kæst/ | n., v. | dàn diễn viên; chọn vai | The cast of the film are all young actors. | Dàn diễn viên của phim đều là diễn viên trẻ. | 🎭
+screening | /ˈskriː.nɪŋ/ | n. | buổi chiếu phim; sự kiểm tra sức khỏe | There is a free screening of the film tonight. | Tối nay có một buổi chiếu phim miễn phí. | 📽️
+preview | /ˈpriː.vjuː/ | n., v. | bản xem trước; xem trước | Watch a preview of the new film. | Xem đoạn giới thiệu trước của bộ phim mới. | 👁️
+
+@topic b2-technology | Technology | Công nghệ | 🤖 | 1565C0
+@lesson Devices | Thiết bị
+console | /ˈkɑːn.soʊl/ | n. | máy chơi game | He got a new games console for his birthday. | Cậu ấy được tặng máy chơi game mới nhân dịp sinh nhật. | 🎮
+gaming | /ˈɡeɪ.mɪŋ/ | n. | việc chơi game | Online gaming is very popular among teenagers. | Chơi game trực tuyến rất phổ biến ở thanh thiếu niên. | 🕹️
+virtual | /ˈvɝː.tʃu.əl/ | adj. | ảo | You can take a virtual tour of the museum. | Bạn có thể tham quan bảo tàng ảo. | 🥽
+bug | /bʌɡ/ | n. | lỗi (máy tính); con bọ | There's a bug in the app. | Ứng dụng có lỗi. | 🐞
+cable | /ˈkeɪ.bəl/ | n. | dây cáp | I need a cable to charge my phone. | Tôi cần một sợi cáp để sạc điện thoại. | 🔌
+circuit | /ˈsɝː.kɪt/ | n. | mạch điện; đường đua | The lights went off because of a short circuit. | Đèn tắt vì bị chập mạch. | ⚡
+electronics | /iˌlekˈtrɑː.nɪks/ | n. | điện tử | He studies electronics at college. | Anh ấy học ngành điện tử ở trường cao đẳng. | 📟
+wire | /waɪr/ | n. | dây điện, dây kim loại | Don't touch that wire! | Đừng chạm vào sợi dây điện đó! | 🪢
+@lesson Innovation | Đổi mới
+technological | /ˌtek.nəˈlɑː.dʒɪ.kəl/ | adj. | (thuộc) công nghệ | We live in a time of fast technological change. | Chúng ta sống trong thời đại công nghệ thay đổi nhanh. | 🚀
+innovation | /ˌɪn.əˈveɪ.ʃən/ | n. | sự đổi mới | The company is famous for innovation. | Công ty nổi tiếng về đổi mới sáng tạo. | 💡
+innovative | /ˈɪn.ə.veɪ.tɪv/ | adj. | có tính đổi mới, sáng tạo | They had an innovative idea for cleaner cities. | Họ có một ý tưởng sáng tạo cho thành phố sạch hơn. | ✨
+automatic | /ˌɑː.təˈmæt.ɪk/ | adj. | tự động | The shop has automatic doors. | Cửa hàng có cửa tự động. | 🚪
+automatically | /ˌɑː.təˈmæt.ɪ.kəl.i/ | adv. | một cách tự động | The lights turn off automatically. | Đèn tự động tắt. | 💡
+artificial | /ˌɑːr.təˈfɪʃ.əl/ | adj. | nhân tạo | The park has an artificial lake. | Công viên có một hồ nhân tạo. | 🧪
+input | /ˈɪn.pʊt/ | n. | đầu vào; ý kiến đóng góp | Thanks for your input on the project. | Cảm ơn ý kiến đóng góp của bạn cho dự án. | ⌨️
+transmit | /trænzˈmɪt/ | v. | truyền (tín hiệu, bệnh) | Mosquitoes can transmit diseases. | Muỗi có thể truyền bệnh. | 📶
+@lesson Machines | Máy móc
+aircraft | /ˈer.kræft/ | n. | máy bay | The aircraft landed safely. | Máy bay hạ cánh an toàn. | ✈️
+jet | /dʒet/ | n. | máy bay phản lực; tia (nước) | A private jet flew over the city. | Một chiếc máy bay phản lực riêng bay qua thành phố. | 🛩️
+landing | /ˈlæn.dɪŋ/ | n. | sự hạ cánh; chiếu nghỉ cầu thang | The plane made a smooth landing. | Máy bay hạ cánh êm ái. | 🛬
+motor | /ˈmoʊ.tɚ/ | n. | động cơ | The boat has a small motor. | Con thuyền có một động cơ nhỏ. | ⚙️
+mechanical | /məˈkæn.ɪ.kəl/ | adj. | (thuộc) cơ khí, máy móc | The car broke down because of a mechanical problem. | Xe hỏng vì trục trặc máy móc. | 🔩
+mechanism | /ˈmek.ə.nɪ.zəm/ | n. | cơ chế; bộ máy | The clock has a simple mechanism. | Chiếc đồng hồ có cơ chế đơn giản. | ⏱️
+lens | /lenz/ | n. | thấu kính, ống kính | Clean the camera lens. | Lau ống kính máy ảnh. | 📷
+format | /ˈfɔːr.mæt/ | n. | định dạng | Save the file in PDF format. | Lưu tệp ở định dạng PDF. | 📄
+
+@topic b2-competition | Sport & Events | Thể thao & sự kiện | 🏅 | FF7043
+@lesson Competitions | Các cuộc thi đấu
+championship | /ˈtʃæm.pi.ən.ʃɪp/ | n. | giải vô địch | Vietnam won the football championship. | Việt Nam vô địch giải bóng đá. | 🏆
+tournament | /ˈtʊr.nə.mənt/ | n. | giải đấu | Sixteen teams play in the tournament. | Mười sáu đội tham gia giải đấu. | 🎾
+league | /liːɡ/ | n. | liên đoàn, giải (bóng đá) | Our team is top of the league. | Đội chúng tôi đứng đầu giải. | 📊
+marathon | /ˈmer.ə.θɑːn/ | n. | cuộc chạy marathon | She ran her first marathon in Hanoi. | Cô ấy chạy marathon lần đầu ở Hà Nội. | 🏃‍♀️
+medal | /ˈmed.əl/ | n. | huy chương | He won a gold medal at the SEA Games. | Anh ấy giành huy chương vàng ở SEA Games. | 🥇
+referee | /ˌref.əˈriː/ | n. | trọng tài | The referee showed him a red card. | Trọng tài rút thẻ đỏ với anh ta. | 🟥
+opponent | /əˈpoʊ.nənt/ | n. | đối thủ | She beat her opponent easily. | Cô ấy dễ dàng đánh bại đối thủ. | 🤺
+defender | /dɪˈfen.dɚ/ | n. | hậu vệ; người bảo vệ | He plays as a defender. | Anh ấy chơi ở vị trí hậu vệ. | 🛡️
+@lesson Watching sport | Xem thể thao
+spectator | /ˈspek.teɪ.tɚ/ | n. | khán giả | Thousands of spectators watched the race. | Hàng nghìn khán giả xem cuộc đua. | 👀
+sporting | /ˈspɔːr.tɪŋ/ | adj. | (thuộc) thể thao | The World Cup is a huge sporting event. | World Cup là một sự kiện thể thao khổng lồ. | 🏟️
+tackle | /ˈtæk.əl/ | v., n. | giải quyết; cản phá (bóng) | We need to tackle the problem of litter. | Chúng ta cần giải quyết vấn đề xả rác. | 🏈
+pitch | /pɪtʃ/ | n. | sân bóng; cao độ | The players ran onto the pitch. | Các cầu thủ chạy vào sân. | 🟩
+venue | /ˈven.juː/ | n. | địa điểm tổ chức | The venue for the concert is My Dinh Stadium. | Địa điểm tổ chức buổi hòa nhạc là sân Mỹ Đình. | 📍
+contest | /ˈkɑːn.test/ | n. | cuộc thi | She won a singing contest. | Cô ấy thắng một cuộc thi hát. | 🎤
+hunting | /ˈhʌn.tɪŋ/ | n. | sự săn bắn; việc tìm kiếm | Hunting is not allowed in the national park. | Không được săn bắn trong vườn quốc gia. | 🏹
+dive | /daɪv/ | v. | lặn; nhảy cắm đầu xuống nước | You can dive with sea turtles in Con Dao. | Bạn có thể lặn cùng rùa biển ở Côn Đảo. | 🤿
+@lesson Celebrations | Lễ hội & kỷ niệm
+firework | /ˈfaɪr.wɝːk/ | n. | pháo hoa | We watched the firework display at New Year. | Chúng tôi xem bắn pháo hoa đêm giao thừa. | 🎆
+parade | /pəˈreɪd/ | n. | cuộc diễu hành | There was a big parade on National Day. | Có một cuộc diễu hành lớn vào ngày Quốc khánh. | 🎊
+anniversary | /ˌæn.əˈvɝː.sɚ.i/ | n. | ngày kỷ niệm | Today is my parents' wedding anniversary. | Hôm nay là kỷ niệm ngày cưới của bố mẹ tôi. | 💐
+badge | /bædʒ/ | n. | huy hiệu, phù hiệu | Every student wears a school badge. | Học sinh nào cũng đeo phù hiệu trường. | 📛
+balloon | /bəˈluːn/ | n. | bóng bay | The children had red balloons. | Bọn trẻ cầm những quả bóng bay đỏ. | 🎈
+candle | /ˈkæn.dəl/ | n. | cây nến | Blow out the candles on your cake! | Thổi nến trên bánh của con đi! | 🕯️
+decoration | /ˌdek.əˈreɪ.ʃən/ | n. | đồ trang trí | We put up the Tet decorations. | Chúng tôi treo đồ trang trí Tết. | 🏮
+kit | /kɪt/ | n. | bộ đồ nghề; bộ quần áo (thể thao) | Always keep a first aid kit in the car. | Luôn để sẵn hộp sơ cứu trong xe. | 🧰

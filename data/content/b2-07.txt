@@ -1,0 +1,141 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 7: đi lại, công trình, đồ vật, hành động, hình dạng & vị trí)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-journeys | Journeys & Transport | Hành trình & giao thông | 🚢 | F2994A
+@lesson Trips abroad | Đi nước ngoài
+cruise | /kruːz/ | n., v. | chuyến du ngoạn trên biển | We went on a cruise around Ha Long Bay. | Chúng tôi đi du thuyền quanh vịnh Hạ Long. | 🛳️
+cabin | /ˈkæb.ɪn/ | n. | cabin; nhà gỗ nhỏ | Our cabin on the ship had a sea view. | Cabin của chúng tôi trên tàu nhìn ra biển. | 🛏️
+crew | /kruː/ | n. | phi hành đoàn, thủy thủ đoàn | The crew welcomed us on board. | Phi hành đoàn chào đón chúng tôi lên máy bay. | 👩‍✈️
+deck | /dek/ | n. | boong tàu | We sat on the deck and watched the sunset. | Chúng tôi ngồi trên boong ngắm hoàng hôn. | ⛴️
+depart | /dɪˈpɑːrt/ | v. | khởi hành | The train will depart at eight o'clock. | Tàu sẽ khởi hành lúc tám giờ. | 🚉
+overseas | /ˌoʊ.vɚˈsiːz/ | adj., adv. | ở nước ngoài | My cousin is studying overseas. | Anh họ tôi đang du học nước ngoài. | 🌐
+exotic | /ɪɡˈzɑː.tɪk/ | adj. | kỳ lạ, đến từ xứ lạ | The market sells exotic fruit. | Chợ bán những loại trái cây lạ. | 🍍
+resort | /rɪˈzɔːrt/ | n. | khu nghỉ dưỡng | We stayed at a beach resort in Phu Quoc. | Chúng tôi ở một khu nghỉ dưỡng biển tại Phú Quốc. | 🏝️
+@lesson On the road | Trên đường
+highway | /ˈhaɪ.weɪ/ | n. | đường cao tốc | The new highway connects Hanoi and Hai Phong. | Đường cao tốc mới nối Hà Nội với Hải Phòng. | 🛣️
+lane | /leɪn/ | n. | làn đường; ngõ | Stay in the right lane. | Đi đúng làn bên phải. | 🚗
+rail | /reɪl/ | n. | đường sắt; tay vịn | Travelling by rail is cheap and safe. | Đi tàu hỏa rẻ và an toàn. | 🚆
+terminal | /ˈtɝː.mɪ.nəl/ | n. | nhà ga (sân bay, bến xe) | International flights leave from Terminal 2. | Chuyến bay quốc tế khởi hành từ nhà ga số 2. | 🛫
+tunnel | /ˈtʌn.əl/ | n. | đường hầm | The Hai Van Tunnel goes under the mountain. | Hầm Hải Vân xuyên qua núi. | 🚇
+transportation | /ˌtræn.spɚˈteɪ.ʃən/ | n. | phương tiện giao thông | Public transportation in the city is getting better. | Giao thông công cộng trong thành phố đang tốt lên. | 🚌
+brake | /breɪk/ | n., v. | phanh; phanh lại | The brakes on my bike don't work. | Phanh xe đạp của tôi bị hỏng. | 🛑
+crash | /kræʃ/ | n., v. | vụ đâm xe; đâm sầm | Nobody was hurt in the crash. | Không ai bị thương trong vụ va chạm. | 💥
+@lesson Getting around | Đi lại
+visa | /ˈviː.zə/ | n. | thị thực | Do I need a visa to visit Japan? | Tôi có cần thị thực để đến Nhật không? | 🛂
+navigate | /ˈnæv.ə.ɡeɪt/ | v. | tìm đường, điều hướng | I use my phone to navigate in a new city. | Tôi dùng điện thoại để tìm đường ở thành phố mới. | 🧭
+navigation | /ˌnæv.əˈɡeɪ.ʃən/ | n. | sự dẫn đường | The car has a navigation system. | Xe có hệ thống dẫn đường. | 🗺️
+exit | /ˈek.sɪt/ | n. | lối ra | Where is the nearest exit? | Lối ra gần nhất ở đâu? | 🚪
+nearby | /ˌnɪrˈbaɪ/ | adj., adv. | gần đây | Is there a bank nearby? | Gần đây có ngân hàng không? | 📍
+elsewhere | /ˈels.wer/ | adv. | ở nơi khác | This shop is too expensive. Let's look elsewhere. | Cửa hàng này đắt quá. Mình tìm chỗ khác đi. | ↪️
+wander | /ˈwɑːn.dɚ/ | v. | đi lang thang | We like to wander around the old town. | Chúng tôi thích đi dạo lang thang quanh phố cổ. | 🚶
+tank | /tæŋk/ | n. | bình, bể; xe tăng | Fill up the tank before the long trip. | Đổ đầy bình xăng trước chuyến đi dài. | ⛽
+
+@topic b2-buildings | Buildings | Công trình xây dựng | 🏗️ | 795548
+@lesson Building work | Xây dựng
+construction | /kənˈstrʌk.ʃən/ | n. | việc xây dựng | The new bridge is under construction. | Cây cầu mới đang được xây dựng. | 🚧
+construct | /kənˈstrʌkt/ | v. | xây dựng | They plan to construct a new school. | Họ dự định xây một ngôi trường mới. | 🏗️
+rebuild | /ˌriːˈbɪld/ | v. | xây lại | They had to rebuild the house after the storm. | Họ phải xây lại nhà sau cơn bão. | 🔨
+restore | /rɪˈstɔːr/ | v. | khôi phục, trùng tu | Workers are trying to restore the old temple. | Công nhân đang trùng tu ngôi đền cổ. | 🏛️
+brick | /brɪk/ | n. | gạch | The house is built of red brick. | Ngôi nhà xây bằng gạch đỏ. | 🧱
+concrete | /ˈkɑːn.kriːt/ | n., adj. | bê tông; cụ thể | The floor is made of concrete. | Sàn nhà làm bằng bê tông. | 🏢
+ladder | /ˈlæd.ɚ/ | n. | cái thang | He climbed the ladder to fix the roof. | Anh ấy trèo thang lên sửa mái nhà. | 🪜
+facility | /fəˈsɪl.ə.ti/ | n. | cơ sở vật chất, tiện nghi | The city opened a new sports facility. | Thành phố mở một khu thể thao mới. | 🏊
+@lesson Places and spaces | Không gian & địa điểm
+basement | /ˈbeɪs.mənt/ | n. | tầng hầm | Park your bike in the basement. | Để xe đạp ở tầng hầm. | 🅿️
+corridor | /ˈkɔːr.ə.dɚ/ | n. | hành lang | Don't run in the corridor! | Không được chạy ngoài hành lang! | 🚶‍♂️
+estate | /ɪˈsteɪt/ | n. | điền trang; bất động sản; khu nhà | He works for a real estate company. | Anh ấy làm cho một công ty bất động sản. | 🏘️
+infrastructure | /ˈɪn.frəˌstrʌk.tʃɚ/ | n. | cơ sở hạ tầng | The country is spending money on infrastructure. | Đất nước đang đầu tư vào cơ sở hạ tầng. | 🌉
+temple | /ˈtem.pəl/ | n. | đền, chùa | The Temple of Literature is in Hanoi. | Văn Miếu ở Hà Nội. | ⛩️
+mosque | /mɑːsk/ | n. | nhà thờ Hồi giáo | There is an old mosque in Chau Doc. | Ở Châu Đốc có một thánh đường Hồi giáo cổ. | 🕌
+monument | /ˈmɑːn.jə.mənt/ | n. | tượng đài, di tích | The monument was built to remember the soldiers. | Tượng đài được xây để tưởng nhớ các chiến sĩ. | 🗽
+accommodate | /əˈkɑː.mə.deɪt/ | v. | đủ chỗ cho; đáp ứng | The hotel can accommodate 300 guests. | Khách sạn có thể phục vụ 300 khách. | 🏨
+
+@topic b2-things | Everyday Things | Đồ vật hằng ngày | 🧺 | 6D3FE0
+@lesson Objects and clothes | Đồ dùng & trang phục
+blanket | /ˈblæŋ.kɪt/ | n. | chăn | It's cold. Can I have another blanket? | Lạnh quá. Cho tôi thêm một cái chăn được không? | 🛌
+basket | /ˈbæs.kɪt/ | n. | cái giỏ | She carried a basket of fruit. | Cô ấy xách một giỏ hoa quả. | 🧺
+envelope | /ˈen.və.loʊp/ | n. | phong bì | Put the letter in an envelope. | Bỏ lá thư vào phong bì. | ✉️
+tag | /tæɡ/ | n. | nhãn, thẻ | Look at the price tag. | Nhìn vào nhãn giá. | 🏷️
+silk | /sɪlk/ | n. | lụa | Ha Dong is famous for silk. | Hà Đông nổi tiếng với lụa. | 🧣
+fabric | /ˈfæb.rɪk/ | n. | vải | This fabric is soft and cool. | Loại vải này mềm và mát. | 🧵
+outfit | /ˈaʊt.fɪt/ | n. | bộ trang phục | She bought a new outfit for the party. | Cô ấy mua một bộ đồ mới cho bữa tiệc. | 👗
+make-up | /ˈmeɪk.ʌp/ | n. | đồ trang điểm | She doesn't wear much make-up. | Cô ấy không trang điểm nhiều. | 💄
+tattoo | /tæˈtuː/ | n. | hình xăm | He has a tattoo of a dragon on his arm. | Anh ấy có hình xăm con rồng trên tay. | 🐉
+@lesson Light and fire | Ánh sáng & lửa
+flame | /fleɪm/ | n. | ngọn lửa | The candle flame moved in the wind. | Ngọn lửa nến lay động trong gió. | 🔥
+steam | /stiːm/ | n. | hơi nước | Cook the fish over steam. | Hấp cá bằng hơi nước. | ♨️
+lighting | /ˈlaɪ.tɪŋ/ | n. | ánh sáng, hệ thống đèn | The lighting in this room is too dark. | Ánh sáng trong phòng này quá tối. | 💡
+flash | /flæʃ/ | n., v. | ánh chớp, đèn flash; lóe sáng | Don't use the flash in the museum. | Đừng dùng đèn flash trong bảo tàng. | 📸
+golden | /ˈɡoʊl.dən/ | adj. | vàng óng; bằng vàng | The rice fields turn golden in autumn. | Đồng lúa chuyển sang màu vàng óng vào mùa thu. | 🌾
+shade | /ʃeɪd/ | n. | bóng râm; sắc độ | Let's sit in the shade. | Mình ngồi chỗ bóng râm đi. | 🌳
+shadow | /ˈʃæd.oʊ/ | n. | cái bóng | The tree cast a long shadow. | Cái cây đổ bóng dài. | 👤
+darkness | /ˈdɑːrk.nəs/ | n. | bóng tối | The room was in complete darkness. | Căn phòng tối om. | 🌑
+
+@topic b2-actions | Actions | Hành động | ✋ | 00897B
+@lesson Using your hands | Dùng tay
+grab | /ɡræb/ | v. | chộp lấy | Grab your coat, we're going out. | Cầm áo khoác đi, mình ra ngoài. | 🫳
+drag | /dræɡ/ | v. | kéo lê | Drag the file into the folder. | Kéo tệp vào thư mục. | 🖱️
+dig | /dɪɡ/ | v. | đào | The dog likes to dig in the garden. | Con chó thích đào bới trong vườn. | ⛏️
+chop | /tʃɑːp/ | v. | chặt, thái | Chop the onions into small pieces. | Thái hành thành miếng nhỏ. | 🔪
+rub | /rʌb/ | v. | xoa, chà | Rub your hands together to keep warm. | Xoa hai tay vào nhau cho ấm. | 🤲
+scratch | /skrætʃ/ | v., n. | gãi, cào; vết xước | Try not to scratch the mosquito bite. | Cố đừng gãi chỗ muỗi đốt. | 🐈
+sweep | /swiːp/ | v. | quét | Please sweep the floor after dinner. | Quét nhà giúp sau bữa tối nhé. | 🧹
+tap | /tæp/ | v., n. | gõ nhẹ; vòi nước | Tap the screen twice to open it. | Chạm hai lần vào màn hình để mở. | 👆
+insert | /ɪnˈsɝːt/ | v. | chèn, đưa vào | Insert your card into the machine. | Đưa thẻ vào máy. | 💳
+@lesson Little accidents | Sự cố nhỏ
+spill | /spɪl/ | v. | làm đổ, tràn | Be careful not to spill your coffee. | Cẩn thận kẻo đổ cà phê. | ☕
+split | /splɪt/ | v. | chia; tách | Let's split the bill. | Mình chia nhau trả tiền nhé. | ✂️
+slip | /slɪp/ | v. | trượt chân | Don't slip on the wet floor. | Cẩn thận kẻo trượt trên sàn ướt. | 🍌
+slide | /slaɪd/ | v., n. | trượt; cầu trượt | The children love to slide down the slide. | Bọn trẻ thích chơi cầu trượt. | 🛝
+crack | /kræk/ | n., v. | vết nứt; làm nứt | There is a crack in my phone screen. | Màn hình điện thoại của tôi có vết nứt. | 📱
+collapse | /kəˈlæps/ | v., n. | sập, đổ sụp | The old bridge could collapse at any time. | Cây cầu cũ có thể sập bất cứ lúc nào. | 🏚️
+tear | /ter/ | v. | xé, rách | Be careful not to tear the page. | Cẩn thận kẻo rách trang sách. | 📄
+trap | /træp/ | n., v. | cái bẫy; mắc kẹt | The mouse was caught in a trap. | Con chuột bị mắc bẫy. | 🪤
+@lesson Moving things | Di chuyển đồ vật
+melt | /melt/ | v. | tan chảy | The ice cream will melt in the sun. | Kem sẽ tan dưới nắng. | 🍦
+float | /floʊt/ | v. | nổi | Wood can float on water. | Gỗ có thể nổi trên mặt nước. | 🛟
+wrap | /ræp/ | v. | gói, bọc | Help me wrap the present. | Giúp tôi gói quà nhé. | 🎁
+pile | /paɪl/ | n. | đống, chồng | There is a pile of books on my desk. | Có một chồng sách trên bàn tôi. | 📚
+load | /loʊd/ | n., v. | hàng chở; chất hàng | The truck carried a heavy load. | Chiếc xe tải chở hàng nặng. | 🚚
+dump | /dʌmp/ | v. | đổ bỏ, vứt | Don't dump rubbish in the river. | Đừng đổ rác xuống sông. | 🗑️
+lean | /liːn/ | v. | dựa, nghiêng | Don't lean on the door. | Đừng dựa vào cửa. | ↗️
+mount | /maʊnt/ | v. | tăng dần; gắn lên | They will mount the TV on the wall. | Họ sẽ gắn TV lên tường. | 📺
+extract | /ɪkˈstrækt/ | v. | rút ra, chiết xuất | The dentist had to extract my tooth. | Nha sĩ phải nhổ răng cho tôi. | 🦷
+@lesson Fast actions | Hành động nhanh
+chase | /tʃeɪs/ | v. | đuổi theo | The dog likes to chase cats. | Con chó thích đuổi mèo. | 🐕
+rush | /rʌʃ/ | v., n. | vội vã; giờ cao điểm | There's no need to rush. | Không cần phải vội. | 🏃
+stretch | /stretʃ/ | v. | duỗi, căng ra | Stretch your legs before running. | Duỗi chân trước khi chạy. | 🤸
+pose | /poʊz/ | v. | tạo dáng; gây ra | Pose for a photo! | Tạo dáng chụp ảnh nào! | 📸
+hook | /hʊk/ | n. | cái móc | Hang your bag on the hook. | Treo túi lên móc. | 🪝
+capture | /ˈkæp.tʃɚ/ | v. | bắt giữ; ghi lại | The photo captures the beauty of the rice fields. | Bức ảnh ghi lại vẻ đẹp của ruộng lúa. | 📷
+strike | /straɪk/ | n., v. | cuộc đình công; đánh | The workers are on strike. | Công nhân đang đình công. | ✊
+absorb | /əbˈzɔːrb/ | v. | hấp thụ, thấm | Plants absorb water through their roots. | Cây hấp thụ nước qua rễ. | 🧽
+
+@topic b2-shapes | Shapes & Positions | Hình dạng & vị trí | 📐 | F39C12
+@lesson Shapes | Hình dạng
+bent | /bent/ | adj. | bị cong, uốn cong | The old nail was bent. | Cái đinh cũ bị cong. | 🪝
+curve | /kɝːv/ | n. | đường cong | There is a sharp curve in the road. | Con đường có một khúc cua gấp. | ↪️
+curved | /kɝːvd/ | adj. | cong | The bridge has a curved shape. | Cây cầu có hình cong. | 🌉
+folding | /ˈfoʊl.dɪŋ/ | adj. | có thể gấp lại | We took some folding chairs to the beach. | Chúng tôi mang mấy cái ghế xếp ra biển. | 🪑
+dot | /dɑːt/ | n. | dấu chấm | Draw a line from dot to dot. | Nối các dấu chấm lại với nhau. | ⚫
+arrow | /ˈer.oʊ/ | n. | mũi tên | Follow the arrows to the exit. | Đi theo mũi tên đến lối ra. | ➡️
+angle | /ˈæŋ.ɡəl/ | n. | góc | Take the photo from a different angle. | Chụp ảnh từ một góc khác. | 📐
+shaped | /ʃeɪpt/ | adj. | có hình dạng | She made a heart-shaped cake. | Cô ấy làm một chiếc bánh hình trái tim. | ❤️
+@lesson Surfaces | Bề mặt
+hollow | /ˈhɑː.loʊ/ | adj. | rỗng | The tree trunk is hollow inside. | Thân cây rỗng ở bên trong. | 🪵
+shallow | /ˈʃæl.oʊ/ | adj. | nông | Children can swim in the shallow end. | Trẻ em có thể bơi ở chỗ nước nông. | 🏊
+steep | /stiːp/ | adj. | dốc | The road up to the village is very steep. | Đường lên làng rất dốc. | ⛰️
+sticky | /ˈstɪk.i/ | adj. | dính | Sticky rice is popular in Vietnam. | Xôi rất phổ biến ở Việt Nam. | 🍙
+loose | /luːs/ | adj. | lỏng, rộng | This shirt is too loose. | Chiếc áo này rộng quá. | 👕
+neat | /niːt/ | adj. | gọn gàng | Her handwriting is very neat. | Chữ viết của cô ấy rất gọn gàng. | ✍️
+plain | /pleɪn/ | adj., n. | đơn giản, trơn; đồng bằng | She wore a plain white shirt. | Cô ấy mặc một chiếc áo sơ mi trắng trơn. | ⬜
+pointed | /ˈpɔɪn.tɪd/ | adj. | nhọn | The conical hat has a pointed top. | Chiếc nón lá có đỉnh nhọn. | 👒
+@lesson Positions | Vị trí
+vertical | /ˈvɝː.tɪ.kəl/ | adj. | thẳng đứng | Draw a vertical line. | Vẽ một đường thẳng đứng. | ↕️
+upwards | /ˈʌp.wɚdz/ | adv. | hướng lên | The balloon floated upwards. | Quả bóng bay lên cao. | ⬆️
+downwards | /ˈdaʊn.wɚdz/ | adv. | hướng xuống | The path goes downwards to the river. | Con đường dẫn xuống phía bờ sông. | ⬇️
+upper | /ˈʌp.ɚ/ | adj. | ở trên, phía trên | The bedrooms are on the upper floor. | Các phòng ngủ ở tầng trên. | 🔼
+lower | /ˈloʊ.ɚ/ | adj., v. | thấp hơn, ở dưới; hạ xuống | Please lower your voice. | Làm ơn nói nhỏ lại. | 🔽
+inner | /ˈɪn.ɚ/ | adj. | ở trong | They live in the inner city. | Họ sống ở nội thành. | ⭕
+outer | /ˈaʊ.tɚ/ | adj. | ở ngoài | The outer wall of the castle is very thick. | Bức tường ngoài của lâu đài rất dày. | 🧱

@@ -1,0 +1,106 @@
+# MeoLingo – nội dung từ vựng B2 (đợt 8: động từ thay đổi & đạt mục tiêu)
+# Danh sách từ theo Oxford 3000/5000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+@level B2
+
+@topic b2-change | Change & Control | Thay đổi & kiểm soát | 🔄 | 1565C0
+@lesson Changing things | Thay đổi
+adapt | /əˈdæpt/ | v. | thích nghi; điều chỉnh | Children quickly adapt to a new school. | Trẻ em nhanh chóng thích nghi với trường mới. | 🦎
+adjust | /əˈdʒʌst/ | v. | điều chỉnh | You can adjust the height of the chair. | Bạn có thể chỉnh độ cao của ghế. | 🎚️
+alter | /ˈɑːl.tɚ/ | v. | thay đổi, sửa (quần áo) | Can you alter this dress for me? | Bạn sửa giúp tôi chiếc váy này được không? | ✂️
+modify | /ˈmɑː.də.faɪ/ | v. | sửa đổi, điều chỉnh | We had to modify our plans because of the rain. | Chúng tôi phải điều chỉnh kế hoạch vì trời mưa. | 🛠️
+convert | /kənˈvɝːt/ | v. | chuyển đổi | They want to convert the garage into a bedroom. | Họ muốn chuyển nhà để xe thành phòng ngủ. | 🔁
+transform | /trænsˈfɔːrm/ | v. | biến đổi hoàn toàn | The new park will transform the area. | Công viên mới sẽ làm thay đổi hẳn khu vực này. | 🦋
+transition | /trænˈzɪʃ.ən/ | n. | sự chuyển tiếp | The transition from school to work can be hard. | Giai đoạn chuyển từ trường học sang đi làm có thể khó khăn. | 🌉
+vary | /ˈver.i/ | v. | khác nhau, thay đổi | Prices vary from shop to shop. | Giá cả mỗi cửa hàng một khác. | 📊
+@lesson More or less | Tăng & giảm
+expansion | /ɪkˈspæn.ʃən/ | n. | sự mở rộng | The expansion of the airport will take two years. | Việc mở rộng sân bay sẽ mất hai năm. | ✈️
+extend | /ɪkˈstend/ | v. | kéo dài, gia hạn | I want to extend my visa. | Tôi muốn gia hạn thị thực. | ↔️
+extension | /ɪkˈsten.ʃən/ | n. | sự gia hạn; phần mở rộng | Can I have an extension for my essay? | Em có thể được gia hạn bài luận không ạ? | ➕
+decline | /dɪˈklaɪn/ | v., n. | suy giảm; từ chối | The number of tigers continues to decline. | Số lượng hổ tiếp tục giảm. | 📉
+decrease | /dɪˈkriːs/ | v., n. | giảm | We need to decrease the amount of sugar we eat. | Chúng ta cần giảm lượng đường ăn vào. | 🔻
+reduction | /rɪˈdʌk.ʃən/ | n. | sự giảm | There is a price reduction this week. | Tuần này có giảm giá. | 🏷️
+strengthen | /ˈstreŋ.θən/ | v. | làm mạnh thêm | Swimming will strengthen your back. | Bơi lội sẽ làm khỏe lưng. | 💪
+reinforce | /ˌriː.ɪnˈfɔːrs/ | v. | củng cố, gia cố | Games help reinforce new words. | Trò chơi giúp củng cố từ mới. | 🧱
+@lesson Removing and limiting | Loại bỏ & hạn chế
+eliminate | /iˈlɪm.ə.neɪt/ | v. | loại bỏ | We want to eliminate plastic bags from our shop. | Chúng tôi muốn loại bỏ túi nilon khỏi cửa hàng. | ❌
+exclude | /ɪkˈskluːd/ | v. | loại trừ | The price doesn't exclude tax. | Giá chưa trừ thuế. | 🚫
+restrict | /rɪˈstrɪkt/ | v. | hạn chế | Parents should restrict screen time for young children. | Cha mẹ nên hạn chế thời gian dùng màn hình của trẻ nhỏ. | ⏳
+restriction | /rɪˈstrɪk.ʃən/ | n. | sự hạn chế | There are speed restrictions in the city centre. | Có giới hạn tốc độ ở trung tâm thành phố. | 🚸
+limitation | /ˌlɪm.əˈteɪ.ʃən/ | n. | sự hạn chế, giới hạn | Every plan has its limitations. | Kế hoạch nào cũng có hạn chế. | 🚧
+limited | /ˈlɪm.ɪ.tɪd/ | adj. | có hạn | We have limited time, so let's start. | Thời gian có hạn, mình bắt đầu thôi. | ⌛
+abandon | /əˈbæn.dən/ | v. | bỏ rơi; từ bỏ | Never abandon your pet. | Đừng bao giờ bỏ rơi thú cưng của bạn. | 🐕
+withdraw | /wɪðˈdrɑː/ | v. | rút (tiền); rút lui | I need to withdraw some money from the ATM. | Tôi cần rút ít tiền ở cây ATM. | 🏧
+@lesson Keeping and protecting | Giữ gìn & bảo vệ
+retain | /rɪˈteɪn/ | v. | giữ lại | The old town has managed to retain its charm. | Phố cổ vẫn giữ được nét quyến rũ của mình. | 🏮
+maintain | /meɪnˈteɪn/ | v. | duy trì; bảo dưỡng | It's important to maintain a healthy weight. | Duy trì cân nặng khỏe mạnh là điều quan trọng. | ⚖️
+preserve | /prɪˈzɝːv/ | v. | bảo tồn, giữ gìn | We must preserve our traditions. | Chúng ta phải giữ gìn truyền thống. | 🏺
+protection | /prəˈtek.ʃən/ | n. | sự bảo vệ | Wear sunglasses for eye protection. | Đeo kính râm để bảo vệ mắt. | 🕶️
+enhance | /ɪnˈhæns/ | v. | nâng cao, làm tăng | Good lighting can enhance a photo. | Ánh sáng tốt có thể làm bức ảnh đẹp hơn. | ✨
+secure | /sɪˈkjʊr/ | adj., v. | an toàn, chắc chắn; giành được | Keep your passport in a secure place. | Cất hộ chiếu ở nơi an toàn. | 🔐
+ensure | /ɪnˈʃʊr/ | v. | đảm bảo | Please ensure that the door is locked. | Hãy đảm bảo cửa đã được khóa. | ✅
+guarantee | /ˌɡer.ənˈtiː/ | n., v. | sự bảo hành; cam đoan | The phone has a two-year guarantee. | Điện thoại được bảo hành hai năm. | 📜
+@lesson Stopping and breaking | Dừng & ngắt quãng
+suspend | /səˈspend/ | v. | đình chỉ; treo | The school will suspend students who cheat. | Nhà trường sẽ đình chỉ học sinh gian lận. | ⏸️
+cancel | /ˈkæn.səl/ | v. | hủy bỏ | They had to cancel the concert because of the storm. | Họ phải hủy buổi hòa nhạc vì cơn bão. | ❎
+delay | /dɪˈleɪ/ | n., v. | sự chậm trễ; trì hoãn | There is a delay of two hours. | Bị trễ hai tiếng. | ⏰
+pause | /pɑːz/ | v., n. | tạm dừng | Pause the video, I need to go out. | Dừng video lại, tôi cần ra ngoài một chút. | ⏯️
+interrupt | /ˌɪn.təˈrʌpt/ | v. | ngắt lời, làm gián đoạn | Please don't interrupt me when I'm speaking. | Xin đừng ngắt lời khi tôi đang nói. | ✋
+disturb | /dɪˈstɝːb/ | v. | làm phiền | Sorry to disturb you, but can I ask a question? | Xin lỗi làm phiền, tôi hỏi một câu được không? | 🔕
+distract | /dɪˈstrækt/ | v. | làm xao nhãng | Don't let your phone distract you from studying. | Đừng để điện thoại làm bạn xao nhãng việc học. | 📱
+variation | /ˌver.iˈeɪ.ʃən/ | n. | sự biến đổi; biến thể | There is a lot of variation in the weather here. | Thời tiết ở đây thay đổi nhiều. | 🌦️
+
+@topic b2-achieving | Achieving Goals | Đạt được mục tiêu | 🏆 | 27AE60
+@lesson Getting what you want | Đạt được điều mong muốn
+accomplish | /əˈkɑːm.plɪʃ/ | v. | hoàn thành | We can accomplish a lot if we work together. | Chúng ta có thể làm được nhiều việc nếu cùng nhau. | ✔️
+fulfil | /fʊlˈfɪl/ | v. | thực hiện, đáp ứng | She wants to fulfil her dream of becoming a pilot. | Cô ấy muốn thực hiện ước mơ trở thành phi công. | 🌠
+gain | /ɡeɪn/ | v., n. | đạt được; tăng (cân) | You will gain a lot of experience in this job. | Bạn sẽ có được nhiều kinh nghiệm trong công việc này. | 📈
+obtain | /əbˈteɪn/ | v. | có được, giành được | You need to obtain a visa first. | Bạn cần xin thị thực trước. | 📄
+acquire | /əˈkwaɪr/ | v. | thu được, tiếp thu | Children acquire language very quickly. | Trẻ em tiếp thu ngôn ngữ rất nhanh. | 🧠
+possess | /pəˈzes/ | v. | sở hữu | He doesn't possess a car. | Anh ấy không có ô tô. | 🔑
+generate | /ˈdʒen.ə.reɪt/ | v. | tạo ra | Wind turbines generate electricity. | Tua-bin gió tạo ra điện. | ⚡
+deserve | /dɪˈzɝːv/ | v. | xứng đáng | You deserve a holiday after all that hard work. | Làm việc vất vả như vậy, bạn xứng đáng được nghỉ ngơi. | 🏖️
+@lesson Starting something | Khởi đầu
+establish | /ɪˈstæb.lɪʃ/ | v. | thành lập; xác lập | The university was established in 1906. | Trường đại học được thành lập năm 1906. | 🏛️
+found | /faʊnd/ | v. | thành lập | They plan to found a new school in the village. | Họ dự định lập một trường học mới trong làng. | 🏫
+founder | /ˈfaʊn.dɚ/ | n. | người sáng lập | She is the founder of a successful company. | Bà ấy là người sáng lập một công ty thành công. | 👩‍💼
+foundation | /faʊnˈdeɪ.ʃən/ | n. | nền móng; quỹ | Good grammar is the foundation of good writing. | Ngữ pháp tốt là nền tảng của việc viết tốt. | 🧱
+implement | /ˈɪm.plə.ment/ | v. | thực hiện, thi hành | The school will implement the new rules next month. | Trường sẽ áp dụng quy định mới vào tháng sau. | 📋
+undertake | /ˌʌn.dɚˈteɪk/ | v. | đảm nhận | She agreed to undertake the project. | Cô ấy đồng ý đảm nhận dự án. | 🧑‍💻
+initiative | /ɪˈnɪʃ.ə.tɪv/ | n. | sáng kiến; sự chủ động | The city started a new initiative to plant trees. | Thành phố khởi xướng sáng kiến trồng cây mới. | 🌳
+proceed | /proʊˈsiːd/ | v. | tiếp tục, tiến hành | Please proceed to gate 5. | Xin mời quý khách đến cửa số 5. | ➡️
+@lesson Trying hard | Nỗ lực
+attempt | /əˈtempt/ | n., v. | sự cố gắng; thử | She passed the test on her first attempt. | Cô ấy đỗ ngay lần thi đầu tiên. | 🎯
+struggle | /ˈstrʌɡ.əl/ | v., n. | vật lộn; cuộc đấu tranh | Many students struggle with maths. | Nhiều học sinh vật lộn với môn toán. | 🧗
+cope | /koʊp/ | v. | đối phó, xoay xở | How do you cope with stress? | Bạn đối phó với căng thẳng thế nào? | 🧘
+overcome | /ˌoʊ.vɚˈkʌm/ | v. | vượt qua | She worked hard to overcome her fear of water. | Cô ấy cố gắng vượt qua nỗi sợ nước. | 🏊
+handle | /ˈhæn.dəl/ | v., n. | xử lý; tay cầm | Can you handle this problem alone? | Bạn tự xử lý vấn đề này được không? | 🫴
+resolve | /rɪˈzɑːlv/ | v. | giải quyết | We need to resolve this problem quickly. | Chúng ta cần nhanh chóng giải quyết vấn đề này. | 🧩
+resolution | /ˌrez.əˈluː.ʃən/ | n. | quyết tâm; độ phân giải; sự giải quyết | My New Year's resolution is to read more. | Quyết tâm năm mới của tôi là đọc sách nhiều hơn. | 🎆
+settle | /ˈset.əl/ | v. | giải quyết; định cư | They moved to Da Lat to settle there. | Họ chuyển đến Đà Lạt để định cư ở đó. | 🏡
+@lesson Following a path | Theo đuổi
+seek | /siːk/ | v. | tìm kiếm | You should seek advice from a doctor. | Bạn nên tìm lời khuyên của bác sĩ. | 🔍
+seeker | /ˈsiː.kɚ/ | n. | người tìm kiếm | The website helps job seekers. | Trang web giúp đỡ người tìm việc. | 🧭
+pursue | /pɚˈsuː/ | v. | theo đuổi | She wants to pursue a career in music. | Cô ấy muốn theo đuổi sự nghiệp âm nhạc. | 🎼
+pursuit | /pɚˈsuːt/ | n. | sự theo đuổi | Everyone has the right to the pursuit of happiness. | Ai cũng có quyền mưu cầu hạnh phúc. | 🌈
+conduct | /kənˈdʌkt/ | v. | tiến hành; chỉ huy (dàn nhạc) | They will conduct a survey of students. | Họ sẽ tiến hành khảo sát học sinh. | 📋
+operate | /ˈɑː.pə.reɪt/ | v. | vận hành; phẫu thuật | Do you know how to operate this machine? | Bạn biết vận hành chiếc máy này không? | ⚙️
+undergo | /ˌʌn.dɚˈɡoʊ/ | v. | trải qua | He will undergo an operation next week. | Tuần sau ông ấy sẽ phẫu thuật. | 🏥
+emerge | /ɪˈmɝːdʒ/ | v. | xuất hiện, nổi lên | The sun began to emerge from behind the clouds. | Mặt trời bắt đầu ló ra sau những đám mây. | 🌤️
+@lesson Motivation | Động lực
+motivate | /ˈmoʊ.tə.veɪt/ | v. | thúc đẩy, tạo động lực | Good teachers motivate their students. | Giáo viên giỏi tạo động lực cho học sinh. | 🔥
+motivation | /ˌmoʊ.təˈveɪ.ʃən/ | n. | động lực | My motivation for learning English is to travel. | Động lực học tiếng Anh của tôi là để đi du lịch. | 🚀
+inspire | /ɪnˈspaɪr/ | v. | truyền cảm hứng | Her story will inspire many young people. | Câu chuyện của cô ấy sẽ truyền cảm hứng cho nhiều người trẻ. | 💫
+incentive | /ɪnˈsen.tɪv/ | n. | sự khích lệ, ưu đãi | The company offers an incentive for good work. | Công ty có thưởng cho người làm việc tốt. | 🎁
+reward | /rɪˈwɔːrd/ | n., v. | phần thưởng; thưởng | He got a reward for finding the lost dog. | Anh ấy được thưởng vì tìm thấy con chó lạc. | 🏅
+stimulate | /ˈstɪm.jə.leɪt/ | v. | kích thích | Puzzles stimulate the brain. | Câu đố kích thích trí não. | 🧩
+impress | /ɪmˈpres/ | v. | gây ấn tượng | He tried to impress his girlfriend's parents. | Anh ấy cố gây ấn tượng với bố mẹ bạn gái. | 🤩
+impressed | /ɪmˈprest/ | adj. | có ấn tượng tốt | I was impressed by your English. | Tôi rất ấn tượng với tiếng Anh của bạn. | 👏
+@lesson Taking part | Tham gia
+contribute | /kənˈtrɪb.juːt/ | v. | đóng góp | Everyone should contribute to the team. | Ai cũng nên đóng góp cho đội. | 🤲
+contribution | /ˌkɑːn.trɪˈbjuː.ʃən/ | n. | sự đóng góp | Thank you for your contribution. | Cảm ơn sự đóng góp của bạn. | 💝
+devote | /dɪˈvoʊt/ | v. | cống hiến, dành (thời gian) | She wants to devote more time to her family. | Cô ấy muốn dành nhiều thời gian hơn cho gia đình. | ⏳
+commitment | /kəˈmɪt.mənt/ | n. | sự cam kết, tận tâm | Learning a language needs time and commitment. | Học ngôn ngữ cần thời gian và sự kiên trì. | 🤝
+participant | /pɑːrˈtɪs.ə.pənt/ | n. | người tham gia | Each participant got a T-shirt. | Mỗi người tham gia được một chiếc áo phông. | 🙋‍♀️
+participation | /pɑːrˌtɪs.əˈpeɪ.ʃən/ | n. | sự tham gia | Thank you for your participation in the survey. | Cảm ơn bạn đã tham gia khảo sát. | 🗳️
+engage | /ɪnˈɡeɪdʒ/ | v. | thu hút; tham gia | Good teachers engage their students. | Giáo viên giỏi biết lôi cuốn học sinh. | 🧲
+interact | /ˌɪn.tɚˈækt/ | v. | tương tác | Children learn by playing and trying to interact with others. | Trẻ em học bằng cách chơi và tương tác với người khác. | 🔄
