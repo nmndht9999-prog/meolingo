@@ -1,0 +1,86 @@
+HƯỚNG DẪN LẤY BẢN MỚI NHẤT CỦA DỰ ÁN MEOLINGO
+(gửi cho người nhận bàn giao và Claude Code của họ)
+
+1. VÌ SAO CLAUDE CỦA BẠN BÁO "CHƯA COMMIT"?
+
+Thư mục dự án bạn nhận được là bản chép ra TRƯỚC KHI bàn giao được commit. Trong bản cũ đó:
+- BANGIAO.md, CLAUDE.md và thư mục ban-giao-claude/ chưa được commit.
+- Mục "Đang dở" trong BANGIAO.md còn ghi bước 3 "Commit tài liệu bàn giao" là chưa làm.
+
+Thực tế hiện nay:
+- Cả 3 mục trên đã được commit và đẩy lên GitHub. Commit 938f1c6: "Tài liệu bàn giao: BANGIAO.md, CLAUDE.md và thiết lập Claude".
+- GitHub đã build lại thành công từ bản sạch.
+- Mục "Đang dở" trong bản mới ghi: "Không có việc nào dở dang trong code".
+- Chỉ còn video/ và video-pastel/ là CỐ Ý không đưa lên GitHub (nặng khoảng 94 MB). Đây không phải lỗi.
+
+=> Bạn chỉ cần lấy bản mới nhất từ GitHub. Không cần sửa gì.
+
+
+2. TRƯỚC TIÊN: QUYỀN VÀO REPO
+
+Repo là riêng tư (private): truongbuom02-cyber/meolingo
+- Tài khoản GitHub của bạn phải được chủ repo mời làm Collaborator (GitHub → repo → Settings → Collaborators). Bạn bấm chấp nhận lời mời trong email.
+- Đăng nhập GitHub CLI trên máy bạn:
+    gh auth login
+
+
+3. CÁCH A: THƯ MỤC BẠN NHẬN CÓ KÈM THƯ MỤC .git
+
+Mở PowerShell trong thư mục dự án và làm lần lượt:
+
+  Bước 1: xem trạng thái
+    git status
+
+  Bước 2: nếu thấy BANGIAO.md, CLAUDE.md, ban-giao-claude/ hiện là "Untracked", hãy dời chúng ra chỗ khác trước. Nếu không, git pull sẽ báo lỗi "untracked working tree files would be overwritten by merge".
+    New-Item -ItemType Directory -Force ..\ban-cu-tam
+    Move-Item BANGIAO.md, CLAUDE.md, ban-giao-claude ..\ban-cu-tam\
+
+  Bước 3: kéo bản mới về
+    git pull origin main
+
+  Bước 4: kiểm tra
+    git log --oneline -3
+  Phải thấy dòng 938f1c6 (hoặc commit mới hơn) ở trên cùng.
+    git status
+  Chỉ còn video/ và video-pastel/ là "Untracked". Như vậy là đúng.
+
+  Bước 5: kiểm tra xong thì xóa thư mục ..\ban-cu-tam (bản cũ, không còn cần).
+
+  Nếu git báo thư mục chưa có remote: thêm remote rồi làm lại bước 3
+    git remote add origin https://github.com/truongbuom02-cyber/meolingo.git
+
+
+4. CÁCH B: LẤY BẢN SẠCH TỪ GITHUB (ĐƠN GIẢN NHẤT)
+
+    gh repo clone truongbuom02-cyber/meolingo "D:\English App"
+
+(Nếu D:\English App đã có, chọn một thư mục khác hoặc đổi tên thư mục cũ trước.)
+
+Muốn giữ video thì chép tay hai thư mục video\ và video-pastel\ từ bản bạn đã nhận sang thư mục mới. Không cần commit chúng.
+
+
+5. KIỂM TRA NHANH SAU KHI LẤY BẢN MỚI
+
+  Cần Python 3.12. Hướng dẫn cài đầy đủ ở ban-giao-claude\CONG-CU-CAN-CAI.md.
+
+    python -I data/tools/build_content.py
+  Kết quả đúng: OK: 51 topics, 212 lessons, 1693 words
+
+    python -I data/tools/build_grammar.py
+  Kết quả đúng: OK: 68 lessons, 680 exercises, 12 tenses
+
+    python -I data/tools/vocab_coverage.py A2
+  Kết quả đúng: A2: 798/798 taught, 0 left
+
+
+6. CÂU NHẮN CHO CLAUDE CODE BÊN BẠN (dán nguyên văn)
+
+  "Thư mục cũ là bản chép trước khi bàn giao được commit. Hãy kiểm tra git log có commit 938f1c6, rồi đọc lại CLAUDE.md và BANGIAO.md ở bản mới nhất. Làm theo ban-giao-claude/README.md để cài lại bộ nhớ, plugin, công cụ. video/ và video-pastel/ cố ý không commit, đừng coi là lỗi. Trả lời tôi bằng tiếng Việt."
+
+
+7. VIỆC BẠN PHẢI TỰ LÀM (không chuyển qua file được)
+
+  - Đăng nhập Claude, GitHub (gh auth login), các kết nối Gmail và Google Drive nếu cần.
+  - Cài Kokoro và 2 file mô hình nếu muốn thu giọng đọc mới. Xem CONG-CU-CAN-CAI.md.
+  - Apple ID trong Sideloadly để cài app lên iPhone.
+  - Danh sách đầy đủ ở ban-giao-claude\README.md, mục "Không chuyển được".
