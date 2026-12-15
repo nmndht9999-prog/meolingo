@@ -89,16 +89,17 @@ final class Speaker: NSObject, ObservableObject, AVSpeechSynthesizerDelegate, AV
     }
 }
 
-/// Records one word with Apple's speech recognizer and estimates how close it was to the target.
-///
-/// The score is an estimate, not a phoneme-level grade: an exact match scores 90–100 (by the
-/// recognizer's confidence); anything else scores by spelling similarity of what was heard (below 90).
+/// Records one word with Apple's speech recognizer and grades it with `PronunciationAssessment`
+/// (Cambridge-style criteria). It is an estimate from the recognizer and the loudness of the
+/// recording, not a phoneme-level analysis.
 final class PronunciationChecker: NSObject, ObservableObject {
     enum Phase { case idle, listening, scored }
 
     @Published var phase: Phase = .idle
     @Published var heard = ""
     @Published var level: CGFloat = 0
+    /// The last graded attempt.
+    @Published var assessment: PronunciationAssessment?
     /// nil until permission has been asked.
     @Published var authorized: Bool?
 
@@ -108,6 +109,10 @@ final class PronunciationChecker: NSObject, ObservableObject {
     private var task: SFSpeechRecognitionTask?
     private var latest: SFSpeechRecognitionResult?
     private var target = ""
+    private var targetIPA = ""
+    /// Loudness of each recorded buffer, used to find the stressed syllable.
+    private var energy: [Float] = []
+    private var frameSeconds = 0.023
     private var completion: ((Int, String) -> Void)?
     private var timers: [Timer] = []
     private var finished = true
@@ -131,8 +136,11 @@ final class PronunciationChecker: NSObject, ObservableObject {
         }
     }
 
-    func listen(for word: String, maxSeconds: Double = 4, completion: @escaping (Int, String) -> Void) {
+    func listen(for word: String, ipa: String = "", maxSeconds: Double = 4, completion: @escaping (Int, String) -> Void) {
         cancel()
+        targetIPA = ipa
+        energy = []
+        assessment = nil
         if Demo.isOn {
             demoListen(for: word, completion: completion)
             return
@@ -174,7 +182,13 @@ final class PronunciationChecker: NSObject, ObservableObject {
             var sum: Float = 0
             for i in 0..<count { sum += samples[i] * samples[i] }
             let rms = sqrt(sum / Float(count))
-            DispatchQueue.main.async { self?.level = min(1, CGFloat(rms) * 14) }
+            let seconds = Double(count) / max(1, format.sampleRate)
+            DispatchQueue.main.async {
+                guard let self = self else { return }
+                self.level = min(1, CGFloat(rms) * 14)
+                self.energy.append(rms)
+                self.frameSeconds = seconds
+            }
         }
         engine.prepare()
         do {
@@ -238,12 +252,14 @@ final class PronunciationChecker: NSObject, ObservableObject {
         timers.forEach { $0.invalidate() }
         timers = []
         AudioSessionHelper.configureForPlayback()
-        let result = PronunciationChecker.score(target: target, result: latest)
-        if !result.heard.isEmpty { heard = result.heard }
+        let graded = PronunciationAssessment.grade(target: target, ipa: targetIPA, result: latest,
+                                                  energy: energy, frameSeconds: frameSeconds)
+        if !graded.heard.isEmpty { heard = graded.heard }
+        assessment = graded
         phase = .scored
         let done = completion
         completion = nil
-        done?(result.score, heard)
+        done?(graded.score, heard)
     }
 
     // MARK: - Demo mode (no microphone on the recording simulator)
@@ -273,63 +289,19 @@ final class PronunciationChecker: NSObject, ObservableObject {
         timers.forEach { $0.invalidate() }
         timers = []
         level = 0
-        let score = PronunciationChecker.score(target: target, heard: spoken, confidence: 0.6)
+        let graded = PronunciationAssessment.grade(target: target, ipa: targetIPA, heard: spoken, confidence: 0.6)
         heard = spoken
+        assessment = graded
         phase = .scored
         let done = completion
         completion = nil
-        done?(score, spoken)
+        done?(graded.score, spoken)
     }
 
-    // MARK: - Scoring
-
-    /// The same rule as for a recognizer result, applied to one transcript.
-    static func score(target: String, heard: String, confidence: Double) -> Int {
-        let goal = normalize(target).replacingOccurrences(of: " ", with: "")
-        let said = normalize(heard).replacingOccurrences(of: " ", with: "")
-        guard !goal.isEmpty, !said.isEmpty else { return 0 }
-        if said == goal { return min(100, 90 + Int((confidence * 10).rounded())) }
-        let distance = levenshtein(Array(said), Array(goal))
-        let similarity = 1 - Double(distance) / Double(max(said.count, goal.count, 1))
-        return Int((max(0, similarity) * 89).rounded())
-    }
+    // MARK: - Text helpers
 
     static func normalize(_ text: String) -> String {
         String(text.lowercased().filter { $0.isLetter || $0 == " " }).trimmingCharacters(in: .whitespaces)
-    }
-
-    static func score(target: String, result: SFSpeechRecognitionResult?) -> (score: Int, heard: String) {
-        guard let result = result else { return (0, "") }
-        let goal = normalize(target).replacingOccurrences(of: " ", with: "")
-        guard !goal.isEmpty else { return (0, "") }
-        var best = 0
-        var bestText = result.bestTranscription.formattedString
-
-        for transcription in result.transcriptions {
-            var candidates = transcription.segments.map { normalize($0.substring) }
-            candidates.append(normalize(transcription.formattedString))
-            let compact = candidates.map { $0.replacingOccurrences(of: " ", with: "") }
-
-            if compact.contains(goal) {
-                let confidence = transcription.segments.map { Double($0.confidence) }.max() ?? 0
-                let s = min(100, 90 + Int((confidence * 10).rounded()))
-                if s > best {
-                    best = s
-                    bestText = transcription.formattedString
-                }
-                continue
-            }
-            for (i, candidate) in compact.enumerated() where !candidate.isEmpty {
-                let distance = levenshtein(Array(candidate), Array(goal))
-                let similarity = 1 - Double(distance) / Double(max(candidate.count, goal.count, 1))
-                let s = Int((max(0, similarity) * 89).rounded())
-                if s > best {
-                    best = s
-                    bestText = candidates[i]
-                }
-            }
-        }
-        return (best, bestText)
     }
 
     static func levenshtein(_ a: [Character], _ b: [Character]) -> Int {

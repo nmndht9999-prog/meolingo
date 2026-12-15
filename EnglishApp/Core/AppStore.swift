@@ -94,13 +94,18 @@ final class AppStore: ObservableObject {
 
     func lessonProgress(_ id: String) -> LessonProgress { progress.lessons[id] ?? LessonProgress() }
 
+    /// Trial build: every level, lesson, lesson step, level test and game is open so anyone can try
+    /// the whole app. Set to false to bring back the learning order (finish each step, 80% to move on).
+    static let unlockAll = true
+
     func isLessonUnlocked(_ topic: Topic, _ index: Int) -> Bool {
         guard isLevelUnlocked(topic.level), index < topic.lessons.count else { return false }
-        if index == 0 { return true }
+        if Self.unlockAll || index == 0 { return true }
         return lessonProgress(topic.lessons[index - 1].id).isCompleted
     }
 
     func isActivityUnlocked(_ activity: LessonActivity, in lesson: Lesson) -> Bool {
+        if Self.unlockAll { return true }
         let p = lessonProgress(lesson.id)
         switch activity {
         case .cards: return true
@@ -167,9 +172,11 @@ final class AppStore: ObservableObject {
 
     func isLevelUnlocked(_ code: String) -> Bool {
         let i = levelIndex(code)
-        if i == 0 { return true }
+        if Self.unlockAll || i == 0 { return true }
         return isLevelPassed(levels[i - 1].code)
     }
+
+    var isTrueFalseUnlocked: Bool { Self.unlockAll || progress.games.trueFalseUnlocked }
 
     func levelLessonCounts(_ code: String) -> (done: Int, total: Int) {
         let all = topics(level: code)
@@ -181,6 +188,7 @@ final class AppStore: ObservableObject {
     /// The level test opens only after every lesson of the level is learned.
     func canTakeLevelTest(_ code: String) -> Bool {
         let c = levelLessonCounts(code)
+        if Self.unlockAll { return !isLevelPassed(code) && c.total > 0 }
         return isLevelUnlocked(code) && !isLevelPassed(code) && c.total > 0 && c.done == c.total
     }
 

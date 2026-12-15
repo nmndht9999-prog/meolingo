@@ -135,7 +135,8 @@ struct LearningPathView: View {
 
     private var testBanner: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("🎯 Bạn đã học xong trình độ \(level)!")
+            let counts = store.levelLessonCounts(level)
+            Text(counts.done == counts.total ? "🎯 Bạn đã học xong trình độ \(level)!" : "🎯 Thử sức với bài kiểm tra \(level)")
                 .font(.system(size: 17, weight: .heavy))
                 .foregroundColor(Theme.ink)
             Text("Làm bài kiểm tra 30 câu, đạt từ 80% để mở trình độ tiếp theo.")

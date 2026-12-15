@@ -14,7 +14,7 @@ struct MiniGameHubView: View {
     /// Today's challenge rotates through the games by date.
     private var dailyKind: GameKind {
         let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
-        let kinds: [GameKind] = store.progress.games.trueFalseUnlocked ? GameKind.allCases : [.match, .unscramble, .listen]
+        let kinds: [GameKind] = store.isTrueFalseUnlocked ? GameKind.allCases : [.match, .unscramble, .listen]
         return kinds[day % kinds.count]
     }
 
@@ -85,7 +85,7 @@ struct MiniGameHubView: View {
     }
 
     private func gameTile(_ kind: GameKind) -> some View {
-        let locked = kind == .trueFalse && !store.progress.games.trueFalseUnlocked
+        let locked = kind == .trueFalse && !store.isTrueFalseUnlocked
         return Button {
             if !locked { launch = GameLaunch(kind: kind, daily: false) }
         } label: {

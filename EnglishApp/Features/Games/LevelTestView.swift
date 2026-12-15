@@ -226,7 +226,7 @@ struct LevelTestView: View {
                     checker.stop()
                 } else {
                     speakTries += 1
-                    checker.listen(for: word.en) { score, _ in
+                    checker.listen(for: word.en, ipa: word.ipa) { score, _ in
                         spokenScore = max(spokenScore ?? 0, score)
                     }
                 }

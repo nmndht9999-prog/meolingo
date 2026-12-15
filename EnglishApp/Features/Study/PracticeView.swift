@@ -67,7 +67,7 @@ struct PracticeView: View {
             Theme.bg.ignoresSafeArea()
             if finished {
                 SessionResultView(title: score >= 80 ? "Làm tốt lắm! ⭐⭐" : "Cố thêm chút nữa!",
-                                  subtitle: score >= 80 ? "Bạn đã mở Nghe chép cho bài này." : "Cần đạt từ 80% để mở Nghe chép. Từ sai đã vào danh sách ôn.",
+                                  subtitle: score >= 80 ? "Bạn đã mở Nghe chép cho bài này." : (AppStore.unlockAll ? "Từ sai đã vào danh sách ôn, làm lại để nhớ lâu hơn." : "Cần đạt từ 80% để mở Nghe chép. Từ sai đã vào danh sách ôn."),
                                   score: score, passed: score >= 80,
                                   secondaryTitle: score >= 80 ? nil : "Làm lại",
                                   onSecondary: restart,

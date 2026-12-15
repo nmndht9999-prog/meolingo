@@ -94,8 +94,17 @@ struct MatchGameView: View {
 
     private func setup() {
         guard rounds.isEmpty else { return }
-        let list = Array(words.prefix(12))
-        rounds = stride(from: 0, to: list.count, by: 6).map { Array(list[$0..<min($0 + 6, list.count)]) }.filter { $0.count >= 2 }
+        // Rounds of up to 6; two words that share a meaning never sit in the same round,
+        // otherwise one English word would match two Vietnamese tiles.
+        var built: [[Word]] = []
+        for word in words.prefix(12) {
+            if let i = built.firstIndex(where: { $0.count < 6 && !$0.contains { MeaningOverlap.overlaps($0, word) } }) {
+                built[i].append(word)
+            } else {
+                built.append([word])
+            }
+        }
+        rounds = built.filter { $0.count >= 2 }
         loadRound()
     }
 

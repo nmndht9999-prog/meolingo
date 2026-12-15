@@ -1,7 +1,8 @@
 import SwiftUI
 import UIKit
 
-/// Say each word; a pronunciation score of 90% or more passes the word. 3 tries, then it can be skipped.
+/// Say each word; it is graded on Cambridge-style pronunciation criteria (see `PronunciationAssessment`)
+/// and 80% or more passes the word. 3 tries, then it can be skipped.
 struct SpeakingView: View {
     @EnvironmentObject var store: AppStore
     @Environment(\.dismiss) private var dismiss
@@ -15,8 +16,10 @@ struct SpeakingView: View {
     @State private var passed = 0
     @State private var finished = false
     @State private var autoNext: DispatchWorkItem?
+    @State private var showCriteria = false
 
-    static let passMark = 90
+    /// Band 4 of 5 on average: the Cambridge descriptors say "generally" clear and accurate.
+    static let passMark = 80
     static let maxTries = 3
 
     var body: some View {
@@ -45,6 +48,7 @@ struct SpeakingView: View {
             autoNext?.cancel()
             checker.cancel()
         }
+        .sheet(isPresented: $showCriteria) { PronunciationCriteriaSheet() }
     }
 
     private func content(_ word: Word) -> some View {
@@ -79,6 +83,14 @@ struct SpeakingView: View {
                 }
                 .buttonStyle(.plain)
                 .accessibilityIdentifier("speak-listen")
+                Button {
+                    showCriteria = true
+                } label: {
+                    Label("Tiêu chí chấm (Cambridge)", systemImage: "info.circle")
+                        .font(.system(size: 12.5, weight: .semibold))
+                        .foregroundColor(Theme.muted)
+                }
+                .buttonStyle(.plain)
             }
             .padding(.vertical, 18)
             .frame(maxWidth: .infinity)
@@ -123,6 +135,9 @@ struct SpeakingView: View {
                             .foregroundColor(Theme.muted)
                     }
                     Spacer(minLength: 0)
+                }
+                if let a = checker.assessment {
+                    CriteriaBands(assessment: a)
                 }
                 if ok {
                     Button("Từ tiếp theo") { advance() }
@@ -177,7 +192,7 @@ struct SpeakingView: View {
         if lastScore != nil { attempt += 1 }
         lastScore = nil
         let word = words[index]
-        checker.listen(for: word.en) { score, _ in
+        checker.listen(for: word.en, ipa: word.ipa) { score, _ in
             lastScore = score
             if score >= Self.passMark {
                 passed += 1
@@ -240,5 +255,93 @@ struct Waveform: View {
             }
         }
         .animation(.easeOut(duration: 0.12), value: level)
+    }
+}
+
+/// The three Cambridge pronunciation criteria that apply to one word, each as a 0–5 band.
+struct CriteriaBands: View {
+    let assessment: PronunciationAssessment
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            row("Dễ hiểu", band: assessment.intelligibility, note: assessment.intelligibilityNote)
+            row("Từng âm", band: assessment.sounds, note: assessment.soundsNote)
+            row("Trọng âm", band: assessment.stress, note: assessment.stressNote)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    private func row(_ title: String, band: Int?, note: String) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 10) {
+            Text(title)
+                .font(.system(size: 13, weight: .heavy))
+                .foregroundColor(Theme.ink)
+                .frame(width: 72, alignment: .leading)
+            HStack(spacing: 3) {
+                ForEach(0..<5, id: \.self) { i in
+                    Circle()
+                        .fill(band.map { i < $0 } == true ? color(band ?? 0) : Color(hex: "DDE3EA"))
+                        .frame(width: 8, height: 8)
+                }
+            }
+            Text(note)
+                .font(.system(size: 12.5))
+                .foregroundColor(Theme.muted)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+    }
+
+    private func color(_ band: Int) -> Color {
+        band >= 4 ? Theme.green500 : (band >= 3 ? Theme.orange500 : Theme.red500)
+    }
+}
+
+/// What the speaking score is based on.
+struct PronunciationCriteriaSheet: View {
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationView {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    Text("Điểm phát âm dựa trên các tiêu chí phát âm mà Cambridge English dùng khi chấm phần thi Nói. Mỗi tiêu chí được chấm theo thang 0–5.")
+                        .font(.system(size: 15))
+                        .foregroundColor(Theme.ink)
+                    criterion("Dễ hiểu", "Người nghe nhận ra đúng từ bạn nói. App dùng bộ nhận giọng nói của iPhone làm người nghe.", "40%")
+                    criterion("Từng âm", "Các nguyên âm, phụ âm được phát ra rõ ràng. App ước lượng qua độ chắc chắn khi nhận giọng.", "40%")
+                    criterion("Trọng âm từ", "Nhấn đúng âm tiết, theo dấu ˈ trong phiên âm. Chỉ chấm từ có từ 2 âm tiết, khi app nghe rõ từng âm tiết.", "20%")
+                    criterion("Trọng âm câu và ngữ điệu", "Hai tiêu chí này dành cho cả câu nên chưa chấm khi luyện từng từ.", "—")
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("Mức đạt").font(.system(size: 16, weight: .heavy)).foregroundColor(Theme.ink)
+                        Text("Từ \(SpeakingView.passMark)% trở lên, tương đương mức 4/5: phát âm nhìn chung rõ ràng và chính xác.")
+                            .font(.system(size: 14))
+                            .foregroundColor(Theme.muted)
+                    }
+                    Text("Đây là điểm ước lượng trên máy, giúp bạn luyện tập. Đây không phải điểm thi chính thức của Cambridge.")
+                        .font(.system(size: 12.5))
+                        .foregroundColor(Theme.faint)
+                }
+                .padding(20)
+            }
+            .navigationTitle("Tiêu chí chấm phát âm")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) { Button("Xong") { dismiss() } }
+            }
+        }
+    }
+
+    private func criterion(_ title: String, _ detail: String, _ weight: String) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            HStack {
+                Text(title).font(.system(size: 16, weight: .heavy)).foregroundColor(Theme.ink)
+                Spacer()
+                Text(weight).font(.system(size: 13, weight: .bold)).foregroundColor(Theme.blue700)
+            }
+            Text(detail).font(.system(size: 14)).foregroundColor(Theme.muted)
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardStyle(radius: 18)
     }
 }

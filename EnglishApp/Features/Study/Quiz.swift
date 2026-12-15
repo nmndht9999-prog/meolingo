@@ -30,26 +30,88 @@ enum QuizBuilder {
     }
 
     static func question(for word: Word, kind: QuizQuestion.Kind, pool: [Word]) -> QuizQuestion {
-        let others = pool.filter { $0.id != word.id }.shuffled()
         var kind = kind
         if kind == .fill && word.blankedExample == nil { kind = .meaning }
         switch kind {
         case .meaning:
-            return QuizQuestion(word: word, kind: kind,
-                                options: options(correct: word.vi, others: others.map { $0.vi }), answer: word.vi)
+            return QuizQuestion(word: word, kind: kind, options: options(for: word, text: \.vi, pool: pool), answer: word.vi)
         case .word, .fill, .listen:
-            return QuizQuestion(word: word, kind: kind,
-                                options: options(correct: word.en, others: others.map { $0.en }), answer: word.en)
+            return QuizQuestion(word: word, kind: kind, options: options(for: word, text: \.en, pool: pool), answer: word.en)
         }
     }
 
-    /// The correct answer plus up to 3 different wrong ones, shuffled.
-    static func options(correct: String, others: [String]) -> [String] {
-        var result = [correct]
-        for other in others where !result.contains(where: { $0.caseInsensitiveCompare(other) == .orderedSame }) {
-            result.append(other)
+    /// The correct answer plus up to 3 wrong ones, shuffled. A wrong option never shares a meaning
+    /// with the word (or sounds the same), so exactly one option is right.
+    static func options(for word: Word, text: KeyPath<Word, String>, pool: [Word]) -> [String] {
+        var result = [word[keyPath: text]]
+        for other in pool.shuffled() where other.id != word.id {
+            let option = other[keyPath: text]
+            if result.contains(where: { $0.caseInsensitiveCompare(option) == .orderedSame }) { continue }
+            if MeaningOverlap.overlaps(word, other) { continue }
+            result.append(option)
             if result.count == 4 { break }
         }
         return result.shuffled()
+    }
+}
+
+/// Decides whether two words could both be a right answer to one question.
+///
+/// They overlap when they are the same English word, sound the same (same IPA), sit in one
+/// synonym group below, or one Vietnamese meaning is contained in the other's
+/// ("chào" in "xin chào", "dưới" in "ở phía dưới").
+enum MeaningOverlap {
+    /// English synonyms whose Vietnamese meanings are worded differently.
+    static let synonymGroups: [[String]] = [
+        ["big", "large"], ["small", "little"], ["fast", "quick", "quickly"], ["start", "begin", "beginning"],
+        ["end", "finish"], ["autumn", "fall"], ["film", "movie"], ["holiday", "vacation", "break"],
+        ["toilet", "bathroom"], ["great", "fantastic", "amazing", "wonderful", "perfect", "nice", "good", "cool"],
+        ["bad", "terrible"], ["speak", "talk", "say", "tell", "conversation", "dialogue"], ["house", "home"],
+        ["street", "road"], ["usually", "often"], ["right", "correct", "true"], ["under", "below"],
+        ["above", "over", "up"], ["hear", "listen"], ["take", "bring", "carry"], ["trip", "journey", "travel"],
+        ["tourist", "visitor"], ["note", "message", "text"], ["action", "activity"], ["mum", "mother"],
+        ["dad", "father"], ["picture", "photo", "photograph", "painting"], ["hard", "difficult"],
+        ["maybe", "probably"], ["also", "too"], ["job", "work"], ["class", "lesson"], ["exam", "test"],
+        ["lot", "many", "much"], ["see", "look", "watch"], ["pretty", "beautiful"], ["town", "city"],
+        ["baby", "child"],
+    ]
+
+    private static let groupsByWord: [String: Set<Int>] = {
+        var map: [String: Set<Int>] = [:]
+        for (i, group) in synonymGroups.enumerated() {
+            for word in group { map[word, default: []].insert(i) }
+        }
+        return map
+    }()
+
+    /// Classifiers and fillers that do not carry the meaning ("con chuột" means the same as "chuột").
+    private static let fillers: Set<String> = ["sự", "con", "cái", "quả", "trái", "số", "dòng", "chiếc", "việc", "cuộc",
+                                               "bức", "tờ", "ngôi", "căn", "buổi", "bữa", "món", "người", "ở"]
+
+    static func overlaps(_ a: Word, _ b: Word) -> Bool {
+        let enA = a.en.lowercased(), enB = b.en.lowercased()
+        if enA == enB { return true }
+        if let ga = groupsByWord[enA], let gb = groupsByWord[enB], !ga.isDisjoint(with: gb) { return true }
+        let ipaA = soundKey(a.ipa)
+        if !ipaA.isEmpty && ipaA == soundKey(b.ipa) { return true }
+        let sensesB = senses(b.vi)
+        return senses(a.vi).contains { x in sensesB.contains { y in x.isSubset(of: y) || y.isSubset(of: x) } }
+    }
+
+    /// Each meaning as a set of syllables: "con chuột; chuột máy tính" gives {chuột} and {chuột, máy, tính}.
+    static func senses(_ vi: String) -> [Set<String>] {
+        let plain = vi.lowercased()
+            .replacingOccurrences(of: "\\([^)]*\\)", with: "", options: .regularExpression)
+            .replacingOccurrences(of: " hoặc ", with: ";")
+        return plain.components(separatedBy: CharacterSet(charactersIn: ";,/")).compactMap { part in
+            let syllables = Set(part.split { !($0.isLetter || $0.isNumber || $0 == "-") }.map(String.init))
+            let core = syllables.subtracting(fillers)
+            let result = core.isEmpty ? syllables : core
+            return result.isEmpty ? nil : result
+        }
+    }
+
+    private static func soundKey(_ ipa: String) -> String {
+        ipa.filter { !"/ˈˌ. ".contains($0) }
     }
 }
