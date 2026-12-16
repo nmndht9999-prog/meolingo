@@ -150,7 +150,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 ### Đã xong
 - App đầy đủ các màn hình ở mục 2. Đã build và cài thử nhiều lần. Bản gần nhất: commit `888403e`, run 49482043142, thành công, IPA 35,7 MB.
 - Từ vựng A1: 900 từ, 27 chủ đề, 114 bài, có giọng đọc.
-- Ngữ pháp: 68 bài (A1 15, A2 12, B1 14, B2 12, C1 9, C2 6), 680 câu, Bảng 12 thì đã nối đủ, có giọng đọc cho 1.188 câu.
+- Ngữ pháp: 68 bài (A1 15, A2 12, B1 14, B2 11, C1 10, C2 6), 680 câu, Bảng 12 thì đã nối đủ, có giọng đọc cho 1.188 câu.
 - **Từ vựng A2** (commit `888403e`), có giọng đọc cho mọi từ và câu ví dụ (tổng 4.530 file âm thanh):
   - `data/content/a2-01.txt` … `a2-06.txt`: 793 thẻ, 25 chủ đề, 98 bài;
   - 801/801 mục Oxford A2 đã được dạy, vì 5 từ trùng cách viết với A1 (can, close, last, light, may) được gộp nghĩa vào thẻ A1, còn rest, ring, rock có hai nghĩa trong một thẻ.
@@ -174,7 +174,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 > Kiểm tra câu nào chưa có giọng đọc: chạy lại `make_audio.py`. Nếu không có file mới thì đã đủ.
 
 ### Việc tiếp theo (chỉ làm khi chủ dự án bảo)
-- **Nguồn chính thống:** chủ dự án mới yêu cầu từ vựng và chương trình học phải có nguồn sách chính thống. Từ vựng đã theo Oxford 3000/5000. Đã đối chiếu các điểm ngữ pháp chính với English Grammar Profile (Cambridge), xem `data/doi-chieu-ngu-phap-EGP.md`: không bài nào lệch quá một cấp; đề xuất chuyển bài "Câu chẻ" từ B2 lên C1.
+- **Nguồn chính thống:** chủ dự án mới yêu cầu từ vựng và chương trình học phải có nguồn sách chính thống. Từ vựng đã theo Oxford 3000/5000. Đã đối chiếu các điểm ngữ pháp chính với English Grammar Profile (Cambridge), xem `data/doi-chieu-ngu-phap-EGP.md`: không bài nào lệch quá một cấp. Bài "Câu chẻ" đã chuyển từ B2 lên C1 (bài 3 của C1) theo EGP; giữ mã cũ `b2-g12` để người học không mất điểm đã làm.
 - **C2 mở rộng (tùy chọn):** có thể thêm thành ngữ, collocation… nhưng phải chọn nguồn chính thống trước.
 - Dung lượng: mỗi 800 từ thêm khoảng 1.600 file âm thanh, khoảng 12 MB. IPA hiện khoảng 36 MB, đủ tới C1 sẽ khoảng 85 MB. File trên 30 MB không gửi qua giao diện điện thoại hoặc web của Claude được, chỉ hiện trong ứng dụng desktop.
 

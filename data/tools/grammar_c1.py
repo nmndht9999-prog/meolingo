@@ -87,6 +87,44 @@ LESSONS = [
              "But for + danh từ."),
        ]),
 
+    # Moved from B2 (English Grammar Profile puts cleft sentences at C1). It keeps its old id b2-g12 so
+    # learners who already finished it keep their score; the level and order are set below.
+    L(12, "Câu chẻ", "It was… that… · What I need is…",
+       "Câu chẻ tách câu thành hai phần để nhấn mạnh một thông tin cụ thể.",
+       [
+           S("It is / was … that / who …", "Đưa phần muốn nhấn mạnh vào giữa It was … that.",
+             ["Lan broke the vase. → It was Lan who broke the vase. (chính Lan)",
+              "I met him in Hue. → It was in Hue that I met him. (chính ở Huế)"],
+             [E("It was my dad who taught me to swim.", "Chính bố tôi là người dạy tôi bơi.", "It was"),
+              E("It's the price that worries me.", "Chính giá cả làm tôi lo.", "It's")]),
+           S("What … is / was …", "Nhấn mạnh hành động hoặc điều mình muốn.",
+             ["I need a holiday. → What I need is a holiday.", "What I like about her is her honesty.",
+              "Nhấn mạnh hành động: What I did was (to) call the police."],
+             [E("What I want is a quiet weekend.", "Điều tôi muốn là một cuối tuần yên tĩnh.", "What I want"),
+              E("What surprised me was his answer.", "Điều làm tôi ngạc nhiên là câu trả lời của anh ấy.", "What surprised me")]),
+       ],
+       [M("It was Lan which helped me.", "It was Lan who helped me.", "Nhấn mạnh người: who (hoặc that)."),
+        M("What I need it is rest.", "What I need is rest.", "Không thêm it."),
+        M("It was on Monday when I saw her.", "It was on Monday that I saw her.", "Câu chẻ dùng that, không dùng when.")],
+       [
+           C("It was Nam ___ found my wallet.", "Chính Nam là người tìm thấy ví của tôi.", ["who", "which", "what", "where"], "who",
+             "Nhấn mạnh người: who."),
+           C("___ I need now is a cup of coffee.", "Điều tôi cần bây giờ là một cốc cà phê.", ["What", "That", "It", "Which"], "What",
+             "What + mệnh đề + is…"),
+           C("It was in 2015 ___ they got married.", "Chính năm 2015 họ cưới nhau.", ["that", "when", "which", "who"], "that",
+             "Câu chẻ: It was … that."),
+           C("What she did ___ call the police.", "Việc cô ấy làm là gọi cảnh sát.", ["was", "did", "it was", "that"], "was",
+             "What she did was (to) + V."),
+           F("___ was my mum who made this cake.", "It / What", "Chính mẹ tôi làm cái bánh này.", ["It"], "It was … who…"),
+           F("What I love about Da Lat ___ the weather.", "be", "Điều tôi thích ở Đà Lạt là thời tiết.", ["is"],
+             "What … is …"),
+           F("It's the noise ___ I can't stand.", "that / what", "Chính tiếng ồn là thứ tôi không chịu nổi.", ["that"],
+             "It's … that…"),
+           O("Chính anh trai tôi đã giúp tôi.", "It was my brother who helped me.", ["which"], "It was … who…"),
+           O("Điều tôi muốn là được ngủ.", "What I want is some sleep.", ["it"], "What I want is…"),
+           O("Chính ở Paris họ gặp nhau.", "It was in Paris that they met.", ["when"], "It was in … that…"),
+       ], level="B2"),
+
     L5(3, "Câu nhấn mạnh", "do / did nhấn mạnh · All I want is… · The reason why…",
        "Các cách nhấn mạnh ngoài câu chẻ cơ bản: dùng do/did, All … is, The thing/reason … is.",
        [
@@ -348,3 +386,8 @@ LESSONS = [
            O("Người già thường dậy sớm.", "Older people tend to get up early.", ["tends"], "tend to + V."),
        ]),
 ]
+
+# Cleft sentences sit at C1 now; lesson order follows the list, ids stay as they were.
+for _order, _lesson in enumerate(LESSONS, 1):
+    _lesson["level"] = "C1"
+    _lesson["order"] = _order

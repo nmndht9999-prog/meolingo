@@ -17,10 +17,10 @@ Cột "EGP" là cấp độ **sớm nhất** mà EGP ghi nhận cho điểm ng�
 | Tương lai tiếp diễn | B1 | A2 | App dạy muộn hơn một cấp, chấp nhận được |
 | Câu hỏi đuôi | B1 | A2 | App dạy muộn hơn một cấp, chấp nhận được |
 | Quá khứ hoàn thành tiếp diễn | B2 | B1 | App dạy muộn hơn một cấp, chấp nhận được |
-| Câu chẻ (cleft sentences) | **B2** | **C1** (focus) | App dạy **sớm hơn** EGP một cấp |
+| Câu chẻ (cleft sentences) | C1 (trước đây B2) | C1 (focus) | Khớp, đã chuyển lên C1 |
 
 ## Kết luận
 - Không có bài nào lệch quá một cấp.
 - Các bài dạy muộn hơn EGP một cấp không gây khó cho người học, nên giữ nguyên.
-- **Câu chẻ** đang ở B2, sớm hơn EGP (C1). Đề xuất: khi sửa ngữ pháp lần tới, chuyển bài "Câu chẻ" lên C1 (có thể gộp với bài "Câu nhấn mạnh" ở C1). Chưa sửa vì việc chuyển bài giữa các cấp làm thay đổi điều kiện mở khóa và tiến độ đã lưu của người học.
+- **Câu chẻ** trước đây ở B2, sớm hơn EGP (C1). Đã chuyển lên C1, thành bài 3, ngay trước bài "Câu nhấn mạnh". Bài giữ mã cũ `b2-g12` nên ai đã làm bài này vẫn giữ điểm.
 - Chưa tra được: thức giả định (EGP không có mục tìm theo "subjunctive"), các bài C2.
