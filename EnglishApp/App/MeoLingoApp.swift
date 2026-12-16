@@ -27,13 +27,13 @@ struct RootView: View {
     var body: some View {
         TabView(selection: $tab) {
             HomeView(openTab: { tab = $0 })
-                .tabItem { Label("Home", systemImage: "house.fill") }
+                .tabItem { Label("Trang chủ", systemImage: "house.fill") }
                 .tag(0)
             LearningPathView()
-                .tabItem { Label("Learning Path", systemImage: "book.fill") }
+                .tabItem { Label("Lộ trình", systemImage: "map.fill") }
                 .tag(1)
             CardsTabView()
-                .tabItem { Label("Thẻ từ", systemImage: "rectangle.on.rectangle") }
+                .tabItem { Label("Thẻ từ", systemImage: "rectangle.stack.fill") }
                 .tag(2)
         }
         .tint(Theme.blue700)

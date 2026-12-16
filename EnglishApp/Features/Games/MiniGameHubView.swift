@@ -28,7 +28,7 @@ struct MiniGameHubView: View {
                         gameTile(kind)
                     }
                 }
-                Text("Chơi xong 1 game cũng tính là 1 hoạt động để tưới cây hôm nay 💧")
+                Text("Chơi xong 1 game cũng tính là 1 hoạt động để giữ chuỗi hôm nay 🔥")
                     .font(.system(size: 13))
                     .foregroundColor(Theme.muted)
                     .padding(.top, 4)
@@ -37,7 +37,7 @@ struct MiniGameHubView: View {
             .padding(.bottom, 24)
         }
         .background(Theme.bg.ignoresSafeArea())
-        .navigationTitle("Mini Game")
+        .navigationTitle("Trò chơi")
         .navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(item: $launch) { l in
             GameRunner(kind: l.kind, daily: l.daily).environmentObject(store)
@@ -103,7 +103,7 @@ struct MiniGameHubView: View {
                 Text(kind.title)
                     .font(.system(size: 16, weight: .heavy))
                     .foregroundColor(locked ? Theme.faint : Theme.ink)
-                Text(locked ? "Mở khi cây lên Cây non" : kind.subtitle)
+                Text(locked ? "Chưa mở" : kind.subtitle)
                     .font(.system(size: 12.5))
                     .foregroundColor(Theme.muted)
                     .lineLimit(1)
@@ -155,7 +155,7 @@ struct GameRunner: View {
                                   onDone: { dismiss() })
             } else if words.count < 4 {
                 VStack(spacing: 16) {
-                    InfoCard(emoji: "📚", title: "Chưa đủ từ để chơi", message: "Học thêm vài bài để có từ cho Mini Game nhé.")
+                    InfoCard(emoji: "📚", title: "Chưa đủ từ để chơi", message: "Học thêm vài bài để có từ để chơi nhé.")
                     Button("Đóng") { dismiss() }.buttonStyle(ChunkyButtonStyle.blue)
                 }
                 .padding(20)

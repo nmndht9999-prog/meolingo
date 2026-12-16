@@ -3,7 +3,7 @@ import UIKit
 
 /// Shows `AppStore.toast` in its own window above everything, including sheets and full-screen
 /// covers. A plain `.alert` on the root view is dropped while a lesson sheet is open, so the
-/// "Cây đã lớn!" / "Đã tưới cây" messages used to get lost right after an activity.
+/// "Đã giữ chuỗi" messages used to get lost right after an activity.
 final class ToastWindow {
     static let shared = ToastWindow()
     private var window: UIWindow?

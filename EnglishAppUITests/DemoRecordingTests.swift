@@ -67,19 +67,10 @@ final class DemoRecordingTests: XCTestCase {
         handleToast(wait: 2.5)
         pause(1.5)
 
-        // Learning Tree and garden
-        tap(button("home-tree"), "home-tree")
-        mark("tree")
+        // Daily streak
+        tap(button("home-streak"), "home-streak")
+        mark("streak")
         pause(3)
-        swipe(up: true)
-        pause(2.5)
-        swipe(up: false)
-        pause(1)
-        tap(button("tree-garden"), "tree-garden")
-        mark("garden")
-        pause(3)
-        goBack()
-        pause(1)
         goBack()
         pause(1.5)
 
@@ -114,7 +105,7 @@ final class DemoRecordingTests: XCTestCase {
         pause(1.5)
 
         // Learning Path: levels and topics
-        tap(app.tabBars.buttons["Learning Path"], "tab-path")
+        tap(app.tabBars.buttons["Lộ trình"], "tab-path")
         mark("path")
         pause(2.5)
         tap(button("level-picker"), "level-picker")
@@ -156,34 +147,6 @@ final class DemoRecordingTests: XCTestCase {
         mark("my-cards")
         pause(2.5)
         mark("end-journey")
-    }
-
-    func test2Harvest() {
-        launch("harvest")
-        mark("harvest-home")
-        pause(2.5)
-        tap(button("home-tree"), "home-tree")
-        mark("harvest-tree")
-        pause(3)
-        tap(button("tree-harvest"), "tree-harvest")
-        mark("harvest")
-        pause(2.5)
-        tap(button("harvest-pick"), "harvest-pick")
-        mark("harvested")
-        pause(2.5)
-        swipe(up: true)
-        pause(1.5)
-        tap(button("seed-phong"), "seed")
-        pause(1.5)
-        tap(button("harvest-plant"), "plant")
-        mark("planted")
-        pause(2.5)
-        tap(button("tree-garden"), "tree-garden")
-        mark("garden-full")
-        pause(3.5)
-        swipe(up: true)
-        pause(2.5)
-        mark("end-harvest")
     }
 
     func test3LevelTest() {

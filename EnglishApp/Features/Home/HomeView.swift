@@ -15,20 +15,20 @@ struct HomeView: View {
                     header
                     continueCard
                     NavigationLink {
-                        LearningTreeView()
+                        StreakView()
                     } label: {
-                        FeatureBar(icon: store.canHarvest ? store.progress.tree.species.fruit : "🌱",
-                                   title: "Learning Tree",
-                                   subtitle: treeSubtitle,
-                                   tint: Theme.green700, background: Theme.green50)
+                        FeatureBar(icon: "🔥",
+                                   title: "Chuỗi ngày học",
+                                   subtitle: streakSubtitle,
+                                   tint: Theme.flame, background: Color(hex: "FFF6E8"))
                     }
                     .buttonStyle(.plain)
-                    .accessibilityIdentifier("home-tree")
+                    .accessibilityIdentifier("home-streak")
 
                     Button {
                         if !store.dueWords.isEmpty { reviewing = true } else { openTab(2) }
                     } label: {
-                        FeatureBar(icon: "🗂️", title: "Review Cards",
+                        FeatureBar(icon: "🗂️", title: "Ôn thẻ",
                                    subtitle: store.dueWords.isEmpty ? "Hôm nay đã ôn xong 🎉" : "Ôn lại thẻ đến hạn hôm nay",
                                    tint: Theme.orange700, background: Theme.orange50,
                                    badge: store.dueWords.isEmpty ? nil : "\(store.dueWords.count) thẻ")
@@ -39,7 +39,7 @@ struct HomeView: View {
                     NavigationLink {
                         MiniGameHubView()
                     } label: {
-                        FeatureBar(icon: "🎮", title: "Mini Game", subtitle: "Ôn từ vựng qua trò chơi",
+                        FeatureBar(icon: "🎮", title: "Trò chơi", subtitle: "Ôn từ vựng qua trò chơi",
                                    tint: Theme.purple500, background: Theme.purple50)
                     }
                     .buttonStyle(.plain)
@@ -74,11 +74,9 @@ struct HomeView: View {
         }
     }
 
-    private var treeSubtitle: String {
-        if store.canHarvest { return "Cây đã ra quả, thu hoạch thôi!" }
-        if store.progress.tree.wilted { return "Cây đang héo, học hôm nay để cứu cây" }
-        let stage = store.treeStage
-        return "\(TreeStage.names[stage]) · giai đoạn \(stage)/5"
+    private var streakSubtitle: String {
+        if store.wateredToday { return "\(store.progress.streak) ngày liên tiếp · hôm nay đã giữ chuỗi" }
+        return "\(store.progress.streak) ngày liên tiếp · học hôm nay để giữ chuỗi"
     }
 
     private var header: some View {
@@ -194,7 +192,7 @@ struct HomeView: View {
                 Text("Nội dung trình độ này đang được soạn")
                     .font(.system(size: 22, weight: .heavy))
                     .foregroundColor(.white)
-                Text("Trong lúc chờ, hãy ôn thẻ và chơi Mini Game để giữ chuỗi nhé.")
+                Text("Trong lúc chờ, hãy ôn thẻ và chơi trò chơi để giữ chuỗi nhé.")
                     .font(.system(size: 15))
                     .foregroundColor(Color.white.opacity(0.92))
             }

@@ -50,7 +50,7 @@ struct LearningPathView: View {
                 .padding(.bottom, 24)
             }
             .background(Theme.bg.ignoresSafeArea())
-            .navigationTitle("Learning Path")
+            .navigationTitle("Lộ trình")
             .searchable(text: $query, prompt: tab == 1 ? "Tìm bài ngữ pháp" : "Tìm chủ đề")
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {

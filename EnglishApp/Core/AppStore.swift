@@ -254,7 +254,7 @@ final class AppStore: ObservableObject {
         return isLevelPassed(levels[i - 1].code)
     }
 
-    var isTrueFalseUnlocked: Bool { Self.unlockAll || progress.games.trueFalseUnlocked }
+    var isTrueFalseUnlocked: Bool { true }
 
     func levelLessonCounts(_ code: String) -> (done: Int, total: Int) {
         let all = topics(level: code)
@@ -364,7 +364,7 @@ final class AppStore: ObservableObject {
         registerStudy()
     }
 
-    // MARK: - Streak and learning tree
+    // MARK: - Streak
 
     private var today: Date { Calendar.current.startOfDay(for: Date()) }
 
@@ -378,10 +378,6 @@ final class AppStore: ObservableObject {
         return progress.todayCards
     }
 
-    var treeStage: Int { TreeStage.stage(forDays: progress.tree.days) }
-
-    var canHarvest: Bool { progress.tree.days >= TreeStage.harvestDay }
-
     func wasWatered(_ day: Date) -> Bool {
         progress.wateredDays.contains { Calendar.current.isDate($0, inSameDayAs: day) }
     }
@@ -393,7 +389,7 @@ final class AppStore: ObservableObject {
         progress.todayCards = 0
     }
 
-    /// The tree is watered once a day after 1 finished activity or 10 reviewed cards.
+    /// The streak grows once a day after 1 finished activity or 10 reviewed cards.
     private func registerStudy() {
         rollToday()
         guard !wateredToday, progress.todayActivities >= 1 || progress.todayCards >= 10 else { return }
@@ -412,43 +408,14 @@ final class AppStore: ObservableObject {
         progress.wateredDays.append(today)
         if progress.wateredDays.count > 90 { progress.wateredDays.removeFirst(progress.wateredDays.count - 90) }
 
-        let before = treeStage
-        progress.tree.days = min(progress.tree.days + 1, TreeStage.harvestDay)
-        progress.tree.wilted = false
-        let after = treeStage
-
-        for milestone in [100, 200, 365] where progress.streak == milestone {
+        addBadge("Khởi đầu")
+        for milestone in [7, 30, 100, 200, 365] where progress.streak == milestone {
             addBadge("Chuỗi \(milestone) ngày")
         }
-        if progress.streak >= 365 && !progress.tree.unlocked.contains(.cothu) {
-            progress.tree.unlocked.append(.cothu)
-        }
-
-        if after > before {
-            reachStage(after)
-        } else {
-            toast = Toast(title: "Đã tưới cây 💧", message: "Chuỗi \(progress.streak) ngày liên tiếp. Hẹn gặp lại ngày mai!")
-        }
+        toast = Toast(title: "Đã giữ chuỗi 🔥", message: "Chuỗi \(progress.streak) ngày liên tiếp. Hẹn gặp lại ngày mai!")
     }
 
-    private func reachStage(_ stage: Int) {
-        switch stage {
-        case 1: addBadge("Khởi đầu")
-        case 2: progress.games.trueFalseUnlocked = true
-        case 3: progress.tree.cans += 1
-        case 4: addBadge("Cây lớn")
-        case 5: addBadge("Huy hiệu Vàng")
-        default: break
-        }
-        let name = progress.tree.species.name
-        if stage == 5 {
-            toast = Toast(title: "\(name) ra quả! \(progress.tree.species.fruit)", message: "Vào Learning Tree để thu hoạch.")
-        } else {
-            toast = Toast(title: "Cây đã lớn! 🌱", message: "\(name) lên \(TreeStage.names[stage]). Phần thưởng: \(TreeStage.rewards[stage]).")
-        }
-    }
-
-    /// Called at launch and whenever the app becomes active: uses spare cans for missed days or resets the streak.
+    /// Called at launch and whenever the app becomes active: resets the streak after a missed day.
     func checkDayRollover() {
         rollToday()
         guard progress.streak > 0, let last = progress.lastWateredDay else { return }
@@ -456,36 +423,8 @@ final class AppStore: ObservableObject {
         let gap = cal.dateComponents([.day], from: cal.startOfDay(for: last), to: today).day ?? 0
         let missed = gap - 1
         guard missed > 0 else { return }
-        if progress.tree.cans >= missed {
-            progress.tree.cans -= missed
-            progress.lastWateredDay = cal.date(byAdding: .day, value: -1, to: today)
-            toast = Toast(title: "Bình tưới đã cứu chuỗi 🪣", message: "Bạn lỡ \(missed) ngày, đã dùng \(missed) bình tưới dự phòng.")
-        } else {
-            progress.streak = 0
-            progress.tree.wilted = true
-            toast = Toast(title: "Cây bị héo 🥀", message: "Chuỗi đã về 0, nhưng cây vẫn giữ giai đoạn. Học hôm nay để cây tươi lại nhé!")
-        }
-    }
-
-    /// The species unlocked by the next harvest, if any.
-    var speciesUnlockedByNextHarvest: TreeSpecies? {
-        let n = progress.tree.harvested.count + 1
-        guard n < TreeSpecies.harvestOrder.count else { return nil }
-        let s = TreeSpecies.harvestOrder[n]
-        return progress.tree.unlocked.contains(s) ? nil : s
-    }
-
-    func harvest(plant next: TreeSpecies) {
-        guard canHarvest else { return }
-        let species = progress.tree.species
-        let unlockNow = speciesUnlockedByNextHarvest
-        progress.tree.harvested.append(HarvestedTree(species: species, date: Date()))
-        progress.tree.cans += 2
-        addBadge(species.name)
-        if let s = unlockNow { progress.tree.unlocked.append(s) }
-        progress.tree.species = progress.tree.unlocked.contains(next) ? next : species
-        progress.tree.days = 0
-        progress.tree.wilted = false
+        progress.streak = 0
+        toast = Toast(title: "Chuỗi đã về 0", message: "Bạn lỡ \(missed) ngày. Học hôm nay để bắt đầu chuỗi mới nhé!")
     }
 
     // MARK: - Games and badges

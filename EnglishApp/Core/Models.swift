@@ -208,7 +208,7 @@ enum TreeSpecies: String, Codable, CaseIterable, Identifiable {
 enum TreeStage {
     static let dayThresholds = [1, 7, 15, 30, 60]
     static let names = ["Hạt giống", "Hạt mầm", "Cây non", "Cây nhỏ", "Cây lớn", "Cây ra quả"]
-    static let rewards = ["", "Huy hiệu Khởi đầu", "Mở Mini Game Đúng hay Sai", "+1 Bình tưới", "Huy hiệu Cây lớn", "Huy hiệu Vàng"]
+    static let rewards = ["", "Huy hiệu Khởi đầu", "Mở trò chơi Đúng hay Sai", "+1 Bình tưới", "Huy hiệu Cây lớn", "Huy hiệu Vàng"]
     static let harvestDay = 60
 
     static func stage(forDays days: Int) -> Int {
