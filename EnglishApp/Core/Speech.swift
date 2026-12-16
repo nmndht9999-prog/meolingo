@@ -110,6 +110,8 @@ final class PronunciationChecker: NSObject, ObservableObject {
     private var latest: SFSpeechRecognitionResult?
     private var target = ""
     private var targetIPA = ""
+    /// Other spellings that count as the right word: homophones ("week" for "weak").
+    private var alsoAccept: [String] = []
     /// Loudness of each recorded buffer, used to find the stressed syllable.
     private var energy: [Float] = []
     private var frameSeconds = 0.023
@@ -136,9 +138,11 @@ final class PronunciationChecker: NSObject, ObservableObject {
         }
     }
 
-    func listen(for word: String, ipa: String = "", maxSeconds: Double = 4, completion: @escaping (Int, String) -> Void) {
+    func listen(for word: String, ipa: String = "", alsoAccept: [String] = [], maxSeconds: Double = 4,
+                completion: @escaping (Int, String) -> Void) {
         cancel()
         targetIPA = ipa
+        self.alsoAccept = alsoAccept
         energy = []
         assessment = nil
         if Demo.isOn {
@@ -252,7 +256,7 @@ final class PronunciationChecker: NSObject, ObservableObject {
         timers.forEach { $0.invalidate() }
         timers = []
         AudioSessionHelper.configureForPlayback()
-        let graded = PronunciationAssessment.grade(target: target, ipa: targetIPA, result: latest,
+        let graded = PronunciationAssessment.grade(target: target, ipa: targetIPA, alsoAccept: alsoAccept, result: latest,
                                                   energy: energy, frameSeconds: frameSeconds)
         if !graded.heard.isEmpty { heard = graded.heard }
         assessment = graded

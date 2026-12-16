@@ -74,9 +74,10 @@ struct PronunciationAssessment {
 
     // MARK: - Grading a recognizer result
 
-    static func grade(target: String, ipa: String, result: SFSpeechRecognitionResult?,
+    static func grade(target: String, ipa: String, alsoAccept: [String] = [], result: SFSpeechRecognitionResult?,
                       energy: [Float], frameSeconds: Double) -> PronunciationAssessment {
         let goal = compact(target)
+        let forms = acceptedForms(target: target, alsoAccept: alsoAccept)
         let shape = syllables(ipa: ipa)
         guard let result = result, !goal.isEmpty else {
             return PronunciationAssessment(intelligibility: 0, sounds: 0, stress: nil, expectedStress: shape.stressed,
@@ -89,8 +90,8 @@ struct PronunciationAssessment {
         for (rank, transcription) in result.transcriptions.enumerated() {
             let segments = transcription.segments
             let whole = compact(transcription.formattedString)
-            let matching = segments.filter { compact($0.substring) == goal }
-            if !matching.isEmpty || whole.contains(goal) {
+            let matching = segments.filter { compact($0.substring) == goal || forms.contains(spoken($0.substring)) }
+            if !matching.isEmpty || whole.contains(goal) || forms.contains(spoken(transcription.formattedString)) {
                 let confidences = (matching.isEmpty ? segments : matching).map { Double($0.confidence) }
                 let confidence = confidences.isEmpty ? 0 : confidences.reduce(0, +) / Double(confidences.count)
                 let band = rank == 0 ? 5 : 4
@@ -157,6 +158,31 @@ struct PronunciationAssessment {
         if confidence >= 0.75 { return 5 }
         if confidence >= 0.5 { return 4 }
         return 3
+    }
+
+    /// Lower-case letters and digits only, so "10" and "1,000" survive (`compact` drops digits).
+    static func spoken(_ text: String) -> String {
+        String(text.lowercased().filter { $0.isLetter || $0.isNumber })
+    }
+
+    /// The recognizer writes many number words as digits ("ten" -> "10").
+    private static let digitForms: [String: [String]] = [
+        "zero": ["0"], "one": ["1"], "two": ["2"], "three": ["3"], "four": ["4"], "five": ["5"], "six": ["6"],
+        "seven": ["7"], "eight": ["8"], "nine": ["9"], "ten": ["10"], "eleven": ["11"], "twelve": ["12"],
+        "thirteen": ["13"], "fourteen": ["14"], "fifteen": ["15"], "sixteen": ["16"], "seventeen": ["17"],
+        "eighteen": ["18"], "nineteen": ["19"], "twenty": ["20"], "thirty": ["30"], "forty": ["40"], "fifty": ["50"],
+        "sixty": ["60"], "seventy": ["70"], "eighty": ["80"], "ninety": ["90"], "hundred": ["100"],
+        "thousand": ["1000"], "million": ["1000000"], "billion": ["1000000000"],
+        "first": ["1st"], "second": ["2nd"], "third": ["3rd"], "fourth": ["4th"], "fifth": ["5th"],
+    ]
+
+    /// Every written form that means the learner said the right word: the word itself, its homophones
+    /// and, for numbers, the digits.
+    static func acceptedForms(target: String, alsoAccept: [String]) -> Set<String> {
+        var forms = Set(([target] + alsoAccept).map(spoken))
+        forms.formUnion(digitForms[spoken(target)] ?? [])
+        forms.remove("")
+        return forms
     }
 
     static func compact(_ text: String) -> String {

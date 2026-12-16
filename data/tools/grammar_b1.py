@@ -43,8 +43,8 @@ LESSONS = [
              "it đi với has been + V-ing."),
            F("Your hands are dirty. What ___ you been doing?", "have / has", "Tay bạn bẩn quá. Bạn vừa làm gì vậy?", ["have"],
              "Dấu hiệu trước mắt: What have you been doing?"),
-           O("Anh ấy làm việc ở đây từ năm 2019.", "He has been working here since 2019.", ["for"], "Mốc thời gian dùng since."),
-           O("Tôi đã đọc sách suốt cả buổi chiều.", "I have been reading all afternoon.", ["has"], "I đi với have been."),
+           O("Anh ấy làm việc ở đây từ năm 2019.", "He has been working here since 2019.", ["for"], "Mốc thời gian dùng since.", also=["Since 2019 he has been working here."]),
+           O("Tôi đã đọc sách suốt cả buổi chiều.", "I have been reading all afternoon.", ["has"], "I đi với have been.", also=["All afternoon I have been reading."]),
            O("Họ đợi bao lâu rồi?", "How long have they been waiting?", ["did"], "How long have they been + V-ing?"),
        ]),
 
@@ -114,7 +114,7 @@ LESSONS = [
            F("In ten years, we ___ in a bigger house.", "live", "Mười năm nữa chúng tôi sẽ đang sống trong một ngôi nhà rộng hơn.",
              ["will be living", "'ll be living"], "will be + V-ing."),
            O("Giờ này ngày mai tôi đang bay.", "This time tomorrow I will be flying.", ["fly"], "will be + V-ing.", also=["I will be flying this time tomorrow."]),
-           O("Lúc 10 giờ cô ấy sẽ đang họp.", "She will be having a meeting at ten.", ["has"], "will be + V-ing."),
+           O("Lúc 10 giờ cô ấy sẽ đang họp.", "She will be having a meeting at ten.", ["has"], "will be + V-ing.", also=["At ten she will be having a meeting."]),
            O("Tối nay bạn có ở nhà không?", "Will you be staying at home tonight?", ["Do"], "Hỏi kế hoạch: Will you be + V-ing?"),
        ]),
 
@@ -443,7 +443,7 @@ LESSONS = [
              ["up"], "Tra từ: look up. Đại từ it đứng giữa."),
            F("We ___ petrol on the way, so we had to walk.", "run out of", "Giữa đường chúng tôi hết xăng nên phải đi bộ.",
              ["ran out of"], "Hết: run out of (quá khứ: ran)."),
-           O("Hãy bật đèn lên.", "Please turn the light on.", ["it"], "Cụm tách được: turn the light on."),
+           O("Hãy bật đèn lên.", "Please turn the light on.", ["it"], "Cụm tách được: turn the light on.", also=["Please turn on the light."]),
            O("Cởi giày ra trước khi vào nhà.", "Take your shoes off before you come in.", ["on"], "Cởi ra: take off.", also=["Take off your shoes before you come in.", "Before you come in, take your shoes off.", "Before you come in, take off your shoes."]),
            O("Tôi muốn biết sự thật.", "I want to find out the truth.", ["look"], "Tìm ra, phát hiện: find out."),
        ]),

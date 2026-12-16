@@ -2065,7 +2065,8 @@
      "vi": "Chúng tôi học tiếng Anh vào thứ Hai.",
      "options": [],
      "answers": [
-      "We study English on Mondays."
+      "We study English on Mondays.",
+      "On Mondays we study English."
      ],
      "tiles": [
       "We",
@@ -2582,7 +2583,8 @@
      "vi": "Cô ấy thường đi bộ đến trường.",
      "options": [],
      "answers": [
-      "She usually walks to school."
+      "She usually walks to school.",
+      "Usually she walks to school."
      ],
      "tiles": [
       "She",
@@ -3650,7 +3652,8 @@
      "vi": "Tôi dậy lúc sáu giờ.",
      "options": [],
      "answers": [
-      "I get up at six o'clock."
+      "I get up at six o'clock.",
+      "At six o'clock I get up."
      ],
      "tiles": [
       "I",
@@ -4252,7 +4255,8 @@
      "vi": "Tôi đã gặp cô ấy hai tuần trước.",
      "options": [],
      "answers": [
-      "I met her two weeks ago."
+      "I met her two weeks ago.",
+      "Two weeks ago I met her."
      ],
      "tiles": [
       "I",
@@ -6712,7 +6716,8 @@
      "vi": "Cô ấy tự làm cái bánh.",
      "options": [],
      "answers": [
-      "She made the cake herself."
+      "She made the cake herself.",
+      "She herself made the cake."
      ],
      "tiles": [
       "She",
@@ -7474,7 +7479,8 @@
      "vi": "Anh ấy làm việc ở đây từ năm 2019.",
      "options": [],
      "answers": [
-      "He has been working here since 2019."
+      "He has been working here since 2019.",
+      "Since 2019 he has been working here."
      ],
      "tiles": [
       "He",
@@ -7497,7 +7503,8 @@
      "vi": "Tôi đã đọc sách suốt cả buổi chiều.",
      "options": [],
      "answers": [
-      "I have been reading all afternoon."
+      "I have been reading all afternoon.",
+      "All afternoon I have been reading."
      ],
      "tiles": [
       "I",
@@ -7993,7 +8000,8 @@
      "vi": "Lúc 10 giờ cô ấy sẽ đang họp.",
      "options": [],
      "answers": [
-      "She will be having a meeting at ten."
+      "She will be having a meeting at ten.",
+      "At ten she will be having a meeting."
      ],
      "tiles": [
       "She",
@@ -10296,7 +10304,8 @@
      "vi": "Hãy bật đèn lên.",
      "options": [],
      "answers": [
-      "Please turn the light on."
+      "Please turn the light on.",
+      "Please turn on the light."
      ],
      "tiles": [
       "Please",
@@ -11059,7 +11068,8 @@
      "vi": "Chúng tôi đợi mãi thì phục vụ mới đến.",
      "options": [],
      "answers": [
-      "had been waiting"
+      "had been waiting",
+      "'d been waiting"
      ],
      "tiles": [],
      "explain": "had been + V-ing.",
@@ -11319,7 +11329,8 @@
      "vi": "Tôi mong đến hè sang năm họ đã sửa xong con đường.",
      "options": [],
      "answers": [
-      "will have repaired"
+      "will have repaired",
+      "'ll have repaired"
      ],
      "tiles": [],
      "explain": "will have + V3.",
@@ -11333,7 +11344,8 @@
      "vi": "Đến thứ Sáu tôi sẽ làm xong dự án.",
      "options": [],
      "answers": [
-      "I will have finished the project by Friday."
+      "I will have finished the project by Friday.",
+      "By Friday I will have finished the project."
      ],
      "tiles": [
       "I",
@@ -12666,7 +12678,8 @@
      "vi": "Viên cảnh sát chối là không làm gì sai.",
      "options": [],
      "answers": [
-      "doing"
+      "doing",
+      "having done"
      ],
      "tiles": [],
      "explain": "deny + V-ing.",
@@ -13192,7 +13205,8 @@
      "vi": "Được thầy giáo động viên, cậu ấy học chăm hơn.",
      "options": [],
      "answers": [
-      "Encouraged"
+      "Encouraged",
+      "Having been encouraged"
      ],
      "tiles": [],
      "explain": "Bị động: V3.",
@@ -16606,10 +16620,11 @@
      "vi": "Chủ nhật nào bố cũng đưa chúng tôi đi câu cá.",
      "options": [],
      "answers": [
-      "would"
+      "would",
+      "used to"
      ],
      "tiles": [],
-     "explain": "Hành động lặp lại trong quá khứ: would.",
+     "explain": "Hành động lặp lại trong quá khứ: would (hoặc used to).",
      "sentence": "Every Sunday my father would take us fishing.",
      "id": "c2-g01-06"
     },
@@ -16911,7 +16926,8 @@
      "vi": "Trên đồi có một lâu đài cổ.",
      "options": [],
      "answers": [
-      "On the hill stood an old castle."
+      "On the hill stood an old castle.",
+      "An old castle stood on the hill."
      ],
      "tiles": [
       "On",

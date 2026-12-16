@@ -79,7 +79,7 @@ struct LevelTestView: View {
                 Divider().padding(.leading, 56)
                 introRow("🎧", "10 câu nghe", "Nghe rồi chọn từ đúng")
                 Divider().padding(.leading, 56)
-                introRow("🎤", "10 câu nói", "Đọc to từ, đạt 90% là đúng")
+                introRow("🎤", "10 câu nói", "Đọc to từ, đạt \(SpeakingView.passMark)% là đúng")
             }
             .cardStyle()
             Text("Đáp án chỉ hiện ở cuối bài. Làm lại bao nhiêu lần cũng được.")
@@ -226,7 +226,7 @@ struct LevelTestView: View {
                     checker.stop()
                 } else {
                     speakTries += 1
-                    checker.listen(for: word.en, ipa: word.ipa) { score, _ in
+                    checker.listen(for: word.en, ipa: word.ipa, alsoAccept: store.homophones(of: word)) { score, _ in
                         spokenScore = max(spokenScore ?? 0, score)
                     }
                 }

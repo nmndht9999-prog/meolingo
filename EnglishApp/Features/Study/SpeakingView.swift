@@ -192,7 +192,7 @@ struct SpeakingView: View {
         if lastScore != nil { attempt += 1 }
         lastScore = nil
         let word = words[index]
-        checker.listen(for: word.en, ipa: word.ipa) { score, _ in
+        checker.listen(for: word.en, ipa: word.ipa, alsoAccept: store.homophones(of: word)) { score, _ in
             lastScore = score
             if score >= Self.passMark {
                 passed += 1

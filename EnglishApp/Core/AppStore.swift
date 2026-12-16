@@ -93,6 +93,31 @@ final class AppStore: ObservableObject {
         return lesson.words + topic.allWords + words(level: topic.level)
     }
 
+    /// IPA without slashes and stress marks. Homophones such as "week" and "weak" share one key.
+    static func soundKey(_ ipa: String) -> String { ipa.filter { !"/ˈˌ. ".contains($0) } }
+
+    /// Sound key -> the different spellings that share it.
+    private lazy var spellingsBySound: [String: Set<String>] = {
+        var spellings: [String: Set<String>] = [:]
+        for topic in content.topics {
+            for word in topic.allWords {
+                let key = Self.soundKey(word.ipa)
+                if !key.isEmpty { spellings[key, default: []].insert(word.en.lowercased()) }
+            }
+        }
+        return spellings
+    }()
+
+    /// Other words that sound exactly the same ("weak" for "week").
+    func homophones(of word: Word) -> [String] {
+        let key = Self.soundKey(word.ipa)
+        guard !key.isEmpty, let all = spellingsBySound[key] else { return [] }
+        return all.filter { $0 != word.en.lowercased() }.sorted()
+    }
+
+    /// True when another word sounds exactly the same, so listening alone cannot tell them apart.
+    func hasHomophone(_ word: Word) -> Bool { !homophones(of: word).isEmpty }
+
     func speak(_ text: String, slow: Bool? = nil) {
         Speaker.shared.speak(text, slow: slow ?? progress.settings.slowSpeech)
     }

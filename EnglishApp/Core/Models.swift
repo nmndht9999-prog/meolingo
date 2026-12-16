@@ -121,7 +121,7 @@ enum LessonActivity: String, Codable, CaseIterable, Identifiable {
         case .cards: return "Lật thẻ rồi tự đánh giá mức nhớ. App sẽ nhắc ôn đúng lúc."
         case .practice: return "Đạt từ 80% để được ⭐⭐ và mở Nghe chép."
         case .dictation: return "Nghe rồi gõ lại từ. Đúng từ 70% để hoàn thành."
-        case .speaking: return "Phát âm đạt 90% trở lên thì qua từ đó."
+        case .speaking: return "Phát âm đạt 80% trở lên thì qua từ đó."
         }
     }
 }

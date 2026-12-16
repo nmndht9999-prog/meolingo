@@ -42,7 +42,7 @@ LESSONS = [
              "begin → began."),
            F("What ___ she say to you?", "do", "Cô ấy đã nói gì với bạn?", ["did"], "Câu hỏi quá khứ: What did…?"),
            O("Bạn đã mua cái áo này ở đâu?", "Where did you buy this shirt?", ["bought"], "Sau did, động từ ở dạng nguyên mẫu."),
-           O("Tôi đã gặp cô ấy hai tuần trước.", "I met her two weeks ago.", ["before"], "Cách đây hai tuần: two weeks ago."),
+           O("Tôi đã gặp cô ấy hai tuần trước.", "I met her two weeks ago.", ["before"], "Cách đây hai tuần: two weeks ago.", also=["Two weeks ago I met her."]),
            O("Điện thoại của bạn bị làm sao vậy?", "What happened to your phone?", ["did"],
              "What là chủ ngữ nên không dùng did."),
        ]),
@@ -408,7 +408,7 @@ LESSONS = [
            F("___ is ready. Let's start.", "everything / anything", "Mọi thứ đã sẵn sàng. Bắt đầu thôi.", ["Everything"],
              "Mọi thứ: everything."),
            O("Tôi không biết ai ở đây.", "I don't know anybody here.", ["nobody"], "Câu phủ định dùng anybody."),
-           O("Cô ấy tự làm cái bánh.", "She made the cake herself.", ["her"], "Tự làm: herself."),
+           O("Cô ấy tự làm cái bánh.", "She made the cake herself.", ["her"], "Tự làm: herself.", also=["She herself made the cake."]),
            O("Mọi người đều thích cô ấy.", "Everybody likes her.", ["like"], "everybody là số ít: likes."),
        ]),
 

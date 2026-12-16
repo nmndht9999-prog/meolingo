@@ -74,6 +74,14 @@ struct DictationView: View {
                 )
                 .padding(.horizontal, 20)
 
+            if store.hasHomophone(word) && !showHint && !checked {
+                // "week" and "weak" sound the same: the meaning tells which one to write.
+                Text("Nghĩa: \(word.vi) · có từ khác đọc giống hệt")
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundColor(Theme.purple500)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 20)
+            }
             if showHint && !checked {
                 Text("Gợi ý: \(word.vi) · \(word.en.count) ký tự · bắt đầu bằng “\(String(word.en.prefix(1)))”")
                     .font(.system(size: 14, weight: .semibold))
@@ -102,9 +110,11 @@ struct DictationView: View {
     }
 
     private func normalized(_ text: String) -> String {
-        text.lowercased()
-            .replacingOccurrences(of: "’", with: "'")
-            .trimmingCharacters(in: .whitespacesAndNewlines)
+        // Extra spaces inside ("ice  cream") or a final full stop do not make an answer wrong.
+        var t = text.lowercased().replacingOccurrences(of: "’", with: "'")
+        t = t.components(separatedBy: .whitespacesAndNewlines).filter { !$0.isEmpty }.joined(separator: " ")
+        while t.hasSuffix(".") { t.removeLast() }
+        return t
     }
 
     private func check(_ word: Word) {
