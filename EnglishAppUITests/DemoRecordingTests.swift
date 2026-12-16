@@ -205,11 +205,17 @@ final class DemoRecordingTests: XCTestCase {
     }
 
     private func answerPractice(limit: Int) {
-        for _ in 0..<limit {
+        for i in 0..<limit {
             let answer = button("answer")
             guard answer.waitForExistence(timeout: 3) else { return }
             pause(1.2)
-            tap(answer, "answer")
+            // One wrong answer on purpose, so the result screen shows the mistake list.
+            let wrongOption = button("option")
+            if i == 1 && wrongOption.exists {
+                tap(wrongOption, "wrong-option")
+            } else {
+                tap(answer, "answer")
+            }
             pause(0.5)
             tap(app.buttons["Kiểm tra"].firstMatch, "check")
             pause(1.4)
@@ -302,7 +308,7 @@ final class DemoRecordingTests: XCTestCase {
         let done = app.buttons["Hoàn thành"].firstMatch
         if done.waitForExistence(timeout: 5) {
             mark("result")
-            pause(2.2)
+            pause(3.5)
             tap(done, "done")
             pause(1.2)
         }
