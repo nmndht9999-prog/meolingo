@@ -20,14 +20,15 @@
 
 | Khu vực | Chức năng |
 |---|---|
-| Home | Lời chào, mục tiêu hằng ngày, chuỗi ngày học, lối tắt vào bài |
-| Lộ trình học (Learning Path) | Nút chuyển **Từ vựng / Ngữ pháp**; chọn trình độ A1→C2; danh sách chủ đề và bài; lọc, tìm kiếm; bài kiểm tra trình độ |
+| Bố cục | 4 tab: **Trang chủ / Khóa học / Ôn tập / Cá nhân**, mỗi chức năng chỉ ở một chỗ. Một màu xanh chủ đạo trên nền trắng (bản 16/12/2026, mockup `design/redesign-mockup.png`) |
+| Trang chủ | Tiếp tục bài đang học, chuỗi ngày học, số thẻ cần ôn, số câu sai |
+| Khóa học | Nút chuyển **CEFR / TOEIC / IELTS**. CEFR: 6 khóa A1→C2 hiện rõ; vào một khóa có **Từ vựng / Ngữ pháp / Kiểm tra**, lọc, tìm kiếm. TOEIC và IELTS đang là chỗ "sắp có": thêm nội dung thì bật `CourseProgram.isAvailable` trong `Features/Courses/CoursesView.swift` |
 | Bài học từ vựng (LessonSheet) | 4 bước: Thẻ từ (Flashcard) → Luyện tập (trắc nghiệm, mỗi câu chỉ một đáp án đúng theo nghĩa) → Nghe chép (Dictation) → Luyện nói (chấm phát âm) |
 | Ngữ pháp | 68 bài A1–C2. Mỗi bài có giải thích, công thức, ví dụ có giọng đọc, lỗi hay gặp, 10 câu bài tập (4 chọn, 3 điền, 3 xếp câu); đạt 80% là hoàn thành. Có **Bảng 12 thì**, mỗi thì nối tới bài học tương ứng |
 | Luyện nói | Nhận dạng giọng nói ngay trên máy (SFSpeechRecognizer), chấm theo tiêu chí kiểu Cambridge (độ rõ, trọng âm, số âm tiết…) |
-| Thẻ từ (Cards) | Kho từ đã học, ôn lặp lại, tự thêm thẻ riêng |
-| Learning Tree / Khu vườn | Cây lớn theo tiến độ học, tưới cây, thu hoạch; thông báo nổi (toast) cả khi đang mở bài |
-| Mini Game | Trò chơi ôn từ (đúng/sai, ghép từ…) |
+| Ôn tập | Ôn thẻ đến hạn (lặp lại ngắt quãng), **Sổ câu sai**, Kho thẻ từ (theo chủ đề, thẻ tự thêm, yêu thích), 4 trò chơi + thử thách hôm nay |
+| Xem lại câu sai | Sau Luyện tập, Nghe chép, Ngữ pháp: liệt kê từng câu sai (bạn trả lời gì, đáp án, giải thích), nút làm lại câu sai. Câu sai lưu vào Sổ câu sai đến khi làm lại đúng |
+| Cá nhân | Chuỗi ngày học (đã bỏ Cây học tập theo yêu cầu chủ dự án), 7 ngày qua, kết quả học, huy hiệu, cài đặt giọng đọc |
 | Bài kiểm tra trình độ | 30 câu (từ vựng, nghe, nói), đạt 80% để lên cấp |
 | Giọng đọc | Mọi từ, câu ví dụ, câu ngữ pháp có **bản thu sẵn giọng nữ Mỹ** (Kokoro). Câu không có bản thu (thẻ tự thêm) thì đọc bằng giọng iPhone |
 | Chế độ demo | Dữ liệu mẫu và UI test để quay video giới thiệu trên iPhone ảo |
@@ -46,7 +47,7 @@
 | `EnglishApp/Core/Speech.swift` | Phát giọng thu sẵn theo đúng câu chữ (tra `Audio/index.json`), dự phòng giọng iPhone; ghi âm và nhận dạng |
 | `EnglishApp/Core/PronunciationAssessment.swift` | Chấm phát âm (đếm âm tiết từ IPA, trọng âm, tiêu chí) |
 | `EnglishApp/Core/Components.swift`, `Theme.swift`, `ToastWindow.swift`, `Demo.swift` | Thành phần giao diện dùng chung, màu sắc, thông báo nổi, dữ liệu demo |
-| `EnglishApp/Features/...` | Các màn hình: `Home`, `Path` (Lộ trình, LessonSheet, TopicDetail), `Study` (Flashcard, Practice, Dictation, Speaking, Quiz), `Grammar`, `Cards`, `Games` (MiniGame, LevelTest), `Tree` (cây, vườn, thu hoạch) |
+| `EnglishApp/Features/...` | Các màn hình: `Home`, `Courses` (tab Khóa học, trang khóa), `Path` (LessonSheet, TopicDetail), `Study` (Flashcard, Practice, Dictation, Speaking, Quiz), `Grammar`, `Review` (tab Ôn tập, Sổ câu sai), `Cards` (Kho thẻ từ), `Games` (GamesSection, LevelTest), `Profile` (tab Cá nhân) |
 | `EnglishApp/Resources/content.json` | Nội dung từ vựng (**sinh tự động**, đừng sửa tay) |
 | `EnglishApp/Resources/grammar.json` | Nội dung ngữ pháp (**sinh tự động**) |
 | `EnglishApp/Resources/Audio/` | `us-NNNN.m4a` + `index.json` (câu chữ → mã file). Thêm vào app dạng *folder reference* |
