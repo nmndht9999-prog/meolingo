@@ -49,7 +49,7 @@ enum Demo {
             topics.forEach { $0.lessons.forEach { complete($0) } }
         default:
             // Several topics done, Daily Routines in progress at lesson 4.
-            let doneTopics = ["hello", "numbers", "colours"]
+            let doneTopics = ["basics"]
             for topic in topics where doneTopics.contains(topic.id) {
                 topic.lessons.forEach { complete($0) }
             }

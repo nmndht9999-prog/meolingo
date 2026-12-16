@@ -1,8 +1,9 @@
-# MeoLingo – nội dung A1: chào hỏi, con số, thời gian, màu sắc
+# MeoLingo – nội dung A1: chủ đề Từ cơ bản (chào hỏi, con số, thời gian, màu sắc, từ ngữ pháp)
+# Gộp 5 chủ đề cơ bản thành một theo yêu cầu chủ dự án (16/12/2026).
 # Danh sách từ theo Oxford 3000 (chỉ lấy từ + trình độ). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
 @level A1
 
-@topic hello | Hello! | Chào hỏi | 👋 | 14A3B8
+@topic basics | Basics | Từ cơ bản | 🔤 | 2F80ED
 @lesson Saying hello | Chào nhau
 hello | /həˈloʊ/ | exclam. | xin chào | Hello, my name is Lan. | Xin chào, tên tôi là Lan. | 👋
 hi | /haɪ/ | exclam. | chào (thân mật) | Hi, how are you? | Chào, bạn khỏe không? | 🙋
@@ -31,7 +32,6 @@ dear | /dɪr/ | adj. | thân mến (đầu thư) | Dear Anna, thank you for the 
 well | /wel/ | adv., adj. | tốt, giỏi; khỏe | She speaks English very well. | Cô ấy nói tiếng Anh rất giỏi. | 🌟
 fine | /faɪn/ | adj. | ổn, khỏe | I am fine, thanks. | Tôi khỏe, cảm ơn. | 😌
 
-@topic numbers | Numbers | Con số | 🔢 | F08A0C
 @lesson One to eight | Một đến tám
 one | /wʌn/ | number | số một | I have one brother. | Tôi có một anh trai. | 1️⃣
 two | /tuː/ | number | số hai | We have two cats. | Chúng tôi có hai con mèo. | 2️⃣
@@ -78,7 +78,6 @@ once | /wʌns/ | adv. | một lần | I go swimming once a week. | Tôi đi bơi
 twice | /twaɪs/ | adv. | hai lần | I call my mum twice a week. | Tôi gọi cho mẹ hai lần một tuần. | ✌️
 quarter | /ˈkwɔːr.t̬ɚ/ | n. | một phần tư; 15 phút | It is a quarter past ten. | Bây giờ là mười giờ mười lăm. | 🕥
 
-@topic time-calendar | Time & Calendar | Thời gian & lịch | 📅 | 7C4DEB
 @lesson Days of the week | Các ngày trong tuần
 Monday | /ˈmʌn.deɪ/ | n. | thứ Hai | I go back to work on Monday. | Tôi đi làm lại vào thứ Hai. | 📅
 Tuesday | /ˈtuːz.deɪ/ | n. | thứ Ba | We have English on Tuesday. | Chúng tôi học tiếng Anh vào thứ Ba. | 📘
@@ -125,7 +124,6 @@ later | /ˈleɪ.t̬ɚ/ | adv. | sau, lát nữa | I will call you later. | Lát 
 future | /ˈfjuː.tʃɚ/ | n., adj. | tương lai | What do you want to do in the future? | Bạn muốn làm gì trong tương lai? | 🔮
 past | /pæst/ | n., prep. | quá khứ; quá (giờ) | It is ten past five. | Bây giờ là năm giờ mười. | 🕰️
 
-@topic colours | Colours | Màu sắc | 🎨 | E5484D
 @lesson Basic colours | Màu cơ bản
 black | /blæk/ | adj., n. | màu đen | My cat is black. | Con mèo của tôi màu đen. | ⚫
 white | /waɪt/ | adj., n. | màu trắng | Snow is white. | Tuyết có màu trắng. | ⚪
@@ -143,3 +141,141 @@ cream | /kriːm/ | adj., n. | màu kem; kem (sữa) | The walls are cream. | Tư
 colour | /ˈkʌl.ɚ/ | n. | màu sắc | What colour is your bike? | Xe đạp của bạn màu gì? | 🎨
 dark | /dɑːrk/ | adj. | tối; sẫm màu | It is dark outside. | Bên ngoài trời tối. | 🌑
 light | /laɪt/ | n., adj. | ánh sáng; đèn; nhạt màu; nhẹ | Please turn on the light. | Làm ơn bật đèn lên. | 💡
+
+# Từ ngữ pháp cơ bản (trước là chủ đề Little Words)
+@lesson I, you, he, she | Tôi, bạn, anh ấy, cô ấy
+I | /aɪ/ | pron. | tôi | I am a student. | Tôi là học sinh. | 🙋
+you | /juː/ | pron. | bạn, các bạn | Are you ready? | Bạn sẵn sàng chưa? | 🫵
+he | /hiː/ | pron. | anh ấy, ông ấy, cậu ấy | He is my brother. | Anh ấy là anh trai tôi. | 👨
+she | /ʃiː/ | pron. | cô ấy, bà ấy, chị ấy | She lives in Hue. | Cô ấy sống ở Huế. | 👩
+it | /ɪt/ | pron. | nó (vật, con vật) | It is a nice day. | Hôm nay là một ngày đẹp. | 📦
+we | /wiː/ | pron. | chúng tôi, chúng ta | We are friends. | Chúng tôi là bạn. | 👫
+they | /ðeɪ/ | pron. | họ, chúng nó | They live next door. | Họ sống ở nhà bên cạnh. | 👥
+yourself | /jʊrˈself/ | pron. | chính bạn, tự bạn | Look after yourself. | Hãy tự chăm sóc bản thân nhé. | 🪞
+@lesson Me, him, her | Tôi, anh ấy, cô ấy (tân ngữ)
+me | /miː/ | pron. | tôi (làm tân ngữ) | Call me tomorrow. | Mai gọi cho tôi nhé. | 📲
+him | /hɪm/ | pron. | anh ấy (làm tân ngữ) | I know him. | Tôi biết anh ấy. | 👨
+her | /hɝː/ | pron., det. | cô ấy; của cô ấy | I like her very much. | Tôi rất quý cô ấy. | 👩
+us | /ʌs/ | pron. | chúng tôi (làm tân ngữ) | Come with us! | Đi cùng chúng tôi đi! | 👨‍👩‍👧
+them | /ðem/ | pron. | họ (làm tân ngữ) | I see them every day. | Ngày nào tôi cũng gặp họ. | 👥
+its | /ɪts/ | det. | của nó | The dog wags its tail. | Con chó vẫy đuôi của nó. | 🐕
+my | /maɪ/ | det. | của tôi | This is my bag. | Đây là túi của tôi. | 🎒
+your | /jʊr/ | det. | của bạn | Is this your pen? | Đây có phải bút của bạn không? | 🖊️
+@lesson His, our, their | Của anh ấy, của chúng tôi, của họ
+his | /hɪz/ | det. | của anh ấy | His car is new. | Xe của anh ấy mới. | 🚗
+our | /aʊr/ | det. | của chúng tôi | Our house is small. | Nhà của chúng tôi nhỏ. | 🏠
+their | /ðer/ | det. | của họ | Their children are very polite. | Con của họ rất lễ phép. | 👪
+own | /oʊn/ | adj. | của riêng | I have my own room. | Tôi có phòng riêng. | 🔑
+this | /ðɪs/ | det., pron. | cái này, này | This is my friend Mai. | Đây là bạn tôi, Mai. | 👇
+that | /ðæt/ | det., pron. | cái kia, đó | Who is that man? | Người đàn ông kia là ai? | 👉
+the | /ðə/ | article | (mạo từ xác định: cái/con… đã biết) | Close the door, please. | Làm ơn đóng cửa lại. | 🎯
+a | /ə/ | article | một (dùng trước phụ âm) | I have a dog and a cat. | Tôi có một con chó và một con mèo. | 🐕
+an | /æn/ | article | một (dùng trước nguyên âm) | I eat an egg every morning. | Sáng nào tôi cũng ăn một quả trứng. | 🥚
+@lesson Question words | Từ để hỏi
+what | /wɑːt/ | pron. | cái gì | What is this? | Đây là cái gì? | ❓
+when | /wen/ | adv. | khi nào | When is your birthday? | Sinh nhật bạn khi nào? | 📅
+where | /wer/ | adv. | ở đâu | Where do you live? | Bạn sống ở đâu? | 📍
+which | /wɪtʃ/ | det., pron. | cái nào | Which colour do you like? | Bạn thích màu nào? | 🔀
+who | /huː/ | pron. | ai | Who is your teacher? | Giáo viên của bạn là ai? | 🕵️
+why | /waɪ/ | adv. | tại sao | Why are you late? | Sao bạn đến muộn? | 🤔
+how | /haʊ/ | adv. | như thế nào | How are you? | Bạn khỏe không? | 💭
+there | /ðer/ | adv. | ở đó; có (there is/are) | There is a cat on the bed. | Có một con mèo trên giường. | 👉
+@lesson Here, now, and, but | Ở đây, bây giờ, và, nhưng
+here | /hɪr/ | adv. | ở đây | Come here, please. | Lại đây nào. | 📌
+now | /naʊ/ | adv. | bây giờ | I am busy now. | Bây giờ tôi đang bận. | ⏰
+then | /ðen/ | adv. | sau đó; lúc đó | First wash your hands, then eat. | Rửa tay trước, sau đó ăn. | ➡️
+and | /ænd/ | conj. | và | I like tea and coffee. | Tôi thích trà và cà phê. | ➕
+but | /bʌt/ | conj. | nhưng | It is small but nice. | Nó nhỏ nhưng đẹp. | ↔️
+or | /ɔːr/ | conj. | hoặc, hay | Tea or coffee? | Trà hay cà phê? | 🔀
+because | /bɪˈkɑːz/ | conj. | bởi vì | I am tired because I worked late. | Tôi mệt vì làm việc muộn. | 🔗
+because of | /bɪˈkɑːz əv/ | prep. | vì (+ danh từ) | We stayed home because of the rain. | Chúng tôi ở nhà vì trời mưa. | 🌧️
+@lesson If, than, so | Nếu, hơn, vì vậy
+if | /ɪf/ | conj. | nếu | If it rains, we will stay home. | Nếu trời mưa, chúng ta sẽ ở nhà. | 🔀
+than | /ðæn/ | conj. | hơn (so sánh) | My brother is taller than me. | Anh tôi cao hơn tôi. | 📊
+as | /æz/ | prep., conj. | như; với tư cách là | She works as a nurse. | Cô ấy làm y tá. | 🎭
+so | /soʊ/ | conj., adv. | vì vậy; rất | It was late, so I went home. | Trời đã muộn nên tôi về nhà. | ➡️
+not | /nɑːt/ | adv. | không (phủ định) | I am not hungry. | Tôi không đói. | 🚫
+to | /tuː/ | prep. | đến, tới; để | I go to work by bus. | Tôi đi làm bằng xe buýt. | ➡️
+of | /əv/ | prep. | của | This is a photo of my family. | Đây là ảnh của gia đình tôi. | 🔗
+for | /fɔːr/ | prep. | cho, dành cho; trong (khoảng thời gian) | This gift is for you. | Món quà này dành cho bạn. | 🎁
+@lesson In, on, under | Trong, trên, dưới
+in | /ɪn/ | prep. | trong, ở trong | The keys are in my bag. | Chìa khóa ở trong túi tôi. | 📥
+on | /ɑːn/ | prep. | trên (bề mặt); vào (ngày) | The book is on the table. | Quyển sách ở trên bàn. | 🔝
+at | /æt/ | prep. | ở, tại; lúc | I am at home. | Tôi đang ở nhà. | 📍
+under | /ˈʌn.dɚ/ | prep. | ở dưới | The cat is under the bed. | Con mèo ở dưới gầm giường. | ⬇️
+above | /əˈbʌv/ | prep. | ở phía trên | There is a light above the table. | Có một cái đèn phía trên bàn. | ⬆️
+below | /bɪˈloʊ/ | prep., adv. | ở phía dưới | Read the text below. | Đọc đoạn văn bên dưới. | 🔽
+behind | /bɪˈhaɪnd/ | prep. | ở phía sau | The garden is behind the house. | Khu vườn ở phía sau nhà. | 🔙
+between | /bɪˈtwiːn/ | prep. | ở giữa (hai vật) | The bank is between the cafe and the hotel. | Ngân hàng nằm giữa quán cà phê và khách sạn. | ↔️
+@lesson Near and next to | Gần và bên cạnh
+near | /nɪr/ | prep. | gần | I live near the school. | Tôi sống gần trường. | 📍
+next to | /ˈnekst tuː/ | prep. | bên cạnh | Sit next to me. | Ngồi cạnh tôi đi. | 👫
+opposite | /ˈɑː.pə.zɪt/ | prep., adj. | đối diện; trái nghĩa | The shop is opposite the park. | Cửa hàng ở đối diện công viên. | 🔁
+outside | /ˌaʊtˈsaɪd/ | adv., prep. | bên ngoài | Let's play outside. | Mình ra ngoài chơi đi. | 🌳
+over | /ˈoʊ.vɚ/ | prep. | qua; phía trên | The bird flew over the house. | Con chim bay qua ngôi nhà. | 🪂
+across | /əˈkrɑːs/ | prep. | băng qua, ngang qua | Walk across the bridge. | Đi bộ qua cây cầu. | 🌉
+around | /əˈraʊnd/ | prep., adv. | xung quanh | We walked around the lake. | Chúng tôi đi dạo quanh hồ. | 🔄
+through | /θruː/ | prep. | xuyên qua | The train goes through the tunnel. | Tàu chạy xuyên qua đường hầm. | 🚇
+@lesson Into, from, with | Vào, từ, với
+into | /ˈɪn.tuː/ | prep. | vào trong | Come into the house. | Vào trong nhà đi. | 🚪
+from | /frʌm/ | prep. | từ (nơi chốn, thời điểm) | I am from Vietnam. | Tôi đến từ Việt Nam. | 🛫
+with | /wɪð/ | prep. | với, cùng với | I live with my parents. | Tôi sống với bố mẹ. | 🤝
+without | /wɪˈðaʊt/ | prep. | không có | I can't live without music. | Tôi không thể sống thiếu âm nhạc. | 🚫
+by | /baɪ/ | prep. | bằng (phương tiện); bởi | I go to work by bus. | Tôi đi làm bằng xe buýt. | 🚌
+about | /əˈbaʊt/ | prep., adv. | về; khoảng | This book is about cats. | Cuốn sách này viết về mèo. | 📖
+off | /ɑːf/ | adv., prep. | tắt; rời khỏi | Turn off the TV, please. | Làm ơn tắt ti vi. | 📴
+out | /aʊt/ | adv. | ra ngoài; vắng nhà | My mum is out. | Mẹ tôi đi vắng. | 🚶
+@lesson Up, down, before, after | Lên, xuống, trước, sau
+up | /ʌp/ | adv., prep. | lên, phía trên | Stand up, please. | Mời đứng lên. | ⬆️
+down | /daʊn/ | adv., prep. | xuống | Sit down, please. | Mời ngồi xuống. | ⬇️
+away | /əˈweɪ/ | adv. | đi xa; cách xa | Go away! | Đi chỗ khác đi! | 🏃
+back | /bæk/ | adv., n. | trở lại; phía sau; cái lưng | I will be back soon. | Tôi sẽ quay lại sớm. | 🔙
+front | /frʌnt/ | n., adj. | phía trước | Wait in front of the school. | Đợi ở trước cổng trường nhé. | 🔜
+left | /left/ | adj., n. | bên trái | Turn left here. | Rẽ trái ở đây. | ⬅️
+after | /ˈæf.tɚ/ | prep. | sau, sau khi | I play football after school. | Tôi đá bóng sau giờ học. | ⏭️
+before | /bɪˈfɔːr/ | prep. | trước, trước khi | Wash your hands before dinner. | Rửa tay trước bữa tối. | ⏮️
+@lesson Some, any, every | Vài, nào, mọi
+during | /ˈdʊr.ɪŋ/ | prep. | trong suốt | Don't talk during the film. | Đừng nói chuyện trong lúc xem phim. | 🤫
+until | /ənˈtɪl/ | prep., conj. | cho đến khi | Wait until I come back. | Đợi cho đến khi tôi quay lại. | ⏳
+some | /sʌm/ | det. | một vài, một ít | I need some milk. | Tôi cần một ít sữa. | 🥛
+any | /ˈen.i/ | det. | nào (câu hỏi, phủ định) | Do you have any questions? | Bạn có câu hỏi nào không? | ❓
+every | /ˈev.ri/ | det. | mỗi, mọi | I swim every day. | Ngày nào tôi cũng bơi. | 🔁
+each | /iːtʃ/ | det. | mỗi (từng cái) | Each student has a book. | Mỗi học sinh có một quyển sách. | 📘
+all | /ɑːl/ | det., pron. | tất cả | All my friends are here. | Tất cả bạn bè tôi đều ở đây. | 💯
+both | /boʊθ/ | det., pron. | cả hai | Both my parents are teachers. | Cả bố và mẹ tôi đều là giáo viên. | ✌️
+@lesson Many, much, more | Nhiều, nhiều hơn
+another | /əˈnʌð.ɚ/ | det. | một cái khác, thêm một | Can I have another cup of tea? | Cho tôi thêm một tách trà nữa được không? | ➕
+other | /ˈʌð.ɚ/ | adj. | khác (những cái/người khác) | Where are the other students? | Những học sinh khác đâu rồi? | 👥
+many | /ˈmen.i/ | det. | nhiều (đếm được) | How many brothers do you have? | Bạn có bao nhiêu anh em trai? | 🔢
+much | /mʌtʃ/ | det. | nhiều (không đếm được) | How much water do you drink? | Bạn uống bao nhiêu nước? | 💧
+more | /mɔːr/ | det. | nhiều hơn, thêm | Can I have more rice? | Cho tôi thêm cơm được không? | 🍚
+most | /moʊst/ | det. | hầu hết; nhất | Most people like music. | Hầu hết mọi người đều thích âm nhạc. | 📊
+lot | /lɑːt/ | pron. | rất nhiều (a lot of) | I have a lot of homework. | Tôi có rất nhiều bài tập. | 📚
+few | /fjuː/ | det. | một vài, ít | I have a few friends in Hanoi. | Tôi có vài người bạn ở Hà Nội. | 🤏
+@lesson Something and someone | Cái gì đó và ai đó
+something | /ˈsʌm.θɪŋ/ | pron. | cái gì đó | I want something to drink. | Tôi muốn uống gì đó. | 🎁
+someone | /ˈsʌm.wʌn/ | pron. | ai đó | Someone is at the door. | Có ai đó ở ngoài cửa. | 🚪
+anything | /ˈen.i.θɪŋ/ | pron. | bất cứ thứ gì; gì (câu hỏi) | Do you need anything? | Bạn có cần gì không? | ❔
+anyone | /ˈen.i.wʌn/ | pron. | bất kỳ ai; ai (câu hỏi) | Is anyone home? | Có ai ở nhà không? | 🏠
+nothing | /ˈnʌθ.ɪŋ/ | pron. | không có gì | There is nothing in the box. | Trong hộp không có gì. | 🫙
+no one | /ˈnoʊ wʌn/ | pron. | không ai | No one is in the room. | Không có ai trong phòng. | 🚷
+everything | /ˈev.ri.θɪŋ/ | pron. | mọi thứ | Everything is ready. | Mọi thứ đã sẵn sàng. | ✅
+everyone | /ˈev.ri.wʌn/ | pron. | mọi người | Hello, everyone! | Chào mọi người! | 👋
+@lesson Be, do, have, can | Là, làm, có, có thể
+somebody | /ˈsʌm.bɑː.di/ | pron. | ai đó (thân mật) | Somebody took my pen. | Ai đó đã lấy bút của tôi. | 🕵️
+nobody | /ˈnoʊ.bɑː.di/ | pron. | không ai (thân mật) | Nobody knows the answer. | Không ai biết câu trả lời. | 🤷
+everybody | /ˈev.riˌbɑː.di/ | pron. | mọi người (thân mật) | Everybody likes her. | Ai cũng quý cô ấy. | 🙌
+be | /biː/ | v. | là, thì, ở | Be careful! | Cẩn thận nhé! | ⚠️
+do | /duː/ | v. | làm | What do you do? | Bạn làm nghề gì? | 🛠️
+have | /hæv/ | v. | có | I have two sisters. | Tôi có hai chị gái. | 🤲
+can | /kæn/ | modal v., n. | có thể, biết (làm gì); cái lon, hộp | I can swim. | Tôi biết bơi. | 💪
+cannot | /ˈkæn.ɑːt/ | modal v. | không thể | I cannot come today. | Hôm nay tôi không đến được. | 🙅
+@lesson Could, would, should | Có thể, sẽ, nên
+could | /kʊd/ | modal v. | có thể (quá khứ; lịch sự) | Could you help me, please? | Bạn có thể giúp tôi được không? | 🙏
+would | /wʊd/ | modal v. | sẽ; muốn (would like) | I would like a coffee. | Tôi muốn một ly cà phê. | ☕
+will | /wɪl/ | modal v. | sẽ | I will call you tomorrow. | Mai tôi sẽ gọi cho bạn. | 🔮
+should | /ʃʊd/ | modal v. | nên | You should drink more water. | Bạn nên uống nhiều nước hơn. | 👍
+must | /mʌst/ | modal v. | phải | You must wear a helmet. | Bạn phải đội mũ bảo hiểm. | ❗
+have to | /ˈhæf tuː/ | modal v. | phải (do hoàn cảnh) | I have to work on Saturday. | Tôi phải làm việc vào thứ Bảy. | 📌
+kind | /kaɪnd/ | n. | loại, kiểu | What kind of music do you like? | Bạn thích thể loại nhạc nào? | 🗃️
+thing | /θɪŋ/ | n. | đồ vật, điều, việc | Put your things in the bag. | Để đồ của bạn vào túi. | 📦

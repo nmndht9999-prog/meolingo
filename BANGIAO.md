@@ -165,7 +165,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
   - `data/content/c1-01.txt` … `c1-13.txt`: 1.273 thẻ, 25 chủ đề, 159 bài;
   - 1.295/1.295 mục Oxford C1 đã được dạy (22 từ đã có thẻ từ trước).
 - **Từ vựng C2** (16/12/2026): Oxford không có C2, nên C2 dùng **Academic Word List** (Coxhead 2000, Đại học Victoria Wellington), lưu ở `data/awl-words.json` kèm nguồn. Dạy 62 từ đầu mục AWL chưa có ở A1–C1 (bỏ maximise/minimise/utilise vì trùng dạng -ize). File `data/content/c2-01.txt`: 2 chủ đề, 8 bài, có giọng đọc. `build_content.py` kiểm tra cấp C2 theo danh sách AWL.
-- Tổng: 131 chủ đề, 627 bài, 5.015 thẻ từ. Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
+- Tổng: 127 chủ đề, 627 bài, 5.015 thẻ từ. A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
 
 ### Đang dở
 - Không có việc nào dở dang trong code.
