@@ -4,31 +4,31 @@
   {
    "code": "A1",
    "name": "Mới bắt đầu",
-   "oxfordWords": 902,
+   "oxfordWords": 900,
    "color": "22B35E"
   },
   {
    "code": "A2",
    "name": "Sơ cấp",
-   "oxfordWords": 801,
+   "oxfordWords": 793,
    "color": "14A3B8"
   },
   {
    "code": "B1",
    "name": "Trung cấp",
-   "oxfordWords": 701,
+   "oxfordWords": 691,
    "color": "2F80ED"
   },
   {
    "code": "B2",
    "name": "Trung cao cấp",
-   "oxfordWords": 1300,
+   "oxfordWords": 1296,
    "color": "7C4DEB"
   },
   {
    "code": "C1",
    "name": "Cao cấp",
-   "oxfordWords": 1297,
+   "oxfordWords": 1273,
    "color": "F08A0C"
   },
   {
@@ -20812,8 +20812,8 @@
        "ipa": "/ɡʊdz/",
        "pos": "n.",
        "vi": "hàng hóa",
-       "example": "The shop sells electrical goods.",
-       "exampleVi": "Cửa hàng bán đồ điện.",
+       "example": "The lorry was full of goods for the market.",
+       "exampleVi": "Chiếc xe tải chở đầy hàng hóa ra chợ.",
        "emoji": "🛒"
       },
       {
@@ -21779,8 +21779,8 @@
        "ipa": "/ˈfæs.ən/",
        "pos": "v.",
        "vi": "thắt, buộc chặt",
-       "example": "Please fasten your seat belt.",
-       "exampleVi": "Xin vui lòng thắt dây an toàn.",
+       "example": "Fasten your coat because it is cold outside.",
+       "exampleVi": "Cài áo khoác lại vì ngoài trời lạnh.",
        "emoji": "🔒"
       },
       {
@@ -25322,8 +25322,8 @@
        "ipa": "/beɪs/",
        "pos": "n., v.",
        "vi": "chân, đế; căn cứ; dựa trên",
-       "example": "The film is based on a true story.",
-       "exampleVi": "Bộ phim dựa trên một câu chuyện có thật.",
+       "example": "The lamp has a heavy base.",
+       "exampleVi": "Cây đèn có chân đế nặng.",
        "emoji": "🏗️"
       },
       {
@@ -32763,8 +32763,8 @@
        "ipa": "/ˈkæn.dəl/",
        "pos": "n.",
        "vi": "cây nến",
-       "example": "Blow out the candles on your cake!",
-       "exampleVi": "Thổi nến trên bánh của con đi!",
+       "example": "We lit a candle during the power cut.",
+       "exampleVi": "Chúng tôi thắp một cây nến khi mất điện.",
        "emoji": "🕯️"
       },
       {

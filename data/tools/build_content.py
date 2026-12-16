@@ -86,8 +86,14 @@ def main():
     if errors:
         print("\n".join(errors))
         sys.exit(1)
+    # The app shows "N từ" for each level, so give it the number of cards it really teaches.
+    # A level with no content keeps 0, which the app shows as "coming soon".
+    taught = {}
+    for t in topics:
+        taught[t["level"]] = taught.get(t["level"], 0) + sum(len(l["words"]) for l in t["lessons"])
+    levels = [{**info, "oxfordWords": taught.get(info["code"], 0)} for info in LEVELS]
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"version": 1, "levels": LEVELS, "topics": topics}, ensure_ascii=False, indent=1),
+    OUT.write_text(json.dumps({"version": 1, "levels": levels, "topics": topics}, ensure_ascii=False, indent=1),
                    encoding="utf-8")
     words = sum(len(l["words"]) for t in topics for l in t["lessons"])
     lessons = sum(len(t["lessons"]) for t in topics)

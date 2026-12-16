@@ -494,7 +494,8 @@
      "vi": "Mẹ tôi gọi cho tôi mỗi ngày.",
      "options": [],
      "answers": [
-      "My mum calls me every day."
+      "My mum calls me every day.",
+      "Every day my mum calls me."
      ],
      "tiles": [
       "My",
@@ -2041,7 +2042,8 @@
      "vi": "Bố tôi uống cà phê mỗi sáng.",
      "options": [],
      "answers": [
-      "My dad drinks coffee every morning."
+      "My dad drinks coffee every morning.",
+      "Every morning my dad drinks coffee."
      ],
      "tiles": [
       "My",
@@ -2836,7 +2838,8 @@
      "vi": "Ngày mai tôi có thể đến.",
      "options": [],
      "answers": [
-      "I can come tomorrow."
+      "I can come tomorrow.",
+      "Tomorrow I can come."
      ],
      "tiles": [
       "I",
@@ -3150,7 +3153,8 @@
      "vi": "Hôm nay trời không mưa.",
      "options": [],
      "answers": [
-      "It isn't raining today."
+      "It isn't raining today.",
+      "Today it isn't raining."
      ],
      "tiles": [
       "It",
@@ -3949,7 +3953,8 @@
      "vi": "Hôm qua tôi đã đi chợ.",
      "options": [],
      "answers": [
-      "I went to the market yesterday."
+      "I went to the market yesterday.",
+      "Yesterday I went to the market."
      ],
      "tiles": [
       "I",
@@ -4475,7 +4480,8 @@
      "vi": "Tôi đang đọc sách thì anh ấy đến.",
      "options": [],
      "answers": [
-      "I was reading when he arrived."
+      "I was reading when he arrived.",
+      "When he arrived, I was reading."
      ],
      "tiles": [
       "I",
@@ -4518,7 +4524,8 @@
      "vi": "Cô ấy bị ngã khi đang chạy.",
      "options": [],
      "answers": [
-      "She fell while she was running."
+      "She fell while she was running.",
+      "While she was running, she fell."
      ],
      "tiles": [
       "She",
@@ -4748,7 +4755,8 @@
      "vi": "Tôi sẽ gọi cho bạn tối nay.",
      "options": [],
      "answers": [
-      "I will call you tonight."
+      "I will call you tonight.",
+      "Tonight I will call you."
      ],
      "tiles": [
       "I",
@@ -6934,7 +6942,8 @@
      "vi": "Nếu trời mưa, tôi sẽ ở nhà.",
      "options": [],
      "answers": [
-      "If it rains, I will stay at home."
+      "If it rains, I will stay at home.",
+      "I will stay at home if it rains."
      ],
      "tiles": [
       "If",
@@ -6958,7 +6967,8 @@
      "vi": "Bạn sẽ mệt nếu không ngủ đủ.",
      "options": [],
      "answers": [
-      "You will be tired if you don't sleep enough."
+      "You will be tired if you don't sleep enough.",
+      "If you don't sleep enough, you will be tired."
      ],
      "tiles": [
       "You",
@@ -6983,7 +6993,8 @@
      "vi": "Tôi sẽ không đi trừ khi bạn đi cùng.",
      "options": [],
      "answers": [
-      "I won't go unless you come with me."
+      "I won't go unless you come with me.",
+      "Unless you come with me, I won't go."
      ],
      "tiles": [
       "I",
@@ -7709,7 +7720,8 @@
      "vi": "Khi tôi về đến nhà, mẹ đã nấu xong bữa tối.",
      "options": [],
      "answers": [
-      "When I got home, Mum had cooked dinner."
+      "When I got home, Mum had cooked dinner.",
+      "Mum had cooked dinner when I got home."
      ],
      "tiles": [
       "When",
@@ -7957,7 +7969,8 @@
      "vi": "Giờ này ngày mai tôi đang bay.",
      "options": [],
      "answers": [
-      "This time tomorrow I will be flying."
+      "This time tomorrow I will be flying.",
+      "I will be flying this time tomorrow."
      ],
      "tiles": [
       "This",
@@ -8472,7 +8485,8 @@
      "vi": "Nếu tôi giàu, tôi sẽ giúp người nghèo.",
      "options": [],
      "answers": [
-      "If I were rich, I would help poor people."
+      "If I were rich, I would help poor people.",
+      "I would help poor people if I were rich."
      ],
      "tiles": [
       "If",
@@ -8521,7 +8535,8 @@
      "vi": "Bạn sẽ đi đâu nếu được nghỉ một tháng?",
      "options": [],
      "answers": [
-      "Where would you go if you had a month off?"
+      "Where would you go if you had a month off?",
+      "If you had a month off, where would you go?"
      ],
      "tiles": [
       "Where",
@@ -8753,7 +8768,8 @@
      "vi": "Phòng được dọn mỗi ngày.",
      "options": [],
      "answers": [
-      "The rooms are cleaned every day."
+      "The rooms are cleaned every day.",
+      "Every day the rooms are cleaned."
      ],
      "tiles": [
       "The",
@@ -10301,7 +10317,10 @@
      "vi": "Cởi giày ra trước khi vào nhà.",
      "options": [],
      "answers": [
-      "Take your shoes off before you come in."
+      "Take your shoes off before you come in.",
+      "Take off your shoes before you come in.",
+      "Before you come in, take your shoes off.",
+      "Before you come in, take off your shoes."
      ],
      "tiles": [
       "Take",
@@ -10551,7 +10570,8 @@
      "vi": "Dù trời mưa, chúng tôi vẫn đi chơi.",
      "options": [],
      "answers": [
-      "Although it rained, we went out."
+      "Although it rained, we went out.",
+      "We went out although it rained."
      ],
      "tiles": [
       "Although",
@@ -10834,7 +10854,8 @@
      "vi": "Năm nào chúng tôi cũng về quê.",
      "options": [],
      "answers": [
-      "We go back to our hometown every year."
+      "We go back to our hometown every year.",
+      "Every year we go back to our hometown."
      ],
      "tiles": [
       "We",
@@ -11052,7 +11073,8 @@
      "vi": "Cô ấy đã học tiếng Anh năm năm trước khi đi Úc.",
      "options": [],
      "answers": [
-      "She had been learning English for five years before she moved to Australia."
+      "She had been learning English for five years before she moved to Australia.",
+      "Before she moved to Australia, she had been learning English for five years."
      ],
      "tiles": [
       "She",
@@ -11081,7 +11103,8 @@
      "vi": "Anh ấy mệt vì đã làm việc cả ngày.",
      "options": [],
      "answers": [
-      "He was tired because he had been working all day."
+      "He was tired because he had been working all day.",
+      "Because he had been working all day, he was tired."
      ],
      "tiles": [
       "He",
@@ -11107,7 +11130,8 @@
      "vi": "Họ đã cãi nhau trước khi tôi đến.",
      "options": [],
      "answers": [
-      "They had been arguing before I arrived."
+      "They had been arguing before I arrived.",
+      "Before I arrived, they had been arguing."
      ],
      "tiles": [
       "They",
@@ -11333,7 +11357,8 @@
      "vi": "Đến lúc đó thì họ đã đi rồi.",
      "options": [],
      "answers": [
-      "They will have left by then."
+      "They will have left by then.",
+      "By then they will have left."
      ],
      "tiles": [
       "They",
@@ -11355,7 +11380,8 @@
      "vi": "Đến tháng Mười, tôi sẽ sống ở đây được hai năm.",
      "options": [],
      "answers": [
-      "By October, I will have been living here for two years."
+      "By October, I will have been living here for two years.",
+      "I will have been living here for two years by October."
      ],
      "tiles": [
       "By",
@@ -11575,7 +11601,8 @@
      "vi": "Nếu bạn hỏi thì tôi đã nói với bạn rồi.",
      "options": [],
      "answers": [
-      "If you had asked, I would have told you."
+      "If you had asked, I would have told you.",
+      "I would have told you if you had asked."
      ],
      "tiles": [
       "If",
@@ -11600,7 +11627,8 @@
      "vi": "Nếu tối qua không thức khuya thì giờ tôi đã không mệt.",
      "options": [],
      "answers": [
-      "If I hadn't stayed up late, I wouldn't be tired now."
+      "If I hadn't stayed up late, I wouldn't be tired now.",
+      "I wouldn't be tired now if I hadn't stayed up late."
      ],
      "tiles": [
       "If",
@@ -11627,7 +11655,8 @@
      "vi": "Nếu trời không mưa, chúng tôi đã đi biển.",
      "options": [],
      "answers": [
-      "If it hadn't rained, we would have gone to the beach."
+      "If it hadn't rained, we would have gone to the beach.",
+      "We would have gone to the beach if it hadn't rained."
      ],
      "tiles": [
       "If",
@@ -13460,7 +13489,8 @@
      "vi": "Dù trời lạnh, họ vẫn đi bơi.",
      "options": [],
      "answers": [
-      "Despite the cold, they went swimming."
+      "Despite the cold, they went swimming.",
+      "They went swimming despite the cold."
      ],
      "tiles": [
       "Despite",
@@ -14249,7 +14279,8 @@
      "vi": "Nếu biết bạn đến, tôi đã nấu nhiều hơn.",
      "options": [],
      "answers": [
-      "Had I known you were coming, I would have cooked more."
+      "Had I known you were coming, I would have cooked more.",
+      "I would have cooked more had I known you were coming."
      ],
      "tiles": [
       "Had",
@@ -14276,7 +14307,8 @@
      "vi": "Nếu bạn gặp anh ấy, nhờ nói với anh ấy gọi tôi.",
      "options": [],
      "answers": [
-      "Should you see him, ask him to call me."
+      "Should you see him, ask him to call me.",
+      "Ask him to call me should you see him."
      ],
      "tiles": [
       "Should",
@@ -14301,7 +14333,8 @@
      "vi": "Nếu không có sự giúp đỡ của bạn, tôi đã bỏ cuộc.",
      "options": [],
      "answers": [
-      "But for your help, I would have given up."
+      "But for your help, I would have given up.",
+      "I would have given up but for your help."
      ],
      "tiles": [
       "But",
@@ -14655,7 +14688,7 @@
      "options": [
       "do",
       "am",
-      "did",
+      "does",
       "have"
      ],
      "answers": [
@@ -15357,7 +15390,8 @@
      "vi": "Năm sau giá có khả năng tăng.",
      "options": [],
      "answers": [
-      "Prices are likely to go up next year."
+      "Prices are likely to go up next year.",
+      "Next year prices are likely to go up."
      ],
      "tiles": [
       "Prices",
@@ -15456,9 +15490,9 @@
      "vi": "Phim sắp bắt đầu thì chúng tôi đến.",
      "options": [
       "about",
-      "going",
-      "bound",
-      "due"
+      "almost",
+      "nearly",
+      "near"
      ],
      "answers": [
       "about"
@@ -16601,7 +16635,8 @@
      "vi": "Hồi nhỏ bà hay hát cho tôi nghe.",
      "options": [],
      "answers": [
-      "My grandmother would sing to me when I was little."
+      "My grandmother would sing to me when I was little.",
+      "When I was little, my grandmother would sing to me."
      ],
      "tiles": [
       "My",
@@ -17137,7 +17172,8 @@
      "vi": "Nếu tôi trúng xổ số, tôi sẽ đi vòng quanh thế giới.",
      "options": [],
      "answers": [
-      "If I were to win the lottery, I would travel the world."
+      "If I were to win the lottery, I would travel the world.",
+      "I would travel the world if I were to win the lottery."
      ],
      "tiles": [
       "If",
@@ -17441,7 +17477,8 @@
      "vi": "Bạn đi đâu tôi cũng theo.",
      "options": [],
      "answers": [
-      "Wherever you go, I will follow."
+      "Wherever you go, I will follow.",
+      "I will follow wherever you go."
      ],
      "tiles": [
       "Wherever",
@@ -17569,7 +17606,7 @@
      "options": [
       "might",
       "did",
-      "would",
+      "can",
       "could have"
      ],
      "answers": [
@@ -17787,7 +17824,7 @@
      "vi": "Chúng tôi rất tiếc phải thông báo vị trí đã có người.",
      "options": [
       "regret",
-      "are sorry",
+      "apologise",
       "feel bad",
       "hate"
      ],

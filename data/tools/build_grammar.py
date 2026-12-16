@@ -105,7 +105,7 @@ A1 = [
           O("Họ là bạn của chúng tôi.", "They are our friends.", ["us"],
             "Trước danh từ friends dùng tính từ sở hữu our."),
           O("Mẹ tôi gọi cho tôi mỗi ngày.", "My mum calls me every day.", ["I"],
-            "Sau động từ calls dùng tân ngữ me."),
+            "Sau động từ calls dùng tân ngữ me.", also=["Every day my mum calls me."]),
           O("Đây là áo khoác của bố tôi.", "This is my dad's jacket.", ["dads"],
             "Sở hữu cách: dad's (có dấu ')."),
       ]),
@@ -359,7 +359,7 @@ A1 = [
           F("He ___ to work by bus.", "go", "Anh ấy đi làm bằng xe buýt.", ["goes"], "go → goes."),
           F("The baby ___ a lot.", "cry", "Em bé khóc nhiều.", ["cries"], "Phụ âm + y → -ies: cry → cries."),
           O("Bố tôi uống cà phê mỗi sáng.", "My dad drinks coffee every morning.", ["drink"],
-            "my dad là he nên dùng drinks."),
+            "my dad là he nên dùng drinks.", also=["Every morning my dad drinks coffee."]),
           O("Chúng tôi học tiếng Anh vào thứ Hai.", "We study English on Mondays.", ["studies"],
             "we đi với động từ nguyên mẫu study."),
           O("Cô ấy dạy âm nhạc ở trường tôi.", "She teaches music at my school.", ["teach"],
@@ -487,7 +487,7 @@ A1 = [
           F("___ speak French?", "you / can", "Bạn có biết nói tiếng Pháp không?", ["Can you"],
             "Câu hỏi đưa can lên trước chủ ngữ."),
           O("Ngày mai tôi có thể đến.", "I can come tomorrow.", ["to"],
-            "Sau can không có to."),
+            "Sau can không có to.", also=["Tomorrow I can come."]),
           O("Bạn đóng cửa giúp tôi được không?", "Can you close the door?", ["Do"], "Nhờ vả: Can you…?"),
           O("Anh ấy không biết nấu ăn.", "He can't cook.", ["cans"], "can không thêm -s."),
       ]),
@@ -535,7 +535,7 @@ A1 = [
             ["am not doing", "'m not doing"], "Phủ định: am not + V-ing."),
           O("Bố tôi đang rửa xe.", "My dad is washing the car.", ["washes"], "Việc đang diễn ra: is washing."),
           O("Bạn đang làm gì vậy?", "What are you doing?", ["do"], "Câu hỏi: What are you doing?"),
-          O("Hôm nay trời không mưa.", "It isn't raining today.", ["rains"], "Phủ định: isn't + V-ing."),
+          O("Hôm nay trời không mưa.", "It isn't raining today.", ["rains"], "Phủ định: isn't + V-ing.", also=["Today it isn't raining."]),
       ]),
 
     L(13, "Câu hỏi Wh-", "What · Where · When · Who · Why · How",
@@ -665,7 +665,7 @@ A1 = [
             "see là động từ bất quy tắc: see → saw."),
           F("The test ___ difficult.", "not / be", "Bài kiểm tra không khó.", ["wasn't", "was not"],
             "the test là it nên dùng wasn't."),
-          O("Hôm qua tôi đã đi chợ.", "I went to the market yesterday.", ["go"], "go → went."),
+          O("Hôm qua tôi đã đi chợ.", "I went to the market yesterday.", ["go"], "go → went.", also=["Yesterday I went to the market."]),
           O("Bạn đã làm gì vào cuối tuần trước?", "What did you do last weekend?", ["does"],
             "Câu hỏi quá khứ: What did you do…?"),
           O("Họ không đến bữa tiệc.", "They didn't come to the party.", ["came"],
@@ -770,6 +770,11 @@ def check():
                         problems.append(f"{eid}: extra tile '{x}' is also in the answer")
                 if not re.search(r"[.?!]$", words[-1]):
                     problems.append(f"{eid}: sentence must end with . ? or !")
+                # Other accepted orders must use exactly the same tiles (the app ignores case and punctuation).
+                loose = lambda t: sorted(re.sub(r"[.,!?;:]", "", t.lower()).split())
+                for alt in e["answers"][1:]:
+                    if loose(alt) != loose(e["answers"][0]):
+                        problems.append(f"{eid}: other order '{alt}' does not use the same tiles")
             if BLANK in e["sentence"]:
                 problems.append(f"{eid}: sentence still has a blank")
     for t in TENSES:

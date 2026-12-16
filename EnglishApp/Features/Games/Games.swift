@@ -446,7 +446,8 @@ struct TrueFalseGameView: View {
         if isTrue {
             shown = w.vi
         } else {
-            shown = words.filter { $0.vi != w.vi }.randomElement()?.vi ?? w.vi
+            // A "false" pair must really be false: skip synonyms and overlapping meanings ("chào" / "xin chào").
+            shown = words.filter { $0.vi != w.vi && !MeaningOverlap.overlaps(w, $0) }.randomElement()?.vi ?? w.vi
             if shown == w.vi { isTrue = true }
         }
     }

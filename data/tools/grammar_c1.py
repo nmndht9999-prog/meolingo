@@ -80,11 +80,11 @@ LESSONS = [
            F("Were she ___ the truth, she would be shocked.", "know", "Nếu cô ấy biết sự thật, cô ấy sẽ sốc.", ["to know"],
              "Were + S + to V."),
            O("Nếu biết bạn đến, tôi đã nấu nhiều hơn.", "Had I known you were coming, I would have cooked more.", ["If"],
-             "Đảo ngữ loại 3: Had + S + V3."),
+             "Đảo ngữ loại 3: Had + S + V3.", also=["I would have cooked more had I known you were coming."]),
            O("Nếu bạn gặp anh ấy, nhờ nói với anh ấy gọi tôi.", "Should you see him, ask him to call me.", ["will"],
-             "Đảo ngữ loại 1: Should + S + V."),
+             "Đảo ngữ loại 1: Should + S + V.", also=["Ask him to call me should you see him."]),
            O("Nếu không có sự giúp đỡ của bạn, tôi đã bỏ cuộc.", "But for your help, I would have given up.", ["Unless"],
-             "But for + danh từ."),
+             "But for + danh từ.", also=["I would have given up but for your help."]),
        ]),
 
     # Moved from B2 (English Grammar Profile puts cleft sentences at C1). It keeps its old id b2-g12 so
@@ -144,7 +144,7 @@ LESSONS = [
         M("All what I want is…", "All I want is… / All that I want is…", "Không dùng all what.")],
        [
            C("I ___ remember locking the door, but it was open.", "Tôi nhớ rõ là đã khoá cửa mà cửa lại mở.",
-             ["do", "am", "did", "have"], "do", "Nhấn mạnh hiện tại: do + V."),
+             ["do", "am", "does", "have"], "do", "Nhấn mạnh hiện tại: do + V."),
            C("He didn't come? – He ___ come, but he left early.", "Anh ấy không đến à? – Có đến mà, nhưng về sớm.",
              ["did", "does", "was", "had"], "did", "Phản bác, quá khứ: did + V."),
            C("___ I need is a good night's sleep.", "Tất cả những gì tôi cần là một giấc ngủ ngon.",
@@ -238,7 +238,7 @@ LESSONS = [
            F("It's ___ to be busy on a Saturday.", "bind", "Thứ Bảy chắc chắn sẽ đông.", ["bound"], "be bound to + V."),
            O("Lẽ ra anh ấy phải đến đây lúc chín giờ.", "He was supposed to be here at nine.", ["suppose"], "be supposed to + V."),
            O("Bạn không cần phải mua quà đâu.", "You needn't have bought a present.", ["buy"], "needn't have + V3."),
-           O("Năm sau giá có khả năng tăng.", "Prices are likely to go up next year.", ["going"], "be likely to + V."),
+           O("Năm sau giá có khả năng tăng.", "Prices are likely to go up next year.", ["going"], "be likely to + V.", also=["Next year prices are likely to go up."]),
        ]),
 
     L5(6, "Tương lai trong quá khứ", "was going to · was about to · would",
@@ -260,7 +260,7 @@ LESSONS = [
        [
            C("I ___ to call you, but my phone died.", "Tôi đã định gọi cho bạn nhưng điện thoại hết pin.",
              ["was going", "am going", "will going", "had gone"], "was going", "Dự định không thực hiện: was going to."),
-           C("The film was ___ to start when we arrived.", "Phim sắp bắt đầu thì chúng tôi đến.", ["about", "going", "bound", "due"],
+           C("The film was ___ to start when we arrived.", "Phim sắp bắt đầu thì chúng tôi đến.", ["about", "almost", "nearly", "near"],
              "about", "Sắp xảy ra ngay lúc đó: was about to."),
            C("At that time, I didn't know I ___ live abroad.", "Lúc đó tôi không biết mình sẽ sống ở nước ngoài.",
              ["would", "will", "am going to", "shall"], "would", "Tương lai nhìn từ quá khứ: would."),

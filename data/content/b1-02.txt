@@ -103,7 +103,7 @@ economic | /ˌiː.kəˈnɑː.mɪk/ | adj. | (thuộc) kinh tế | The country ha
 trade | /treɪd/ | n., v. | thương mại; buôn bán | Trade between the two countries is increasing. | Thương mại giữa hai nước đang tăng. | 🚢
 export | /ɪkˈspɔːrt/ | v., n. | xuất khẩu | Vietnam exports a lot of coffee and rice. | Việt Nam xuất khẩu nhiều cà phê và gạo. | ☕
 import | /ɪmˈpɔːrt/ | v., n. | nhập khẩu | We import most of our oil. | Chúng tôi nhập khẩu phần lớn dầu mỏ. | 📦
-goods | /ɡʊdz/ | n. | hàng hóa | The shop sells electrical goods. | Cửa hàng bán đồ điện. | 🛒
+goods | /ɡʊdz/ | n. | hàng hóa | The lorry was full of goods for the market. | Chiếc xe tải chở đầy hàng hóa ra chợ. | 🛒
 consumer | /kənˈsuː.mɚ/ | n. | người tiêu dùng | Consumers want cheaper and better products. | Người tiêu dùng muốn sản phẩm rẻ hơn và tốt hơn. | 🧍
 consume | /kənˈsuːm/ | v. | tiêu thụ | Big cars consume a lot of petrol. | Xe to tốn nhiều xăng. | ⛽
 @lesson Growth | Tăng trưởng

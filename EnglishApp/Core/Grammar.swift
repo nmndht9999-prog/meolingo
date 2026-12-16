@@ -54,7 +54,7 @@ struct GrammarExercise: Codable, Identifiable, Hashable {
     let cue: String
     let vi: String
     let options: [String]
-    /// Accepted answers. Choice and order have one; fill may accept contractions too.
+    /// Accepted answers. Choice has one; fill may accept contractions; order may list other correct orders.
     let answers: [String]
     /// Order: the words of the answer followed by extra wrong tiles.
     let tiles: [String]
@@ -87,8 +87,17 @@ struct GrammarExercise: Codable, Identifiable, Hashable {
             let typed = Self.normalize(text)
             return answers.contains { Self.normalize($0) == typed }
         case .order:
-            return text == answers.first
+            // Any listed order counts, e.g. "Yesterday I went…" as well as "I went … yesterday".
+            let built = Self.loose(text)
+            return answers.contains { Self.loose($0) == built }
         }
+    }
+
+    /// Like `normalize`, but also drops punctuation inside the sentence, because a tile carries the
+    /// comma or full stop of its place in the main answer ("rains,", "home.").
+    static func loose(_ text: String) -> String {
+        let kept = normalize(text).filter { !".,!?;:".contains($0) }
+        return kept.split(separator: " ").joined(separator: " ")
     }
 
     /// Lowercase, straight apostrophes, single spaces, no trailing punctuation.

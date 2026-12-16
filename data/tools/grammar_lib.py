@@ -26,8 +26,9 @@ def F(prompt, cue, vi, answers, explain):
             "tiles": [], "explain": explain, "sentence": prompt.replace(BLANK, answers[0])}
 
 
-def O(vi, answer, extra, explain):
-    return {"type": "order", "prompt": "", "cue": "", "vi": vi, "options": [], "answers": [answer],
+def O(vi, answer, extra, explain, also=()):
+    """Word order. `also`: other correct orders built from the same tiles (punctuation and case aside)."""
+    return {"type": "order", "prompt": "", "cue": "", "vi": vi, "options": [], "answers": [answer, *also],
             "tiles": answer.split() + extra, "explain": explain, "sentence": answer}
 
 
