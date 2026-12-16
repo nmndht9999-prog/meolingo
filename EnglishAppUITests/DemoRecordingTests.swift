@@ -67,24 +67,22 @@ final class DemoRecordingTests: XCTestCase {
         handleToast(wait: 2.5)
         pause(1.5)
 
-        // Daily streak
-        tap(button("home-streak"), "home-streak")
-        mark("streak")
-        pause(3)
-        goBack()
-        pause(1.5)
-
-        // Review cards (spaced repetition)
-        tap(button("home-review"), "home-review")
+        // Review tab: due cards, mistake book, card library, games
+        tap(app.tabBars.buttons["Ôn tập"], "tab-review")
+        mark("review-tab")
+        pause(2.5)
+        tap(button("review-start"), "review-start")
         mark("review")
         studyCards(limit: 3)
         tap(button("session-close"), "close")
         pause(1.5)
-
-        // Mini games
-        tap(button("home-games"), "home-games")
-        mark("games")
-        pause(2.5)
+        tap(button("review-mistakes"), "review-mistakes")
+        mark("mistakes")
+        pause(3)
+        goBack()
+        pause(1.2)
+        swipe(up: true)
+        pause(1)
         tap(button("game-match"), "game-match")
         mark("match")
         playMatch(rounds: 1)
@@ -101,28 +99,8 @@ final class DemoRecordingTests: XCTestCase {
         playListen(questions: 3)
         tap(button("game-close"), "close")
         pause(1.2)
-        goBack()
-        pause(1.5)
-
-        // Learning Path: levels and topics
-        tap(app.tabBars.buttons["Lộ trình"], "tab-path")
-        mark("path")
-        pause(2.5)
-        tap(button("level-picker"), "level-picker")
-        mark("levels")
-        pause(3)
-        closeSheet()
-        pause(1.2)
-        tap(button("topic-daily-routines"), "topic")
-        mark("topic-map")
-        pause(2.5)
-        swipe(up: true)
-        pause(2)
-        goBack()
-        pause(1.2)
-
-        // Cards tab: add a card of your own
-        tap(app.tabBars.buttons["Thẻ từ"], "tab-cards")
+        swipe(up: false)
+        tap(button("review-library"), "review-library")
         mark("cards-tab")
         pause(2.5)
         tap(button("add-card"), "add-card")
@@ -146,6 +124,30 @@ final class DemoRecordingTests: XCTestCase {
         tap(app.buttons["Thẻ của tôi"].firstMatch, "my-cards")
         mark("my-cards")
         pause(2.5)
+        goBack()
+        pause(1.2)
+
+        // Courses tab: CEFR courses, one course and its topics
+        tap(app.tabBars.buttons["Khóa học"], "tab-courses")
+        mark("path")
+        pause(2.5)
+        tap(button("course-A1"), "course-A1")
+        mark("levels")
+        pause(2.5)
+        tap(button("topic-daily-routines"), "topic")
+        mark("topic-map")
+        pause(2.5)
+        swipe(up: true)
+        pause(2)
+        goBack()
+        pause(1.2)
+
+        // Profile tab: streak, results, badges
+        tap(app.tabBars.buttons["Cá nhân"], "tab-profile")
+        mark("streak")
+        pause(3)
+        swipe(up: true)
+        pause(2)
         mark("end-journey")
     }
 

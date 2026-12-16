@@ -1,17 +1,16 @@
 import SwiftUI
 
-struct CardsTabView: View {
+/// All cards: by topic, your own and favourites. Opened from the Review tab.
+struct CardLibraryView: View {
     @EnvironmentObject var store: AppStore
     @State private var segment = 0
-    @State private var reviewing = false
     @State private var adding = false
 
     var body: some View {
-        NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    dueCard
                     stats
+                        .padding(.top, 6)
                     Picker("Nhóm thẻ", selection: $segment) {
                         Text("Theo chủ đề").tag(0)
                         Text("Thẻ của tôi").tag(1)
@@ -29,7 +28,8 @@ struct CardsTabView: View {
                 .padding(.bottom, 24)
             }
             .background(Theme.bg.ignoresSafeArea())
-            .navigationTitle("Thẻ từ")
+            .navigationTitle("Kho thẻ từ")
+            .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button {
@@ -47,38 +47,6 @@ struct CardsTabView: View {
             .sheet(isPresented: $adding) {
                 AddCardSheet().environmentObject(store)
             }
-            .fullScreenCover(isPresented: $reviewing) {
-                FlashcardSessionView(words: store.dueWords, mode: .review).environmentObject(store)
-            }
-        }
-    }
-
-    private var dueCard: some View {
-        let due = store.dueWords.count
-        return HStack(spacing: 14) {
-            VStack(alignment: .leading, spacing: 4) {
-                Text("Cần ôn hôm nay")
-                    .font(.system(size: 14, weight: .bold))
-                    .foregroundColor(Color.white.opacity(0.9))
-                Text("\(due) thẻ")
-                    .font(.system(size: 30, weight: .heavy))
-                    .foregroundColor(.white)
-                Text(due == 0 ? "Bạn đã ôn hết thẻ đến hạn 🎉" : "Ôn đúng lúc giúp nhớ lâu hơn")
-                    .font(.system(size: 13))
-                    .foregroundColor(Color.white.opacity(0.9))
-            }
-            Spacer()
-            Button(due == 0 ? "Xong" : "Ôn tập ngay") { reviewing = true }
-                .buttonStyle(SoftButtonStyle(foreground: Theme.orange700, height: 44))
-                .frame(width: 128)
-                .disabled(due == 0)
-        }
-        .padding(18)
-        .background(
-            RoundedRectangle(cornerRadius: 24, style: .continuous)
-                .fill(LinearGradient(colors: [Color(hex: "FFA329"), Color(hex: "EE7A0A")], startPoint: .topLeading, endPoint: .bottomTrailing))
-        )
-        .padding(.top, 6)
     }
 
     private var stats: some View {

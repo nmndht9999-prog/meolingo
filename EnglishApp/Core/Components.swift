@@ -203,7 +203,7 @@ struct FeedbackPanel: View {
     }
 }
 
-/// End-of-session screen with the mascot.
+/// End-of-session screen with the mascot. With mistakes it lists each wrong answer under the score.
 struct SessionResultView: View {
     var title: String
     var subtitle: String
@@ -212,9 +212,19 @@ struct SessionResultView: View {
     var buttonTitle = "Hoàn thành"
     var secondaryTitle: String?
     var onSecondary: (() -> Void)?
+    var mistakes: [Mistake] = []
+    var onRetryMistakes: (() -> Void)?
     let onDone: () -> Void
 
     var body: some View {
+        if mistakes.isEmpty {
+            simple
+        } else {
+            withMistakes
+        }
+    }
+
+    private var simple: some View {
         VStack(spacing: 14) {
             Spacer()
             Image("Mascot")
@@ -231,27 +241,127 @@ struct SessionResultView: View {
                 .foregroundColor(Theme.muted)
                 .multilineTextAlignment(.center)
             if let score = score {
-                ZStack {
-                    ProgressRing(value: Double(score) / 100, color: passed ? Theme.green500 : Theme.orange500, lineWidth: 12)
-                    Text("\(score)%")
-                        .font(.system(size: 28, weight: .heavy))
-                        .foregroundColor(passed ? Theme.green700 : Theme.orange700)
-                }
-                .frame(width: 124, height: 124)
-                .padding(.top, 6)
+                scoreRing(score, size: 124)
+                    .padding(.top, 6)
             }
             Spacer()
-            Button(buttonTitle, action: onDone)
-                .buttonStyle(ChunkyButtonStyle.blue)
-            if let secondaryTitle = secondaryTitle, let onSecondary = onSecondary {
-                Button(secondaryTitle, action: onSecondary)
-                    .font(.system(size: 15, weight: .bold))
-                    .foregroundColor(Theme.blue700)
-                    .padding(.top, 4)
-            }
+            buttons
         }
         .padding(.horizontal, 24)
         .padding(.bottom, 24)
+    }
+
+    private var withMistakes: some View {
+        VStack(spacing: 12) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack(spacing: 14) {
+                        if let score = score { scoreRing(score, size: 78) }
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(title)
+                                .font(.system(size: 22, weight: .heavy))
+                                .foregroundColor(Theme.ink)
+                            Text(subtitle)
+                                .font(.system(size: 13.5))
+                                .foregroundColor(Theme.muted)
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    .padding(.top, 24)
+                    SectionHeader(title: "Câu bạn làm sai", note: "\(mistakes.count) câu")
+                    ForEach(Array(mistakes.enumerated()), id: \.offset) { _, m in
+                        MistakeCard(mistake: m)
+                    }
+                    Text("Các câu này đã được lưu vào Sổ câu sai ở tab Ôn tập.")
+                        .font(.system(size: 12.5))
+                        .foregroundColor(Theme.muted)
+                }
+                .padding(.horizontal, 20)
+            }
+            if let onRetry = onRetryMistakes {
+                Button("Làm lại \(mistakes.count) câu sai", action: onRetry)
+                    .buttonStyle(ChunkyButtonStyle.blue)
+                    .padding(.horizontal, 24)
+                    .accessibilityIdentifier("retry-mistakes")
+            }
+            Button(buttonTitle, action: onDone)
+                .font(.system(size: 16, weight: .bold))
+                .foregroundColor(Theme.blue700)
+                .padding(.vertical, 6)
+            if let secondaryTitle = secondaryTitle, let onSecondary = onSecondary {
+                Button(secondaryTitle, action: onSecondary)
+                    .font(.system(size: 15, weight: .semibold))
+                    .foregroundColor(Theme.muted)
+            }
+        }
+        .padding(.bottom, 20)
+    }
+
+    private func scoreRing(_ score: Int, size: CGFloat) -> some View {
+        ZStack {
+            ProgressRing(value: Double(score) / 100, color: passed ? Theme.green500 : Theme.orange500, lineWidth: size > 100 ? 12 : 8)
+            Text("\(score)%")
+                .font(.system(size: size > 100 ? 28 : 19, weight: .heavy))
+                .foregroundColor(passed ? Theme.green700 : Theme.orange700)
+        }
+        .frame(width: size, height: size)
+    }
+
+    @ViewBuilder
+    private var buttons: some View {
+        Button(buttonTitle, action: onDone)
+            .buttonStyle(ChunkyButtonStyle.blue)
+        if let secondaryTitle = secondaryTitle, let onSecondary = onSecondary {
+            Button(secondaryTitle, action: onSecondary)
+                .font(.system(size: 15, weight: .bold))
+                .foregroundColor(Theme.blue700)
+                .padding(.top, 4)
+        }
+    }
+}
+
+/// One wrong answer: the question, the learner's answer struck through, the right answer and why.
+struct MistakeCard: View {
+    let mistake: Mistake
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("\(mistake.sourceTitle) · \(mistake.question)")
+                .font(.system(size: 12, weight: .semibold))
+                .foregroundColor(Theme.muted)
+            if !mistake.prompt.isEmpty {
+                Text(mistake.prompt)
+                    .font(.system(size: 16, weight: .heavy))
+                    .foregroundColor(Theme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text("Bạn trả lời:").foregroundColor(Theme.muted)
+                Text(mistake.yourAnswer.isEmpty ? "(bỏ trống)" : mistake.yourAnswer)
+                    .foregroundColor(Theme.red500)
+                    .strikethrough()
+            }
+            .font(.system(size: 14, weight: .semibold))
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text("Đáp án:").foregroundColor(Theme.muted)
+                Text(mistake.rightAnswer)
+                    .foregroundColor(Theme.green700)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .font(.system(size: 14, weight: .bold))
+            if !mistake.explain.isEmpty {
+                Text(mistake.explain)
+                    .font(.system(size: 13))
+                    .foregroundColor(Theme.ink)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(9)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(RoundedRectangle(cornerRadius: 10, style: .continuous).fill(Theme.bg))
+            }
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .cardStyle(radius: 16, border: Theme.red500.opacity(0.35))
     }
 }
 
@@ -284,6 +394,6 @@ struct EmojiTile: View {
         Text(emoji)
             .font(.system(size: size * 0.52))
             .frame(width: size, height: size)
-            .background(RoundedRectangle(cornerRadius: size * 0.3, style: .continuous).fill(tint.opacity(0.14)))
+            .background(RoundedRectangle(cornerRadius: size * 0.3, style: .continuous).fill(Color(hex: "F1F4F9")))
     }
 }

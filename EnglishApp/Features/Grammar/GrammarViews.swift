@@ -63,22 +63,18 @@ struct GrammarPathSection: View {
         let done = store.grammarCompletedCount(level: level)
         return VStack(alignment: .leading, spacing: 6) {
             Text("Ngữ pháp \(level)")
-                .font(.system(size: 19, weight: .heavy))
+                .font(.system(size: 18, weight: .heavy))
+                .foregroundColor(Theme.ink)
             Text("\(done)/\(lessons.count) bài hoàn thành")
                 .font(.system(size: 13.5, weight: .semibold))
-                .opacity(0.9)
+                .foregroundColor(Theme.muted)
             BarView(value: lessons.isEmpty ? 0 : Double(done) / Double(lessons.count),
-                    color: .white, track: Color.white.opacity(0.3), height: 8)
+                    color: Theme.blue500, height: 8)
                 .padding(.top, 4)
         }
-        .foregroundColor(.white)
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(
-            RoundedRectangle(cornerRadius: 22, style: .continuous)
-                .fill(LinearGradient(colors: [Color(hex: "4A2BB0"), Theme.purple500],
-                                     startPoint: .topLeading, endPoint: .bottomTrailing))
-        )
+        .cardStyle()
     }
 
     private var tensesLink: some View {
@@ -358,7 +354,19 @@ func filledSentence(_ ex: GrammarExercise) -> Text {
 struct GrammarPracticeView: View {
     @EnvironmentObject var store: AppStore
     @Environment(\.dismiss) private var dismiss
-    let lesson: GrammarLesson
+    /// Nil when redoing mistakes from the mistake book: then no lesson score is saved.
+    let lesson: GrammarLesson?
+    let exercises: [GrammarExercise]
+
+    init(lesson: GrammarLesson) {
+        self.lesson = lesson
+        self.exercises = lesson.exercises
+    }
+
+    init(redo exercises: [GrammarExercise]) {
+        self.lesson = nil
+        self.exercises = exercises
+    }
 
     private struct Item: Identifiable {
         let id = UUID()
@@ -377,27 +385,39 @@ struct GrammarPracticeView: View {
     @State private var typed = ""
     @State private var built: [Int] = []
     @State private var finished = false
+    /// Exercises answered wrongly on the first try, listed on the result screen.
+    @State private var wrong: [Mistake] = []
     @FocusState private var focused: Bool
 
-    private var total: Int { lesson.exercises.count }
+    private var total: Int { exercises.count }
     private var score: Int { total == 0 ? 0 : firstTryRight * 100 / total }
 
     var body: some View {
         ZStack {
             Theme.bg.ignoresSafeArea()
             if finished {
-                SessionResultView(
-                    title: score >= 80 ? "Làm tốt lắm!" : "Cố thêm chút nữa!",
-                    subtitle: score >= 80
-                        ? "Bạn đã hoàn thành bài “\(lesson.title)”."
-                        : "Cần đạt từ 80% để hoàn thành bài. Đọc lại phần giải thích rồi làm lại nhé.",
-                    score: score, passed: score >= 80,
-                    secondaryTitle: score >= 80 ? nil : "Làm lại",
-                    onSecondary: restart,
-                    onDone: {
-                        store.finishGrammar(lesson, score: score)
-                        dismiss()
-                    })
+                if let lesson = lesson {
+                    SessionResultView(
+                        title: score >= 80 ? "Làm tốt lắm!" : "Cố thêm chút nữa!",
+                        subtitle: "Đúng ngay lần đầu \(firstTryRight)/\(total) câu. " + (score >= 80
+                            ? "Bạn đã hoàn thành bài “\(lesson.title)”."
+                            : "Cần đạt từ 80% để hoàn thành bài. Đọc lại phần giải thích rồi làm lại nhé."),
+                        score: score, passed: score >= 80,
+                        secondaryTitle: score >= 80 ? nil : "Làm lại cả bài",
+                        onSecondary: restart,
+                        mistakes: wrong,
+                        onDone: {
+                            store.finishGrammar(lesson, score: score)
+                            dismiss()
+                        })
+                } else {
+                    SessionResultView(
+                        title: wrong.isEmpty ? "Đã sửa hết câu sai! 🎉" : "Vẫn còn câu sai",
+                        subtitle: "Đúng ngay lần đầu \(firstTryRight)/\(total) câu.",
+                        score: score, passed: wrong.isEmpty,
+                        mistakes: wrong,
+                        onDone: { dismiss() })
+                }
             } else if items.indices.contains(index) {
                 question(items[index])
             }
@@ -564,8 +584,21 @@ struct GrammarPracticeView: View {
         if !item.isReview {
             if isRight {
                 firstTryRight += 1
+                store.resolveMistake("grammar-\(ex.id)")
             } else {
                 items.append(Item(exercise: ex, isReview: true, options: item.options.shuffled(), tiles: item.tiles.shuffled()))
+                let given: String
+                switch ex.type {
+                case .choice: given = picked ?? ""
+                case .fill: given = typed.trimmingCharacters(in: .whitespacesAndNewlines)
+                case .order: given = built.map { item.tiles[$0] }.joined(separator: " ")
+                }
+                let m = Mistake(id: "grammar-\(ex.id)", source: .grammar, refID: ex.id, quizKind: "",
+                                question: ex.instruction,
+                                prompt: ex.type == .order ? ex.vi : ex.prompt + (ex.cue.isEmpty ? "" : "  (\(ex.cue))"),
+                                yourAnswer: given, rightAnswer: ex.sentence, explain: ex.explain, date: Date())
+                wrong.append(m)
+                store.recordMistake(m)
             }
         }
         store.speak(ex.sentence)
@@ -585,7 +618,7 @@ struct GrammarPracticeView: View {
     }
 
     private func build() {
-        items = lesson.exercises.map {
+        items = exercises.map {
             Item(exercise: $0, isReview: false, options: $0.options.shuffled(), tiles: $0.tiles.shuffled())
         }
     }
@@ -597,6 +630,7 @@ struct GrammarPracticeView: View {
         typed = ""
         built = []
         checked = false
+        wrong = []
         finished = false
         build()
     }

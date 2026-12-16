@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>MeoLingo – bố cục mới</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", system-ui, sans-serif; background: #EEF2F8; color: #1B2333; padding: 28px; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  .lead { color: #5B6578; margin-bottom: 22px; font-size: 15px; }
+  .row { display: flex; gap: 26px; flex-wrap: wrap; align-items: flex-start; }
+  .col { width: 320px; }
+  .cap { font-weight: 800; font-size: 15px; margin-bottom: 4px; }
+  .capnote { font-size: 12.5px; color: #5B6578; margin-bottom: 10px; min-height: 34px; }
+  .phone { width: 320px; height: 660px; background: #F6F8FC; border-radius: 40px; border: 10px solid #1B2333; overflow: hidden; position: relative; display: flex; flex-direction: column; }
+  .status { height: 34px; display: flex; justify-content: space-between; align-items: center; padding: 0 22px; font-size: 13px; font-weight: 700; }
+  .screen { flex: 1; overflow: hidden; padding: 6px 16px 0; }
+  .title { font-size: 26px; font-weight: 800; margin: 4px 0 12px; }
+  .small { font-size: 12px; color: #5B6578; }
+  .card { background: #fff; border-radius: 18px; border: 1px solid #E3E8F0; padding: 12px 14px; margin-bottom: 10px; }
+  .hero { background: linear-gradient(135deg, #2F6FE4, #4C8BF5); color: #fff; border-radius: 22px; padding: 16px; margin-bottom: 12px; }
+  .hero .k { font-size: 11px; font-weight: 800; opacity: .85; letter-spacing: .5px; }
+  .hero .t { font-size: 20px; font-weight: 800; margin: 4px 0 2px; }
+  .btn { display: block; text-align: center; font-weight: 800; border-radius: 14px; padding: 11px; font-size: 14.5px; }
+  .btn.white { background: #fff; color: #2F6FE4; margin-top: 12px; }
+  .btn.blue { background: #2F6FE4; color: #fff; }
+  .btn.green { background: #22B45A; color: #fff; }
+  .line { display: flex; align-items: center; gap: 10px; }
+  .ico { width: 38px; height: 38px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+  .grow { flex: 1; min-width: 0; }
+  .b { font-weight: 800; font-size: 14.5px; }
+  .tabs { height: 62px; background: #fff; border-top: 1px solid #E3E8F0; display: flex; justify-content: space-around; align-items: center; padding-bottom: 6px; }
+  .tab { text-align: center; font-size: 10.5px; color: #8A93A5; font-weight: 700; }
+  .tab .i { font-size: 20px; display: block; filter: grayscale(1); opacity: .6; }
+  .tab.on { color: #2F6FE4; }
+  .tab.on .i { filter: none; opacity: 1; }
+  .seg { display: flex; background: #E6EBF3; border-radius: 12px; padding: 3px; margin-bottom: 12px; }
+  .seg div { flex: 1; text-align: center; font-size: 13.5px; font-weight: 800; padding: 7px; border-radius: 9px; color: #5B6578; }
+  .seg .on { background: #fff; color: #1B2333; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  .lvl { display: flex; align-items: center; gap: 12px; }
+  .badge { width: 46px; height: 46px; border-radius: 14px; color: #fff; font-weight: 900; font-size: 17px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .bar { height: 6px; background: #E6EBF3; border-radius: 3px; margin-top: 6px; overflow: hidden; }
+  .bar i { display: block; height: 100%; border-radius: 3px; }
+  .pill { font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px; }
+  .sec { font-weight: 800; font-size: 16px; margin: 14px 0 8px; display: flex; justify-content: space-between; align-items: baseline; }
+  .sec span { font-size: 12px; color: #5B6578; font-weight: 600; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tile { border-radius: 18px; padding: 12px; }
+  .wrong { color: #E5484D; text-decoration: line-through; font-weight: 700; }
+  .right { color: #1E9E50; font-weight: 800; }
+  .mist { border-left: 4px solid #E5484D; }
+  .note { margin-top: 26px; background: #fff; border-radius: 18px; padding: 18px 22px; max-width: 1060px; font-size: 14.5px; line-height: 1.6; }
+  .note b { color: #2F6FE4; }
+</style>
+</head>
+<body>
+<h1>MeoLingo – đề xuất bố cục mới</h1>
+<p class="lead">4 tab, mỗi chức năng chỉ ở một chỗ. Có tab Khóa học (CEFR A1–C2, TOEIC để sau) và màn xem lại câu sai sau mỗi bài làm.</p>
+
+<div class="row">
+
+  <!-- 1. Trang chủ -->
+  <div class="col">
+    <div class="cap">① Trang chủ</div>
+    <div class="capnote">Chỉ còn việc cần làm hôm nay. Bỏ danh sách chủ đề (đã có ở Khóa học).</div>
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●● 100%</span></div>
+      <div class="screen">
+        <div class="line" style="margin:4px 0 12px">
+          <div class="grow"><div class="small">Chào buổi tối 👋</div><div style="font-size:23px;font-weight:800">Hôm nay học gì nào?</div></div>
+          <div class="pill" style="background:#FFF1E0;color:#E8730C;font-size:14px">🔥 12</div>
+        </div>
+        <div class="hero">
+          <div class="k">ĐANG HỌC · KHÓA A1</div>
+          <div class="t">Daily Routines</div>
+          <div style="font-size:13px;opacity:.9">Bài 4/4 · Telling the time</div>
+          <div class="bar" style="background:rgba(255,255,255,.3)"><i style="width:58%;background:#fff"></i></div>
+          <div class="btn white">▶ Tiếp tục học</div>
+        </div>
+        <div class="card line">
+          <div class="ico" style="background:#FFF1E0">🔥</div>
+          <div class="grow"><div class="b">Chuỗi 12 ngày</div><div class="small">Học 1 hoạt động để giữ chuỗi hôm nay</div></div>
+          <div class="pill" style="background:#FFF1E0;color:#E8730C">Chưa giữ</div>
+        </div>
+        <div class="card line">
+          <div class="ico" style="background:#FFF4E5">🗂️</div>
+          <div class="grow"><div class="b">21 thẻ cần ôn</div><div class="small">Ôn đúng lúc để nhớ lâu hơn</div></div>
+          <div class="btn blue" style="padding:7px 12px;font-size:13px">Ôn</div>
+        </div>
+        <div class="card line">
+          <div class="ico" style="background:#FDECEC">📕</div>
+          <div class="grow"><div class="b">8 câu làm sai</div><div class="small">Làm lại cho đến khi đúng</div></div>
+          <div class="btn blue" style="padding:7px 12px;font-size:13px">Làm</div>
+        </div>
+      </div>
+      <div class="tabs">
+        <div class="tab on"><span class="i">🏠</span>Trang chủ</div>
+        <div class="tab"><span class="i">🎓</span>Khóa học</div>
+        <div class="tab"><span class="i">🔁</span>Ôn tập</div>
+        <div class="tab"><span class="i">👤</span>Cá nhân</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Khóa học -->
+  <div class="col">
+    <div class="cap">② Khóa học · CEFR</div>
+    <div class="capnote">Cả 6 khóa hiện rõ trong một tab. TOEIC thêm sau, chỉ cần thêm một mục.</div>
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●● 100%</span></div>
+      <div class="screen">
+        <div class="title">Khóa học</div>
+        <div class="seg"><div class="on">CEFR</div><div>TOEIC <span style="font-size:10px">· sắp có</span></div></div>
+        <div class="small" style="margin-bottom:10px">Khung tham chiếu châu Âu · từ vựng Oxford 3000/5000</div>
+        <div class="card lvl" style="border:2px solid #2F6FE4">
+          <div class="badge" style="background:#22B45A">A1</div>
+          <div class="grow"><div class="b">Mới bắt đầu</div><div class="small">27 chủ đề · 15 bài ngữ pháp</div><div class="bar"><i style="width:12%;background:#22B45A"></i></div></div>
+          <div class="pill" style="background:#E8F0FE;color:#2F6FE4">Đang học</div>
+        </div>
+        <div class="card lvl"><div class="badge" style="background:#14B8A6">A2</div><div class="grow"><div class="b">Sơ cấp</div><div class="small">24 chủ đề · 12 bài ngữ pháp</div><div class="bar"><i style="width:0"></i></div></div></div>
+        <div class="card lvl"><div class="badge" style="background:#3B82F6">B1</div><div class="grow"><div class="b">Trung cấp</div><div class="small">20 chủ đề · 14 bài ngữ pháp</div><div class="bar"><i style="width:0"></i></div></div></div>
+        <div class="card lvl"><div class="badge" style="background:#8B5CF6">B2</div><div class="grow"><div class="b">Trung cao cấp</div><div class="small">33 chủ đề · 11 bài ngữ pháp</div><div class="bar"><i style="width:0"></i></div></div></div>
+        <div class="card lvl"><div class="badge" style="background:#F59E0B">C1</div><div class="grow"><div class="b">Cao cấp</div><div class="small">25 chủ đề · 10 bài ngữ pháp</div><div class="bar"><i style="width:0"></i></div></div></div>
+        <div class="card lvl"><div class="badge" style="background:#64748B">C2</div><div class="grow"><div class="b">Thành thạo</div><div class="small">2 chủ đề · 6 bài ngữ pháp</div><div class="bar"><i style="width:0"></i></div></div></div>
+      </div>
+      <div class="tabs">
+        <div class="tab"><span class="i">🏠</span>Trang chủ</div>
+        <div class="tab on"><span class="i">🎓</span>Khóa học</div>
+        <div class="tab"><span class="i">🔁</span>Ôn tập</div>
+        <div class="tab"><span class="i">👤</span>Cá nhân</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Trong 1 khóa -->
+  <div class="col">
+    <div class="cap">③ Trong khóa A1</div>
+    <div class="capnote">Bấm vào một khóa: từ vựng, ngữ pháp và bài kiểm tra cùng một chỗ.</div>
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●● 100%</span></div>
+      <div class="screen">
+        <div style="color:#2F6FE4;font-weight:700;font-size:14px;margin:2px 0 8px">‹ Khóa học</div>
+        <div class="line" style="margin-bottom:12px">
+          <div class="badge" style="background:#22B45A;width:54px;height:54px;font-size:20px">A1</div>
+          <div class="grow"><div style="font-size:21px;font-weight:800">Mới bắt đầu</div><div class="small">Xong 14/114 bài · 12%</div></div>
+        </div>
+        <div class="seg"><div class="on">Từ vựng</div><div>Ngữ pháp</div><div>Kiểm tra</div></div>
+        <div class="card line"><div class="ico" style="background:#E8F7EE">👋</div><div class="grow"><div class="b">Hello!</div><div class="small">4 bài · 32 từ</div></div><div class="pill" style="background:#E8F7EE;color:#1E9E50">✓ Xong</div></div>
+        <div class="card line"><div class="ico" style="background:#E8F7EE">🔢</div><div class="grow"><div class="b">Numbers</div><div class="small">4 bài · 30 từ</div></div><div class="pill" style="background:#E8F7EE;color:#1E9E50">✓ Xong</div></div>
+        <div class="card line" style="border:2px solid #2F6FE4"><div class="ico" style="background:#E8F0FE">⏰</div><div class="grow"><div class="b">Daily Routines</div><div class="small">Bài 4/4 · đang học</div></div><div class="pill" style="background:#E8F0FE;color:#2F6FE4">58%</div></div>
+        <div class="card line"><div class="ico" style="background:#F1F4F9">📅</div><div class="grow"><div class="b">Time &amp; Calendar</div><div class="small">5 bài · 40 từ</div></div></div>
+        <div class="card line"><div class="ico" style="background:#F1F4F9">🎨</div><div class="grow"><div class="b">Colours</div><div class="small">3 bài · 24 từ</div></div></div>
+      </div>
+      <div class="tabs">
+        <div class="tab"><span class="i">🏠</span>Trang chủ</div>
+        <div class="tab on"><span class="i">🎓</span>Khóa học</div>
+        <div class="tab"><span class="i">🔁</span>Ôn tập</div>
+        <div class="tab"><span class="i">👤</span>Cá nhân</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Xem lại câu sai -->
+  <div class="col">
+    <div class="cap">④ Kết quả bài làm</div>
+    <div class="capnote">Sau mỗi bài luyện tập, nghe chép, ngữ pháp: liệt kê từng câu sai, bạn chọn gì, đáp án đúng và giải thích.</div>
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●● 100%</span></div>
+      <div class="screen">
+        <div style="text-align:center;margin:6px 0 10px">
+          <div style="font-size:22px;font-weight:800">Cố thêm chút nữa!</div>
+          <div class="small">Đúng 6/8 câu · 75%</div>
+        </div>
+        <div class="sec">Câu bạn làm sai <span>2 câu</span></div>
+        <div class="card mist">
+          <div class="small">Câu 3 · Nghĩa của từ này là gì?</div>
+          <div class="b" style="font-size:17px;margin:2px 0 6px">hour 🔊</div>
+          <div style="font-size:13.5px">Bạn chọn: <span class="wrong">phút</span></div>
+          <div style="font-size:13.5px">Đáp án: <span class="right">giờ (60 phút)</span></div>
+        </div>
+        <div class="card mist">
+          <div class="small">Câu 6 · Điền vào chỗ trống</div>
+          <div class="b" style="font-size:14.5px;margin:2px 0 6px">She ___ to school every day.</div>
+          <div style="font-size:13.5px">Bạn điền: <span class="wrong">go</span></div>
+          <div style="font-size:13.5px">Đáp án: <span class="right">goes</span></div>
+          <div class="small" style="margin-top:6px;background:#F4F8FD;border-radius:10px;padding:7px 9px">💡 Chủ ngữ số ít (she) ở hiện tại đơn: động từ thêm -s/-es.</div>
+        </div>
+        <div class="btn blue" style="margin-top:8px">Làm lại 2 câu sai</div>
+        <div class="btn" style="color:#2F6FE4">Hoàn thành</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Ôn tập -->
+  <div class="col">
+    <div class="cap">⑤ Ôn tập</div>
+    <div class="capnote">Gộp Thẻ từ, Trò chơi và Sổ câu sai vào một tab.</div>
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●● 100%</span></div>
+      <div class="screen">
+        <div class="title">Ôn tập</div>
+        <div class="hero" style="background:linear-gradient(135deg,#F28C28,#F6A94B)">
+          <div class="k">CẦN ÔN HÔM NAY</div>
+          <div class="t">21 thẻ</div>
+          <div class="btn white" style="color:#E8730C">Ôn ngay</div>
+        </div>
+        <div class="grid2">
+          <div class="tile" style="background:#FDECEC"><div style="font-size:24px">📕</div><div class="b">Sổ câu sai</div><div class="small">8 câu</div></div>
+          <div class="tile" style="background:#E8F0FE"><div style="font-size:24px">🗂️</div><div class="b">Thẻ của tôi</div><div class="small">112 thẻ</div></div>
+        </div>
+        <div class="sec">Trò chơi <span>Ôn từ đã học</span></div>
+        <div class="grid2">
+          <div class="tile" style="background:#F2EDFE"><div style="font-size:22px">🧩</div><div class="b">Ghép đôi</div></div>
+          <div class="tile" style="background:#F2EDFE"><div style="font-size:22px">🔤</div><div class="b">Xếp chữ</div></div>
+          <div class="tile" style="background:#F2EDFE"><div style="font-size:22px">🎧</div><div class="b">Nghe &amp; chọn</div></div>
+          <div class="tile" style="background:#F2EDFE"><div style="font-size:22px">✅</div><div class="b">Đúng hay sai</div></div>
+        </div>
+      </div>
+      <div class="tabs">
+        <div class="tab"><span class="i">🏠</span>Trang chủ</div>
+        <div class="tab"><span class="i">🎓</span>Khóa học</div>
+        <div class="tab on"><span class="i">🔁</span>Ôn tập</div>
+        <div class="tab"><span class="i">👤</span>Cá nhân</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Cá nhân -->
+  <div class="col">
+    <div class="cap">⑥ Cá nhân</div>
+    <div class="capnote">Chuỗi ngày học, huy hiệu, cài đặt giọng đọc ở một chỗ.</div>
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●● 100%</span></div>
+      <div class="screen">
+        <div class="title">Cá nhân</div>
+        <div class="card" style="text-align:center;background:#FFF6E8;border-color:#FFDDB0">
+          <div style="font-size:40px">🔥</div>
+          <div style="font-size:21px;font-weight:800;color:#E8730C">12 ngày liên tiếp</div>
+          <div class="small">Kỷ lục 60 ngày</div>
+        </div>
+        <div class="grid2" style="margin-bottom:10px">
+          <div class="card" style="margin:0;text-align:center"><div style="font-size:20px;font-weight:800;color:#2F6FE4">112</div><div class="small">Từ đã học</div></div>
+          <div class="card" style="margin:0;text-align:center"><div style="font-size:20px;font-weight:800;color:#22B45A">A1</div><div class="small">Trình độ</div></div>
+        </div>
+        <div class="sec">Huy hiệu <span>4</span></div>
+        <div class="grid2">
+          <div class="tile" style="background:#FFFBEF;text-align:center">🏅<div class="small">Khởi đầu</div></div>
+          <div class="tile" style="background:#FFFBEF;text-align:center">🏅<div class="small">Chuỗi 7 ngày</div></div>
+        </div>
+        <div class="sec">Cài đặt</div>
+        <div class="card line"><div class="grow b" style="font-weight:700">Tốc độ đọc</div><div class="small">Bình thường ›</div></div>
+      </div>
+      <div class="tabs">
+        <div class="tab"><span class="i">🏠</span>Trang chủ</div>
+        <div class="tab"><span class="i">🎓</span>Khóa học</div>
+        <div class="tab"><span class="i">🔁</span>Ôn tập</div>
+        <div class="tab on"><span class="i">👤</span>Cá nhân</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="note">
+  <b>Bỏ chỗ trùng:</b> danh sách chủ đề chỉ còn ở Khóa học (trước có cả ở Trang chủ và Lộ trình). Ôn thẻ chỉ còn ở Ôn tập (Trang chủ chỉ nhắc số thẻ). Nút chọn trình độ ẩn ở góc được thay bằng danh sách khóa hiện rõ.<br>
+  <b>Câu sai:</b> câu làm sai được lưu vào Sổ câu sai. Làm lại đúng thì câu tự rời sổ.<br>
+  <b>TOEIC:</b> tab Khóa học có sẵn mục TOEIC "sắp có". Khi có nội dung chỉ cần thêm khóa, không phải sửa bố cục.
+</div>
+</body>
+</html>

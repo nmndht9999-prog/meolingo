@@ -14,23 +14,39 @@ struct DictationView: View {
     @State private var showHint = false
     @State private var correct = 0
     @State private var finished = false
+    @State private var wrong: [Mistake] = []
+    /// A second round with only the wrong words: it does not change the lesson score.
+    @State private var retryRound = false
     @FocusState private var focused: Bool
 
     private var score: Int { words.isEmpty ? 0 : correct * 100 / words.count }
+
+    private var retryAction: (() -> Void)? {
+        if wrong.isEmpty { return nil }
+        return { retryWrong() }
+    }
 
     var body: some View {
         ZStack {
             Theme.bg.ignoresSafeArea()
             if finished {
-                SessionResultView(title: score >= 70 ? "Tai nghe rất tốt! 🎧" : "Nghe thêm chút nữa nhé",
-                                  subtitle: score >= 70 ? "Bạn đã hoàn thành Nghe chép và mở Luyện nói." : "Cần đúng từ 70% để hoàn thành. Từ sai đã vào danh sách ôn.",
-                                  score: score, passed: score >= 70,
-                                  secondaryTitle: score >= 70 ? nil : "Làm lại",
-                                  onSecondary: restart,
-                                  onDone: {
-                    store.finishActivity(.dictation, lesson: lesson, score: score)
-                    dismiss()
-                })
+                if retryRound {
+                    SessionResultView(title: wrong.isEmpty ? "Đã sửa hết từ sai! 🎉" : "Vẫn còn từ sai",
+                                      subtitle: "Đúng \(correct)/\(words.count) từ nghe lại.",
+                                      score: score, passed: wrong.isEmpty,
+                                      mistakes: wrong,
+                                      onRetryMistakes: retryAction,
+                                      onDone: { dismiss() })
+                } else {
+                    SessionResultView(title: score >= 70 ? "Tai nghe rất tốt! 🎧" : "Nghe thêm chút nữa nhé",
+                                      subtitle: "Đúng \(correct)/\(words.count) từ." + (score >= 70 ? " Bạn đã hoàn thành Nghe chép và mở Luyện nói." : " Cần đúng từ 70% để hoàn thành."),
+                                      score: score, passed: score >= 70,
+                                      secondaryTitle: score >= 70 ? nil : "Làm lại cả bài",
+                                      onSecondary: restart,
+                                      mistakes: wrong,
+                                      onRetryMistakes: retryAction,
+                                      onDone: { dismiss() })
+                }
             } else if words.indices.contains(index) {
                 content(words[index])
             }
@@ -123,8 +139,15 @@ struct DictationView: View {
         checked = true
         if isRight {
             correct += 1
+            store.resolveMistake("dictation-\(word.id)")
         } else {
             store.markForReview(word.id)
+            let m = Mistake(id: "dictation-\(word.id)", source: .dictation, refID: word.id, quizKind: "listen",
+                            question: "Nghe và gõ lại từ", prompt: "🔊 \(word.vi)",
+                            yourAnswer: typed.trimmingCharacters(in: .whitespacesAndNewlines), rightAnswer: word.en,
+                            explain: "\(word.en) \(word.ipa) · \(word.vi)", date: Date())
+            wrong.append(m)
+            store.recordMistake(m)
         }
         store.speak(word.en)
     }
@@ -138,6 +161,8 @@ struct DictationView: View {
             speakCurrent()
         } else {
             focused = false
+            // The lesson score is saved as soon as the first round ends.
+            if !retryRound { store.finishActivity(.dictation, lesson: lesson, score: score) }
             finished = true
         }
     }
@@ -154,6 +179,24 @@ struct DictationView: View {
         correct = 0
         typed = ""
         checked = false
+        wrong = []
+        retryRound = false
+        finished = false
+        speakCurrent()
+    }
+
+    /// Listen again to the words typed wrongly.
+    private func retryWrong() {
+        let again = wrong.compactMap { m in lesson.words.first { $0.id == m.refID } }
+        guard !again.isEmpty else { return }
+        words = again
+        index = 0
+        correct = 0
+        typed = ""
+        checked = false
+        showHint = false
+        wrong = []
+        retryRound = true
         finished = false
         speakCurrent()
     }

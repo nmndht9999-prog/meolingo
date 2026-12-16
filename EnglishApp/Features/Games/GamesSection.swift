@@ -7,7 +7,8 @@ struct GameLaunch: Identifiable {
     let daily: Bool
 }
 
-struct MiniGameHubView: View {
+/// Games block of the Review tab: today's challenge and the four games.
+struct GamesSection: View {
     @EnvironmentObject var store: AppStore
     @State private var launch: GameLaunch?
 
@@ -19,26 +20,18 @@ struct MiniGameHubView: View {
     }
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 14) {
-                dailyCard
-                SectionHeader(title: "Trò chơi", note: "Dùng từ bạn đã học")
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
-                    ForEach(GameKind.allCases) { kind in
-                        gameTile(kind)
-                    }
+        VStack(alignment: .leading, spacing: 12) {
+            SectionHeader(title: "Trò chơi", note: "Dùng từ bạn đã học")
+            dailyCard
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
+                ForEach(GameKind.allCases) { kind in
+                    gameTile(kind)
                 }
-                Text("Chơi xong 1 game cũng tính là 1 hoạt động để giữ chuỗi hôm nay 🔥")
-                    .font(.system(size: 13))
-                    .foregroundColor(Theme.muted)
-                    .padding(.top, 4)
             }
-            .padding(.horizontal, 20)
-            .padding(.bottom, 24)
+            Text("Chơi xong 1 game cũng tính là 1 hoạt động để giữ chuỗi hôm nay 🔥")
+                .font(.system(size: 13))
+                .foregroundColor(Theme.muted)
         }
-        .background(Theme.bg.ignoresSafeArea())
-        .navigationTitle("Trò chơi")
-        .navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(item: $launch) { l in
             GameRunner(kind: l.kind, daily: l.daily).environmentObject(store)
         }
@@ -47,41 +40,32 @@ struct MiniGameHubView: View {
     private var dailyCard: some View {
         let done = store.dailyChallengeDone
         let kind = dailyKind
-        return VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Text("THỬ THÁCH HÔM NAY")
+        return HStack(spacing: 12) {
+            Text(kind.emoji)
+                .font(.system(size: 30))
+                .frame(width: 52, height: 52)
+                .background(RoundedRectangle(cornerRadius: 15, style: .continuous).fill(Theme.blue50))
+            VStack(alignment: .leading, spacing: 2) {
+                Text(done ? "Thử thách hôm nay · đã xong" : "Thử thách hôm nay")
                     .font(.system(size: 12, weight: .heavy))
-                    .tracking(1.2)
-                    .foregroundColor(Color.white.opacity(0.85))
-                Spacer()
-                if done {
-                    Label("Đã xong", systemImage: "checkmark.circle.fill")
-                        .font(.system(size: 13, weight: .heavy))
-                        .foregroundColor(.white)
-                }
+                    .foregroundColor(done ? Theme.green700 : Theme.blue700)
+                Text(kind.title)
+                    .font(.system(size: 17, weight: .heavy))
+                    .foregroundColor(Theme.ink)
+                Text(kind.subtitle)
+                    .font(.system(size: 12.5))
+                    .foregroundColor(Theme.muted)
             }
-            HStack(spacing: 12) {
-                Text(kind.emoji).font(.system(size: 44))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(kind.title)
-                        .font(.system(size: 24, weight: .heavy))
-                        .foregroundColor(.white)
-                    Text(kind.subtitle)
-                        .font(.system(size: 14))
-                        .foregroundColor(Color.white.opacity(0.9))
-                }
-            }
-            Button(done ? "Chơi lại" : "Bắt đầu thử thách") {
+            Spacer(minLength: 4)
+            Button(done ? "Chơi lại" : "Chơi") {
                 launch = GameLaunch(kind: kind, daily: !done)
             }
-            .buttonStyle(SoftButtonStyle(foreground: Theme.purple500))
+            .buttonStyle(SoftButtonStyle(background: Theme.blue700, foreground: .white, height: 40))
+            .frame(width: 92)
+            .accessibilityIdentifier("game-daily")
         }
-        .padding(18)
-        .background(
-            RoundedRectangle(cornerRadius: 26, style: .continuous)
-                .fill(LinearGradient(colors: [Color(hex: "8A63F0"), Theme.purple700], startPoint: .topLeading, endPoint: .bottomTrailing))
-        )
-        .padding(.top, 6)
+        .padding(14)
+        .cardStyle()
     }
 
     private func gameTile(_ kind: GameKind) -> some View {
@@ -94,7 +78,7 @@ struct MiniGameHubView: View {
                     Text(kind.emoji)
                         .font(.system(size: 26))
                         .frame(width: 48, height: 48)
-                        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(kind.tint.opacity(0.14)))
+                        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Theme.blue50))
                     Spacer()
                     if locked {
                         Image(systemName: "lock.fill").foregroundColor(Theme.faint)
@@ -110,7 +94,7 @@ struct MiniGameHubView: View {
                     .minimumScaleFactor(0.8)
                 Text(store.best(kind) > 0 ? "🏆 Kỷ lục \(store.best(kind))" : "Chưa chơi")
                     .font(.system(size: 12, weight: .bold))
-                    .foregroundColor(kind.tint)
+                    .foregroundColor(Theme.blue700)
             }
             .padding(14)
             .frame(maxWidth: .infinity, alignment: .leading)

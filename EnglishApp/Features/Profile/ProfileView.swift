@@ -1,25 +1,85 @@
 import SwiftUI
 
-/// Daily streak: today's status, the last 7 days, the record and the badges earned.
-struct StreakView: View {
+/// Profile tab: daily streak, what has been learned, badges and settings.
+struct ProfileView: View {
     @EnvironmentObject var store: AppStore
 
     var body: some View {
-        ScrollView {
-            VStack(spacing: 14) {
-                hero
-                todayCard
-                SectionHeader(title: "7 ngày qua", note: "Kỷ lục \(store.progress.bestStreak) ngày")
-                weekRow
-                SectionHeader(title: "Huy hiệu", note: "\(store.progress.badges.count) huy hiệu")
-                badges
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 14) {
+                    hero
+                    todayCard
+                    SectionHeader(title: "7 ngày qua", note: "Kỷ lục \(store.progress.bestStreak) ngày")
+                    weekRow
+                    SectionHeader(title: "Kết quả học")
+                    stats
+                    SectionHeader(title: "Huy hiệu", note: "\(store.progress.badges.count) huy hiệu")
+                    badges
+                    SectionHeader(title: "Cài đặt")
+                    settings
+                }
+                .padding(.horizontal, 20)
+                .padding(.bottom, 24)
             }
-            .padding(.horizontal, 20)
-            .padding(.bottom, 24)
+            .background(Theme.bg.ignoresSafeArea())
+            .navigationTitle("Cá nhân")
         }
-        .background(Theme.bg.ignoresSafeArea())
-        .navigationTitle("Chuỗi ngày học")
-        .navigationBarTitleDisplayMode(.inline)
+    }
+
+    private var stats: some View {
+        let learned = store.progress.cards.count
+        let lessons = store.progress.lessons.values.filter { $0.isCompleted }.count
+        let grammar = store.progress.grammar.values.filter { $0 >= 80 }.count
+        return HStack(spacing: 10) {
+            stat("\(learned)", "Từ đã học")
+            stat("\(lessons)", "Bài từ vựng")
+            stat("\(grammar)", "Bài ngữ pháp")
+            stat(store.progress.currentLevel, "Khóa đang học")
+        }
+    }
+
+    private func stat(_ value: String, _ label: String) -> some View {
+        VStack(spacing: 2) {
+            Text(value)
+                .font(.system(size: 20, weight: .heavy))
+                .foregroundColor(Theme.blue700)
+            Text(label)
+                .font(.system(size: 11, weight: .semibold))
+                .foregroundColor(Theme.muted)
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .minimumScaleFactor(0.8)
+        }
+        .frame(maxWidth: .infinity, minHeight: 64)
+        .padding(.vertical, 8)
+        .cardStyle(radius: 16)
+    }
+
+    private var settings: some View {
+        VStack(spacing: 0) {
+            Toggle(isOn: Binding(get: { store.progress.settings.slowSpeech },
+                                 set: { value in store.updateSettings { $0.slowSpeech = value } })) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Đọc chậm").font(.system(size: 15.5, weight: .bold)).foregroundColor(Theme.ink)
+                    Text("Giọng đọc chậm hơn để dễ nghe").font(.system(size: 12.5)).foregroundColor(Theme.muted)
+                }
+            }
+            .padding(.vertical, 10)
+            Divider()
+            Toggle(isOn: Binding(get: { store.progress.settings.cardsEnglishFirst },
+                                 set: { value in store.updateSettings { $0.cardsEnglishFirst = value } })) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Thẻ hiện tiếng Anh trước").font(.system(size: 15.5, weight: .bold)).foregroundColor(Theme.ink)
+                    Text("Tắt để thẻ hiện nghĩa tiếng Việt trước").font(.system(size: 12.5)).foregroundColor(Theme.muted)
+                }
+            }
+            .padding(.vertical, 10)
+        }
+        .tint(Theme.blue700)
+        .padding(.horizontal, 16)
+        .padding(.vertical, 4)
+        .cardStyle()
     }
 
     private var hero: some View {

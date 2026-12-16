@@ -29,12 +29,15 @@ struct RootView: View {
             HomeView(openTab: { tab = $0 })
                 .tabItem { Label("Trang chủ", systemImage: "house.fill") }
                 .tag(0)
-            LearningPathView()
-                .tabItem { Label("Lộ trình", systemImage: "map.fill") }
+            CoursesView()
+                .tabItem { Label("Khóa học", systemImage: "graduationcap.fill") }
                 .tag(1)
-            CardsTabView()
-                .tabItem { Label("Thẻ từ", systemImage: "rectangle.stack.fill") }
+            ReviewView()
+                .tabItem { Label("Ôn tập", systemImage: "arrow.triangle.2.circlepath") }
                 .tag(2)
+            ProfileView()
+                .tabItem { Label("Cá nhân", systemImage: "person.fill") }
+                .tag(3)
         }
         .tint(Theme.blue700)
         .onAppear { ToastWindow.shared.install(store: store) }

@@ -347,10 +347,12 @@ struct UserProgress: Codable {
     var settings = AppSettings()
     /// Grammar lesson id -> best exercise score (0–100).
     var grammar: [String: Int] = [:]
+    /// Answers given wrongly, kept until the learner gets them right.
+    var mistakes: [Mistake] = []
 
     enum CodingKeys: String, CodingKey {
         case lessons, cards, customWords, streak, bestStreak, lastWateredDay, wateredDays, todayDate, todayActivities,
-             todayCards, tree, currentLevel, passedLevels, levelTestAttempts, badges, games, settings, grammar
+             todayCards, tree, currentLevel, passedLevels, levelTestAttempts, badges, games, settings, grammar, mistakes
     }
 }
 
@@ -377,6 +379,36 @@ extension UserProgress {
         games = c.value(.games, default: games)
         grammar = c.value(.grammar, default: grammar)
         settings = c.value(.settings, default: settings)
+        mistakes = c.value(.mistakes, default: mistakes)
+    }
+}
+
+// MARK: - Mistakes
+
+/// One wrong answer: what was asked, what the learner gave and the right answer.
+struct Mistake: Codable, Identifiable, Hashable {
+    enum Source: String, Codable { case practice, dictation, grammar }
+
+    /// "practice-<word id>", "dictation-<word id>" or "grammar-<exercise id>", so one item is kept once.
+    let id: String
+    let source: Source
+    /// Word id or grammar exercise id.
+    let refID: String
+    /// Practice question type: "meaning", "word", "fill" or "listen"; empty otherwise.
+    let quizKind: String
+    let question: String
+    let prompt: String
+    let yourAnswer: String
+    let rightAnswer: String
+    let explain: String
+    var date: Date
+
+    var sourceTitle: String {
+        switch source {
+        case .practice: return "Luyện tập"
+        case .dictation: return "Nghe chép"
+        case .grammar: return "Ngữ pháp"
+        }
     }
 }
 

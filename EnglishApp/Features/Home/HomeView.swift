@@ -14,13 +14,14 @@ struct HomeView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     header
                     continueCard
-                    NavigationLink {
-                        StreakView()
+                    Button {
+                        openTab(3)
                     } label: {
                         FeatureBar(icon: "🔥",
-                                   title: "Chuỗi ngày học",
-                                   subtitle: streakSubtitle,
-                                   tint: Theme.flame, background: Color(hex: "FFF6E8"))
+                                   title: "Chuỗi \(store.progress.streak) ngày",
+                                   subtitle: store.wateredToday ? "Hôm nay đã giữ chuỗi" : "Học 1 hoạt động để giữ chuỗi hôm nay",
+                                   tint: Theme.flame, background: .white,
+                                   badge: store.wateredToday ? "Đã giữ" : nil)
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("home-streak")
@@ -28,24 +29,26 @@ struct HomeView: View {
                     Button {
                         if !store.dueWords.isEmpty { reviewing = true } else { openTab(2) }
                     } label: {
-                        FeatureBar(icon: "🗂️", title: "Ôn thẻ",
-                                   subtitle: store.dueWords.isEmpty ? "Hôm nay đã ôn xong 🎉" : "Ôn lại thẻ đến hạn hôm nay",
-                                   tint: Theme.orange700, background: Theme.orange50,
-                                   badge: store.dueWords.isEmpty ? nil : "\(store.dueWords.count) thẻ")
+                        FeatureBar(icon: "🗂️",
+                                   title: store.dueWords.isEmpty ? "Không có thẻ cần ôn" : "\(store.dueWords.count) thẻ cần ôn",
+                                   subtitle: store.dueWords.isEmpty ? "Hôm nay đã ôn xong 🎉" : "Ôn đúng lúc để nhớ lâu hơn",
+                                   tint: Theme.blue700, background: .white)
                     }
                     .buttonStyle(.plain)
                     .accessibilityIdentifier("home-review")
 
-                    NavigationLink {
-                        MiniGameHubView()
-                    } label: {
-                        FeatureBar(icon: "🎮", title: "Trò chơi", subtitle: "Ôn từ vựng qua trò chơi",
-                                   tint: Theme.purple500, background: Theme.purple50)
+                    if !store.progress.mistakes.isEmpty {
+                        NavigationLink {
+                            MistakesView()
+                        } label: {
+                            FeatureBar(icon: "📕",
+                                       title: "\(store.progress.mistakes.count) câu làm sai",
+                                       subtitle: "Làm lại cho đến khi đúng",
+                                       tint: Theme.blue700, background: .white)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("home-mistakes")
                     }
-                    .buttonStyle(.plain)
-                    .accessibilityIdentifier("home-games")
-
-                    topics
                 }
                 .padding(.horizontal, 20)
                 .padding(.bottom, 24)
@@ -72,11 +75,6 @@ struct HomeView: View {
         case 14..<18: return "Chào buổi chiều 👋"
         default: return "Chào buổi tối 👋"
         }
-    }
-
-    private var streakSubtitle: String {
-        if store.wateredToday { return "\(store.progress.streak) ngày liên tiếp · hôm nay đã giữ chuỗi" }
-        return "\(store.progress.streak) ngày liên tiếp · học hôm nay để giữ chuỗi"
     }
 
     private var header: some View {
@@ -117,7 +115,7 @@ struct HomeView: View {
             VStack(alignment: .leading, spacing: 0) {
                 HStack(alignment: .top) {
                     VStack(alignment: .leading, spacing: 6) {
-                        Text(store.isTopicStarted(ref.topic) ? "ĐANG HỌC DỞ" : "BẮT ĐẦU HỌC")
+                        Text((store.isTopicStarted(ref.topic) ? "ĐANG HỌC" : "BẮT ĐẦU") + " · KHÓA \(ref.topic.level)")
                             .font(.system(size: 12, weight: .heavy))
                             .tracking(1.2)
                             .foregroundColor(Color.white.opacity(0.8))
@@ -186,13 +184,13 @@ struct HomeView: View {
                 Button("Làm bài kiểm tra \(code)") {
                     testLevel = store.level(code)
                 }
-                .buttonStyle(SoftButtonStyle(foreground: Theme.orange700))
+                .buttonStyle(SoftButtonStyle(foreground: Theme.blue700))
                 .accessibilityIdentifier("home-level-test")
             } else {
                 Text("Nội dung trình độ này đang được soạn")
                     .font(.system(size: 22, weight: .heavy))
                     .foregroundColor(.white)
-                Text("Trong lúc chờ, hãy ôn thẻ và chơi trò chơi để giữ chuỗi nhé.")
+                Text("Chọn khóa khác ở tab Khóa học, hoặc ôn thẻ và chơi trò chơi ở tab Ôn tập.")
                     .font(.system(size: 15))
                     .foregroundColor(Color.white.opacity(0.92))
             }
@@ -201,25 +199,8 @@ struct HomeView: View {
         .frame(maxWidth: .infinity, minHeight: 200, alignment: .topLeading)
         .background(
             RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .fill(LinearGradient(colors: [Color(hex: "FFA329"), Color(hex: "EE7A0A")], startPoint: .topLeading, endPoint: .bottomTrailing))
+                .fill(LinearGradient(colors: [Theme.blue700, Theme.blueLight], startPoint: .topLeading, endPoint: .bottomTrailing))
         )
-    }
-
-    private var topics: some View {
-        let list = store.topics(level: store.progress.currentLevel)
-        return VStack(alignment: .leading, spacing: 10) {
-            SectionHeader(title: "Chủ đề", note: "Trình độ \(store.progress.currentLevel)")
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 12) {
-                ForEach(list) { topic in
-                    NavigationLink {
-                        TopicDetailView(topic: topic)
-                    } label: {
-                        TopicTile(topic: topic)
-                    }
-                    .buttonStyle(.plain)
-                }
-            }
-        }
     }
 }
 
@@ -261,31 +242,6 @@ struct FeatureBar: View {
         }
         .padding(14)
         .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(background))
-    }
-}
-
-struct TopicTile: View {
-    @EnvironmentObject var store: AppStore
-    let topic: Topic
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            EmojiTile(emoji: topic.emoji, tint: topic.tint, size: 46)
-            Text(topic.title)
-                .font(.system(size: 15, weight: .heavy))
-                .foregroundColor(Theme.ink)
-                .lineLimit(1)
-            Text(topic.titleVi)
-                .font(.system(size: 12.5))
-                .foregroundColor(Theme.muted)
-                .lineLimit(1)
-            BarView(value: store.topicFraction(topic), color: topic.tint, height: 6)
-            Text("\(store.completedLessons(topic))/\(topic.lessons.count) bài")
-                .font(.system(size: 12, weight: .semibold))
-                .foregroundColor(Theme.muted)
-        }
-        .padding(14)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .cardStyle()
+        .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Theme.line, lineWidth: 1))
     }
 }

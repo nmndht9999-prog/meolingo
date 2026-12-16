@@ -59,22 +59,39 @@ struct PracticeView: View {
     @State private var checked = false
     @State private var correct = 0
     @State private var finished = false
+    /// Wrong answers of this round, listed on the result screen.
+    @State private var wrong: [Mistake] = []
+    /// A second round with only the wrong words: it does not change the lesson score.
+    @State private var retryRound = false
 
     private var score: Int { questions.isEmpty ? 0 : correct * 100 / questions.count }
+
+    private var retryAction: (() -> Void)? {
+        if wrong.isEmpty { return nil }
+        return { retryWrong() }
+    }
 
     var body: some View {
         ZStack {
             Theme.bg.ignoresSafeArea()
             if finished {
-                SessionResultView(title: score >= 80 ? "Làm tốt lắm! ⭐⭐" : "Cố thêm chút nữa!",
-                                  subtitle: score >= 80 ? "Bạn đã mở Nghe chép cho bài này." : (AppStore.unlockAll ? "Từ sai đã vào danh sách ôn, làm lại để nhớ lâu hơn." : "Cần đạt từ 80% để mở Nghe chép. Từ sai đã vào danh sách ôn."),
-                                  score: score, passed: score >= 80,
-                                  secondaryTitle: score >= 80 ? nil : "Làm lại",
-                                  onSecondary: restart,
-                                  onDone: {
-                    store.finishActivity(.practice, lesson: lesson, score: score)
-                    dismiss()
-                })
+                if retryRound {
+                    SessionResultView(title: wrong.isEmpty ? "Đã sửa hết câu sai! 🎉" : "Vẫn còn câu sai",
+                                      subtitle: "Đúng \(correct)/\(questions.count) câu làm lại.",
+                                      score: score, passed: wrong.isEmpty,
+                                      mistakes: wrong,
+                                      onRetryMistakes: retryAction,
+                                      onDone: { dismiss() })
+                } else {
+                    SessionResultView(title: score >= 80 ? "Làm tốt lắm! ⭐⭐" : "Cố thêm chút nữa!",
+                                      subtitle: "Đúng \(correct)/\(questions.count) câu." + (score >= 80 ? " Bạn đã mở Nghe chép cho bài này." : (AppStore.unlockAll ? "" : " Cần đạt từ 80% để mở Nghe chép.")),
+                                      score: score, passed: score >= 80,
+                                      secondaryTitle: score >= 80 ? nil : "Làm lại cả bài",
+                                      onSecondary: restart,
+                                      mistakes: wrong,
+                                      onRetryMistakes: retryAction,
+                                      onDone: { dismiss() })
+                }
             } else if questions.indices.contains(index) {
                 quiz(questions[index])
             }
@@ -133,8 +150,12 @@ struct PracticeView: View {
         checked = true
         if picked == q.answer {
             correct += 1
+            store.resolveMistake("practice-\(q.word.id)")
         } else {
             store.markForReview(q.word.id)
+            let m = q.mistake(picked: picked)
+            wrong.append(m)
+            store.recordMistake(m)
         }
         store.speak(q.word.en)
     }
@@ -145,6 +166,8 @@ struct PracticeView: View {
         if index + 1 < questions.count {
             index += 1
         } else {
+            // The lesson score is saved as soon as the first round ends.
+            if !retryRound { store.finishActivity(.practice, lesson: lesson, score: score) }
             finished = true
         }
     }
@@ -154,7 +177,27 @@ struct PracticeView: View {
         correct = 0
         picked = nil
         checked = false
+        wrong = []
+        retryRound = false
         finished = false
         build()
+    }
+
+    /// Ask only the words answered wrongly, with a fresh question of the same kind.
+    private func retryWrong() {
+        let pool = store.distractorPool(for: lesson)
+        let again = wrong.compactMap { m -> QuizQuestion? in
+            guard let word = lesson.words.first(where: { $0.id == m.refID }) else { return nil }
+            return QuizBuilder.question(for: word, kind: QuizQuestion.Kind(key: m.quizKind), pool: pool)
+        }
+        guard !again.isEmpty else { return }
+        questions = again
+        index = 0
+        correct = 0
+        picked = nil
+        checked = false
+        wrong = []
+        retryRound = true
+        finished = false
     }
 }

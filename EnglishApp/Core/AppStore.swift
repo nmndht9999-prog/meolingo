@@ -336,6 +336,33 @@ final class AppStore: ObservableObject {
         progress.cards[id] = c
     }
 
+    // MARK: - Mistakes
+
+    /// Newest first.
+    var mistakes: [Mistake] { progress.mistakes.sorted { $0.date > $1.date } }
+
+    func recordMistake(_ mistake: Mistake) {
+        var list = progress.mistakes.filter { $0.id != mistake.id }
+        list.append(mistake)
+        if list.count > 300 { list.removeFirst(list.count - 300) }
+        progress.mistakes = list
+    }
+
+    /// Answered right: the item leaves the mistake book.
+    func resolveMistake(_ id: String) {
+        guard progress.mistakes.contains(where: { $0.id == id }) else { return }
+        progress.mistakes.removeAll { $0.id == id }
+    }
+
+    func clearMistakes() { progress.mistakes = [] }
+
+    func grammarExercise(_ id: String) -> GrammarExercise? {
+        for lesson in grammar.lessons {
+            if let ex = lesson.exercises.first(where: { $0.id == id }) { return ex }
+        }
+        return nil
+    }
+
     func toggleFavorite(_ id: String) {
         guard var c = progress.cards[id] else { return }
         c.favorite.toggle()

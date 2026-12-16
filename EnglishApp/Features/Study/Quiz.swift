@@ -115,3 +115,42 @@ enum MeaningOverlap {
         ipa.filter { !"/ˈˌ. ".contains($0) }
     }
 }
+
+extension QuizQuestion.Kind {
+    /// Name saved with a mistake, so the same kind of question can be asked again.
+    var key: String {
+        switch self {
+        case .meaning: return "meaning"
+        case .word: return "word"
+        case .fill: return "fill"
+        case .listen: return "listen"
+        }
+    }
+
+    init(key: String) {
+        switch key {
+        case "word": self = .word
+        case "fill": self = .fill
+        case "listen": self = .listen
+        default: self = .meaning
+        }
+    }
+}
+
+extension QuizQuestion {
+    /// The question as it was shown, for the mistake list.
+    var promptText: String {
+        switch kind {
+        case .meaning: return word.en
+        case .word: return "\(word.emoji) \(word.vi)"
+        case .fill: return word.blankedExample ?? word.en
+        case .listen: return "🔊 Nghe từ"
+        }
+    }
+
+    func mistake(picked: String, source: Mistake.Source = .practice) -> Mistake {
+        Mistake(id: "\(source.rawValue)-\(word.id)", source: source, refID: word.id, quizKind: kind.key,
+                question: instruction, prompt: promptText, yourAnswer: picked, rightAnswer: answer,
+                explain: "\(word.en) \(word.ipa) · \(word.vi)", date: Date())
+    }
+}
