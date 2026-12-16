@@ -7,7 +7,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15-intel  # máy Mac Intel: máy arm64 mặc định hay bị hết chỗ
+    runs-on: macos-15  # máy Mac arm64 (16/12/2026 đổi từ Intel vì máy Intel hết chỗ nhiều lần)
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
