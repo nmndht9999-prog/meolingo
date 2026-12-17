@@ -131,7 +131,7 @@ struct CourseDetailView: View {
     @EnvironmentObject var store: AppStore
     let code: String
 
-    /// 0 = vocabulary, 1 = grammar, 2 = level test.
+    /// 0 = vocabulary, 1 = grammar, 2 = reading and writing, 3 = level test.
     @State private var section = 0
     @State private var filter = 0
     @State private var query = ""
@@ -161,7 +161,8 @@ struct CourseDetailView: View {
                 Picker("Nội dung", selection: $section) {
                     Text("Từ vựng").tag(0)
                     Text("Ngữ pháp").tag(1)
-                    Text("Kiểm tra").tag(2)
+                    Text("Đọc & Viết").tag(2)
+                    Text("Kiểm tra").tag(3)
                 }
                 .pickerStyle(.segmented)
                 .accessibilityIdentifier("course-section")
@@ -169,6 +170,7 @@ struct CourseDetailView: View {
                 switch section {
                 case 0: vocabulary
                 case 1: GrammarPathSection(level: code, filter: filter, query: query)
+                case 2: SkillsSection(level: code)
                 default: testSection
                 }
             }
@@ -274,7 +276,7 @@ struct CourseDetailView: View {
                         .foregroundColor(passed ? Theme.green700 : Theme.muted)
                 }
             }
-            Text("30 câu: 10 câu từ vựng, 10 câu nghe, 10 câu nói. Đạt từ 80% để qua khóa và mở khóa tiếp theo.")
+            Text("10 câu từ vựng, 10 câu nghe, 10 câu nói và 1 bài đọc hiểu. Đạt từ 80% để qua khóa và mở khóa tiếp theo. Kết quả có điểm riêng từng kỹ năng.")
                 .font(.app(14))
                 .foregroundColor(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)

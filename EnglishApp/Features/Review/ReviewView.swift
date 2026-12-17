@@ -95,7 +95,7 @@ struct MistakesView: View {
     @State private var redoGrammar: [GrammarExercise]?
     @State private var confirmClear = false
 
-    private var wordMistakes: [Mistake] { store.mistakes.filter { $0.source != .grammar } }
+    private var wordMistakes: [Mistake] { store.mistakes.filter { $0.source == .practice || $0.source == .dictation } }
     private var grammarMistakes: [Mistake] { store.mistakes.filter { $0.source == .grammar } }
 
     var body: some View {

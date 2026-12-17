@@ -1,7 +1,8 @@
 import SwiftUI
 
-/// End-of-level test: 10 vocabulary + 10 listening + 10 speaking questions, no answers shown until the end.
-/// Passing (≥ 80%) unlocks the next level.
+/// End-of-level test: 10 vocabulary + 10 listening + 10 speaking questions and the questions of one reading
+/// passage of the level, no answers shown until the end. Passing (≥ 80%) unlocks the next level; the result
+/// shows the score of each skill.
 struct LevelTestView: View {
     @EnvironmentObject var store: AppStore
     @Environment(\.dismiss) private var dismiss
@@ -10,14 +11,12 @@ struct LevelTestView: View {
     private enum Item {
         case quiz(QuizQuestion)
         case speak(Word)
-
-        var word: Word {
-            switch self {
-            case .quiz(let q): return q.word
-            case .speak(let w): return w
-            }
-        }
+        /// A passage and the index of one of its questions.
+        case read(ReadingPassage, Int)
     }
+
+    /// Skills in the order the result lists them.
+    private static let skills = ["Từ vựng", "Nghe", "Nói", "Đọc"]
 
     private enum Phase { case intro, running, result }
 
@@ -30,6 +29,9 @@ struct LevelTestView: View {
     @State private var picked: String?
     @State private var correct = 0
     @State private var wrongWords: [Word] = []
+    /// Skill name -> right/wrong of each answered question.
+    @State private var skillResults: [String: [Bool]] = [:]
+    @State private var pickedIndex: Int?
     @State private var spokenScore: Int?
     @State private var speakTries = 0
 
@@ -81,6 +83,10 @@ struct LevelTestView: View {
                 introRow("🎧", "10 câu nghe", "Nghe rồi chọn từ đúng")
                 Divider().padding(.leading, 56)
                 introRow("🎤", "10 câu nói", "Đọc to từ, đạt \(SpeakingView.passMark)% là đúng")
+                if !store.readingPassages(level: level.code).isEmpty {
+                    Divider().padding(.leading, 56)
+                    introRow("📰", "1 bài đọc hiểu", "Đọc đoạn văn rồi trả lời câu hỏi")
+                }
             }
             .cardStyle()
             Text("Đáp án chỉ hiện ở cuối bài. Làm lại bao nhiêu lần cũng được.")
@@ -133,11 +139,16 @@ struct LevelTestView: View {
             // Without microphone permission the speaking part becomes listening questions.
             list += QuizBuilder.make(words: speak, pool: pool, kinds: [.listen]).map { Item.quiz($0) }
         }
+        if let passage = store.readingPassages(level: level.code).randomElement() {
+            list += passage.questions.indices.map { Item.read(passage, $0) }
+        }
         items = list
         index = 0
         correct = 0
         wrongWords = []
+        skillResults = [:]
         picked = nil
+        pickedIndex = nil
         resetSpeak()
         speakIfListening()
     }
@@ -149,6 +160,7 @@ struct LevelTestView: View {
         switch items[index] {
         case .speak: return "PHẦN NÓI"
         case .quiz(let q): return q.kind == .listen ? "PHẦN NGHE" : "PHẦN TỪ VỰNG"
+        case .read: return "PHẦN ĐỌC"
         }
     }
 
@@ -167,6 +179,7 @@ struct LevelTestView: View {
                 switch items[index] {
                 case .quiz(let q): quizView(q)
                 case .speak(let w): speakView(w)
+                case .read(let p, let i): readView(p, question: i)
                 }
             }
             .id(index)
@@ -187,7 +200,7 @@ struct LevelTestView: View {
             .padding(.horizontal, 20)
             Spacer(minLength: 0)
             Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
-                record(picked == q.answer, word: q.word)
+                record(picked == q.answer, word: q.word, skill: q.kind == .listen ? "Nghe" : "Từ vựng")
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(picked != nil))
             .disabled(picked == nil)
@@ -247,7 +260,7 @@ struct LevelTestView: View {
                 .foregroundColor(Theme.muted)
             Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
                 checker.cancel()
-                record((spokenScore ?? 0) >= SpeakingView.passMark, word: word)
+                record((spokenScore ?? 0) >= SpeakingView.passMark, word: word, skill: "Nói")
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(spokenScore != nil && !listening))
             .disabled(spokenScore == nil || listening)
@@ -257,9 +270,55 @@ struct LevelTestView: View {
         }
     }
 
-    private func record(_ ok: Bool, word: Word) {
-        if ok { correct += 1 } else { wrongWords.append(word) }
+    private func readView(_ passage: ReadingPassage, question i: Int) -> some View {
+        let q = passage.questions[i]
+        return VStack(spacing: 12) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    Text(passage.title)
+                        .font(.app(18, weight: .heavy))
+                        .foregroundColor(Theme.ink)
+                    Text(passage.text)
+                        .font(.app(15))
+                        .foregroundColor(Theme.ink)
+                        .lineSpacing(4)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .padding(14)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .cardStyle()
+                    Text("\(i + 1). \(q.question)")
+                        .font(.app(16, weight: .bold))
+                        .foregroundColor(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                    ForEach(q.options.indices, id: \.self) { j in
+                        OptionButton(text: q.options[j], state: pickedIndex == j ? .selected : .normal, fontSize: 16,
+                                     isAnswer: j == q.answer) {
+                            pickedIndex = j
+                        }
+                    }
+                }
+                .padding(.horizontal, 20)
+            }
+            Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
+                record(pickedIndex == q.answer, word: nil, skill: "Đọc")
+            }
+            .buttonStyle(ChunkyButtonStyle.blue.enabled(pickedIndex != nil))
+            .disabled(pickedIndex == nil)
+            .accessibilityIdentifier("test-next")
+            .padding(.horizontal, 20)
+            .padding(.bottom, 20)
+        }
+    }
+
+    private func record(_ ok: Bool, word: Word?, skill: String) {
+        skillResults[skill, default: []].append(ok)
+        if ok {
+            correct += 1
+        } else if let word = word {
+            wrongWords.append(word)
+        }
         picked = nil
+        pickedIndex = nil
         resetSpeak()
         if index + 1 < items.count {
             index += 1
@@ -269,6 +328,32 @@ struct LevelTestView: View {
             for w in wrongWords { store.markForReview(w.id) }
             phase = .result
         }
+    }
+
+    /// Score of each skill, so the learner sees which one to practise.
+    private var skillBreakdown: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            SectionHeader(title: "Điểm từng kỹ năng")
+            ForEach(Self.skills.filter { skillResults[$0] != nil }, id: \.self) { skill in
+                let answers = skillResults[skill] ?? []
+                let right = answers.filter { $0 }.count
+                let fraction = answers.isEmpty ? 0 : Double(right) / Double(answers.count)
+                VStack(alignment: .leading, spacing: 5) {
+                    HStack {
+                        Text(skill)
+                            .font(.app(15, weight: .bold))
+                            .foregroundColor(Theme.ink)
+                        Spacer()
+                        Text("\(right)/\(answers.count)")
+                            .font(.app(14, weight: .heavy))
+                            .foregroundColor(fraction >= 0.8 ? Theme.green700 : Theme.orange700)
+                    }
+                    BarView(value: fraction, color: fraction >= 0.8 ? Theme.green500 : Theme.orange500, height: 8)
+                }
+            }
+        }
+        .padding(16)
+        .cardStyle()
     }
 
     private func resetSpeak() {
@@ -335,6 +420,7 @@ struct LevelTestView: View {
                         .foregroundColor(Theme.muted)
                         .multilineTextAlignment(.center)
                 }
+                skillBreakdown
                 if !wrongWords.isEmpty {
                     SectionHeader(title: "Từ cần ôn", note: "\(wrongWords.count) từ")
                     ForEach(wrongWords) { w in WordRow(word: w) }

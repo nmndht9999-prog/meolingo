@@ -1,0 +1,1282 @@
+{
+ "version": 1,
+ "reading": [
+  {
+   "id": "r-a1-1",
+   "level": "A1",
+   "title": "My Family",
+   "titleVi": "Gia đình tôi",
+   "text": "My name is Lan. I am twelve years old and I live in Hanoi. There are four people in my family: my father, my mother, my brother and me. My father is a doctor. He works in a big hospital. My mother is a teacher. My brother, Minh, is eight. He likes football and cats. We have a small cat called Mimi. On Sundays, we eat lunch at my grandmother's house.",
+   "questions": [
+    {
+     "question": "How old is Lan?",
+     "options": [
+      "Eight",
+      "Twelve",
+      "Twenty"
+     ],
+     "answer": 1,
+     "explain": "Câu đầu: \"I am twelve years old\"."
+    },
+    {
+     "question": "What does her father do?",
+     "options": [
+      "He is a teacher.",
+      "He is a doctor.",
+      "He is a driver."
+     ],
+     "answer": 1,
+     "explain": "\"My father is a doctor.\""
+    },
+    {
+     "question": "What does Minh like?",
+     "options": [
+      "Football and cats",
+      "Music and dogs",
+      "Books and fish"
+     ],
+     "answer": 0,
+     "explain": "\"He likes football and cats.\""
+    },
+    {
+     "question": "Where do they eat lunch on Sundays?",
+     "options": [
+      "At school",
+      "At a restaurant",
+      "At their grandmother's house"
+     ],
+     "answer": 2,
+     "explain": "\"On Sundays, we eat lunch at my grandmother's house.\""
+    }
+   ]
+  },
+  {
+   "id": "r-a1-2",
+   "level": "A1",
+   "title": "A Day at School",
+   "titleVi": "Một ngày ở trường",
+   "text": "Tom goes to school by bus. School starts at eight o'clock. His first lesson is English. He loves English because the teacher is funny. At ten o'clock, the students have a break. Tom eats an apple and plays with his friends. Lunch is at twelve. In the afternoon, he has maths and art. School finishes at four. Then Tom walks home with his sister.",
+   "questions": [
+    {
+     "question": "How does Tom go to school?",
+     "options": [
+      "By bike",
+      "By bus",
+      "On foot"
+     ],
+     "answer": 1,
+     "explain": "\"Tom goes to school by bus.\""
+    },
+    {
+     "question": "Why does Tom love English?",
+     "options": [
+      "It is easy.",
+      "The teacher is funny.",
+      "His sister teaches it."
+     ],
+     "answer": 1,
+     "explain": "\"He loves English because the teacher is funny.\""
+    },
+    {
+     "question": "What does Tom eat at the break?",
+     "options": [
+      "A sandwich",
+      "A banana",
+      "An apple"
+     ],
+     "answer": 2,
+     "explain": "\"Tom eats an apple\"."
+    },
+    {
+     "question": "What time does school finish?",
+     "options": [
+      "At twelve",
+      "At four",
+      "At eight"
+     ],
+     "answer": 1,
+     "explain": "\"School finishes at four.\""
+    }
+   ]
+  },
+  {
+   "id": "r-a1-3",
+   "level": "A1",
+   "title": "At the Market",
+   "titleVi": "Ở chợ",
+   "text": "Every Saturday morning, Mai and her mother go to the market. The market is near their house, so they walk there. Mai's mother buys rice, fish and vegetables. Mai likes the fruit stall. Today she wants mangoes and bananas. The mangoes are yellow and sweet. They are not expensive. Mai's mother also buys some flowers for the kitchen table. They go home at ten o'clock.",
+   "questions": [
+    {
+     "question": "When do they go to the market?",
+     "options": [
+      "On Saturday morning",
+      "On Sunday evening",
+      "Every day"
+     ],
+     "answer": 0,
+     "explain": "\"Every Saturday morning\"."
+    },
+    {
+     "question": "Why do they walk to the market?",
+     "options": [
+      "They have no car.",
+      "It is near their house.",
+      "They like walking."
+     ],
+     "answer": 1,
+     "explain": "\"The market is near their house, so they walk there.\""
+    },
+    {
+     "question": "What fruit does Mai want today?",
+     "options": [
+      "Apples and oranges",
+      "Mangoes and bananas",
+      "Grapes"
+     ],
+     "answer": 1,
+     "explain": "\"Today she wants mangoes and bananas.\""
+    },
+    {
+     "question": "What are the flowers for?",
+     "options": [
+      "For her teacher",
+      "For the kitchen table",
+      "For her grandmother"
+     ],
+     "answer": 1,
+     "explain": "\"some flowers for the kitchen table\"."
+    }
+   ]
+  },
+  {
+   "id": "r-a2-1",
+   "level": "A2",
+   "title": "A Trip to Da Lat",
+   "titleVi": "Chuyến đi Đà Lạt",
+   "text": "Last summer, Hoa and her friends went to Da Lat for three days. They took a night bus from Ho Chi Minh City and arrived early in the morning. The weather was cool and fresh, very different from the hot city. On the first day, they visited a flower garden and took lots of photos. On the second day, they rented bikes and rode around Xuan Huong Lake. In the evening, they drank hot milk at the night market. Hoa wants to go back next year, but in winter, because she has heard it is even more beautiful.",
+   "questions": [
+    {
+     "question": "How did they travel to Da Lat?",
+     "options": [
+      "By plane",
+      "By night bus",
+      "By train"
+     ],
+     "answer": 1,
+     "explain": "\"They took a night bus\"."
+    },
+    {
+     "question": "What was the weather like?",
+     "options": [
+      "Hot and dry",
+      "Cool and fresh",
+      "Rainy and windy"
+     ],
+     "answer": 1,
+     "explain": "\"The weather was cool and fresh\"."
+    },
+    {
+     "question": "What did they do on the second day?",
+     "options": [
+      "They visited a garden.",
+      "They rode bikes around a lake.",
+      "They went shopping."
+     ],
+     "answer": 1,
+     "explain": "\"they rented bikes and rode around Xuan Huong Lake\"."
+    },
+    {
+     "question": "Why does Hoa want to go back in winter?",
+     "options": [
+      "It is cheaper.",
+      "She has heard it is more beautiful.",
+      "Her friends are free then."
+     ],
+     "answer": 1,
+     "explain": "\"because she has heard it is even more beautiful\"."
+    }
+   ]
+  },
+  {
+   "id": "r-a2-2",
+   "level": "A2",
+   "title": "My New Neighbour",
+   "titleVi": "Người hàng xóm mới",
+   "text": "A new family moved into the flat next to ours last month. At first, I thought they were not very friendly because they never said hello. Then one evening, there was a power cut in our building. Mrs Park, the mother, knocked on our door with some candles. She explained that her family had just arrived from Korea and did not speak much English yet. Since then, she has taught my mother how to make kimchi, and my mother has shown her the best local markets. Now our families have dinner together every Friday.",
+   "questions": [
+    {
+     "question": "When did the new family arrive?",
+     "options": [
+      "Last week",
+      "Last month",
+      "Last year"
+     ],
+     "answer": 1,
+     "explain": "\"moved into the flat next to ours last month\"."
+    },
+    {
+     "question": "Why did the writer think they were unfriendly?",
+     "options": [
+      "They were noisy.",
+      "They never said hello.",
+      "They had a big dog."
+     ],
+     "answer": 1,
+     "explain": "\"because they never said hello\"."
+    },
+    {
+     "question": "Why didn't they say hello at first?",
+     "options": [
+      "They were busy.",
+      "They didn't speak much English yet.",
+      "They were shy children."
+     ],
+     "answer": 1,
+     "explain": "\"did not speak much English yet\"."
+    },
+    {
+     "question": "What happens every Friday now?",
+     "options": [
+      "They go to the market.",
+      "They have dinner together.",
+      "They learn Korean."
+     ],
+     "answer": 1,
+     "explain": "\"Now our families have dinner together every Friday.\""
+    }
+   ]
+  },
+  {
+   "id": "r-a2-3",
+   "level": "A2",
+   "title": "The Lost Phone",
+   "titleVi": "Chiếc điện thoại bị mất",
+   "text": "On Monday, Nam left his phone on the bus. He only noticed when he got to the office and wanted to call his boss. He felt terrible because all his photos were on it. He used his colleague's phone to call his own number. A woman answered. She said she had found the phone under a seat and was going to take it to the bus station. Nam thanked her many times. After work, he went to the station and got his phone back. Now he always checks his pockets before he gets off the bus.",
+   "questions": [
+    {
+     "question": "Where did Nam leave his phone?",
+     "options": [
+      "At home",
+      "In the office",
+      "On the bus"
+     ],
+     "answer": 2,
+     "explain": "\"Nam left his phone on the bus\"."
+    },
+    {
+     "question": "When did he notice?",
+     "options": [
+      "When he got to the office",
+      "When he got home",
+      "On Tuesday"
+     ],
+     "answer": 0,
+     "explain": "\"He only noticed when he got to the office\"."
+    },
+    {
+     "question": "How did he find the phone?",
+     "options": [
+      "He called his own number.",
+      "The police found it.",
+      "His boss had it."
+     ],
+     "answer": 0,
+     "explain": "\"He used his colleague's phone to call his own number.\""
+    },
+    {
+     "question": "What does Nam do now?",
+     "options": [
+      "He doesn't take the bus.",
+      "He checks his pockets before getting off.",
+      "He keeps his phone at home."
+     ],
+     "answer": 1,
+     "explain": "\"he always checks his pockets before he gets off the bus\"."
+    }
+   ]
+  },
+  {
+   "id": "r-b1-1",
+   "level": "B1",
+   "title": "Learning to Cook",
+   "titleVi": "Học nấu ăn",
+   "text": "When I started university, I couldn't cook anything except instant noodles. For the first few months, I spent most of my money on takeaways, and I didn't feel very healthy. So I decided to teach myself. I began with simple dishes, like fried rice and vegetable soup, following videos online. Some of my early meals were a disaster – I once burnt a pan so badly that I had to throw it away. But slowly I got better. Cooking at home has saved me a lot of money, and I've discovered that I actually enjoy it. Last weekend, I cooked dinner for six friends, and everyone asked for the recipe.",
+   "questions": [
+    {
+     "question": "What could the writer cook at first?",
+     "options": [
+      "Fried rice",
+      "Only instant noodles",
+      "Vegetable soup"
+     ],
+     "answer": 1,
+     "explain": "\"I couldn't cook anything except instant noodles\"."
+    },
+    {
+     "question": "Why did the writer decide to learn?",
+     "options": [
+      "Takeaways were expensive and unhealthy.",
+      "A friend asked him to.",
+      "He wanted to be a chef."
+     ],
+     "answer": 0,
+     "explain": "Tiền tiêu vào đồ mang về, lại \"didn't feel very healthy\"."
+    },
+    {
+     "question": "What happened to one pan?",
+     "options": [
+      "He lost it.",
+      "He burnt it and threw it away.",
+      "He gave it to a friend."
+     ],
+     "answer": 1,
+     "explain": "\"I once burnt a pan so badly that I had to throw it away\"."
+    },
+    {
+     "question": "How did the friends react to the dinner?",
+     "options": [
+      "They didn't like it.",
+      "They asked for the recipe.",
+      "They left early."
+     ],
+     "answer": 1,
+     "explain": "\"everyone asked for the recipe\"."
+    }
+   ]
+  },
+  {
+   "id": "r-b1-2",
+   "level": "B1",
+   "title": "Working from Home",
+   "titleVi": "Làm việc tại nhà",
+   "text": "Since last year, Linh has worked from home three days a week. She says the biggest advantage is that she doesn't waste two hours a day travelling to the office. She uses that time to exercise and to have breakfast with her children. However, working from home is not always easy. Sometimes it is hard to concentrate because her neighbours are noisy, and she misses chatting with her colleagues. To solve these problems, she has made a small office in her spare room and she meets her team in a café once a month. Overall, she feels happier and more relaxed than before.",
+   "questions": [
+    {
+     "question": "How often does Linh work from home?",
+     "options": [
+      "Every day",
+      "Three days a week",
+      "Once a month"
+     ],
+     "answer": 1,
+     "explain": "\"three days a week\"."
+    },
+    {
+     "question": "What is the biggest advantage for her?",
+     "options": [
+      "She earns more money.",
+      "She doesn't travel two hours a day.",
+      "She can sleep longer."
+     ],
+     "answer": 1,
+     "explain": "\"she doesn't waste two hours a day travelling\"."
+    },
+    {
+     "question": "What is one problem she has?",
+     "options": [
+      "Her computer is slow.",
+      "Her neighbours are noisy.",
+      "Her boss calls too often."
+     ],
+     "answer": 1,
+     "explain": "\"her neighbours are noisy\"."
+    },
+    {
+     "question": "How does she feel overall?",
+     "options": [
+      "Lonely",
+      "Happier and more relaxed",
+      "More tired"
+     ],
+     "answer": 1,
+     "explain": "\"she feels happier and more relaxed than before\"."
+    }
+   ]
+  },
+  {
+   "id": "r-b1-3",
+   "level": "B1",
+   "title": "An Unusual Hobby",
+   "titleVi": "Một sở thích khác thường",
+   "text": "Most people collect stamps or coins, but my uncle collects old maps. He bought his first one at a market in Hoi An when he was a student, and now he has more than two hundred. Some of them show cities that have changed completely; others contain mistakes, such as islands that do not exist. My uncle says the mistakes are the most interesting part, because they show what people believed at the time. He keeps the maps in special boxes away from sunlight, which can damage the paper. Next year, a local museum is going to display some of his collection.",
+   "questions": [
+    {
+     "question": "What does the uncle collect?",
+     "options": [
+      "Stamps",
+      "Coins",
+      "Old maps"
+     ],
+     "answer": 2,
+     "explain": "\"my uncle collects old maps\"."
+    },
+    {
+     "question": "Where did he buy the first one?",
+     "options": [
+      "In a museum",
+      "At a market in Hoi An",
+      "Online"
+     ],
+     "answer": 1,
+     "explain": "\"at a market in Hoi An\"."
+    },
+    {
+     "question": "Why does he like the mistakes most?",
+     "options": [
+      "They are funny.",
+      "They show what people believed then.",
+      "They are worth more money."
+     ],
+     "answer": 1,
+     "explain": "\"they show what people believed at the time\"."
+    },
+    {
+     "question": "Why are the maps kept away from sunlight?",
+     "options": [
+      "Sunlight can damage the paper.",
+      "The colours look better in the dark.",
+      "The boxes are too small."
+     ],
+     "answer": 0,
+     "explain": "\"sunlight, which can damage the paper\"."
+    }
+   ]
+  },
+  {
+   "id": "r-b2-1",
+   "level": "B2",
+   "title": "The Power of Habits",
+   "titleVi": "Sức mạnh của thói quen",
+   "text": "Many of us start the new year with ambitious plans: to exercise every day, read more or give up sugar. By February, most of these resolutions have been abandoned. According to researchers, the problem is not a lack of willpower but the way we try to change. Instead of making huge changes overnight, they recommend attaching a tiny new habit to something we already do. For example, if you want to read more, you could read one page every time you finish your morning coffee. Because the step is so small, it hardly requires any motivation, and over weeks it becomes automatic. Once the habit is established, it can gradually be expanded.",
+   "questions": [
+    {
+     "question": "What usually happens to new year's resolutions?",
+     "options": [
+      "They are achieved by February.",
+      "Most are abandoned by February.",
+      "They become habits."
+     ],
+     "answer": 1,
+     "explain": "\"By February, most of these resolutions have been abandoned.\""
+    },
+    {
+     "question": "According to researchers, what is the real problem?",
+     "options": [
+      "A lack of willpower",
+      "The way people try to change",
+      "Not having enough time"
+     ],
+     "answer": 1,
+     "explain": "\"the problem is not a lack of willpower but the way we try to change\"."
+    },
+    {
+     "question": "What do researchers recommend?",
+     "options": [
+      "Changing everything at once",
+      "Attaching a tiny habit to an existing one",
+      "Exercising every morning"
+     ],
+     "answer": 1,
+     "explain": "\"attaching a tiny new habit to something we already do\"."
+    },
+    {
+     "question": "Why does a very small step work?",
+     "options": [
+      "It hardly needs any motivation.",
+      "It is more fun.",
+      "Other people notice it."
+     ],
+     "answer": 0,
+     "explain": "\"it hardly requires any motivation\"."
+    }
+   ]
+  },
+  {
+   "id": "r-b2-2",
+   "level": "B2",
+   "title": "City or Countryside?",
+   "titleVi": "Thành phố hay nông thôn?",
+   "text": "For decades, young Vietnamese people have moved from villages to big cities in search of better jobs and education. Recently, however, a small but growing number are doing the opposite. Encouraged by fast internet and the chance to work remotely, some graduates are returning to their home provinces to start businesses, from organic farms to online shops selling local products. They point to cleaner air, lower living costs and closer family ties. Nevertheless, the move is not without difficulties: public services are often limited, and some find it hard to convince older relatives that a \"real\" job does not have to be in an office in the city.",
+   "questions": [
+    {
+     "question": "What is the traditional pattern described?",
+     "options": [
+      "People moving from cities to villages",
+      "Young people moving to big cities",
+      "Families moving abroad"
+     ],
+     "answer": 1,
+     "explain": "\"young Vietnamese people have moved from villages to big cities\"."
+    },
+    {
+     "question": "What has encouraged some people to return?",
+     "options": [
+      "Fast internet and remote work",
+      "Higher salaries in villages",
+      "Government money"
+     ],
+     "answer": 0,
+     "explain": "\"Encouraged by fast internet and the chance to work remotely\"."
+    },
+    {
+     "question": "Which is NOT mentioned as an advantage?",
+     "options": [
+      "Cleaner air",
+      "Lower living costs",
+      "Better hospitals"
+     ],
+     "answer": 2,
+     "explain": "Bài nói dịch vụ công còn hạn chế, không nói bệnh viện tốt hơn."
+    },
+    {
+     "question": "What problem do some returners face with older relatives?",
+     "options": [
+      "They want them to marry.",
+      "They don't think it is a real job.",
+      "They want money."
+     ],
+     "answer": 1,
+     "explain": "Khó thuyết phục người lớn rằng công việc \"thật\" không nhất thiết ở văn phòng thành phố."
+    }
+   ]
+  },
+  {
+   "id": "r-b2-3",
+   "level": "B2",
+   "title": "Plastic in the Ocean",
+   "titleVi": "Rác nhựa dưới đại dương",
+   "text": "Every year, millions of tonnes of plastic end up in the world's oceans. Large items, such as bottles and fishing nets, can trap and kill sea animals, but scientists are increasingly worried about microplastics – tiny pieces less than five millimetres long. These are produced when larger plastic breaks down, and they are now found everywhere, from Arctic ice to the fish on our plates. Cleaning them up is almost impossible, so experts argue that the only realistic solution is to stop plastic reaching the sea in the first place. This means better waste collection, especially in fast-growing coastal cities, as well as reducing single-use plastic.",
+   "questions": [
+    {
+     "question": "What are microplastics?",
+     "options": [
+      "Plastic bottles",
+      "Pieces under five millimetres",
+      "Fishing nets"
+     ],
+     "answer": 1,
+     "explain": "\"tiny pieces less than five millimetres long\"."
+    },
+    {
+     "question": "How are microplastics produced?",
+     "options": [
+      "Factories make them.",
+      "Larger plastic breaks down.",
+      "Fish produce them."
+     ],
+     "answer": 1,
+     "explain": "\"produced when larger plastic breaks down\"."
+    },
+    {
+     "question": "Why do experts focus on prevention?",
+     "options": [
+      "Cleaning up microplastics is almost impossible.",
+      "It is cheaper to clean the sea.",
+      "Microplastics are harmless."
+     ],
+     "answer": 0,
+     "explain": "\"Cleaning them up is almost impossible\"."
+    },
+    {
+     "question": "Which solution is mentioned?",
+     "options": [
+      "Better waste collection",
+      "Banning fishing",
+      "Building new beaches"
+     ],
+     "answer": 0,
+     "explain": "\"better waste collection, especially in fast-growing coastal cities\"."
+    }
+   ]
+  },
+  {
+   "id": "r-c1-1",
+   "level": "C1",
+   "title": "The Science of Sleep",
+   "titleVi": "Khoa học về giấc ngủ",
+   "text": "For much of history, sleep was regarded as a passive state in which the brain simply switched off. Research over the past few decades has overturned this view. During deep sleep, the brain appears to consolidate memories, transferring information from short-term to long-term storage, while a recently discovered \"cleaning\" system flushes out waste products that build up during the day. Chronic sleep deprivation, by contrast, has been linked to impaired judgement, weakened immunity and a higher risk of heart disease. Despite this, many societies continue to treat sleeping less as a sign of dedication. Some researchers argue that a cultural shift is needed, comparable to the change in attitudes towards smoking.",
+   "questions": [
+    {
+     "question": "How was sleep traditionally viewed?",
+     "options": [
+      "As an active process",
+      "As a passive state",
+      "As a waste of time"
+     ],
+     "answer": 1,
+     "explain": "\"regarded as a passive state in which the brain simply switched off\"."
+    },
+    {
+     "question": "What does the brain do during deep sleep, according to the text?",
+     "options": [
+      "It stops working.",
+      "It consolidates memories.",
+      "It creates new cells."
+     ],
+     "answer": 1,
+     "explain": "\"the brain appears to consolidate memories\"."
+    },
+    {
+     "question": "Which effect of chronic sleep deprivation is mentioned?",
+     "options": [
+      "Better concentration",
+      "Weakened immunity",
+      "Weight loss"
+     ],
+     "answer": 1,
+     "explain": "\"weakened immunity\" được nêu trong danh sách tác hại."
+    },
+    {
+     "question": "Why do researchers mention smoking?",
+     "options": [
+      "Smoking causes poor sleep.",
+      "Attitudes to sleep may need to change in a similar way.",
+      "Smokers sleep less."
+     ],
+     "answer": 1,
+     "explain": "Cần thay đổi văn hóa \"comparable to the change in attitudes towards smoking\"."
+    }
+   ]
+  },
+  {
+   "id": "r-c1-2",
+   "level": "C1",
+   "title": "Why We Procrastinate",
+   "titleVi": "Vì sao ta trì hoãn",
+   "text": "Procrastination is often dismissed as laziness or poor time management, yet psychologists increasingly see it as an emotional problem. When a task makes us feel anxious, bored or insecure, delaying it offers immediate relief, even though we know the consequences will be worse later. In this sense, procrastination is less about avoiding work than about avoiding unpleasant feelings. This explains why simply telling people to \"be more organised\" rarely helps. More effective strategies tend to target the emotion directly: breaking a daunting task into manageable steps, for instance, or practising self-compassion rather than harsh self-criticism, which can paradoxically make people delay even more.",
+   "questions": [
+    {
+     "question": "How do psychologists increasingly view procrastination?",
+     "options": [
+      "As laziness",
+      "As an emotional problem",
+      "As a medical illness"
+     ],
+     "answer": 1,
+     "explain": "\"psychologists increasingly see it as an emotional problem\"."
+    },
+    {
+     "question": "What does delaying a task offer?",
+     "options": [
+      "Immediate relief",
+      "Better results",
+      "More free time later"
+     ],
+     "answer": 0,
+     "explain": "\"delaying it offers immediate relief\"."
+    },
+    {
+     "question": "Why does \"be more organised\" rarely help?",
+     "options": [
+      "People don't listen.",
+      "It doesn't address the emotion.",
+      "It takes too long."
+     ],
+     "answer": 1,
+     "explain": "Vì trì hoãn là né cảm xúc khó chịu, không phải chuyện sắp xếp."
+    },
+    {
+     "question": "What can harsh self-criticism do?",
+     "options": [
+      "Make people work faster",
+      "Make people delay even more",
+      "Improve self-esteem"
+     ],
+     "answer": 1,
+     "explain": "\"which can paradoxically make people delay even more\"."
+    }
+   ]
+  },
+  {
+   "id": "r-c1-3",
+   "level": "C1",
+   "title": "The Rise of Remote Learning",
+   "titleVi": "Học trực tuyến lên ngôi",
+   "text": "When schools closed during the pandemic, online learning was adopted almost overnight. For some students, the flexibility was liberating: they could learn at their own pace and revisit recorded lessons. For others, particularly those without a quiet room or a reliable connection, it deepened existing inequalities. Teachers, too, had mixed experiences, discovering useful digital tools while struggling to keep students engaged through a screen. Now that classrooms have reopened, most educators are not calling for a return to purely online teaching, nor for abandoning technology altogether. Instead, the emerging consensus favours a blended approach that combines the best of both.",
+   "questions": [
+    {
+     "question": "What advantage did some students find?",
+     "options": [
+      "Free devices",
+      "Learning at their own pace",
+      "Shorter lessons"
+     ],
+     "answer": 1,
+     "explain": "\"they could learn at their own pace\"."
+    },
+    {
+     "question": "Who suffered most from online learning?",
+     "options": [
+      "Students without a quiet room or reliable connection",
+      "Teachers with good computers",
+      "University students"
+     ],
+     "answer": 0,
+     "explain": "Học sinh không có phòng yên tĩnh hay mạng ổn định chịu thiệt nhất."
+    },
+    {
+     "question": "What did teachers struggle with?",
+     "options": [
+      "Finding digital tools",
+      "Keeping students engaged through a screen",
+      "Getting paid"
+     ],
+     "answer": 1,
+     "explain": "\"struggling to keep students engaged through a screen\"."
+    },
+    {
+     "question": "What approach do most educators now favour?",
+     "options": [
+      "Purely online teaching",
+      "No technology at all",
+      "A blended approach"
+     ],
+     "answer": 2,
+     "explain": "\"the emerging consensus favours a blended approach\"."
+    }
+   ]
+  },
+  {
+   "id": "r-c2-1",
+   "level": "C2",
+   "title": "The Paradox of Choice",
+   "titleVi": "Nghịch lý của sự lựa chọn",
+   "text": "It seems self-evident that more choice is better: the freedom to select exactly what we want ought to make us happier. Yet a substantial body of research suggests otherwise. When confronted with an overwhelming array of options, people often find it harder to decide at all, and those who do decide are frequently less satisfied with their choice, haunted by the suspicion that one of the alternatives might have been superior. This phenomenon is particularly pronounced among \"maximisers\", who feel compelled to find the best possible option, as opposed to \"satisficers\", who settle for one that is good enough. The implication is not that choice is undesirable, but that beyond a certain point its benefits are outweighed by its psychological costs.",
+   "questions": [
+    {
+     "question": "What common assumption does the text question?",
+     "options": [
+      "That choice is unimportant",
+      "That more choice makes us happier",
+      "That shopping is stressful"
+     ],
+     "answer": 1,
+     "explain": "Giả định \"more choice is better\" bị đặt câu hỏi."
+    },
+    {
+     "question": "How do people often feel after choosing from many options?",
+     "options": [
+      "More confident",
+      "Less satisfied",
+      "Relieved"
+     ],
+     "answer": 1,
+     "explain": "\"frequently less satisfied with their choice\"."
+    },
+    {
+     "question": "Who are \"satisficers\"?",
+     "options": [
+      "People who want the best option",
+      "People who accept a good enough option",
+      "People who never decide"
+     ],
+     "answer": 1,
+     "explain": "\"who settle for one that is good enough\"."
+    },
+    {
+     "question": "What is the writer's conclusion?",
+     "options": [
+      "Choice should be eliminated.",
+      "Beyond a point, choice has more costs than benefits.",
+      "Maximisers are happier."
+     ],
+     "answer": 1,
+     "explain": "\"beyond a certain point its benefits are outweighed by its psychological costs\"."
+    }
+   ]
+  },
+  {
+   "id": "r-c2-2",
+   "level": "C2",
+   "title": "Language and Identity",
+   "titleVi": "Ngôn ngữ và bản sắc",
+   "text": "The language we speak is far more than a neutral instrument for exchanging information; it is bound up with how we perceive ourselves and how others perceive us. Bilingual speakers frequently report feeling like subtly different people in each of their languages – more assertive in one, perhaps, more reserved in another. Accents, too, carry social weight, and speakers may consciously or unconsciously adjust theirs to fit in, to signal belonging or, conversely, to assert their difference. When a community loses its language, therefore, it loses not merely a set of words but an irreplaceable way of understanding the world. This is why efforts to revitalise endangered languages are often as much about cultural survival as about linguistics.",
+   "questions": [
+    {
+     "question": "According to the text, language is…",
+     "options": [
+      "only a tool for information",
+      "connected with identity",
+      "the same for everyone"
+     ],
+     "answer": 1,
+     "explain": "Ngôn ngữ \"bound up with how we perceive ourselves\"."
+    },
+    {
+     "question": "What do bilingual speakers often report?",
+     "options": [
+      "Forgetting one language",
+      "Feeling like slightly different people",
+      "Speaking faster"
+     ],
+     "answer": 1,
+     "explain": "\"feeling like subtly different people in each of their languages\"."
+    },
+    {
+     "question": "Why might speakers change their accent?",
+     "options": [
+      "To fit in or to show difference",
+      "Because teachers require it",
+      "To speak more quickly"
+     ],
+     "answer": 0,
+     "explain": "\"to fit in, to signal belonging or… to assert their difference\"."
+    },
+    {
+     "question": "What is lost when a language dies, according to the writer?",
+     "options": [
+      "Only vocabulary",
+      "A unique way of understanding the world",
+      "Nothing important"
+     ],
+     "answer": 1,
+     "explain": "\"an irreplaceable way of understanding the world\"."
+    }
+   ]
+  },
+  {
+   "id": "r-c2-3",
+   "level": "C2",
+   "title": "Machines That Write",
+   "titleVi": "Cỗ máy biết viết",
+   "text": "Software capable of producing fluent text has provoked both enthusiasm and unease. Its advocates point to its potential to democratise writing, assisting those who struggle to express themselves and freeing professionals from routine drafting. Sceptics counter that fluency is not the same as understanding: such systems can generate plausible but entirely fabricated claims, and their apparent authority may lull readers into uncritical acceptance. There are also unresolved questions about authorship and accountability – if a machine helps write a report that contains errors, who bears responsibility? What seems clear is that the technology will not simply replace human judgement; if anything, it makes the ability to evaluate sources and detect falsehoods more indispensable than ever.",
+   "questions": [
+    {
+     "question": "What do advocates say the software can do?",
+     "options": [
+      "Replace all writers",
+      "Help people who struggle to express themselves",
+      "Check facts perfectly"
+     ],
+     "answer": 1,
+     "explain": "\"assisting those who struggle to express themselves\"."
+    },
+    {
+     "question": "What is the sceptics' main concern?",
+     "options": [
+      "The software is too slow.",
+      "Fluency is not the same as understanding.",
+      "It is too expensive."
+     ],
+     "answer": 1,
+     "explain": "\"fluency is not the same as understanding\"."
+    },
+    {
+     "question": "Which question is described as unresolved?",
+     "options": [
+      "Who bears responsibility for errors",
+      "How fast it can write",
+      "Which language it uses"
+     ],
+     "answer": 0,
+     "explain": "\"who bears responsibility?\""
+    },
+    {
+     "question": "What does the writer conclude?",
+     "options": [
+      "Human judgement will become unnecessary.",
+      "Evaluating sources becomes even more important.",
+      "The technology should be banned."
+     ],
+     "answer": 1,
+     "explain": "\"makes the ability to evaluate sources… more indispensable than ever\"."
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-a1",
+   "level": "A1",
+   "title": "Everyday sentences",
+   "titleVi": "Câu thường ngày",
+   "prompts": [
+    {
+     "vi": "Tôi là học sinh.",
+     "answers": [
+      "I am a student.",
+      "I'm a student."
+     ],
+     "tip": "Dùng \"am\" với \"I\"; trước nghề nghiệp có \"a/an\"."
+    },
+    {
+     "vi": "Cô ấy có hai con mèo.",
+     "answers": [
+      "She has two cats.",
+      "She's got two cats.",
+      "She has got two cats."
+     ],
+     "tip": "Chủ ngữ \"she\" dùng \"has\"."
+    },
+    {
+     "vi": "Chúng tôi sống ở Hà Nội.",
+     "answers": [
+      "We live in Hanoi.",
+      "We live in Ha Noi."
+     ],
+     "tip": "Thành phố dùng giới từ \"in\"."
+    },
+    {
+     "vi": "Bố tôi uống cà phê mỗi sáng.",
+     "answers": [
+      "My father drinks coffee every morning.",
+      "My dad drinks coffee every morning."
+     ],
+     "tip": "Hiện tại đơn với \"he/she\": động từ thêm -s."
+    },
+    {
+     "vi": "Hôm nay trời nóng.",
+     "answers": [
+      "It is hot today.",
+      "It's hot today.",
+      "Today it is hot.",
+      "Today it's hot."
+     ],
+     "tip": "Nói về thời tiết dùng \"It is…\"."
+    },
+    {
+     "vi": "Bạn có thích bóng đá không?",
+     "answers": [
+      "Do you like football?"
+     ],
+     "tip": "Câu hỏi hiện tại đơn: Do + you + động từ."
+    }
+   ]
+  },
+  {
+   "id": "w-a2",
+   "level": "A2",
+   "title": "Past and plans",
+   "titleVi": "Quá khứ và dự định",
+   "prompts": [
+    {
+     "vi": "Hôm qua tôi đã đi thăm bà.",
+     "answers": [
+      "I visited my grandmother yesterday.",
+      "Yesterday I visited my grandmother.",
+      "I visited my grandma yesterday.",
+      "Yesterday I visited my grandma."
+     ],
+     "tip": "Quá khứ đơn: visit → visited."
+    },
+    {
+     "vi": "Chúng tôi sẽ đi biển vào cuối tuần này.",
+     "answers": [
+      "We are going to the beach this weekend.",
+      "We're going to the beach this weekend.",
+      "We will go to the beach this weekend.",
+      "We'll go to the beach this weekend.",
+      "We are going to go to the beach this weekend."
+     ],
+     "tip": "Kế hoạch tương lai: be going to hoặc hiện tại tiếp diễn."
+    },
+    {
+     "vi": "Anh ấy cao hơn anh trai mình.",
+     "answers": [
+      "He is taller than his brother.",
+      "He's taller than his brother."
+     ],
+     "tip": "So sánh hơn: tall → taller than."
+    },
+    {
+     "vi": "Tôi chưa từng đến Nhật Bản.",
+     "answers": [
+      "I have never been to Japan.",
+      "I've never been to Japan."
+     ],
+     "tip": "Hiện tại hoàn thành với \"never\"; \"been to\" = đã từng đến."
+    },
+    {
+     "vi": "Bạn nên ngủ sớm hơn.",
+     "answers": [
+      "You should go to bed earlier.",
+      "You should sleep earlier."
+     ],
+     "tip": "Lời khuyên dùng \"should\" + động từ nguyên mẫu."
+    },
+    {
+     "vi": "Lúc 8 giờ tối qua tôi đang xem phim.",
+     "answers": [
+      "I was watching a film at 8 o'clock last night.",
+      "At 8 o'clock last night I was watching a film.",
+      "I was watching a movie at 8 o'clock last night.",
+      "I was watching a film at 8 pm last night.",
+      "At 8 pm last night I was watching a film."
+     ],
+     "tip": "Quá khứ tiếp diễn: was/were + V-ing."
+    }
+   ]
+  },
+  {
+   "id": "w-b1",
+   "level": "B1",
+   "title": "Opinions and experiences",
+   "titleVi": "Ý kiến và trải nghiệm",
+   "prompts": [
+    {
+     "vi": "Tôi đã học tiếng Anh được ba năm.",
+     "answers": [
+      "I have been learning English for three years.",
+      "I've been learning English for three years.",
+      "I have learnt English for three years.",
+      "I have learned English for three years.",
+      "I've learnt English for three years.",
+      "I've learned English for three years."
+     ],
+     "tip": "Hành động kéo dài đến nay: hiện tại hoàn thành (tiếp diễn) + for."
+    },
+    {
+     "vi": "Nếu trời mưa, chúng tôi sẽ ở nhà.",
+     "answers": [
+      "If it rains, we will stay at home.",
+      "If it rains, we'll stay at home.",
+      "We will stay at home if it rains.",
+      "If it rains, we will stay home.",
+      "We'll stay at home if it rains."
+     ],
+     "tip": "Câu điều kiện loại 1: If + hiện tại đơn, will + V."
+    },
+    {
+     "vi": "Cuốn sách mà bạn đưa tôi rất hay.",
+     "answers": [
+      "The book that you gave me is very interesting.",
+      "The book you gave me is very interesting.",
+      "The book which you gave me is very interesting.",
+      "The book that you gave me was very interesting.",
+      "The book you gave me was very good."
+     ],
+     "tip": "Mệnh đề quan hệ với that/which (có thể bỏ)."
+    },
+    {
+     "vi": "Ngôi nhà này được xây năm 1990.",
+     "answers": [
+      "This house was built in 1990."
+     ],
+     "tip": "Bị động quá khứ: was + V3 (build → built)."
+    },
+    {
+     "vi": "Cô ấy nói rằng cô ấy mệt.",
+     "answers": [
+      "She said that she was tired.",
+      "She said she was tired."
+     ],
+     "tip": "Câu gián tiếp: lùi thì am/is → was."
+    },
+    {
+     "vi": "Tôi đang mong được gặp bạn.",
+     "answers": [
+      "I am looking forward to seeing you.",
+      "I'm looking forward to seeing you.",
+      "I look forward to seeing you."
+     ],
+     "tip": "\"look forward to\" + V-ing."
+    }
+   ]
+  },
+  {
+   "id": "w-b2",
+   "level": "B2",
+   "title": "Complex ideas",
+   "titleVi": "Diễn đạt ý phức tạp",
+   "prompts": [
+    {
+     "vi": "Giá như tôi đã học chăm hơn.",
+     "answers": [
+      "I wish I had studied harder.",
+      "If only I had studied harder."
+     ],
+     "tip": "Ước điều trái với quá khứ: wish + quá khứ hoàn thành."
+    },
+    {
+     "vi": "Nếu tôi là bạn, tôi sẽ nhận công việc đó.",
+     "answers": [
+      "If I were you, I would take that job.",
+      "If I were you, I'd take that job.",
+      "If I were you, I would accept that job.",
+      "I would take that job if I were you."
+     ],
+     "tip": "Điều kiện loại 2: If I were you, I would…"
+    },
+    {
+     "vi": "Dù trời mưa, họ vẫn chơi bóng.",
+     "answers": [
+      "Although it was raining, they played football.",
+      "Although it rained, they played football.",
+      "Even though it was raining, they played football.",
+      "Despite the rain, they played football.",
+      "In spite of the rain, they played football.",
+      "They played football although it was raining."
+     ],
+     "tip": "Although + mệnh đề; Despite + danh từ."
+    },
+    {
+     "vi": "Lẽ ra bạn nên nói với tôi sớm hơn.",
+     "answers": [
+      "You should have told me earlier.",
+      "You should've told me earlier."
+     ],
+     "tip": "Trách việc đã không làm: should have + V3."
+    },
+    {
+     "vi": "Đến năm 2030, chúng tôi sẽ hoàn thành dự án.",
+     "answers": [
+      "By 2030, we will have finished the project.",
+      "By 2030 we will have finished the project.",
+      "We will have finished the project by 2030.",
+      "By 2030, we will have completed the project.",
+      "We will have completed the project by 2030."
+     ],
+     "tip": "Tương lai hoàn thành: will have + V3, đi với \"by\"."
+    },
+    {
+     "vi": "Việc học ngoại ngữ đòi hỏi sự kiên nhẫn.",
+     "answers": [
+      "Learning a foreign language requires patience.",
+      "Learning a foreign language needs patience.",
+      "Learning foreign languages requires patience."
+     ],
+     "tip": "Danh động từ (V-ing) làm chủ ngữ."
+    }
+   ]
+  },
+  {
+   "id": "w-c1",
+   "level": "C1",
+   "title": "Formal writing",
+   "titleVi": "Văn phong trang trọng",
+   "prompts": [
+    {
+     "vi": "Hiếm khi tôi thấy một cảnh đẹp như vậy.",
+     "answers": [
+      "Rarely have I seen such a beautiful view.",
+      "Rarely have I seen such a beautiful sight.",
+      "Seldom have I seen such a beautiful view."
+     ],
+     "tip": "Đảo ngữ sau trạng từ phủ định: Rarely have I…"
+    },
+    {
+     "vi": "Chính sự kiên trì đã giúp cô ấy thành công.",
+     "answers": [
+      "It was persistence that helped her succeed.",
+      "It was her persistence that helped her succeed.",
+      "It was perseverance that helped her succeed.",
+      "It was her perseverance that helped her succeed."
+     ],
+     "tip": "Câu chẻ nhấn mạnh: It was … that …"
+    },
+    {
+     "vi": "Đáng lẽ chúng ta đã có thể tránh được tai nạn đó.",
+     "answers": [
+      "We could have avoided that accident.",
+      "We could have avoided the accident.",
+      "That accident could have been avoided.",
+      "The accident could have been avoided."
+     ],
+     "tip": "Khả năng trong quá khứ không xảy ra: could have + V3."
+    },
+    {
+     "vi": "Người ta cho rằng ông ấy là nhà văn giỏi nhất của thời đại.",
+     "answers": [
+      "He is said to be the best writer of his time.",
+      "It is said that he is the best writer of his time.",
+      "He is considered to be the best writer of his time.",
+      "He is considered the best writer of his time.",
+      "He is believed to be the best writer of his time."
+     ],
+     "tip": "Bị động tường thuật: He is said to be… / It is said that…"
+    },
+    {
+     "vi": "Nếu không có sự giúp đỡ của bạn, tôi đã thất bại.",
+     "answers": [
+      "Without your help, I would have failed.",
+      "If it hadn't been for your help, I would have failed.",
+      "If it had not been for your help, I would have failed.",
+      "Had it not been for your help, I would have failed.",
+      "But for your help, I would have failed."
+     ],
+     "tip": "Điều kiện loại 3 / \"Without…\" + would have V3."
+    },
+    {
+     "vi": "Tôi không quen với việc dậy sớm.",
+     "answers": [
+      "I am not used to getting up early.",
+      "I'm not used to getting up early.",
+      "I am not used to waking up early.",
+      "I'm not used to waking up early."
+     ],
+     "tip": "\"be used to\" + V-ing = quen với."
+    }
+   ]
+  },
+  {
+   "id": "w-c2",
+   "level": "C2",
+   "title": "Nuanced expression",
+   "titleVi": "Diễn đạt tinh tế",
+   "prompts": [
+    {
+     "vi": "Lẽ ra anh ấy không nên nói điều đó, dù nó có đúng đi nữa.",
+     "answers": [
+      "He shouldn't have said that, even if it was true.",
+      "He should not have said that, even if it was true.",
+      "He shouldn't have said that, true though it may have been.",
+      "He should not have said that, however true it was."
+     ],
+     "tip": "should not have + V3; \"even if\" nhượng bộ."
+    },
+    {
+     "vi": "Không đời nào tôi lại đồng ý với kế hoạch đó.",
+     "answers": [
+      "Under no circumstances would I agree to that plan.",
+      "There is no way I would agree to that plan.",
+      "No way would I agree to that plan.",
+      "On no account would I agree to that plan."
+     ],
+     "tip": "Đảo ngữ nhấn mạnh: Under no circumstances would I…"
+    },
+    {
+     "vi": "Đã đến lúc chúng ta phải hành động.",
+     "answers": [
+      "It is high time we acted.",
+      "It's high time we acted.",
+      "It is time we acted.",
+      "It's time we took action.",
+      "It is high time we took action."
+     ],
+     "tip": "\"It's (high) time\" + quá khứ đơn."
+    },
+    {
+     "vi": "Càng đọc nhiều, bạn càng hiểu sâu.",
+     "answers": [
+      "The more you read, the deeper you understand.",
+      "The more you read, the more deeply you understand.",
+      "The more you read, the more you understand."
+     ],
+     "tip": "So sánh kép: The more…, the more…"
+    },
+    {
+     "vi": "Dù có chuyện gì xảy ra, tôi vẫn ủng hộ bạn.",
+     "answers": [
+      "Whatever happens, I will support you.",
+      "Whatever happens, I'll support you.",
+      "No matter what happens, I will support you.",
+      "No matter what happens, I'll support you.",
+      "Whatever happens, I will stand by you."
+     ],
+     "tip": "Whatever / No matter what + mệnh đề."
+    },
+    {
+     "vi": "Lẽ ra tôi đã đến đúng giờ nếu không bị kẹt xe.",
+     "answers": [
+      "I would have arrived on time if I hadn't been stuck in traffic.",
+      "I would have arrived on time if I had not been stuck in traffic.",
+      "Had I not been stuck in traffic, I would have arrived on time.",
+      "If I hadn't been stuck in traffic, I would have arrived on time.",
+      "I'd have arrived on time if I hadn't been stuck in traffic."
+     ],
+     "tip": "Điều kiện loại 3, có thể đảo ngữ: Had I not…"
+    }
+   ]
+  }
+ ]
+}

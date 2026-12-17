@@ -349,10 +349,14 @@ struct UserProgress: Codable {
     var grammar: [String: Int] = [:]
     /// Answers given wrongly, kept until the learner gets them right.
     var mistakes: [Mistake] = []
+    /// Reading passage id / writing set id -> best score (0–100).
+    var reading: [String: Int] = [:]
+    var writing: [String: Int] = [:]
 
     enum CodingKeys: String, CodingKey {
         case lessons, cards, customWords, streak, bestStreak, lastWateredDay, wateredDays, todayDate, todayActivities,
-             todayCards, tree, currentLevel, passedLevels, levelTestAttempts, badges, games, settings, grammar, mistakes
+             todayCards, tree, currentLevel, passedLevels, levelTestAttempts, badges, games, settings, grammar, mistakes,
+             reading, writing
     }
 }
 
@@ -380,6 +384,8 @@ extension UserProgress {
         grammar = c.value(.grammar, default: grammar)
         settings = c.value(.settings, default: settings)
         mistakes = c.value(.mistakes, default: mistakes)
+        reading = c.value(.reading, default: reading)
+        writing = c.value(.writing, default: writing)
     }
 }
 
@@ -387,7 +393,7 @@ extension UserProgress {
 
 /// One wrong answer: what was asked, what the learner gave and the right answer.
 struct Mistake: Codable, Identifiable, Hashable {
-    enum Source: String, Codable { case practice, dictation, grammar }
+    enum Source: String, Codable { case practice, dictation, grammar, reading, writing }
 
     /// "practice-<word id>", "dictation-<word id>" or "grammar-<exercise id>", so one item is kept once.
     let id: String
@@ -408,6 +414,8 @@ struct Mistake: Codable, Identifiable, Hashable {
         case .practice: return "Luyện tập"
         case .dictation: return "Nghe chép"
         case .grammar: return "Ngữ pháp"
+        case .reading: return "Đọc hiểu"
+        case .writing: return "Viết câu"
         }
     }
 }

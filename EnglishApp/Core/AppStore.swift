@@ -11,6 +11,7 @@ struct Toast: Identifiable {
 final class AppStore: ObservableObject {
     let content: ContentBundle
     let grammar: GrammarBundle
+    let skills: SkillsBundle
     @Published private(set) var progress: UserProgress {
         didSet { save() }
     }
@@ -23,6 +24,7 @@ final class AppStore: ObservableObject {
     init() {
         content = AppStore.loadContent()
         grammar = AppStore.loadGrammar()
+        skills = AppStore.loadSkills()
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         fileURL = dir.appendingPathComponent("progress.json")
@@ -58,6 +60,15 @@ final class AppStore: ObservableObject {
         guard let url = Bundle.main.url(forResource: "grammar", withExtension: "json"),
               let data = try? Data(contentsOf: url),
               let bundle = try? JSONDecoder().decode(GrammarBundle.self, from: data) else {
+            return .empty
+        }
+        return bundle
+    }
+
+    private static func loadSkills() -> SkillsBundle {
+        guard let url = Bundle.main.url(forResource: "skills", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let bundle = try? JSONDecoder().decode(SkillsBundle.self, from: data) else {
             return .empty
         }
         return bundle
@@ -239,6 +250,30 @@ final class AppStore: ObservableObject {
         if !wasCompleted, isGrammarCompleted(lesson), all.allSatisfy({ isGrammarCompleted($0) }) {
             addBadge("Ngữ pháp \(lesson.level)")
         }
+        registerStudy()
+    }
+
+    // MARK: - Reading and writing
+
+    func readingPassages(level code: String) -> [ReadingPassage] { skills.reading.filter { $0.level == code } }
+
+    func writingSets(level code: String) -> [WritingSet] { skills.writing.filter { $0.level == code } }
+
+    func readingScore(_ id: String) -> Int? { progress.reading[id] }
+
+    func writingScore(_ id: String) -> Int? { progress.writing[id] }
+
+    func finishReading(_ passage: ReadingPassage, score: Int) {
+        progress.reading[passage.id] = max(progress.reading[passage.id] ?? 0, score)
+        rollToday()
+        progress.todayActivities += 1
+        registerStudy()
+    }
+
+    func finishWriting(_ writingSet: WritingSet, score: Int) {
+        progress.writing[writingSet.id] = max(progress.writing[writingSet.id] ?? 0, score)
+        rollToday()
+        progress.todayActivities += 1
         registerStudy()
     }
 
