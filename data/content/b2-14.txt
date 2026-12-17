@@ -38,7 +38,7 @@ whistle | /ˈwɪs.əl/ | v., n. | huýt sáo; cái còi | The referee blew his w
 mumble | /ˈmʌm.bəl/ | v. | lầm bầm | Don't mumble – speak clearly. | Đừng lầm bầm – nói rõ ra. | 🤐
 mutter | /ˈmʌt̬.ɚ/ | v. | lẩm bẩm | He muttered something about the weather. | Ông ấy lẩm bẩm gì đó về thời tiết. | 🗯️
 sob | /sɑːb/ | v. | khóc nức nở | The child sobbed after losing her toy. | Đứa bé khóc nức nở vì mất đồ chơi. | 😭
-kneel | /niːl/ | v. | quỳ | He knelt down to tie his shoe. | Anh ấy quỳ xuống buộc dây giày. | 🧎
+kneel | /niːl/ | v. | quỳ | Please kneel down to tie your shoe. | Hãy quỳ xuống buộc dây giày. | 🧎
 paw | /pɑː/ | n. | chân (thú có móng) | The dog gave me its paw. | Con chó đưa chân cho tôi. | 🐾
 @lesson Wet and dry | Ướt và khô
 soaked | /soʊkt/ | adj. | ướt sũng | I got soaked in the rain. | Tôi bị ướt sũng vì mưa. | 🌧️
@@ -81,7 +81,7 @@ unattractive | /ˌʌn.əˈtræk.tɪv/ | adj. | không hấp dẫn | The building
 @lesson Food | Đồ ăn
 aubergine | /ˈoʊ.bɚ.ʒiːn/ | n. | cà tím | We grilled aubergine with garlic. | Chúng tôi nướng cà tím với tỏi. | 🍆
 leek | /liːk/ | n. | tỏi tây | Leek soup is warm and healthy. | Súp tỏi tây ấm và bổ. | 🥬
-berry | /ˈber.i/ | n. | quả mọng | We picked berries in the forest. | Chúng tôi hái quả mọng trong rừng. | 🫐
+berry | /ˈber.i/ | n. | quả mọng | This berry tastes sweet. | Quả mọng này có vị ngọt. | 🫐
 cherry | /ˈtʃer.i/ | n. | quả anh đào | A cherry sat on top of the cake. | Một quả anh đào nằm trên đỉnh bánh. | 🍒
 prawn | /prɑːn/ | n. | con tôm | We ordered grilled prawns. | Chúng tôi gọi tôm nướng. | 🦐
 pancake | /ˈpæn.keɪk/ | n. | bánh kếp | We had pancakes with honey. | Chúng tôi ăn bánh kếp với mật ong. | 🥞
@@ -109,7 +109,7 @@ scent | /sent/ | n. | mùi hương | The scent of flowers filled the air. | Mùi
 @topic b2-evp-nature | Nature & Weather | Thiên nhiên & thời tiết | 🦅 | 6C4AB6
 @lesson Wild animals | Động vật hoang dã
 leopard | /ˈlep.ɚd/ | n. | con báo | A leopard can climb trees. | Báo có thể leo cây. | 🐆
-wolf | /wʊlf/ | n. | chó sói | Wolves live in groups. | Chó sói sống theo bầy. | 🐺
+wolf | /wʊlf/ | n. | chó sói | A wolf howled in the forest. | Một con sói tru trong rừng. | 🐺
 fox | /fɑːks/ | n. | con cáo | A fox came into our garden. | Một con cáo vào vườn nhà chúng tôi. | 🦊
 deer | /dɪr/ | n. | con hươu | We saw deer in the forest. | Chúng tôi thấy hươu trong rừng. | 🦌
 zebra | /ˈziː.brə/ | n. | ngựa vằn | Zebras have black and white stripes. | Ngựa vằn có sọc đen trắng. | 🦓

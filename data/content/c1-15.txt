@@ -1,0 +1,154 @@
+# MeoLingo – nội dung C1 bổ sung (tiếp) theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C1
+
+@topic c1-evp-society | Society | Xã hội | 🏛️ | E07A1F
+@lesson Social class | Tầng lớp xã hội
+middle-class | /ˌmɪd.əlˈklæs/ | adj. | thuộc tầng lớp trung lưu | They live in a middle-class area. | Họ sống ở một khu trung lưu. | 🏘️
+working-class | /ˌwɝː.kɪŋˈklæs/ | adj. | thuộc tầng lớp lao động | He grew up in a working-class family. | Anh ấy lớn lên trong gia đình lao động. | 🛠️
+upper-class | /ˌʌp.ɚˈklæs/ | adj. | thuộc tầng lớp thượng lưu | She has an upper-class accent. | Cô ấy có giọng của giới thượng lưu. | 🎩
+well-off | /ˌwelˈɑːf/ | adj. | khá giả | Her family is quite well-off. | Gia đình cô ấy khá giả. | 💰
+peasant | /ˈpez.ənt/ | n. | nông dân (thời xưa) | The peasants worked in the fields. | Người nông dân làm việc ngoài đồng. | 🌾
+emperor | /ˈem.pɚ.ɚ/ | n. | hoàng đế | The emperor lived in the palace in Hue. | Hoàng đế sống trong cung điện ở Huế. | 👑
+unmarried | /ʌnˈmer.id/ | adj. | chưa kết hôn | She is thirty and unmarried. | Cô ấy ba mươi tuổi và chưa kết hôn. | 💍
+acquaintance | /əˈkweɪn.təns/ | n. | người quen | He is an acquaintance, not a close friend. | Anh ấy là người quen, không phải bạn thân. | 🤝
+@lesson Politics | Chính trị
+left-wing | /ˌleftˈwɪŋ/ | adj. | cánh tả | She supports a left-wing party. | Cô ấy ủng hộ một đảng cánh tả. | ⬅️
+politically | /pəˈlɪt̬.ɪ.kəl.i/ | adv. | về mặt chính trị | The country is politically stable. | Đất nước ổn định về chính trị. | 🗳️
+privatize | /ˈpraɪ.və.taɪz/ | v. | tư nhân hóa | The government plans to privatize the railways. | Chính phủ định tư nhân hóa ngành đường sắt. | 🏢
+liberation | /ˌlɪb.əˈreɪ.ʃən/ | n. | sự giải phóng | They celebrated the liberation of the city. | Họ ăn mừng ngày giải phóng thành phố. | 🕊️
+domination | /ˌdɑː.məˈneɪ.ʃən/ | n. | sự thống trị | The team's domination of the league continued. | Đội tiếp tục thống trị giải đấu. | 🏆
+environmentalist | /ɪnˌvaɪ.rənˈmen.t̬əl.ɪst/ | n. | nhà bảo vệ môi trường | Environmentalists protested against the new road. | Các nhà môi trường phản đối con đường mới. | 🌿
+racially | /ˈreɪ.ʃəl.i/ | adv. | về chủng tộc | The city is racially mixed. | Thành phố đa dạng chủng tộc. | 🌍
+publicly | /ˈpʌb.lɪk.li/ | adv. | công khai | He publicly apologised. | Anh ấy xin lỗi công khai. | 📢
+@lesson Law and order | Luật pháp và trật tự
+alleged | /əˈledʒd/ | adj. | bị cáo buộc | The alleged thief was arrested. | Kẻ bị nghi là trộm đã bị bắt. | 🚔
+imprison | /ɪmˈprɪz.ən/ | v. | bỏ tù | He was imprisoned for ten years. | Hắn bị bỏ tù mười năm. | ⛓️
+smuggle | /ˈsmʌɡ.əl/ | v. | buôn lậu | They tried to smuggle drugs into the country. | Chúng cố buôn lậu ma túy vào nước. | 📦
+juvenile | /ˈdʒuː.və.nəl/ | adj. | thuộc vị thành niên | Juvenile crime is rising. | Tội phạm vị thành niên đang tăng. | 🧒
+bully | /ˈbʊl.i/ | n., v. | kẻ bắt nạt; bắt nạt | The school does not allow any student to bully others. | Trường không cho phép học sinh nào bắt nạt người khác. | 😠
+misbehave | /ˌmɪs.bɪˈheɪv/ | v. | cư xử không đúng mực | Children who misbehave lose their playtime. | Trẻ không ngoan sẽ mất giờ chơi. | 🙅
+anti-social | /ˌæn.t̬iˈsoʊ.ʃəl/ | adj. | phản xã hội, gây rối | Anti-social behaviour is a problem in the area. | Hành vi gây rối là vấn đề ở khu này. | 🚫
+dishonestly | /dɪˈsɑː.nɪst.li/ | adv. | không trung thực | He acted dishonestly. | Anh ta hành động không trung thực. | 🤥
+@lesson Respect and rules | Tôn trọng và quy tắc
+disrespect | /ˌdɪs.rɪˈspekt/ | n. | sự thiếu tôn trọng | He showed disrespect to his teacher. | Cậu ấy tỏ ra thiếu tôn trọng thầy giáo. | 🙄
+rudeness | /ˈruːd.nəs/ | n. | sự thô lỗ | I was shocked by his rudeness. | Tôi sốc vì sự thô lỗ của anh ta. | 😤
+rudely | /ˈruːd.li/ | adv. | thô lỗ | She answered rudely. | Cô ta trả lời thô lỗ. | 😒
+honoured | /ˈɑː.nɚd/ | adj. | vinh dự | I'm honoured to be here. | Tôi rất vinh dự được có mặt ở đây. | 🎖️
+customary | /ˈkʌs.tə.mer.i/ | adj. | theo phong tục | It is customary to give lucky money at Tet. | Theo phong tục, người ta lì xì dịp Tết. | 🧧
+restricted | /rɪˈstrɪk.tɪd/ | adj. | bị hạn chế | Entry is restricted to staff. | Chỉ nhân viên mới được vào. | 🚷
+justified | /ˈdʒʌs.tə.faɪd/ | adj. | chính đáng | Her complaint was justified. | Lời phàn nàn của cô ấy là chính đáng. | ✅
+unjustified | /ʌnˈdʒʌs.tə.faɪd/ | adj. | vô cớ | The criticism was unjustified. | Lời chỉ trích là vô cớ. | ❌
+@lesson City life | Cuộc sống đô thị
+cosmopolitan | /ˌkɑːz.məˈpɑː.lə.t̬ən/ | adj. | mang tính quốc tế | Ho Chi Minh City is a cosmopolitan city. | TP. Hồ Chí Minh là thành phố mang tính quốc tế. | 🌐
+congestion | /kənˈdʒes.tʃən/ | n. | sự tắc nghẽn | Traffic congestion is bad at rush hour. | Giờ cao điểm tắc đường rất tệ. | 🚗
+overcrowded | /ˌoʊ.vɚˈkraʊ.dɪd/ | adj. | quá đông | The buses are overcrowded. | Xe buýt quá đông. | 🚌
+industrialized | /ɪnˈdʌs.tri.ə.laɪzd/ | adj. | đã công nghiệp hóa | Japan is an industrialized country. | Nhật Bản là nước công nghiệp hóa. | 🏭
+industrialization | /ɪnˌdʌs.tri.ə.ləˈzeɪ.ʃən/ | n. | sự công nghiệp hóa | Industrialization changed the countryside. | Công nghiệp hóa đã thay đổi nông thôn. | ⚙️
+redevelopment | /ˌriː.dɪˈvel.əp.mənt/ | n. | sự tái phát triển | The area is planned for redevelopment. | Khu vực được quy hoạch tái phát triển. | 🏗️
+redevelop | /ˌriː.dɪˈvel.əp/ | v. | tái phát triển | They want to redevelop the old port. | Họ muốn tái phát triển cảng cũ. | 🚧
+bilingual | /baɪˈlɪŋ.ɡwəl/ | adj. | song ngữ | Their children are bilingual. | Con họ nói được hai thứ tiếng. | 🗣️
+
+@topic c1-evp-home-health | Home & Health | Nhà cửa & sức khỏe | 🏠 | E07A1F
+@lesson In the home | Trong nhà
+appliance | /əˈplaɪ.əns/ | n. | thiết bị gia dụng | The kitchen has modern appliances. | Nhà bếp có thiết bị hiện đại. | 🔌
+gadget | /ˈɡædʒ.ət/ | n. | đồ dùng tiện ích nhỏ | He loves new gadgets. | Anh ấy thích đồ công nghệ mới. | 📱
+portable | /ˈpɔːr.t̬ə.bəl/ | adj. | xách tay | I have a portable speaker. | Tôi có một chiếc loa di động. | 🔊
+knob | /nɑːb/ | n. | núm, tay nắm | Turn the knob to open the door. | Vặn núm để mở cửa. | 🚪
+mat | /mæt/ | n. | tấm thảm nhỏ | Wipe your feet on the mat. | Chùi chân lên thảm. | 🟫
+lounge | /laʊndʒ/ | n. | phòng chờ; phòng khách | We waited in the airport lounge. | Chúng tôi chờ ở phòng chờ sân bay. | 🛋️
+staircase | /ˈster.keɪs/ | n. | cầu thang | The house has a wooden staircase. | Ngôi nhà có cầu thang gỗ. | 🪜
+draught | /dræft/ | n. | luồng gió lùa | Close the window – there's a draught. | Đóng cửa sổ lại – gió lùa vào. | 🌬️
+@lesson Houses | Nhà ở
+semi-detached | /ˌsem.i.dɪˈtætʃt/ | adj. | (nhà) liền kề một bên | They bought a semi-detached house. | Họ mua một căn nhà liền kề một bên. | 🏘️
+furnished | /ˈfɝː.nɪʃt/ | adj. | có sẵn đồ đạc | We rented a furnished flat. | Chúng tôi thuê căn hộ có sẵn đồ đạc. | 🛏️
+spacious | /ˈspeɪ.ʃəs/ | adj. | rộng rãi | The living room is bright and spacious. | Phòng khách sáng và rộng rãi. | 🏠
+exterior | /ɪkˈstɪr.i.ɚ/ | n., adj. | bên ngoài | They painted the exterior of the house. | Họ sơn bên ngoài ngôi nhà. | 🎨
+renovate | /ˈren.ə.veɪt/ | v. | cải tạo | They renovated the old house. | Họ cải tạo ngôi nhà cũ. | 🔨
+renovation | /ˌren.əˈveɪ.ʃən/ | n. | sự cải tạo | The hotel is closed for renovation. | Khách sạn đóng cửa để cải tạo. | 🏗️
+self-catering | /ˌselfˈkeɪ.t̬ɚ.ɪŋ/ | adj. | tự nấu ăn (chỗ nghỉ) | We stayed in a self-catering apartment. | Chúng tôi ở căn hộ tự nấu ăn. | 🍳
+junk | /dʒʌŋk/ | n. | đồ bỏ đi | The garage is full of junk. | Nhà xe đầy đồ bỏ đi. | 🗑️
+@lesson Clothes and care | Quần áo và chăm sóc
+garment | /ˈɡɑːr.mənt/ | n. | món quần áo | Wash this garment by hand. | Giặt món đồ này bằng tay. | 👚
+vest | /vest/ | n. | áo lót; áo gi-lê | Wear a vest under your shirt. | Mặc áo lót bên trong áo sơ mi. | 🎽
+stocking | /ˈstɑː.kɪŋ/ | n. | tất dài | The children hung their stockings by the fire. | Bọn trẻ treo tất dài bên lò sưởi. | 🧦
+veil | /veɪl/ | n. | khăn che mặt, mạng che | The bride wore a white veil. | Cô dâu đội khăn voan trắng. | 👰
+sewing | /ˈsoʊ.ɪŋ/ | n. | việc may vá | My grandmother taught me sewing. | Bà dạy tôi may vá. | 🧵
+deodorant | /diˈoʊ.dɚ.ənt/ | n. | lăn khử mùi | Put on some deodorant after your shower. | Dùng lăn khử mùi sau khi tắm. | 🧴
+hygiene | /ˈhaɪ.dʒiːn/ | n. | vệ sinh | Good hygiene stops disease. | Vệ sinh tốt ngăn ngừa bệnh tật. | 🧼
+posture | /ˈpɑːs.tʃɚ/ | n. | tư thế | Sit up straight – your posture is bad. | Ngồi thẳng lên – tư thế của bạn không tốt. | 🧍
+@lesson Food and health | Đồ ăn và sức khỏe
+nutritious | /nuːˈtrɪʃ.əs/ | adj. | bổ dưỡng | Fish is cheap and nutritious. | Cá rẻ và bổ dưỡng. | 🐟
+nutritional | /nuːˈtrɪʃ.ən.əl/ | adj. | thuộc dinh dưỡng | Check the nutritional information on the label. | Xem thông tin dinh dưỡng trên nhãn. | 🏷️
+fatty | /ˈfæt̬.i/ | adj. | nhiều mỡ | Avoid fatty foods. | Tránh đồ ăn nhiều mỡ. | 🍔
+cholesterol | /kəˈles.tə.rɑːl/ | n. | cholesterol | Eating eggs every day may raise your cholesterol. | Ăn trứng mỗi ngày có thể làm tăng cholesterol. | 🫀
+obese | /oʊˈbiːs/ | adj. | béo phì | More children are becoming obese. | Ngày càng nhiều trẻ bị béo phì. | ⚖️
+digest | /daɪˈdʒest/ | v. | tiêu hóa | Some people cannot digest milk. | Một số người không tiêu hóa được sữa. | 🥛
+digestion | /daɪˈdʒes.tʃən/ | n. | sự tiêu hóa | Fruit is good for digestion. | Trái cây tốt cho tiêu hóa. | 🍏
+germ | /dʒɝːm/ | n. | vi trùng | Wash your hands to kill germs. | Rửa tay để diệt vi trùng. | 🦠
+@lesson In the kitchen | Trong bếp
+edible | /ˈed.ə.bəl/ | adj. | ăn được | Are these mushrooms edible? | Những cây nấm này ăn được không? | 🍄
+inedible | /ɪnˈed.ə.bəl/ | adj. | không ăn được | The meat was burnt and inedible. | Thịt cháy, không ăn được. | 🚫
+stale | /steɪl/ | adj. | cũ, ôi | The bread is stale. | Bánh mì đã cũ. | 🍞
+pastry | /ˈpeɪ.stri/ | n. | bột làm bánh; bánh ngọt | She makes delicious pastry. | Cô ấy làm bánh ngọt rất ngon. | 🥐
+mustard | /ˈmʌs.tɚd/ | n. | mù tạt | I like mustard on my sandwich. | Tôi thích mù tạt trong bánh mì kẹp. | 🌭
+soya | /ˈsɔɪ.ə/ | n. | đậu nành | Tofu is made from soya. | Đậu phụ làm từ đậu nành. | 🫘
+feast | /fiːst/ | n. | bữa tiệc lớn | We had a big feast at Tet. | Chúng tôi có bữa tiệc lớn dịp Tết. | 🍗
+stamina | /ˈstæm.ɪ.nə/ | n. | sức bền | You need stamina to run a marathon. | Bạn cần sức bền để chạy marathon. | 🏃
+
+@topic c1-evp-nature | Nature & Science | Thiên nhiên & khoa học | 🔬 | E07A1F
+@lesson Animals | Động vật
+mammal | /ˈmæm.əl/ | n. | động vật có vú | Whales are mammals, not fish. | Cá voi là động vật có vú, không phải cá. | 🐋
+reptile | /ˈrep.taɪl/ | n. | loài bò sát | Snakes and lizards are reptiles. | Rắn và thằn lằn là loài bò sát. | 🦎
+beak | /biːk/ | n. | mỏ chim | The bird held a worm in its beak. | Con chim ngậm con sâu trong mỏ. | 🐦
+pony | /ˈpoʊ.ni/ | n. | ngựa con | The children rode a pony. | Bọn trẻ cưỡi ngựa con. | 🐴
+extinct | /ɪkˈstɪŋkt/ | adj. | tuyệt chủng | Dinosaurs are extinct. | Khủng long đã tuyệt chủng. | 🦖
+extinction | /ɪkˈstɪŋk.ʃən/ | n. | sự tuyệt chủng | Many animals face extinction. | Nhiều loài đối mặt nguy cơ tuyệt chủng. | ⚠️
+vine | /vaɪn/ | n. | cây nho; dây leo | Grapes grow on vines. | Nho mọc trên dây leo. | 🍇
+sow | /soʊ/ | v. | gieo hạt | Farmers sow rice in spring. | Nông dân gieo lúa vào mùa xuân. | 🌱
+@lesson Land and climate | Đất và khí hậu
+vegetation | /ˌvedʒ.əˈteɪ.ʃən/ | n. | thảm thực vật | The island has thick vegetation. | Hòn đảo có thảm thực vật dày. | 🌿
+cultivation | /ˌkʌl.təˈveɪ.ʃən/ | n. | sự canh tác | The land is used for rice cultivation. | Đất dùng để trồng lúa. | 🌾
+iceberg | /ˈaɪs.bɝːɡ/ | n. | tảng băng trôi | The Titanic hit an iceberg. | Tàu Titanic đâm vào tảng băng trôi. | 🧊
+ozone | /ˈoʊ.zoʊn/ | n. | khí ô-zôn | The ozone layer protects the Earth. | Tầng ô-zôn bảo vệ Trái Đất. | 🌐
+smog | /smɑːɡ/ | n. | khói mù | The city was covered in smog. | Thành phố bị bao phủ bởi khói mù. | 🌫️
+fumes | /fjuːmz/ | n. | khói độc | Car fumes pollute the air. | Khói xe làm ô nhiễm không khí. | 🚙
+chilly | /ˈtʃɪl.i/ | adj. | se lạnh | It's chilly this evening. | Tối nay trời se lạnh. | 🧥
+slippery | /ˈslɪp.ɚ.i/ | adj. | trơn trượt | The floor is wet and slippery. | Sàn ướt và trơn. | ⚠️
+@lesson Beautiful places | Nơi đẹp
+scenic | /ˈsiː.nɪk/ | adj. | có cảnh đẹp | We took the scenic route along the coast. | Chúng tôi đi tuyến đường cảnh đẹp dọc bờ biển. | 🏞️
+tranquil | /ˈtræŋ.kwɪl/ | adj. | yên tĩnh | The lake is tranquil in the morning. | Hồ yên tĩnh vào buổi sáng. | 🛶
+paradise | /ˈper.ə.daɪs/ | n. | thiên đường | The island is a paradise for divers. | Hòn đảo là thiên đường cho thợ lặn. | 🏝️
+unspoiled | /ʌnˈspɔɪld/ | adj. | còn hoang sơ | The beach is unspoiled. | Bãi biển còn hoang sơ. | 🌴
+untouched | /ʌnˈtʌtʃt/ | adj. | nguyên vẹn, chưa ai đụng tới | His food was untouched. | Đồ ăn của anh ấy còn nguyên. | 🍽️
+deserted | /dɪˈzɝː.t̬ɪd/ | adj. | vắng tanh | The streets were deserted at night. | Đường phố vắng tanh vào ban đêm. | 🌃
+soaring | /ˈsɔːr.ɪŋ/ | adj. | tăng vọt; bay cao | Soaring prices worry families. | Giá tăng vọt khiến các gia đình lo lắng. | 📈
+pyramid | /ˈpɪr.ə.mɪd/ | n. | kim tự tháp | We visited the pyramids in Egypt. | Chúng tôi thăm các kim tự tháp ở Ai Cập. | 🔺
+@lesson Science | Khoa học
+archaeology | /ˌɑːr.kiˈɑː.lə.dʒi/ | n. | khảo cổ học | She studied archaeology at university. | Cô ấy học khảo cổ học ở đại học. | 🏺
+archaeologist | /ˌɑːr.kiˈɑː.lə.dʒɪst/ | n. | nhà khảo cổ | Archaeologists found old coins here. | Các nhà khảo cổ tìm thấy tiền xu cổ ở đây. | ⛏️
+geology | /dʒiˈɑː.lə.dʒi/ | n. | địa chất học | He is interested in geology and rocks. | Anh ấy thích địa chất và đá. | 🪨
+ecology | /iˈkɑː.lə.dʒi/ | n. | sinh thái học | The new road will damage the ecology of the area. | Con đường mới sẽ phá hủy hệ sinh thái khu vực. | 🌱
+linguistic | /lɪŋˈɡwɪs.tɪk/ | adj. | thuộc ngôn ngữ | Children have amazing linguistic abilities. | Trẻ em có khả năng ngôn ngữ đáng kinh ngạc. | 🗣️
+horizontal | /ˌhɔːr.əˈzɑːn.t̬əl/ | adj. | nằm ngang | Draw a horizontal line. | Vẽ một đường nằm ngang. | ➖
+rectangle | /ˈrek.tæŋ.ɡəl/ | n. | hình chữ nhật | A door is a rectangle. | Cánh cửa là hình chữ nhật. | ▭
+friction | /ˈfrɪk.ʃən/ | n. | ma sát; xích mích | There is friction between the two teams. | Có xích mích giữa hai đội. | 🔥
+@lesson Technology | Công nghệ
+cutting-edge | /ˌkʌt̬.ɪŋˈedʒ/ | adj. | tiên tiến nhất | The lab uses cutting-edge technology. | Phòng thí nghiệm dùng công nghệ tiên tiến nhất. | 🚀
+state-of-the-art | /ˌsteɪt.əv.ðiˈɑːrt/ | adj. | hiện đại nhất | The hospital has state-of-the-art equipment. | Bệnh viện có thiết bị hiện đại nhất. | 🏥
+obsolete | /ˌɑːb.səlˈiːt/ | adj. | lỗi thời | Fax machines are almost obsolete. | Máy fax gần như lỗi thời. | 📠
+technologically | /ˌtek.nəˈlɑː.dʒɪ.kəl.i/ | adv. | về mặt công nghệ | Korea is technologically advanced. | Hàn Quốc tiên tiến về công nghệ. | 🤖
+recharge | /ˌriːˈtʃɑːrdʒ/ | v. | sạc lại | I need to recharge my phone. | Tôi cần sạc lại điện thoại. | 🔋
+spam | /spæm/ | n. | thư rác | Delete the spam in your inbox. | Xóa thư rác trong hộp thư. | 📧
+directory | /daɪˈrek.tɚ.i/ | n. | danh bạ; thư mục | Look up the number in the directory. | Tra số trong danh bạ. | 📒
+techno | /ˈtek.noʊ/ | n. | nhạc techno | They danced to techno music all night. | Họ nhảy theo nhạc techno suốt đêm. | 🎧
+@lesson Transport | Giao thông
+runway | /ˈrʌn.weɪ/ | n. | đường băng | The plane is waiting on the runway. | Máy bay đang chờ trên đường băng. | 🛬
+shuttle | /ˈʃʌt̬.əl/ | n. | xe đưa đón; tàu con thoi | A shuttle bus runs to the airport. | Có xe buýt đưa đón ra sân bay. | 🚐
+diesel | /ˈdiː.zəl/ | n. | dầu diesel | The lorry runs on diesel. | Xe tải chạy bằng dầu diesel. | ⛽
+dock | /dɑːk/ | n. | bến tàu | The ship arrived at the dock. | Con tàu cập bến. | ⚓
+aboard | /əˈbɔːrd/ | adv., prep. | trên tàu, xe | All passengers are now aboard. | Tất cả hành khách đã lên tàu. | 🚢
+exhaust | /ɪɡˈzɑːst/ | n. | khí thải | Exhaust from cars is harmful. | Khí thải xe hơi có hại. | 💨
+postal | /ˈpoʊ.stəl/ | adj. | thuộc bưu điện | Write your postal address here. | Ghi địa chỉ bưu chính ở đây. | 📮
+itinerary | /aɪˈtɪn.ə.rer.i/ | n. | lịch trình chuyến đi | Our itinerary includes three cities. | Lịch trình của chúng tôi gồm ba thành phố. | 🗺️

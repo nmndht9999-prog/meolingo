@@ -1,0 +1,145 @@
+# MeoLingo – nội dung C1 bổ sung theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Từ EVP xếp cấp C1 nhưng không có trong danh sách Oxford 5000. Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C1
+
+@topic c1-evp-people | People & Attitudes | Con người & thái độ | 🧑‍🤝‍🧑 | E07A1F
+@lesson Good qualities | Phẩm chất tốt
+conscientious | /ˌkɑːn.ʃiˈen.ʃəs/ | adj. | tận tâm, chu đáo | She is a conscientious worker. | Cô ấy là người làm việc tận tâm. | ✅
+considerate | /kənˈsɪd.ɚ.ət/ | adj. | biết nghĩ cho người khác | It was considerate of you to call. | Bạn thật chu đáo khi gọi điện. | 🤝
+courageous | /kəˈreɪ.dʒəs/ | adj. | can đảm | It was a courageous decision. | Đó là một quyết định can đảm. | 🦁
+hospitable | /hɑːˈspɪt̬.ə.bəl/ | adj. | hiếu khách | The villagers were warm and hospitable. | Dân làng ấm áp và hiếu khách. | 🏡
+trustworthy | /ˈtrʌstˌwɝː.ði/ | adj. | đáng tin cậy | He is honest and trustworthy. | Anh ấy trung thực và đáng tin cậy. | 🤞
+respectful | /rɪˈspekt.fəl/ | adj. | tôn trọng, lễ phép | Be respectful to older people. | Hãy lễ phép với người lớn tuổi. | 🙇
+tolerant | /ˈtɑː.lɚ.ənt/ | adj. | khoan dung | We should be tolerant of other cultures. | Chúng ta nên khoan dung với các nền văn hóa khác. | 🌏
+noble | /ˈnoʊ.bəl/ | adj. | cao thượng; quý tộc | Helping the poor is a noble cause. | Giúp người nghèo là một việc cao cả. | 👑
+@lesson Ways of thinking | Lối suy nghĩ
+open-minded | /ˌoʊ.pənˈmaɪn.dɪd/ | adj. | cởi mở | Travel makes people more open-minded. | Du lịch giúp con người cởi mở hơn. | 🌈
+narrow-minded | /ˌner.oʊˈmaɪn.dɪd/ | adj. | hẹp hòi | Don't be so narrow-minded. | Đừng hẹp hòi như thế. | 🚪
+down-to-earth | /ˌdaʊn.tuˈɝːθ/ | adj. | thực tế, giản dị | Despite her fame, she is very down-to-earth. | Dù nổi tiếng, cô ấy rất giản dị. | 🌍
+idealistic | /aɪˌdiː.əˈlɪs.tɪk/ | adj. | duy tâm, lý tưởng hóa | Young people are often idealistic. | Người trẻ thường nhiều lý tưởng. | ✨
+imaginative | /ɪˈmædʒ.ə.nə.t̬ɪv/ | adj. | giàu trí tưởng tượng | She writes imaginative stories. | Cô ấy viết những câu chuyện giàu tưởng tượng. | 🦄
+optimist | /ˈɑːp.tə.mɪst/ | n. | người lạc quan | I'm an optimist – things will get better. | Tôi là người lạc quan – mọi chuyện sẽ tốt hơn. | 🌞
+biased | /ˈbaɪ.əst/ | adj. | thiên vị | The report was biased. | Bản báo cáo thiên vị. | ⚖️
+prejudiced | /ˈpredʒ.ə.dɪst/ | adj. | có định kiến | Some people are prejudiced against foreigners. | Một số người có định kiến với người nước ngoài. | 🚷
+@lesson Talking and social | Giao tiếp
+chatty | /ˈtʃæt̬.i/ | adj. | hay chuyện | Our taxi driver was very chatty. | Bác tài taxi rất hay chuyện. | 💬
+talkative | /ˈtɑː.kə.t̬ɪv/ | adj. | nói nhiều | She is talkative and friendly. | Cô ấy nói nhiều và thân thiện. | 🗣️
+extrovert | /ˈek.strə.vɝːt/ | n. | người hướng ngoại | As an extrovert, he loves parties. | Là người hướng ngoại, anh ấy thích tiệc tùng. | 🎉
+persuasive | /pɚˈsweɪ.sɪv/ | adj. | có sức thuyết phục | She made a persuasive argument. | Cô ấy đưa ra lập luận đầy sức thuyết phục. | 🗳️
+knowledgeable | /ˈnɑː.lɪ.dʒə.bəl/ | adj. | hiểu biết rộng | The guide was very knowledgeable. | Hướng dẫn viên rất hiểu biết. | 📚
+well-informed | /ˌwel.ɪnˈfɔːrmd/ | adj. | am hiểu, nắm thông tin | She is well-informed about politics. | Cô ấy am hiểu về chính trị. | 📰
+well-educated | /ˌwelˈedʒ.ə.keɪ.t̬ɪd/ | adj. | có học thức | Her parents are well-educated. | Bố mẹ cô ấy có học thức. | 🎓
+well-qualified | /ˌwelˈkwɑː.lə.faɪd/ | adj. | đủ trình độ, có bằng cấp tốt | We need a well-qualified teacher. | Chúng tôi cần một giáo viên có trình độ tốt. | 📜
+@lesson Difficult people | Người khó tính
+grumpy | /ˈɡrʌm.pi/ | adj. | cáu kỉnh | Dad is grumpy before his coffee. | Bố cáu kỉnh khi chưa uống cà phê. | 😾
+insensitive | /ɪnˈsen.sə.t̬ɪv/ | adj. | vô tâm, thiếu tế nhị | That was an insensitive remark. | Đó là một nhận xét thiếu tế nhị. | 😶
+self-centred | /ˌselfˈsen.t̬ɚd/ | adj. | ích kỷ, chỉ nghĩ đến mình | He is too self-centred to care. | Anh ta quá ích kỷ để quan tâm. | 🪞
+selfishness | /ˈsel.fɪʃ.nəs/ | n. | tính ích kỷ | Her selfishness hurt her friends. | Tính ích kỷ của cô ấy làm bạn bè tổn thương. | 🙄
+rebellious | /rɪˈbel.jəs/ | adj. | nổi loạn | Teenagers can be rebellious. | Tuổi teen có thể nổi loạn. | 🤘
+naive | /naɪˈiːv/ | adj. | ngây thơ, cả tin | It was naive to trust him. | Tin anh ta thật là cả tin. | 🐣
+helpless | /ˈhelp.ləs/ | adj. | bất lực | I felt helpless watching the flood. | Tôi thấy bất lực khi nhìn trận lũ. | 😞
+self-conscious | /ˌselfˈkɑːn.ʃəs/ | adj. | ngại ngùng, mặc cảm | She is self-conscious about her teeth. | Cô ấy mặc cảm về hàm răng. | 😳
+@lesson Kinds of people | Kiểu người
+shyness | /ˈʃaɪ.nəs/ | n. | sự nhút nhát | He overcame his shyness. | Anh ấy đã vượt qua sự nhút nhát. | 🙈
+gifted | /ˈɡɪf.tɪd/ | adj. | có năng khiếu | She is a gifted pianist. | Cô ấy là nghệ sĩ piano có năng khiếu. | 🎹
+heroic | /hɪˈroʊ.ɪk/ | adj. | anh hùng | The firefighters made a heroic rescue. | Lính cứu hỏa có cuộc giải cứu anh hùng. | 🦸
+sporty | /ˈspɔːr.t̬i/ | adj. | thích thể thao | My brother is very sporty. | Anh trai tôi rất mê thể thao. | ⚽
+masculine | /ˈmæs.kjə.lɪn/ | adj. | nam tính | He has a deep, masculine voice. | Anh ấy có giọng trầm nam tính. | 🧔
+feminine | /ˈfem.ə.nɪn/ | adj. | nữ tính | She wore a soft, feminine dress. | Cô ấy mặc chiếc váy mềm mại nữ tính. | 👗
+saint | /seɪnt/ | n. | thánh; người tốt bụng | You're a saint for helping me. | Bạn đúng là thiên thần khi giúp tôi. | 😇
+witch | /wɪtʃ/ | n. | phù thủy | The witch in the story could fly. | Mụ phù thủy trong truyện biết bay. | 🧙‍♀️
+
+@topic c1-evp-feelings | Feelings & Experiences | Cảm xúc & trải nghiệm | 🌊 | E07A1F
+@lesson Strong reactions | Phản ứng mạnh
+devastated | /ˈdev.ə.steɪ.t̬ɪd/ | adj. | suy sụp | She was devastated by the news. | Cô ấy suy sụp trước tin đó. | 💔
+disgusted | /dɪsˈɡʌs.tɪd/ | adj. | ghê tởm | I was disgusted by his behaviour. | Tôi ghê tởm cách cư xử của hắn. | 🤢
+distressed | /dɪˈstrest/ | adj. | đau khổ, lo âu | The child was distressed and crying. | Đứa trẻ hoảng sợ và khóc. | 😢
+speechless | /ˈspiːtʃ.ləs/ | adj. | không nói nên lời | I was speechless with surprise. | Tôi ngạc nhiên đến không nói nên lời. | 😶
+hysterical | /hɪˈster.ɪ.kəl/ | adj. | quá kích động | She became hysterical when she saw the spider. | Cô ấy hoảng loạn khi thấy con nhện. | 😱
+thankful | /ˈθæŋk.fəl/ | adj. | biết ơn | I'm thankful that nobody was hurt. | Tôi biết ơn vì không ai bị thương. | 🙏
+fright | /fraɪt/ | n. | nỗi hoảng sợ | You gave me a fright! | Bạn làm tôi giật mình! | 😨
+annoyance | /əˈnɔɪ.əns/ | n. | sự bực bội | She couldn't hide her annoyance. | Cô ấy không giấu được sự bực bội. | 😤
+@lesson Lonely or close | Cô đơn hay gần gũi
+loneliness | /ˈloʊn.li.nəs/ | n. | sự cô đơn | Many old people suffer from loneliness. | Nhiều người già chịu cảnh cô đơn. | 🪑
+closeness | /ˈkloʊs.nəs/ | n. | sự gần gũi | I miss the closeness of my family. | Tôi nhớ sự gần gũi của gia đình. | 🫂
+jealousy | /ˈdʒel.ə.si/ | n. | sự ghen tuông | Jealousy can destroy a relationship. | Ghen tuông có thể phá hủy một mối quan hệ. | 💚
+nervousness | /ˈnɝː.vəs.nəs/ | n. | sự lo lắng | He hid his nervousness with a smile. | Anh ấy giấu sự lo lắng bằng nụ cười. | 😅
+disapproval | /ˌdɪs.əˈpruː.vəl/ | n. | sự phản đối | She shook her head in disapproval. | Cô ấy lắc đầu không tán thành. | 🙅
+discontent | /ˌdɪs.kənˈtent/ | n. | sự bất mãn | There is growing discontent among workers. | Sự bất mãn trong công nhân ngày càng tăng. | 😠
+fascination | /ˌfæs.ənˈeɪ.ʃən/ | n. | sự say mê | He has a fascination with old cars. | Anh ấy say mê xe cổ. | 🚗
+fascinate | /ˈfæs.ən.eɪt/ | v. | làm say mê | Space has always fascinated me. | Vũ trụ luôn làm tôi say mê. | 🌌
+@lesson Good experiences | Trải nghiệm tốt
+rewarding | /rɪˈwɔːr.dɪŋ/ | adj. | đáng giá, bổ ích | Teaching is a rewarding job. | Dạy học là nghề đáng giá. | 🏅
+refreshing | /rɪˈfreʃ.ɪŋ/ | adj. | sảng khoái; mới mẻ | A cold drink is refreshing on a hot day. | Đồ uống lạnh thật sảng khoái ngày nóng. | 🧊
+reassuring | /ˌriː.əˈʃʊr.ɪŋ/ | adj. | làm yên lòng | The doctor's words were reassuring. | Lời bác sĩ làm yên lòng. | 🩺
+pleasurable | /ˈpleʒ.ɚ.ə.bəl/ | adj. | thú vị, dễ chịu | It was a pleasurable trip. | Đó là một chuyến đi thú vị. | 😊
+heavenly | /ˈhev.ən.li/ | adj. | tuyệt vời, thiên đường | This cake tastes heavenly. | Bánh này ngon tuyệt. | 🍰
+gripping | /ˈɡrɪp.ɪŋ/ | adj. | hấp dẫn, lôi cuốn | It was a gripping story. | Đó là một câu chuyện lôi cuốn. | 📖
+staggering | /ˈstæɡ.ɚ.ɪŋ/ | adj. | đáng kinh ngạc | The cost was staggering. | Chi phí thật đáng kinh ngạc. | 💸
+alarming | /əˈlɑːr.mɪŋ/ | adj. | đáng báo động | Prices are rising at an alarming rate. | Giá đang tăng ở mức đáng báo động. | 🚨
+@lesson Bad luck | Vận rủi
+misfortune | /mɪsˈfɔːr.tʃən/ | n. | sự bất hạnh | She had the misfortune to lose her job. | Cô ấy không may bị mất việc. | 🌧️
+hardship | /ˈhɑːrd.ʃɪp/ | n. | sự gian khổ | The family lived through great hardship. | Gia đình trải qua nhiều gian khổ. | 🪨
+setback | /ˈset.bæk/ | n. | sự thụt lùi, trở ngại | The injury was a big setback for him. | Chấn thương là trở ngại lớn với anh ấy. | ⏪
+destiny | /ˈdes.tə.ni/ | n. | định mệnh | She believes it was her destiny to be a doctor. | Cô ấy tin làm bác sĩ là định mệnh của mình. | ✨
+shortcoming | /ˈʃɔːrtˌkʌm.ɪŋ/ | n. | thiếu sót | Every plan has its shortcomings. | Kế hoạch nào cũng có thiếu sót. | 🕳️
+downside | /ˈdaʊn.saɪd/ | n. | mặt trái | The downside of city life is the noise. | Mặt trái của đời sống thành phố là tiếng ồn. | ⬇️
+drawback | /ˈdrɑː.bæk/ | n. | nhược điểm | The only drawback is the price. | Nhược điểm duy nhất là giá. | ➖
+irritate | /ˈɪr.ə.teɪt/ | v. | làm phát cáu; gây kích ứng | His jokes irritate me. | Những câu đùa của anh ta làm tôi phát cáu. | 😒
+@lesson Daily life | Cuộc sống hằng ngày
+chore | /tʃɔːr/ | n. | việc vặt trong nhà | Washing up is my least favourite chore. | Rửa bát là việc nhà tôi ghét nhất. | 🧽
+daydream | /ˈdeɪ.driːm/ | v., n. | mơ mộng | He daydreams in class. | Cậu ấy mơ mộng trong giờ học. | 💭
+nap | /næp/ | n. | giấc ngủ ngắn | I usually take a nap after lunch. | Tôi thường chợp mắt sau bữa trưa. | 😴
+stroll | /stroʊl/ | n., v. | cuộc đi dạo | We took a stroll along the river. | Chúng tôi đi dạo dọc bờ sông. | 🚶
+commute | /kəˈmjuːt/ | v., n. | đi lại (đi làm) | I commute to work by train. | Tôi đi làm bằng tàu. | 🚆
+fuss | /fʌs/ | n. | sự rối rít, làm ầm | Don't make a fuss about it. | Đừng làm ầm lên. | 🙄
+nickname | /ˈnɪk.neɪm/ | n. | biệt danh | His nickname is "Tiger". | Biệt danh của anh ấy là "Hổ". | 🏷️
+telly | /ˈtel.i/ | n. | ti vi (thân mật) | What's on the telly tonight? | Tối nay ti vi có gì? | 📺
+
+@topic c1-evp-work | Work & Money | Công việc & tiền bạc | 💼 | E07A1F
+@lesson Jobs and workers | Nghề và người lao động
+technician | /tekˈnɪʃ.ən/ | n. | kỹ thuật viên | A technician fixed the printer. | Một kỹ thuật viên đã sửa máy in. | 🔧
+programmer | /ˈproʊ.ɡræm.ɚ/ | n. | lập trình viên | She works as a computer programmer. | Cô ấy làm lập trình viên. | 👩‍💻
+trainee | /ˌtreɪˈniː/ | n. | thực tập sinh | The new trainee starts on Monday. | Thực tập sinh mới bắt đầu vào thứ Hai. | 🔰
+adviser | /ədˈvaɪ.zɚ/ | n. | cố vấn | She is a financial adviser. | Cô ấy là cố vấn tài chính. | 💼
+contestant | /kənˈtes.tənt/ | n. | thí sinh | Each contestant answered ten questions. | Mỗi thí sinh trả lời mười câu hỏi. | 🎤
+pensioner | /ˈpen.ʃən.ɚ/ | n. | người hưởng lương hưu | Pensioners travel free on buses. | Người hưu trí đi xe buýt miễn phí. | 👴
+provider | /prəˈvaɪ.dɚ/ | n. | nhà cung cấp | Who is your internet provider? | Nhà cung cấp mạng của bạn là ai? | 🌐
+audition | /ɑːˈdɪʃ.ən/ | n. | buổi thử giọng, thử vai | She has an audition for the musical. | Cô ấy có buổi thử vai cho vở nhạc kịch. | 🎭
+@lesson At work | Tại nơi làm việc
+teamwork | /ˈtiːm.wɝːk/ | n. | làm việc nhóm | Good teamwork helped us win. | Làm việc nhóm tốt giúp chúng tôi thắng. | 🤝
+networking | /ˈnet.wɝː.kɪŋ/ | n. | việc mở rộng quan hệ | Networking helps you find a job. | Mở rộng quan hệ giúp bạn tìm việc. | 🕸️
+vacancy | /ˈveɪ.kən.si/ | n. | vị trí còn trống; phòng trống | There is a vacancy for a cook. | Có một vị trí trống cho đầu bếp. | 📢
+perk | /pɝːk/ | n. | đặc quyền, phúc lợi thêm | Free lunch is one of the perks of the job. | Bữa trưa miễn phí là một phúc lợi của công việc. | 🎁
+prestige | /presˈtiːʒ/ | n. | uy tín | The job has a lot of prestige. | Công việc này có nhiều uy tín. | 🏅
+premises | /ˈprem.ɪ.sɪz/ | n. | cơ sở, khuôn viên | Smoking is not allowed on the premises. | Không được hút thuốc trong khuôn viên. | 🏢
+takeover | /ˈteɪkˌoʊ.vɚ/ | n. | sự tiếp quản, thâu tóm | The takeover cost millions. | Vụ thâu tóm tốn hàng triệu. | 🤝
+token | /ˈtoʊ.kən/ | n. | vật tượng trưng; phiếu | He gave her flowers as a token of thanks. | Anh tặng cô hoa để tỏ lòng cảm ơn. | 🎟️
+@lesson Problems at work | Vấn đề ở chỗ làm
+overworked | /ˌoʊ.vɚˈwɝːkt/ | adj. | làm việc quá sức | The nurses are tired and overworked. | Các y tá mệt mỏi và làm việc quá sức. | 😩
+underpaid | /ˌʌn.dɚˈpeɪd/ | adj. | bị trả lương thấp | Many teachers feel underpaid. | Nhiều giáo viên thấy mình bị trả lương thấp. | 💸
+unpaid | /ʌnˈpeɪd/ | adj. | không lương; chưa trả | She did an unpaid internship. | Cô ấy thực tập không lương. | 🆓
+unqualified | /ʌnˈkwɑː.lə.faɪd/ | adj. | không đủ trình độ | He is unqualified for the job. | Anh ta không đủ trình độ cho công việc. | 🚫
+unprofessional | /ˌʌn.prəˈfeʃ.ən.əl/ | adj. | thiếu chuyên nghiệp | It was unprofessional to arrive late. | Đến muộn là thiếu chuyên nghiệp. | 👎
+unproductive | /ˌʌn.prəˈdʌk.tɪv/ | adj. | không hiệu quả | The meeting was long and unproductive. | Cuộc họp dài và không hiệu quả. | 🐌
+inefficient | /ˌɪn.ɪˈfɪʃ.ənt/ | adj. | kém hiệu quả | The old system is inefficient. | Hệ thống cũ kém hiệu quả. | ⚙️
+redundancy | /rɪˈdʌn.dən.si/ | n. | sự cắt giảm nhân sự | Fifty workers face redundancy. | Năm mươi công nhân đối mặt nguy cơ bị cắt giảm. | 📦
+@lesson Money matters | Chuyện tiền bạc
+expenses | /ɪkˈspen.sɪz/ | n. | chi phí | The company pays my travel expenses. | Công ty trả chi phí đi lại cho tôi. | 🧾
+overdraft | /ˈoʊ.vɚ.dræft/ | n. | khoản thấu chi | He has a large overdraft at the bank. | Anh ấy có khoản thấu chi lớn ở ngân hàng. | 🏦
+overdrawn | /ˌoʊ.vɚˈdrɑːn/ | adj. | rút quá số dư | My account is overdrawn. | Tài khoản tôi bị rút quá số dư. | 💳
+payable | /ˈpeɪ.ə.bəl/ | adj. | phải trả | The bill is payable by Friday. | Hóa đơn phải trả trước thứ Sáu. | 📅
+bankrupt | /ˈbæŋ.krʌpt/ | adj. | phá sản | The company went bankrupt. | Công ty bị phá sản. | 📉
+liability | /ˌlaɪ.əˈbɪl.ə.t̬i/ | n. | trách nhiệm pháp lý; gánh nặng | The company accepted liability for the accident. | Công ty nhận trách nhiệm về vụ tai nạn. | ⚖️
+cutback | /ˈkʌt.bæk/ | n. | sự cắt giảm | There have been cutbacks in public spending. | Chi tiêu công đã bị cắt giảm. | ✂️
+bribe | /braɪb/ | n., v. | của hối lộ; hối lộ | He tried to bribe the police officer. | Hắn cố hối lộ viên cảnh sát. | 💰
+@lesson Rich and poor | Giàu và nghèo
+affluent | /ˈæf.lu.ənt/ | adj. | giàu có | They live in an affluent area. | Họ sống ở một khu giàu có. | 🏘️
+prosperous | /ˈprɑː.spɚ.əs/ | adj. | thịnh vượng | The town became prosperous. | Thị trấn trở nên thịnh vượng. | 📈
+deprived | /dɪˈpraɪvd/ | adj. | thiếu thốn | The charity helps deprived children. | Tổ chức từ thiện giúp trẻ em thiếu thốn. | 🥺
+disadvantaged | /ˌdɪs.ədˈvæn.t̬ɪdʒd/ | adj. | thiệt thòi | The school supports disadvantaged students. | Trường hỗ trợ học sinh có hoàn cảnh thiệt thòi. | 🤲
+unaffordable | /ˌʌn.əˈfɔːr.də.bəl/ | adj. | không thể chi trả | Houses in the city are unaffordable. | Nhà ở thành phố đắt không mua nổi. | 🏠
+luxurious | /lʌɡˈʒʊr.i.əs/ | adj. | sang trọng | They stayed in a luxurious hotel. | Họ ở trong một khách sạn sang trọng. | 🛎️
+mansion | /ˈmæn.ʃən/ | n. | dinh thự | The singer lives in a huge mansion. | Ca sĩ sống trong một dinh thự đồ sộ. | 🏰
+rip-off | /ˈrɪp.ɑːf/ | n. | sự chặt chém | Ten dollars for a coffee is a rip-off! | Mười đô một cốc cà phê là chặt chém! | 💸

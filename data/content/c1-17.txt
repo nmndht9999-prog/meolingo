@@ -1,0 +1,61 @@
+# MeoLingo – nội dung C1 bổ sung (tiếp) theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C1
+
+@topic c1-evp-study | Study & Communication | Học thuật & giao tiếp | 🎓 | E07A1F
+@lesson Academic life | Đời sống học thuật
+dissertation | /ˌdɪs.ɚˈteɪ.ʃən/ | n. | luận văn | She is writing her dissertation on climate change. | Cô ấy đang viết luận văn về biến đổi khí hậu. | 📑
+tertiary | /ˈtɝː.ʃi.er.i/ | adj. | (giáo dục) bậc đại học | Tertiary education is expensive in some countries. | Ở một số nước, học đại học rất đắt. | 🏫
+analytical | /ˌæn.əˈlɪt̬.ɪ.kəl/ | adj. | có tính phân tích | The job needs strong analytical skills. | Công việc cần kỹ năng phân tích tốt. | 📊
+exhaustive | /ɪɡˈzɑː.stɪv/ | adj. | toàn diện, thấu đáo | They carried out an exhaustive search. | Họ tiến hành tìm kiếm toàn diện. | 🔍
+overview | /ˈoʊ.vɚ.vjuː/ | n. | cái nhìn tổng quan | The first chapter gives an overview of the topic. | Chương đầu cho cái nhìn tổng quan về chủ đề. | 🗺️
+heading | /ˈhed.ɪŋ/ | n. | đề mục | Write a heading for each paragraph. | Viết đề mục cho mỗi đoạn. | 🔠
+gerund | /ˈdʒer.ənd/ | n. | danh động từ | "Swimming" is a gerund in "I like swimming". | "Swimming" là danh động từ trong "I like swimming". | 🏊
+clarification | /ˌkler.ə.fəˈkeɪ.ʃən/ | n. | sự làm rõ | I asked the teacher for clarification. | Tôi nhờ thầy giải thích rõ hơn. | 💡
+@lesson Language | Ngôn ngữ
+slang | /slæŋ/ | n. | tiếng lóng | Teenagers use a lot of slang. | Thanh thiếu niên dùng nhiều tiếng lóng. | 🛹
+jargon | /ˈdʒɑːr.ɡən/ | n. | biệt ngữ chuyên ngành | The report was full of technical jargon. | Bản báo cáo đầy thuật ngữ chuyên ngành. | 🧾
+subtitles | /ˈsʌbˌtaɪ.t̬əlz/ | n. | phụ đề | I watch English films with subtitles. | Tôi xem phim tiếng Anh có phụ đề. | 🎬
+readership | /ˈriː.dɚ.ʃɪp/ | n. | lượng độc giả | The magazine has a young readership. | Tạp chí có lượng độc giả trẻ. | 📰
+inaccuracy | /ɪnˈæk.jɚ.ə.si/ | n. | sự không chính xác | There is one inaccuracy in the article. | Bài báo có một chỗ không chính xác. | ⚠️
+confidential | /ˌkɑːn.fəˈden.ʃəl/ | adj. | bí mật | This information is confidential. | Thông tin này là bí mật. | 🔒
+impersonal | /ɪmˈpɝː.sən.əl/ | adj. | thiếu tình cảm, khách sáo | The hotel felt cold and impersonal. | Khách sạn có cảm giác lạnh lẽo, khách sáo. | 🏨
+mistaken | /mɪˈsteɪ.kən/ | adj. | sai lầm | You are mistaken – I didn't say that. | Bạn nhầm rồi – tôi không nói thế. | ❌
+@lesson Life and mind | Cuộc sống và tinh thần
+self-esteem | /ˌself.ɪˈstiːm/ | n. | lòng tự trọng, tự tôn | Praise can improve a child's self-esteem. | Lời khen có thể nâng cao lòng tự tin của trẻ. | 💪
+mentality | /menˈtæl.ə.t̬i/ | n. | lối suy nghĩ | We need to change our mentality about waste. | Chúng ta cần thay đổi lối nghĩ về rác thải. | 🧠
+solitude | /ˈsɑː.lə.tuːd/ | n. | sự cô tịch | He enjoys the solitude of the mountains. | Ông ấy thích sự cô tịch của núi rừng. | 🏔️
+greed | /ɡriːd/ | n. | lòng tham | Greed caused the bank to fail. | Lòng tham khiến ngân hàng sụp đổ. | 🤑
+purity | /ˈpjʊr.ə.t̬i/ | n. | sự tinh khiết | The water is famous for its purity. | Nguồn nước nổi tiếng vì độ tinh khiết. | 💧
+richness | /ˈrɪtʃ.nəs/ | n. | sự phong phú | I love the richness of Vietnamese culture. | Tôi yêu sự phong phú của văn hóa Việt. | 🎎
+therapeutic | /ˌθer.əˈpjuː.t̬ɪk/ | adj. | có tác dụng chữa lành | Gardening can be very therapeutic. | Làm vườn có thể giúp thư giãn chữa lành. | 🪴
+addictive | /əˈdɪk.tɪv/ | adj. | gây nghiện | This game is really addictive. | Trò chơi này thật sự gây nghiện. | 🎮
+@lesson Everyday matters | Chuyện thường ngày
+day-to-day | /ˌdeɪ.təˈdeɪ/ | adj. | hằng ngày | She runs the day-to-day business of the shop. | Cô ấy lo công việc hằng ngày của cửa hàng. | 📅
+daycare | /ˈdeɪ.ker/ | n. | nhà trẻ | Their son goes to daycare. | Con trai họ đi nhà trẻ. | 🧸
+distraction | /dɪˈstræk.ʃən/ | n. | sự xao nhãng | Phones are a big distraction in class. | Điện thoại gây xao nhãng lớn trong lớp. | 📱
+inconvenience | /ˌɪn.kənˈviː.ni.əns/ | n. | sự bất tiện | We apologise for any inconvenience. | Chúng tôi xin lỗi vì sự bất tiện. | 🙏
+precaution | /prɪˈkɑː.ʃən/ | n. | biện pháp phòng ngừa | Take precautions against the sun. | Hãy phòng tránh nắng. | 🧴
+applause | /əˈplɑːz/ | n. | tràng vỗ tay | The singer got loud applause. | Ca sĩ nhận được tràng pháo tay lớn. | 👏
+speciality | /ˌspeʃ.iˈæl.ə.t̬i/ | n. | đặc sản; chuyên môn | Pho is a speciality of Hanoi. | Phở là đặc sản của Hà Nội. | 🍜
+suitability | /ˌsuː.t̬əˈbɪl.ə.t̬i/ | n. | sự phù hợp | We checked her suitability for the job. | Chúng tôi xem cô ấy có phù hợp công việc không. | ✅
+@lesson Change and difference | Thay đổi và khác biệt
+alteration | /ˌɑːl.t̬əˈreɪ.ʃən/ | n. | sự thay đổi, sửa đổi | We made some alterations to the plan. | Chúng tôi sửa đổi kế hoạch đôi chút. | ✏️
+progression | /prəˈɡreʃ.ən/ | n. | sự tiến triển | The job offers good career progression. | Công việc có cơ hội thăng tiến tốt. | 📈
+displacement | /dɪˈspleɪs.mənt/ | n. | sự di dời | The war caused the displacement of thousands. | Chiến tranh khiến hàng nghìn người phải di dời. | 🧳
+changeable | /ˈtʃeɪn.dʒə.bəl/ | adj. | hay thay đổi | The weather is very changeable in spring. | Thời tiết mùa xuân rất thất thường. | 🌦️
+continual | /kənˈtɪn.ju.əl/ | adj. | liên tục, lặp lại | I'm tired of the continual noise. | Tôi mệt vì tiếng ồn liên miên. | 🔊
+simultaneous | /ˌsaɪ.məlˈteɪ.ni.əs/ | adj. | đồng thời | There were two simultaneous explosions. | Có hai vụ nổ đồng thời. | 💥
+alternate | /ˈɑːl.tɚ.nət/ | adj. | xen kẽ, cách | We meet on alternate Mondays. | Chúng tôi gặp nhau cách một thứ Hai. | 🔁
+upward | /ˈʌp.wɚd/ | adj., adv. | đi lên | There is an upward trend in prices. | Giá có xu hướng đi lên. | ⬆️
+@lesson Unusual | Khác thường
+downward | /ˈdaʊn.wɚd/ | adj., adv. | đi xuống | The road has a downward slope. | Con đường dốc xuống. | ⬇️
+uncommon | /ʌnˈkɑː.mən/ | adj. | không phổ biến | It's not uncommon to see snakes here. | Gặp rắn ở đây không hiếm. | 🐍
+unconventional | /ˌʌn.kənˈven.ʃən.əl/ | adj. | khác thường | She has an unconventional way of teaching. | Cô ấy có cách dạy khác thường. | 🎨
+unrelated | /ˌʌn.rɪˈleɪ.t̬ɪd/ | adj. | không liên quan | The two events are unrelated. | Hai sự kiện không liên quan nhau. | 🔀
+unsolved | /ʌnˈsɑːlvd/ | adj. | chưa được giải quyết | The murder is still unsolved. | Vụ án mạng vẫn chưa được phá. | 🕵️
+unnoticed | /ʌnˈnoʊ.t̬ɪst/ | adj. | không bị chú ý | She slipped out unnoticed. | Cô ấy lẻn ra ngoài mà không ai để ý. | 🫥
+noticeable | /ˈnoʊ.t̬ɪ.sə.bəl/ | adj. | dễ nhận thấy | There is a noticeable improvement in his work. | Công việc của anh ấy tiến bộ rõ rệt. | 👀
+accepted | /əkˈsep.tɪd/ | adj. | được chấp nhận rộng rãi | It is an accepted fact that smoking is harmful. | Hút thuốc có hại là điều được công nhận. | ✔️
+dumb | /dʌm/ | adj. | ngốc; câm lặng | That was a dumb mistake. | Đó là một lỗi ngớ ngẩn. | 🤦
