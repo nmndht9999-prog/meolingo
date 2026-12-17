@@ -1,0 +1,146 @@
+# MeoLingo – nội dung từ vựng C2 (đợt 4: xã hội, luật pháp, kinh tế)
+# Nguồn danh sách từ: Cambridge English Vocabulary Profile (englishprofile.org), cấp C2, chưa dạy ở A1–C1.
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C2
+
+@topic c2-society | Society & Politics | Xã hội & chính trị | 🏛️ | C2185B
+@lesson Government | Chính quyền
+bureaucracy | /bjʊˈrɑː.krə.si/ | n. | bộ máy quan liêu | There is too much bureaucracy in starting a business. | Mở doanh nghiệp vướng quá nhiều thủ tục quan liêu. | 📑
+chancellor | /ˈtʃæn.səl.ɚ/ | n. | thủ tướng (Đức); bộ trưởng tài chính (Anh) | The chancellor announced new taxes. | Bộ trưởng tài chính công bố thuế mới. | 🏛️
+totalitarian | /toʊˌtæl.əˈter.i.ən/ | adj. | toàn trị | The novel describes life in a totalitarian state. | Cuốn tiểu thuyết miêu tả cuộc sống ở một nhà nước toàn trị. | 🚫
+socialism | /ˈsoʊ.ʃəl.ɪ.zəm/ | n. | chủ nghĩa xã hội | They studied the history of socialism. | Họ học lịch sử chủ nghĩa xã hội. | 📕
+right-wing | /ˌraɪtˈwɪŋ/ | adj. | cánh hữu | The right-wing party won more seats. | Đảng cánh hữu giành thêm ghế. | ➡️
+voter | /ˈvoʊ.t̬ɚ/ | n. | cử tri | Young voters care about the environment. | Cử tri trẻ quan tâm đến môi trường. | 🗳️
+unanimous | /juːˈnæn.ə.məs/ | adj. | nhất trí | The decision was unanimous. | Quyết định được nhất trí hoàn toàn. | 🙋
+unanimously | /juːˈnæn.ə.məs.li/ | adv. | một cách nhất trí | The committee voted unanimously for the plan. | Ủy ban nhất trí bỏ phiếu thông qua kế hoạch. | ✅
+@lesson Conflict and peace | Xung đột và hòa bình
+diplomacy | /dɪˈploʊ.mə.si/ | n. | ngoại giao; sự khéo léo | The crisis was solved by careful diplomacy. | Khủng hoảng được giải quyết bằng ngoại giao khéo léo. | 🤝
+diplomatically | /ˌdɪp.ləˈmæt̬.ɪ.kəl.i/ | adv. | khéo léo, ngoại giao | She answered the question diplomatically. | Cô ấy trả lời câu hỏi một cách khéo léo. | 🕊️
+allied | /ˈæl.aɪd/ | adj. | đồng minh; liên quan | Allied forces landed on the beach. | Quân đồng minh đổ bộ lên bãi biển. | 🪖
+pact | /pækt/ | n. | hiệp ước, giao ước | The two countries signed a peace pact. | Hai nước ký hiệp ước hòa bình. | 📜
+troops | /truːps/ | n. | quân lính | Troops were sent to help after the earthquake. | Quân đội được cử đến giúp sau động đất. | 🎖️
+naval | /ˈneɪ.vəl/ | adj. | thuộc hải quân | The city has a large naval base. | Thành phố có một căn cứ hải quân lớn. | ⚓
+bomber | /ˈbɑː.mɚ/ | n. | máy bay ném bom; kẻ đánh bom | The museum has an old bomber from the war. | Bảo tàng có một máy bay ném bom cũ từ thời chiến. | ✈️
+territorial | /ˌter.əˈtɔːr.i.əl/ | adj. | thuộc lãnh thổ | The two nations have a territorial dispute. | Hai quốc gia có tranh chấp lãnh thổ. | 🗺️
+@lesson Unrest | Bất ổn
+unrest | /ʌnˈrest/ | n. | tình trạng bất ổn | There was political unrest after the election. | Có bất ổn chính trị sau bầu cử. | 🔥
+revolt | /rɪˈvoʊlt/ | v. | nổi dậy | The people revolted against the cruel king. | Người dân nổi dậy chống lại ông vua tàn bạo. | ✊
+crackdown | /ˈkræk.daʊn/ | n. | đợt trấn áp | The police announced a crackdown on drink-driving. | Cảnh sát công bố đợt trấn áp lái xe say rượu. | 🚓
+hostility | /hɑːˈstɪl.ə.t̬i/ | n. | sự thù địch | There was open hostility between the two groups. | Hai nhóm thù địch nhau ra mặt. | ⚡
+rivalry | /ˈraɪ.vəl.ri/ | n. | sự kình địch | There is a long rivalry between the two clubs. | Hai câu lạc bộ kình địch nhau từ lâu. | 🆚
+fanatic | /fəˈnæt̬.ɪk/ | n. | người cuồng nhiệt; kẻ cuồng tín | He is a football fanatic. | Anh ấy là người cuồng bóng đá. | ⚽
+intolerance | /ɪnˈtɑː.lɚ.əns/ | n. | sự cố chấp; không dung nạp | We must fight racial intolerance. | Chúng ta phải chống sự kỳ thị chủng tộc. | 🚷
+xenophobia | /ˌzen.əˈfoʊ.bi.ə/ | n. | sự bài ngoại | The report warns of rising xenophobia. | Báo cáo cảnh báo tình trạng bài ngoại gia tăng. | 🌍
+@lesson Fair society | Xã hội công bằng
+homelessness | /ˈhoʊm.ləs.nəs/ | n. | tình trạng vô gia cư | The charity works to end homelessness. | Tổ chức từ thiện hoạt động để chấm dứt nạn vô gia cư. | 🏚️
+deprivation | /ˌdep.rəˈveɪ.ʃən/ | n. | sự thiếu thốn | Many children live in deprivation. | Nhiều trẻ em sống trong thiếu thốn. | 🥀
+privileged | /ˈprɪv.əl.ɪdʒd/ | adj. | có đặc quyền; may mắn | I feel privileged to work with such people. | Tôi thấy may mắn khi được làm việc với những người như vậy. | 🎫
+illiterate | /ɪˈlɪt̬.ɚ.ət/ | adj. | mù chữ | Her grandmother was illiterate but very wise. | Bà cô ấy mù chữ nhưng rất thông thái. | 📖
+literate | /ˈlɪt̬.ɚ.ət/ | adj. | biết chữ; thành thạo | Most young people are computer literate. | Phần lớn người trẻ thành thạo máy tính. | 💻
+intolerant | /ɪnˈtɑː.lɚ.ənt/ | adj. | không khoan dung; không dung nạp | He is intolerant of other people's opinions. | Anh ta không chấp nhận ý kiến người khác. | 🙅
+underdeveloped | /ˌʌn.dɚ.dɪˈvel.əpt/ | adj. | kém phát triển | The region is still underdeveloped. | Vùng này vẫn kém phát triển. | 🛖
+undeveloped | /ˌʌn.dɪˈvel.əpt/ | adj. | chưa khai phá | The coast is wild and undeveloped. | Bờ biển còn hoang sơ, chưa khai phá. | 🏝️
+@lesson People and tradition | Con người và truyền thống
+descendant | /dɪˈsen.dənt/ | n. | con cháu, hậu duệ | She is a descendant of a famous poet. | Cô ấy là hậu duệ của một nhà thơ nổi tiếng. | 🌳
+commemorate | /kəˈmem.ə.reɪt/ | v. | tưởng niệm, kỷ niệm | A statue was built to commemorate the victory. | Một bức tượng được dựng để kỷ niệm chiến thắng. | 🗿
+millennium | /mɪˈlen.i.əm/ | n. | thiên niên kỷ | People celebrated the new millennium in 2000. | Mọi người đón thiên niên kỷ mới năm 2000. | 🎆
+orthodox | /ˈɔːr.θə.dɑːks/ | adj. | chính thống; thông thường | He uses unusual methods rather than orthodox ones. | Anh ấy dùng cách khác thường chứ không theo lối thông thường. | 📏
+continental | /ˌkɑːn.t̬əˈnen.t̬əl/ | adj. | thuộc lục địa | We had a continental breakfast of bread and coffee. | Chúng tôi ăn sáng kiểu lục địa với bánh mì và cà phê. | 🥐
+idol | /ˈaɪ.dəl/ | n. | thần tượng | The singer is an idol for many teenagers. | Ca sĩ là thần tượng của nhiều thiếu niên. | 🎤
+stardom | /ˈstɑːr.dəm/ | n. | sự nổi tiếng như ngôi sao | She rose to stardom after her first film. | Cô ấy trở thành ngôi sao sau bộ phim đầu tiên. | ⭐
+morale | /məˈræl/ | n. | tinh thần (tập thể) | The win was good for team morale. | Chiến thắng tốt cho tinh thần cả đội. | 📈
+
+@topic c2-crime-law | Crime & Law | Tội phạm & luật pháp | ⚖️ | C2185B
+@lesson Dishonest crimes | Tội lừa đảo
+blackmail | /ˈblæk.meɪl/ | n., v. | sự tống tiền; tống tiền | He was arrested for blackmail. | Anh ta bị bắt vì tống tiền. | 📩
+bribery | /ˈbraɪ.bɚ.i/ | n. | sự hối lộ | The official was found guilty of bribery. | Viên chức bị kết tội nhận hối lộ. | 💰
+forgery | /ˈfɔːr.dʒɚ.i/ | n. | sự giả mạo; đồ giả | The painting turned out to be a forgery. | Bức tranh hóa ra là đồ giả. | 🖼️
+fraudulent | /ˈfrɑː.dʒə.lənt/ | adj. | gian lận | The bank stopped several fraudulent payments. | Ngân hàng chặn mấy khoản thanh toán gian lận. | 💳
+deception | /dɪˈsep.ʃən/ | n. | sự lừa dối | He got the money by deception. | Anh ta lấy được tiền bằng cách lừa dối. | 🎭
+deceptive | /dɪˈsep.tɪv/ | adj. | dễ gây hiểu lầm | Appearances can be deceptive. | Vẻ bề ngoài có thể đánh lừa. | 🪤
+disguise | /dɪsˈɡaɪz/ | v. | cải trang; che giấu | He disguised himself as a waiter. | Anh ta cải trang thành bồi bàn. | 🥸
+unethical | /ʌnˈeθ.ɪ.kəl/ | adj. | trái đạo đức | Testing on animals is unethical, many people say. | Nhiều người cho rằng thử nghiệm trên động vật là trái đạo đức. | 🐒
+@lesson Harm and damage | Gây hại và phá hoại
+vandalism | /ˈvæn.dəl.ɪ.zəm/ | n. | hành vi phá hoại | The bus shelter was damaged by vandalism. | Nhà chờ xe buýt bị phá hoại. | 🧯
+abusive | /əˈbjuː.sɪv/ | adj. | lăng mạ; ngược đãi | He sent her abusive messages. | Hắn gửi cho cô ấy những tin nhắn lăng mạ. | 📵
+provocation | /ˌprɑː.vəˈkeɪ.ʃən/ | n. | sự khiêu khích | He reacted angrily to the slightest provocation. | Anh ta nổi giận chỉ vì chút khiêu khích nhỏ. | 🧨
+slaughter | /ˈslɑː.t̬ɚ/ | n. | sự tàn sát; giết mổ | The war led to the slaughter of many civilians. | Chiến tranh dẫn đến việc tàn sát nhiều thường dân. | 🩸
+wreck | /rek/ | n., v. | xác tàu; phá hỏng | The storm wrecked our garden. | Cơn bão phá tan khu vườn của chúng tôi. | 🚢
+wreckage | /ˈrek.ɪdʒ/ | n. | đống đổ nát | Rescuers searched the wreckage for survivors. | Đội cứu hộ tìm người sống sót trong đống đổ nát. | 🏗️
+negligence | /ˈneɡ.lɪ.dʒəns/ | n. | sự cẩu thả, tắc trách | The accident was caused by negligence. | Tai nạn do sự tắc trách gây ra. | ⚠️
+negligent | /ˈneɡ.lɪ.dʒənt/ | adj. | cẩu thả, tắc trách | The doctor was found negligent. | Bác sĩ bị kết luận là tắc trách. | 📋
+@lesson Stopping crime | Ngăn chặn tội phạm
+deterrent | /dɪˈtɝː.ənt/ | n. | biện pháp răn đe | Cameras act as a deterrent to thieves. | Camera có tác dụng răn đe kẻ trộm. | 📷
+preventive | /prɪˈven.t̬ɪv/ | adj. | phòng ngừa | Preventive measures can stop the disease spreading. | Biện pháp phòng ngừa có thể ngăn bệnh lây lan. | 🛡️
+curb | /kɝːb/ | v. | kiềm chế, hạn chế | The government wants to curb spending. | Chính phủ muốn hạn chế chi tiêu. | ✋
+eradicate | /ɪˈræd.ə.keɪt/ | v. | xóa bỏ, diệt trừ | The vaccine helped eradicate the disease. | Vắc-xin giúp xóa sổ căn bệnh. | 💉
+elimination | /iˌlɪm.əˈneɪ.ʃən/ | n. | sự loại bỏ | The goal is the elimination of poverty. | Mục tiêu là xóa bỏ đói nghèo. | ❌
+disqualify | /dɪˈskwɑː.lə.faɪ/ | v. | truất quyền | The judges will disqualify any runner who starts early. | Ban giám khảo sẽ loại bất kỳ vận động viên nào xuất phát sớm. | 🚩
+restrictive | /rɪˈstrɪk.tɪv/ | adj. | hạn chế, gò bó | The rules are too restrictive. | Quy định quá gò bó. | ⛓️
+shield | /ʃiːld/ | n. | cái khiên; tấm chắn | The police held up their shields. | Cảnh sát giơ khiên lên. | 🛡️
+@lesson In court | Tại tòa
+whereabouts | /ˈwer.ə.baʊts/ | adv. | ở đâu (hỏi vị trí) | Whereabouts in the city do you live? | Bạn sống ở khu nào trong thành phố? | 📍
+knowingly | /ˈnoʊ.ɪŋ.li/ | adv. | cố ý | He knowingly broke the law. | Anh ta cố ý phạm luật. | 🧠
+justifiable | /ˌdʒʌs.təˈfaɪ.ə.bəl/ | adj. | có thể biện minh | Her anger was completely justifiable. | Cơn giận của cô ấy hoàn toàn chính đáng. | ⚖️
+judgment | /ˈdʒʌdʒ.mənt/ | n. | phán quyết; óc phán đoán | I trust your judgment. | Tôi tin óc phán đoán của bạn. | 👨‍⚖️
+plight | /plaɪt/ | n. | cảnh ngộ khó khăn | The film shows the plight of refugees. | Bộ phim cho thấy cảnh ngộ của người tị nạn. | 🧳
+ordeal | /ɔːrˈdiːl/ | n. | thử thách gian khổ | The hostages described their terrible ordeal. | Các con tin kể về thử thách khủng khiếp của họ. | ⛈️
+sufferer | /ˈsʌf.ɚ.ɚ/ | n. | người mắc bệnh, người chịu đựng | The new drug helps asthma sufferers. | Thuốc mới giúp người bị hen suyễn. | 🫁
+mishap | /ˈmɪs.hæp/ | n. | rủi ro nhỏ | The trip ended without any mishap. | Chuyến đi kết thúc mà không gặp rủi ro gì. | 🩹
+@lesson Rules and limits | Quy tắc và giới hạn
+obligatory | /əˈblɪɡ.ə.tɔːr.i/ | adj. | bắt buộc | Wearing a seat belt is obligatory. | Thắt dây an toàn là bắt buộc. | 💺
+imperative | /ɪmˈper.ə.t̬ɪv/ | adj. | cấp thiết | It is imperative that we act now. | Chúng ta cần hành động ngay, việc này cấp thiết. | ⏰
+undue | /ʌnˈduː/ | adj. | quá mức | Don't put undue pressure on yourself. | Đừng tạo áp lực quá mức cho bản thân. | 🎈
+needless | /ˈniːd.ləs/ | adj. | không cần thiết | Needless to say, we were very late. | Khỏi phải nói, chúng tôi đến rất muộn. | 🤷
+unwise | /ʌnˈwaɪz/ | adj. | thiếu khôn ngoan | It would be unwise to drive in this snow. | Lái xe trong tuyết thế này là không khôn ngoan. | ❄️
+undesirable | /ˌʌn.dɪˈzaɪ.rə.bəl/ | adj. | không mong muốn | The drug has some undesirable side effects. | Thuốc có một số tác dụng phụ không mong muốn. | 💊
+unfavourable | /ʌnˈfeɪ.vɚ.ə.bəl/ | adj. | bất lợi | Unfavourable weather delayed the launch. | Thời tiết bất lợi làm hoãn vụ phóng. | 🌧️
+unsustainable | /ˌʌn.səˈsteɪ.nə.bəl/ | adj. | không bền vững | The current use of water is unsustainable. | Cách dùng nước hiện nay không bền vững. | 🚱
+
+@topic c2-money-work | Money & Business | Tiền bạc & kinh doanh | 💼 | C2185B
+@lesson Making money | Kiếm tiền
+lucrative | /ˈluː.krə.t̬ɪv/ | adj. | sinh lời, béo bở | He found a lucrative job in banking. | Anh ấy tìm được việc béo bở ở ngân hàng. | 💵
+monetary | /ˈmɑː.nə.ter.i/ | adj. | thuộc tiền tệ | The bank controls monetary policy. | Ngân hàng điều hành chính sách tiền tệ. | 🏦
+riches | /ˈrɪtʃ.ɪz/ | n. | sự giàu có | He went to the city in search of riches. | Anh ta lên thành phố tìm sự giàu sang. | 💎
+prosper | /ˈprɑː.spɚ/ | v. | thịnh vượng | The town prospered thanks to tourism. | Thị trấn thịnh vượng nhờ du lịch. | 📈
+gamble | /ˈɡæm.bəl/ | n., v. | canh bạc; đánh bạc | Starting a business is always a gamble. | Khởi nghiệp luôn là một canh bạc. | 🎲
+squander | /ˈskwɑːn.dɚ/ | v. | phung phí | He squandered all his savings on cars. | Anh ta phung phí hết tiền tiết kiệm vào xe hơi. | 💸
+outgoings | /ˈaʊtˌɡoʊ.ɪŋz/ | n. | các khoản chi | Our outgoings are higher than our income. | Chi tiêu của chúng tôi cao hơn thu nhập. | 📤
+upkeep | /ˈʌp.kiːp/ | n. | chi phí bảo dưỡng | The upkeep of a big house is expensive. | Chi phí bảo dưỡng một ngôi nhà lớn rất đắt. | 🏡
+@lesson Buying and selling | Mua và bán
+retailer | /ˈriː.teɪ.lɚ/ | n. | nhà bán lẻ | The retailer opened ten new shops. | Nhà bán lẻ mở thêm mười cửa hàng. | 🏬
+trader | /ˈtreɪ.dɚ/ | n. | thương nhân | Market traders start work very early. | Tiểu thương ở chợ bắt đầu làm việc từ rất sớm. | 🧺
+developer | /dɪˈvel.ə.pɚ/ | n. | nhà phát triển; chủ đầu tư | A developer plans to build flats here. | Một chủ đầu tư định xây chung cư ở đây. | 🏗️
+novelty | /ˈnɑː.vəl.t̬i/ | n. | sự mới lạ; đồ chơi lạ | Video calls were once a novelty. | Gọi video từng là điều mới lạ. | 🎁
+redistribute | /ˌriː.dɪˈstrɪb.juːt/ | v. | phân phối lại | Taxes help redistribute wealth. | Thuế giúp phân phối lại của cải. | 🔄
+restructure | /ˌriːˈstrʌk.tʃɚ/ | v. | tái cơ cấu | The company plans to restructure next year. | Công ty định tái cơ cấu vào năm sau. | 🧩
+retention | /rɪˈten.ʃən/ | n. | sự giữ lại | Good pay helps staff retention. | Lương tốt giúp giữ chân nhân viên. | 🧲
+renewal | /rɪˈnuː.əl/ | n. | sự gia hạn; đổi mới | My passport is due for renewal. | Hộ chiếu của tôi sắp phải gia hạn. | 🛂
+@lesson Projects and plans | Dự án và kế hoạch
+undertaking | /ˈʌn.dɚ.teɪ.kɪŋ/ | n. | công việc lớn, nhiệm vụ | Building the bridge was a huge undertaking. | Xây cây cầu là một công trình đồ sộ. | 🌉
+underway | /ˌʌn.dɚˈweɪ/ | adj. | đang diễn ra | Work on the new station is now underway. | Việc xây ga mới đang được tiến hành. | 🚧
+readiness | /ˈred.i.nəs/ | n. | sự sẵn sàng | The army is in a state of readiness. | Quân đội ở trạng thái sẵn sàng. | 🚦
+readjust | /ˌriː.əˈdʒʌst/ | v. | điều chỉnh lại | It took time to readjust to life at home. | Phải mất thời gian để thích nghi lại với cuộc sống ở nhà. | 🔧
+strategically | /strəˈtiː.dʒɪ.kəl.i/ | adv. | về mặt chiến lược | The shop is strategically placed near the station. | Cửa hàng được đặt ở vị trí chiến lược gần nhà ga. | ♟️
+systematically | /ˌsɪs.təˈmæt̬.ɪ.kəl.i/ | adv. | có hệ thống | We checked every room systematically. | Chúng tôi kiểm tra từng phòng một cách có hệ thống. | 🗂️
+supplementary | /ˌsʌp.ləˈmen.t̬ɚ.i/ | adj. | bổ sung | The book comes with supplementary exercises. | Cuốn sách kèm bài tập bổ sung. | ➕
+technically | /ˈtek.nɪ.kəl.i/ | adv. | về kỹ thuật; nói đúng ra | Technically, the shop is closed, but come in. | Nói đúng ra cửa hàng đã đóng, nhưng cứ vào đi. | ⚙️
+@lesson Work and study | Công việc và học tập
+vocation | /voʊˈkeɪ.ʃən/ | n. | thiên hướng, nghề tâm huyết | Teaching is her true vocation. | Dạy học là thiên hướng thật sự của cô ấy. | 🍎
+vocational | /voʊˈkeɪ.ʃən.əl/ | adj. | thuộc dạy nghề | He did a vocational course in cooking. | Anh ấy học một khóa dạy nghề nấu ăn. | 👨‍🍳
+schooling | /ˈskuː.lɪŋ/ | n. | việc học ở trường | She had only six years of schooling. | Bà ấy chỉ đi học được sáu năm. | 🏫
+syllabus | /ˈsɪl.ə.bəs/ | n. | đề cương môn học | Grammar is part of the syllabus. | Ngữ pháp nằm trong đề cương môn học. | 📋
+striker | /ˈstraɪ.kɚ/ | n. | tiền đạo; người đình công | The striker scored two goals. | Tiền đạo ghi hai bàn. | ⚽
+talks | /tɑːks/ | n. | cuộc đàm phán | Peace talks will begin next week. | Đàm phán hòa bình sẽ bắt đầu tuần tới. | 🗨️
+excel | /ɪkˈsel/ | v. | xuất sắc, giỏi | She excels at mathematics. | Cô ấy giỏi toán xuất sắc. | 🏅
+feat | /fiːt/ | n. | kỳ công | Climbing Everest is an amazing feat. | Leo Everest là một kỳ công đáng kinh ngạc. | 🏔️
+@lesson Leisure and free time | Giải trí
+pastime | /ˈpæs.taɪm/ | n. | trò tiêu khiển | Fishing is his favourite pastime. | Câu cá là thú tiêu khiển anh ấy thích nhất. | 🎣
+recreational | /ˌrek.riˈeɪ.ʃən.əl/ | adj. | thuộc giải trí | The park has recreational areas for families. | Công viên có khu vui chơi cho gia đình. | 🎡
+unwind | /ʌnˈwaɪnd/ | v. | thư giãn | I like to unwind with a book after work. | Tôi thích thư giãn với một cuốn sách sau giờ làm. | 📚
+trilogy | /ˈtrɪl.ə.dʒi/ | n. | bộ ba (sách, phim) | I've read the whole trilogy twice. | Tôi đã đọc cả bộ ba hai lần. | 📚
+protagonist | /proʊˈtæɡ.ən.ɪst/ | n. | nhân vật chính | The protagonist of the novel is a young detective. | Nhân vật chính của tiểu thuyết là một thám tử trẻ. | 🕵️
+narrator | /ˈner.eɪ.t̬ɚ/ | n. | người kể chuyện | The narrator tells the story from a child's view. | Người kể chuyện kể theo góc nhìn của một đứa trẻ. | 🎙️
+flashback | /ˈflæʃ.bæk/ | n. | cảnh hồi tưởng | The film opens with a flashback. | Bộ phim mở đầu bằng một cảnh hồi tưởng. | 🎬
+masterpiece | /ˈmæs.tɚ.piːs/ | n. | kiệt tác | The Mona Lisa is a masterpiece. | Mona Lisa là một kiệt tác. | 🖼️

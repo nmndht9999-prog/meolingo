@@ -1,0 +1,146 @@
+# MeoLingo – nội dung từ vựng C2 (đợt 6: miêu tả, nơi chốn, đồ vật, thay đổi)
+# Nguồn danh sách từ: Cambridge English Vocabulary Profile (englishprofile.org), cấp C2, chưa dạy ở A1–C1.
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C2
+
+@topic c2-describing | Describing Quality | Miêu tả chất lượng | ✨ | C2185B
+@lesson Excellent | Xuất sắc
+exquisite | /ɪkˈskwɪz.ɪt/ | adj. | tinh tế, tuyệt đẹp | The dress has exquisite details. | Chiếc váy có những chi tiết tinh tế. | 👗
+flawless | /ˈflɑː.ləs/ | adj. | hoàn hảo, không tì vết | She speaks flawless English. | Cô ấy nói tiếng Anh hoàn hảo. | 💎
+faultless | /ˈfɑːlt.ləs/ | adj. | không chê vào đâu được | His performance was faultless. | Màn trình diễn của anh ấy không chê vào đâu được. | 🏅
+phenomenal | /fəˈnɑː.mə.nəl/ | adj. | phi thường | The band has had phenomenal success. | Ban nhạc thành công phi thường. | 🚀
+sensational | /senˈseɪ.ʃən.əl/ | adj. | gây chấn động; tuyệt vời | The team scored a sensational goal. | Đội ghi một bàn thắng tuyệt đẹp. | ⚽
+eminent | /ˈem.ə.nənt/ | adj. | lỗi lạc, nổi tiếng | An eminent scientist gave the talk. | Một nhà khoa học lỗi lạc trình bày bài nói. | 👩‍🔬
+foremost | /ˈfɔːr.moʊst/ | adj. | hàng đầu | He is the world's foremost expert on whales. | Ông ấy là chuyên gia hàng đầu thế giới về cá voi. | 🐋
+formidable | /fɔːrˈmɪd.ə.bəl/ | adj. | đáng gờm | The champion is a formidable opponent. | Nhà vô địch là một đối thủ đáng gờm. | 🥋
+@lesson Poor and weak | Kém và yếu
+mediocre | /ˌmiː.diˈoʊ.kɚ/ | adj. | xoàng, tầm thường | The food was mediocre and expensive. | Đồ ăn xoàng mà lại đắt. | 😐
+mediocrity | /ˌmiː.diˈɑː.krə.t̬i/ | n. | sự tầm thường | The team must escape from mediocrity. | Đội phải thoát khỏi sự tầm thường. | 📊
+pathetic | /pəˈθet̬.ɪk/ | adj. | thảm hại | That was a pathetic excuse. | Đó là một lời bào chữa thảm hại. | 🙄
+pitiful | /ˈpɪt̬.ɪ.fəl/ | adj. | đáng thương; ít ỏi | The dog was in a pitiful state. | Con chó ở trong tình trạng đáng thương. | 🐕
+feeble | /ˈfiː.bəl/ | adj. | yếu ớt | He made a feeble attempt to smile. | Anh ấy gượng cười một cách yếu ớt. | 🥀
+worthless | /ˈwɝːθ.ləs/ | adj. | vô giá trị | The old coins turned out to be worthless. | Những đồng xu cổ hóa ra vô giá trị. | 🪙
+petty | /ˈpet̬.i/ | adj. | nhỏ nhặt; nhỏ nhen | Let's not argue about petty things. | Đừng cãi nhau vì chuyện vặt. | 🐜
+defective | /dɪˈfek.tɪv/ | adj. | bị lỗi | The shop replaced the defective phone. | Cửa hàng đổi chiếc điện thoại bị lỗi. | 📱
+@lesson Style and taste | Phong cách và gu
+posh | /pɑːʃ/ | adj. | sang trọng | We had dinner in a posh restaurant. | Chúng tôi ăn tối ở một nhà hàng sang trọng. | 🍾
+lavish | /ˈlæv.ɪʃ/ | adj. | xa hoa | They held a lavish wedding. | Họ tổ chức đám cưới xa hoa. | 💒
+extravagant | /ɪkˈstræv.ə.ɡənt/ | adj. | phung phí; quá đáng | It was extravagant to buy a second car. | Mua thêm chiếc xe thứ hai là phung phí. | 💸
+refined | /rɪˈfaɪnd/ | adj. | tinh tế; tinh chế | She has refined taste in music. | Cô ấy có gu âm nhạc tinh tế. | 🎻
+tasteful | /ˈteɪst.fəl/ | adj. | trang nhã | The room was decorated in a tasteful way. | Căn phòng được trang trí trang nhã. | 🛋️
+quaint | /kweɪnt/ | adj. | cổ kính, xinh xắn | We stayed in a quaint little village. | Chúng tôi ở trong một ngôi làng nhỏ cổ kính. | 🏘️
+shabby | /ˈʃæb.i/ | adj. | tồi tàn, sờn cũ | He wore a shabby old coat. | Ông ấy mặc chiếc áo khoác cũ sờn. | 🧥
+dated | /ˈdeɪ.t̬ɪd/ | adj. | lỗi thời | The kitchen looks a bit dated now. | Căn bếp giờ trông hơi lỗi thời. | 📼
+@lesson Strong and lasting | Mạnh và lâu bền
+mighty | /ˈmaɪ.t̬i/ | adj. | hùng mạnh | The mighty river flows to the sea. | Dòng sông hùng vĩ chảy ra biển. | 🌊
+versatile | /ˈvɝː.sə.t̬əl/ | adj. | đa năng | Eggs are a very versatile food. | Trứng là thực phẩm rất đa năng. | 🥚
+long-lasting | /ˌlɑːŋˈlæs.tɪŋ/ | adj. | lâu dài, bền | The trip had a long-lasting effect on me. | Chuyến đi để lại ảnh hưởng lâu dài với tôi. | ⏳
+long-running | /ˌlɑːŋˈrʌn.ɪŋ/ | adj. | kéo dài, diễn ra lâu | It is the longest-running show on TV, a long-running favourite. | Đó là chương trình truyền hình lâu đời, một món ưa thích kéo dài nhiều năm. | 📺
+immortal | /ɪˈmɔːr.t̬əl/ | adj. | bất tử | In the story, the gods are immortal. | Trong truyện, các vị thần là bất tử. | ♾️
+irreversible | /ˌɪr.ɪˈvɝː.sə.bəl/ | adj. | không thể đảo ngược | The damage to the forest is irreversible. | Thiệt hại với khu rừng là không thể đảo ngược. | ⛔
+reversible | /rɪˈvɝː.sə.bəl/ | adj. | có thể đảo ngược; mặc hai mặt | This jacket is reversible. | Chiếc áo khoác này mặc được hai mặt. | 🔄
+withstand | /wɪðˈstænd/ | v. | chịu đựng được | The building can withstand earthquakes. | Tòa nhà có thể chịu được động đất. | 🏢
+@lesson Too much or too little | Quá nhiều hay quá ít
+superfluous | /suːˈpɝː.flu.əs/ | adj. | thừa | Remove any superfluous words from your essay. | Bỏ những từ thừa trong bài luận. | ✂️
+negligible | /ˈneɡ.lɪ.dʒə.bəl/ | adj. | không đáng kể | The difference in price is negligible. | Chênh lệch giá không đáng kể. | 🤏
+innumerable | /ɪˈnuː.mɚ.ə.bəl/ | adj. | vô số | She has visited innumerable countries. | Cô ấy đã đến vô số quốc gia. | 🌌
+infinite | /ˈɪn.fə.nət/ | adj. | vô tận | The universe may be infinite. | Vũ trụ có thể là vô tận. | ♾️
+infinitely | /ˈɪn.fə.nət.li/ | adv. | vô cùng | This book is infinitely better than the film. | Cuốn sách hay hơn bộ phim gấp bội. | 📖
+scarcity | /ˈsker.sə.t̬i/ | n. | sự khan hiếm | The scarcity of water is a serious problem. | Sự khan hiếm nước là vấn đề nghiêm trọng. | 💧
+sparsely | /ˈspɑːrs.li/ | adv. | thưa thớt | The area is sparsely populated. | Khu vực này dân cư thưa thớt. | 🏜️
+overload | /ˌoʊ.vɚˈloʊd/ | n., v. | sự quá tải; làm quá tải | Too many apps can overload your phone. | Quá nhiều ứng dụng có thể làm điện thoại quá tải. | 📲
+
+@topic c2-places-things | Places & Things | Nơi chốn & đồ vật | 🏡 | C2185B
+@lesson Buildings | Công trình
+balcony | /ˈbæl.kə.ni/ | n. | ban công | We had breakfast on the balcony. | Chúng tôi ăn sáng ngoài ban công. | 🌇
+loft | /lɑːft/ | n. | gác xép | Old toys are stored in the loft. | Đồ chơi cũ được cất trên gác xép. | 🏠
+doorway | /ˈdɔːr.weɪ/ | n. | ô cửa, lối vào | She stood in the doorway, smiling. | Cô ấy đứng ở cửa, mỉm cười. | 🚪
+fireplace | /ˈfaɪr.pleɪs/ | n. | lò sưởi | We sat by the fireplace on cold nights. | Chúng tôi ngồi bên lò sưởi những đêm lạnh. | 🔥
+arch | /ɑːrtʃ/ | n., v. | mái vòm, cổng vòm | We walked under a stone arch. | Chúng tôi đi dưới một cổng vòm bằng đá. | 🌉
+chapel | /ˈtʃæp.əl/ | n. | nhà nguyện | The wedding was held in a small chapel. | Đám cưới được tổ chức trong một nhà nguyện nhỏ. | ⛪
+barn | /bɑːrn/ | n. | kho thóc, chuồng trại | The farmer keeps hay in the barn. | Người nông dân cất cỏ khô trong kho. | 🛖
+avenue | /ˈæv.ə.nuː/ | n. | đại lộ; hướng đi | We must explore every avenue to solve this. | Chúng ta phải tìm mọi hướng để giải quyết việc này. | 🛣️
+@lesson Around the house | Quanh nhà
+cushion | /ˈkʊʃ.ən/ | n. | gối tựa, nệm | She put a cushion behind her back. | Cô ấy đặt một chiếc gối sau lưng. | 🛋️
+cutlery | /ˈkʌt.lɚ.i/ | n. | dao dĩa | Put the cutlery in the drawer. | Cất dao dĩa vào ngăn kéo. | 🍴
+linen | /ˈlɪn.ɪn/ | n. | vải lanh; đồ vải lanh | The hotel changes the bed linen every day. | Khách sạn thay ga giường mỗi ngày. | 🛏️
+ornament | /ˈɔːr.nə.mənt/ | n. | đồ trang trí | We hung ornaments on the Christmas tree. | Chúng tôi treo đồ trang trí lên cây thông Noel. | 🎄
+ribbon | /ˈrɪb.ən/ | n. | ruy băng | She tied her hair with a red ribbon. | Cô ấy buộc tóc bằng dải ruy băng đỏ. | 🎀
+glue | /ɡluː/ | n., v. | keo dán; dán | Use glue to fix the broken cup. | Dùng keo để dán chiếc cốc bị vỡ. | 🧴
+strap | /stræp/ | n. | dây đeo, quai | The strap of my bag broke. | Quai túi của tôi bị đứt. | 👜
+disposable | /dɪˈspoʊ.zə.bəl/ | adj. | dùng một lần | Many cafés no longer use disposable cups. | Nhiều quán cà phê không còn dùng cốc dùng một lần. | 🥤
+@lesson Food and kitchen | Đồ ăn và bếp
+casserole | /ˈkæs.ə.roʊl/ | n. | món hầm | Mum made a chicken casserole. | Mẹ nấu món gà hầm. | 🍲
+cookie | /ˈkʊk.i/ | n. | bánh quy; cookie trên web | This website uses cookies. | Trang web này dùng cookie. | 🍪
+decaffeinated | /ˌdiːˈkæf.ə.neɪ.t̬ɪd/ | adj. | đã khử caffeine | I drink decaffeinated coffee at night. | Buổi tối tôi uống cà phê đã khử caffeine. | ☕
+straw | /strɑː/ | n. | ống hút; rơm | Can I have a straw for my drink? | Cho tôi xin ống hút được không? | 🥤
+heap | /hiːp/ | n. | đống | There was a heap of clothes on the floor. | Có một đống quần áo trên sàn. | 🧺
+lump | /lʌmp/ | n. | cục, miếng | Do you take a lump of sugar? | Bạn có dùng một viên đường không? | 🧊
+dice | /daɪs/ | n., v. | xúc xắc; thái hạt lựu | Dice the carrots into small cubes. | Thái cà rốt thành hạt lựu nhỏ. | 🎲
+racket | /ˈræk.ɪt/ | n. | vợt; tiếng ồn ào | I need a new tennis racket. | Tôi cần một cây vợt tennis mới. | 🎾
+@lesson Tools and materials | Dụng cụ và vật liệu
+spade | /speɪd/ | n. | cái xẻng | He dug a hole with a spade. | Ông ấy đào một cái hố bằng xẻng. | 🪏
+tractor | /ˈtræk.tɚ/ | n. | máy kéo | The farmer drove his tractor across the field. | Người nông dân lái máy kéo băng qua cánh đồng. | 🚜
+saddle | /ˈsæd.əl/ | n., v. | yên ngựa, yên xe | She climbed into the saddle. | Cô ấy leo lên yên ngựa. | 🐎
+brass | /bræs/ | n. | đồng thau | The door has a brass handle. | Cánh cửa có tay nắm bằng đồng thau. | 🎺
+bronze | /brɑːnz/ | n., adj. | đồng thiếc; huy chương đồng | She won a bronze medal. | Cô ấy giành huy chương đồng. | 🥉
+knot | /nɑːt/ | n. | nút thắt | He tied a knot in the rope. | Anh ấy thắt một nút ở sợi dây. | 🪢
+stitch | /stɪtʃ/ | n. | mũi khâu | The cut needed five stitches. | Vết cắt cần khâu năm mũi. | 🪡
+strand | /strænd/ | n. | sợi; mạch (truyện) | She pulled a strand of hair from her face. | Cô ấy vén một sợi tóc khỏi mặt. | 🧵
+@lesson Small things | Những thứ nhỏ
+miniature | /ˈmɪn.i.ə.tʃɚ/ | adj. | thu nhỏ | He collects miniature trains. | Anh ấy sưu tầm tàu hỏa thu nhỏ. | 🚂
+particle | /ˈpɑːr.t̬ɪ.kəl/ | n. | hạt, phần tử | Tiny particles of dust floated in the air. | Những hạt bụi li ti lơ lửng trong không khí. | ✨
+disc | /dɪsk/ | n. | đĩa | The sun looked like a red disc. | Mặt trời trông như một chiếc đĩa đỏ. | 💿
+floppy | /ˈflɑː.pi/ | adj. | mềm rũ | The dog has long, floppy ears. | Con chó có đôi tai dài rủ xuống. | 🐶
+baggage | /ˈbæɡ.ɪdʒ/ | n. | hành lý | Please collect your baggage here. | Vui lòng nhận hành lý ở đây. | 🧳
+bundle | /ˈbʌn.dəl/ | n. | bó, gói | He carried a bundle of newspapers. | Anh ấy mang một bó báo. | 📰
+trash | /træʃ/ | n. | rác | Please put the trash in the bin. | Vui lòng bỏ rác vào thùng. | 🗑️
+throne | /θroʊn/ | n. | ngai vàng | The queen sat on her throne. | Nữ hoàng ngồi trên ngai vàng. | 👑
+
+@topic c2-nature-change | Nature & Change | Thiên nhiên & thay đổi | 🌍 | C2185B
+@lesson Wild places | Nơi hoang dã
+wilderness | /ˈwɪl.dɚ.nəs/ | n. | vùng hoang dã | They spent a week in the wilderness. | Họ ở một tuần trong vùng hoang dã. | 🏕️
+woodland | /ˈwʊd.lənd/ | n. | rừng cây | We walked through the woodland. | Chúng tôi đi bộ xuyên qua rừng cây. | 🌲
+coastline | /ˈkoʊst.laɪn/ | n. | đường bờ biển | Vietnam has a long coastline. | Việt Nam có đường bờ biển dài. | 🏖️
+coral | /ˈkɔːr.əl/ | n. | san hô | The divers saw beautiful coral. | Thợ lặn thấy san hô rất đẹp. | 🪸
+gulf | /ɡʌlf/ | n. | vịnh; khoảng cách lớn | There is a wide gulf between rich and poor. | Có khoảng cách lớn giữa giàu và nghèo. | 🌊
+arid | /ˈer.ɪd/ | adj. | khô cằn | Few plants grow in this arid land. | Ít cây mọc được trên vùng đất khô cằn này. | 🏜️
+fertile | /ˈfɝː.t̬əl/ | adj. | màu mỡ | The river valley has fertile soil. | Thung lũng sông có đất màu mỡ. | 🌱
+uninhabited | /ˌʌn.ɪnˈhæb.ɪ.t̬ɪd/ | adj. | không có người ở | They landed on an uninhabited island. | Họ cập vào một hòn đảo không người ở. | 🏝️
+@lesson Weather and sky | Thời tiết và bầu trời
+torrential | /tɔːˈren.ʃəl/ | adj. | (mưa) như trút | Torrential rain flooded the streets. | Mưa như trút làm ngập các con phố. | 🌧️
+turbulent | /ˈtɝː.bjə.lənt/ | adj. | hỗn loạn, nhiễu động | We had a turbulent flight. | Chuyến bay của chúng tôi bị nhiễu động. | ✈️
+astronomy | /əˈstrɑː.nə.mi/ | n. | thiên văn học | He is interested in astronomy. | Anh ấy thích thiên văn học. | 🔭
+bark | /bɑːrk/ | n., v. | vỏ cây; sủa | The dog barked at the stranger. | Con chó sủa người lạ. | 🐕
+inhabit | /ɪnˈhæb.ɪt/ | v. | sống ở, cư trú | Many birds inhabit the forest. | Nhiều loài chim sống trong khu rừng. | 🐦
+frontier | /frʌnˈtɪr/ | n. | biên giới; giới hạn | Space is the final frontier. | Vũ trụ là biên giới cuối cùng. | 🚀
+fringe | /frɪndʒ/ | n., adj. | rìa; tóc mái | The hotel is on the fringe of the city. | Khách sạn nằm ở rìa thành phố. | 💇
+rocky | /ˈrɑː.ki/ | adj. | nhiều đá; bấp bênh | The path was steep and rocky. | Con đường dốc và nhiều đá. | 🪨
+@lesson Decay and damage | Mục nát và hư hại
+decay | /dɪˈkeɪ/ | n. | sự mục nát; sâu răng | Sugar causes tooth decay. | Đường gây sâu răng. | 🦷
+rot | /rɑːt/ | v. | thối rữa | The fruit began to rot in the heat. | Trái cây bắt đầu thối vì nóng. | 🍎
+erosion | /ɪˈroʊ.ʒən/ | n. | sự xói mòn | Trees help prevent soil erosion. | Cây giúp ngăn xói mòn đất. | ⛰️
+stain | /steɪn/ | v. | làm bẩn, làm ố | Red wine can stain the carpet. | Rượu vang đỏ có thể làm ố thảm. | 🍷
+scar | /skɑːr/ | v. | để lại sẹo | The accident scarred him for life. | Tai nạn để lại vết sẹo suốt đời cho anh ấy. | 🩹
+devastation | /ˌdev.əˈsteɪ.ʃən/ | n. | sự tàn phá | The storm caused widespread devastation. | Cơn bão gây tàn phá trên diện rộng. | 🌀
+catastrophe | /kəˈtæs.trə.fi/ | n. | thảm họa | The oil spill was an environmental catastrophe. | Vụ tràn dầu là thảm họa môi trường. | 🛢️
+plague | /pleɪɡ/ | n. | bệnh dịch; nạn | A plague of rats hit the city. | Nạn chuột hoành hành khắp thành phố. | 🐀
+@lesson Change over time | Thay đổi theo thời gian
+reconstruct | /ˌriː.kənˈstrʌkt/ | v. | xây dựng lại; tái hiện | Police tried to reconstruct the events. | Cảnh sát cố tái hiện các sự việc. | 🧱
+demolish | /dɪˈmɑː.lɪʃ/ | v. | phá hủy, đập bỏ | The old factory was demolished. | Nhà máy cũ đã bị phá bỏ. | 🏚️
+deepen | /ˈdiː.pən/ | v. | làm sâu thêm | The crisis deepened over the summer. | Cuộc khủng hoảng trầm trọng hơn trong mùa hè. | 🕳️
+recur | /rɪˈkɝː/ | v. | tái diễn | Call me if the pain recurs. | Hãy gọi tôi nếu cơn đau tái phát. | 🔁
+reversal | /rɪˈvɝː.səl/ | n. | sự đảo ngược | The court's decision was a complete reversal. | Quyết định của tòa là sự đảo ngược hoàn toàn. | ↩️
+continuity | /ˌkɑːn.t̬ɪnˈuː.ə.t̬i/ | n. | sự liên tục | Children need continuity in their education. | Trẻ em cần sự liên tục trong học tập. | ➰
+elapse | /iˈlæps/ | v. | (thời gian) trôi qua | Three years elapsed before they met again. | Ba năm trôi qua trước khi họ gặp lại. | ⌛
+influx | /ˈɪn.flʌks/ | n. | dòng người đổ vào | The city saw an influx of tourists. | Thành phố đón một làn sóng du khách. | 🧳
+@lesson Events and outcomes | Sự kiện và kết quả
+eventful | /ɪˈvent.fəl/ | adj. | nhiều sự kiện | It has been an eventful year. | Đó là một năm nhiều biến cố. | 📅
+uneventful | /ˌʌn.ɪˈvent.fəl/ | adj. | bình lặng, không có gì xảy ra | The journey was long but uneventful. | Chuyến đi dài nhưng không có gì đặc biệt. | 🚌
+abrupt | /əˈbrʌpt/ | adj. | đột ngột; cộc lốc | The meeting came to an abrupt end. | Cuộc họp kết thúc đột ngột. | ⏹️
+abruptly | /əˈbrʌpt.li/ | adv. | đột ngột | The music stopped abruptly. | Tiếng nhạc dừng đột ngột. | 🔇
+disturbance | /dɪˈstɝː.bəns/ | n. | sự xáo trộn, gây rối | The police were called to a disturbance. | Cảnh sát được gọi đến vì có người gây rối. | 🚓
+disruptive | /dɪsˈrʌp.tɪv/ | adj. | gây rối, gây gián đoạn | The strike was very disruptive. | Cuộc đình công gây gián đoạn nghiêm trọng. | 🚧
+hazardous | /ˈhæz.ɚ.dəs/ | adj. | nguy hiểm | Smoking is hazardous to health. | Hút thuốc nguy hại cho sức khỏe. | ☣️
+harmless | /ˈhɑːrm.ləs/ | adj. | vô hại | The snake is harmless. | Con rắn này vô hại. | 🐍

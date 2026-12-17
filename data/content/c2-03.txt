@@ -1,0 +1,147 @@
+# MeoLingo – nội dung từ vựng C2 (đợt 3: cơ thể, sức khỏe, cử chỉ, âm thanh)
+# Nguồn danh sách từ: Cambridge English Vocabulary Profile (englishprofile.org), cấp C2, chưa dạy ở A1–C1.
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C2
+
+@topic c2-body-health | Body & Health | Cơ thể & sức khỏe | 🩺 | C2185B
+@lesson Face and hands | Mặt và tay
+complexion | /kəmˈplek.ʃən/ | n. | nước da | She has a clear, healthy complexion. | Cô ấy có làn da sáng khỏe. | 🧴
+facial | /ˈfeɪ.ʃəl/ | adj. | thuộc về mặt | His facial expression showed he was worried. | Nét mặt anh ấy cho thấy anh đang lo. | 😐
+nostril | /ˈnɑː.strəl/ | n. | lỗ mũi | Horses breathe only through their nostrils. | Ngựa chỉ thở bằng lỗ mũi. | 👃
+fist | /fɪst/ | n. | nắm đấm | He banged his fist on the table. | Anh ta đập nắm tay xuống bàn. | ✊
+knuckle | /ˈnʌk.əl/ | n. | khớp ngón tay | She knocked on the door with her knuckles. | Cô ấy gõ cửa bằng khớp ngón tay. | 🤜
+wrinkle | /ˈrɪŋ.kəl/ | n. | nếp nhăn | My grandfather has deep wrinkles around his eyes. | Ông tôi có nếp nhăn sâu quanh mắt. | 👴
+wrinkled | /ˈrɪŋ.kəld/ | adj. | nhăn nheo | Her shirt was wrinkled after the long flight. | Áo cô ấy nhăn nhúm sau chuyến bay dài. | 👕
+blister | /ˈblɪs.tɚ/ | n. | vết phồng rộp | New shoes gave me a blister on my heel. | Giày mới làm gót chân tôi phồng rộp. | 🦶
+@lesson Body shapes | Vóc dáng
+slender | /ˈslen.dɚ/ | adj. | mảnh mai | The dancer had long, slender arms. | Vũ công có cánh tay dài, mảnh mai. | 🩰
+slim | /slɪm/ | adj. | thon thả; mong manh | There is only a slim chance of rain today. | Hôm nay chỉ có khả năng nhỏ là mưa. | 🌦️
+plump | /plʌmp/ | adj. | mũm mĩm, đầy đặn | The baby had plump, pink cheeks. | Em bé có đôi má mũm mĩm hồng hào. | 🍑
+frail | /freɪl/ | adj. | yếu ớt, mỏng manh | My grandmother is old and frail now. | Bà tôi giờ đã già yếu. | 🦯
+graceful | /ˈɡreɪs.fəl/ | adj. | duyên dáng, uyển chuyển | Swans are graceful birds. | Thiên nga là loài chim duyên dáng. | 🦢
+stiff | /stɪf/ | adj. | cứng, mỏi cứng | My legs were stiff after the long walk. | Chân tôi mỏi cứng sau chuyến đi bộ dài. | 🦵
+calf | /kæf/ | n. | bắp chân; con bê | I hurt my calf while running. | Tôi bị đau bắp chân khi chạy. | 🐄
+scruffy | /ˈskrʌf.i/ | adj. | luộm thuộm | He turned up in scruffy jeans. | Anh ta đến trong chiếc quần bò luộm thuộm. | 👖
+@lesson Health care | Chăm sóc sức khỏe
+antibiotic | /ˌæn.t̬i.baɪˈɑː.t̬ɪk/ | n. | thuốc kháng sinh | The doctor gave me antibiotics for the infection. | Bác sĩ cho tôi thuốc kháng sinh để trị nhiễm trùng. | 💊
+transplant | /ˈtræns.plænt/ | n. | ca cấy ghép | She needs a kidney transplant. | Cô ấy cần ghép thận. | 🫘
+psychiatrist | /saɪˈkaɪə.trɪst/ | n. | bác sĩ tâm thần | He has been seeing a psychiatrist for his depression. | Anh ấy đang gặp bác sĩ tâm thần để chữa trầm cảm. | 🧠
+incurable | /ɪnˈkjʊr.ə.bəl/ | adj. | không chữa được | Some diseases are still incurable. | Một số bệnh vẫn không chữa được. | 🏥
+hygienic | /haɪˈdʒen.ɪk/ | adj. | hợp vệ sinh | The kitchen must be kept hygienic. | Nhà bếp phải luôn hợp vệ sinh. | 🧼
+insomnia | /ɪnˈsɑːm.ni.ə/ | n. | chứng mất ngủ | Coffee at night can cause insomnia. | Uống cà phê buổi tối có thể gây mất ngủ. | 🌙
+medically | /ˈmed.ɪ.kəl.i/ | adv. | về mặt y tế | He is not medically fit to work. | Anh ấy không đủ sức khỏe để làm việc. | ⚕️
+vitality | /vaɪˈtæl.ə.t̬i/ | n. | sức sống | Regular exercise gives you vitality. | Tập thể dục đều đặn cho bạn sức sống. | 🔋
+blindness | /ˈblaɪnd.nəs/ | n. | sự mù lòa; sự mù quáng | The disease can cause blindness if it is not treated. | Bệnh có thể gây mù nếu không được chữa. | 🦯
+@lesson Fitness and lifestyle | Thể lực và lối sống
+sedentary | /ˈsed.ən.ter.i/ | adj. | ít vận động | A sedentary lifestyle is bad for your heart. | Lối sống ít vận động có hại cho tim. | 🪑
+strenuous | /ˈstren.ju.əs/ | adj. | đòi hỏi nhiều sức | Avoid strenuous exercise after eating. | Tránh tập nặng sau khi ăn. | 🏋️
+endurance | /ɪnˈdʊr.əns/ | n. | sức bền | Marathon runners need great endurance. | Vận động viên marathon cần sức bền lớn. | 🏃
+longevity | /lɑːnˈdʒev.ə.t̬i/ | n. | tuổi thọ cao | The people of this island are famous for their longevity. | Người dân đảo này nổi tiếng sống thọ. | 🐢
+lifespan | /ˈlaɪf.spæn/ | n. | tuổi thọ | The average lifespan of a cat is fifteen years. | Tuổi thọ trung bình của mèo là mười lăm năm. | 🐈
+mortality | /mɔːrˈtæl.ə.t̬i/ | n. | tỉ lệ tử vong; sự phải chết | Infant mortality has fallen sharply. | Tỉ lệ tử vong ở trẻ sơ sinh đã giảm mạnh. | 📉
+starvation | /stɑːrˈveɪ.ʃən/ | n. | sự chết đói | Thousands faced starvation during the war. | Hàng nghìn người đối mặt nạn đói trong chiến tranh. | 🍚
+famine | /ˈfæm.ɪn/ | n. | nạn đói | The famine lasted for two years. | Nạn đói kéo dài hai năm. | 🌾
+@lesson Life stages | Các giai đoạn cuộc đời
+toddler | /ˈtɑːd.lɚ/ | n. | trẻ mới biết đi | The toddler took his first steps today. | Bé mới biết đi hôm nay đã bước những bước đầu tiên. | 🧒
+infancy | /ˈɪn.fən.si/ | n. | thời thơ ấu; giai đoạn sơ khai | Online shopping was still in its infancy then. | Mua sắm trực tuyến khi đó còn sơ khai. | 🍼
+offspring | /ˈɑːf.sprɪŋ/ | n. | con cái, con non | Birds feed their offspring several times an hour. | Chim mớm mồi cho con nhiều lần mỗi giờ. | 🐣
+orphan | /ˈɔːr.fən/ | n. | trẻ mồ côi | The orphan was raised by her aunt. | Đứa trẻ mồ côi được dì nuôi lớn. | 👧
+heir | /er/ | n. | người thừa kế | He is the only heir to the family business. | Anh ấy là người thừa kế duy nhất của công ty gia đình. | 👑
+inheritance | /ɪnˈher.ɪ.t̬əns/ | n. | tài sản thừa kế | She used her inheritance to buy a house. | Cô ấy dùng tiền thừa kế để mua nhà. | 🏠
+deceased | /dɪˈsiːst/ | adj. | đã qua đời | Both of his parents are deceased. | Cả bố mẹ anh ấy đều đã qua đời. | 🕯️
+corpse | /kɔːrps/ | n. | xác chết | The police found a corpse in the river. | Cảnh sát tìm thấy một xác chết dưới sông. | ⚰️
+
+@topic c2-movements | Movements | Động tác | 🤸 | C2185B
+@lesson Hands at work | Đôi tay làm việc
+clutch | /klʌtʃ/ | v. | nắm chặt, ôm chặt | The child clutched her mother's hand. | Đứa bé nắm chặt tay mẹ. | ✋
+snatch | /snætʃ/ | v. | giật lấy | A thief snatched her bag and ran. | Tên trộm giật túi của cô ấy rồi chạy. | 👜
+pat | /pæt/ | v. | vỗ nhẹ | He patted the dog on the head. | Anh ấy vỗ nhẹ lên đầu con chó. | 🐶
+juggle | /ˈdʒʌɡ.əl/ | v. | tung hứng; xoay xở | Many parents juggle work and childcare. | Nhiều cha mẹ xoay xở giữa công việc và chăm con. | 🤹
+wield | /wiːld/ | v. | cầm, vung; nắm (quyền) | The president wields enormous power. | Tổng thống nắm quyền lực rất lớn. | ⚔️
+peel | /piːl/ | v. | gọt vỏ, bóc | Can you peel the potatoes, please? | Bạn gọt khoai tây giúp nhé? | 🥔
+sprinkle | /ˈsprɪŋ.kəl/ | v. | rắc | Sprinkle some cheese on the pasta. | Rắc ít phô mai lên mì. | 🧀
+sharpen | /ˈʃɑːr.pən/ | v. | mài sắc, gọt nhọn | I need to sharpen my pencil. | Tôi cần gọt bút chì. | ✏️
+@lesson Pushing and pulling | Đẩy và kéo
+haul | /hɑːl/ | v., n. | kéo mạnh, lôi | They hauled the boat out of the water. | Họ kéo chiếc thuyền lên khỏi mặt nước. | 🚣
+flatten | /ˈflæt.ən/ | v. | làm phẳng; san bằng | The storm flattened the crops. | Cơn bão quật đổ hết hoa màu. | 🌪️
+loosen | /ˈluː.sən/ | v. | nới lỏng | He loosened his tie after the meeting. | Anh ấy nới lỏng cà vạt sau cuộc họp. | 👔
+crumble | /ˈkrʌm.bəl/ | v. | vỡ vụn; sụp đổ | The old wall began to crumble. | Bức tường cũ bắt đầu vỡ vụn. | 🧱
+splash | /splæʃ/ | n. | tiếng té nước; vệt bắn | The children jumped into the pool with a splash. | Bọn trẻ nhảy ùm xuống bể bơi. | 💦
+unload | /ʌnˈloʊd/ | v. | dỡ hàng | Workers unloaded the lorry in an hour. | Công nhân dỡ hàng khỏi xe tải trong một giờ. | 🚚
+overflow | /ˌoʊ.vɚˈfloʊ/ | v. | tràn | Turn off the tap before the bath overflows. | Khóa vòi trước khi bồn tắm tràn. | 🛁
+misplace | /mɪsˈpleɪs/ | v. | để thất lạc | I've misplaced my glasses again. | Tôi lại để đâu mất kính rồi. | 👓
+@lesson Ways of moving | Cách di chuyển
+stagger | /ˈstæɡ.ɚ/ | v. | đi loạng choạng | He staggered home after the long shift. | Anh ấy loạng choạng về nhà sau ca làm dài. | 🚶
+tread | /tred/ | v. | giẫm, bước | Please don't tread on the flowers. | Xin đừng giẫm lên hoa. | 👣
+hop | /hɑːp/ | v. | nhảy lò cò | The rabbit hopped across the garden. | Con thỏ nhảy qua khu vườn. | 🐇
+dash | /dæʃ/ | n. | cú lao nhanh; chút ít | She made a dash for the bus. | Cô ấy lao vội ra bắt xe buýt. | 🏃‍♀️
+sideways | /ˈsaɪd.weɪz/ | adv. | sang ngang | Crabs walk sideways. | Cua bò ngang. | 🦀
+downhill | /ˌdaʊnˈhɪl/ | adv. | xuống dốc | We cycled downhill all the way home. | Chúng tôi đạp xe xuống dốc suốt đường về. | 🚴
+uphill | /ˌʌpˈhɪl/ | adv. | lên dốc | The road goes uphill for two kilometres. | Con đường lên dốc hai cây số. | ⛰️
+overboard | /ˈoʊ.vɚ.bɔːrd/ | adv. | rơi khỏi tàu (xuống nước) | A sailor fell overboard in the storm. | Một thủy thủ rơi khỏi tàu trong cơn bão. | 🌊
+@lesson Small body movements | Cử động nhỏ
+shrug | /ʃrʌɡ/ | v. | nhún vai | He just shrugged when I asked him. | Anh ta chỉ nhún vai khi tôi hỏi. | 🤷
+shudder | /ˈʃʌd.ɚ/ | v. | rùng mình | I shudder to think what could have happened. | Tôi rùng mình khi nghĩ chuyện có thể xảy ra. | 😖
+wink | /wɪŋk/ | v. | nháy mắt | He winked at me across the room. | Anh ấy nháy mắt với tôi từ bên kia phòng. | 😉
+sniff | /snɪf/ | v. | hít, ngửi | The dog sniffed the bag carefully. | Con chó đánh hơi chiếc túi kỹ lưỡng. | 🐕
+sip | /sɪp/ | n. | ngụm nhỏ | She took a sip of tea. | Cô ấy nhấp một ngụm trà. | 🍵
+spit | /spɪt/ | v. | khạc, nhổ | It is rude to spit in the street. | Khạc nhổ ngoài đường là bất lịch sự. | 🚫
+frown | /fraʊn/ | v., n. | cau mày | She frowned when she read the letter. | Cô ấy cau mày khi đọc lá thư. | 😟
+glare | /ɡler/ | v., n. | trừng mắt; ánh chói | He glared at the boy who laughed. | Ông ấy trừng mắt nhìn cậu bé vừa cười. | 😠
+@lesson Meeting people | Gặp gỡ mọi người
+mingle | /ˈmɪŋ.ɡəl/ | v. | hòa vào, trò chuyện với nhiều người | Guests mingled in the garden before dinner. | Khách trò chuyện trong vườn trước bữa tối. | 🍸
+summon | /ˈsʌm.ən/ | v. | triệu tập, gọi đến | The manager summoned all staff to a meeting. | Quản lý triệu tập toàn bộ nhân viên họp. | 📣
+reunion | /ˌriːˈjuːn.jən/ | n. | cuộc đoàn tụ, họp mặt | We had a family reunion last summer. | Chúng tôi họp mặt gia đình mùa hè trước. | 👨‍👩‍👧‍👦
+procession | /prəˈseʃ.ən/ | n. | đoàn diễu hành | A long procession moved through the streets. | Một đoàn diễu hành dài đi qua các con phố. | 🎌
+intrude | /ɪnˈtruːd/ | v. | xâm phạm, làm phiền | I don't want to intrude on your private life. | Tôi không muốn xen vào đời tư của bạn. | 🚪
+intruder | /ɪnˈtruː.dɚ/ | n. | kẻ đột nhập | The alarm went off when an intruder entered. | Chuông báo động kêu khi kẻ đột nhập vào. | 🚨
+intrusion | /ɪnˈtruː.ʒən/ | n. | sự xâm phạm | Cameras at work can feel like an intrusion. | Camera ở nơi làm việc có thể giống sự xâm phạm. | 📹
+overhear | /ˌoʊ.vɚˈhɪr/ | v. | tình cờ nghe thấy | I overheard them talking about the party. | Tôi tình cờ nghe họ nói về bữa tiệc. | 👂
+
+@topic c2-sounds-faces | Sounds & Expressions | Âm thanh & nét mặt | 🔉 | C2185B
+@lesson Human sounds | Tiếng người
+murmur | /ˈmɝː.mɚ/ | v., n. | thì thầm, rì rầm | She murmured something I couldn't hear. | Cô ấy thì thầm điều gì đó tôi không nghe rõ. | 🤫
+moan | /moʊn/ | v. | rên; than vãn | He is always moaning about his job. | Anh ta lúc nào cũng than vãn về công việc. | 😩
+groan | /ɡroʊn/ | v., n. | rên rỉ | The students groaned when they saw the test. | Học sinh rên lên khi thấy bài kiểm tra. | 😫
+gasp | /ɡæsp/ | v., n. | há hốc, thở hổn hển | The audience gasped at the magic trick. | Khán giả há hốc trước màn ảo thuật. | 😲
+giggle | /ˈɡɪɡ.əl/ | v. | cười khúc khích | The girls giggled at the joke. | Các cô gái cười khúc khích vì câu đùa. | 🤭
+grin | /ɡrɪn/ | v., n. | cười toe toét | He grinned when he saw his present. | Cậu ấy cười toe toét khi thấy món quà. | 😁
+hum | /hʌm/ | v. | ngâm nga; kêu vo vo | She hummed a song while cooking. | Cô ấy ngâm nga một bài hát khi nấu ăn. | 🎵
+exclaim | /ɪkˈskleɪm/ | v. | thốt lên | "What a beautiful view!" she exclaimed. | "Cảnh đẹp quá!" cô ấy thốt lên. | ❗
+@lesson Sounds around us | Âm thanh quanh ta
+roar | /rɔːr/ | v., n. | gầm, rống | The lion roared loudly. | Con sư tử gầm vang. | 🦁
+squeak | /skwiːk/ | v. | kêu cót két, chít chít | The door squeaks when you open it. | Cửa kêu cót két khi bạn mở. | 🐭
+squeaky | /ˈskwiː.ki/ | adj. | cót két; the thé | The old bed had squeaky springs. | Chiếc giường cũ có lò xo kêu cót két. | 🛏️
+siren | /ˈsaɪ.rən/ | n. | còi báo động, còi hú | We heard the siren of an ambulance. | Chúng tôi nghe tiếng còi xe cứu thương. | 🚑
+tick | /tɪk/ | v. | kêu tích tắc; đánh dấu | The clock ticked loudly in the quiet room. | Đồng hồ kêu tích tắc trong căn phòng yên tĩnh. | ⏱️
+rhyme | /raɪm/ | n., v. | vần; bài thơ vần | Children love songs that rhyme. | Trẻ con thích những bài hát có vần. | 🎼
+musically | /ˈmjuː.zɪ.kəl.i/ | adv. | về mặt âm nhạc | Musically, the album is very interesting. | Về mặt âm nhạc, album rất thú vị. | 🎹
+poetic | /poʊˈet̬.ɪk/ | adj. | nên thơ, thuộc thơ ca | The film has some poetic moments. | Bộ phim có những khoảnh khắc nên thơ. | 📜
+@lesson Light and colour | Ánh sáng và màu sắc
+glow | /ɡloʊ/ | n., v. | ánh sáng dịu; rực sáng | We saw the glow of the city lights. | Chúng tôi thấy ánh sáng dịu của đèn thành phố. | 🏮
+dazzle | /ˈdæz.əl/ | v. | làm lóa mắt; gây ấn tượng | The bright lights dazzled the driver. | Ánh đèn sáng làm tài xế lóa mắt. | 🔦
+dazzling | /ˈdæz.lɪŋ/ | adj. | chói lọi, rực rỡ | She gave a dazzling performance. | Cô ấy có màn trình diễn rực rỡ. | 💎
+dim | /dɪm/ | adj., v. | mờ, tối | The room was too dim to read in. | Căn phòng quá tối để đọc sách. | 🕯️
+smoky | /ˈsmoʊ.ki/ | adj. | đầy khói | The bar was hot and smoky. | Quán bar nóng và đầy khói. | 🌫️
+rosy | /ˈroʊ.zi/ | adj. | hồng hào; tươi sáng | The future looks rosy for the company. | Tương lai của công ty trông tươi sáng. | 🌹
+velvet | /ˈvel.vət/ | n. | nhung | She wore a red velvet dress. | Cô ấy mặc váy nhung đỏ. | 👗
+splendour | /ˈsplen.dɚ/ | n. | sự lộng lẫy | We admired the splendour of the palace. | Chúng tôi ngắm sự lộng lẫy của cung điện. | 🏰
+@lesson Smells and tastes | Mùi và vị
+fragrance | /ˈfreɪ.ɡrəns/ | n. | hương thơm | The fragrance of roses filled the room. | Hương hoa hồng tràn ngập căn phòng. | 🌸
+fragrant | /ˈfreɪ.ɡrənt/ | adj. | thơm ngát | The garden is fragrant in spring. | Khu vườn thơm ngát vào mùa xuân. | 🌼
+odour | /ˈoʊ.dɚ/ | n. | mùi (thường khó chịu) | There was a strange odour in the fridge. | Có mùi lạ trong tủ lạnh. | 🧊
+foul | /faʊl/ | adj., n. | hôi thối; lỗi (thể thao) | A foul smell came from the drain. | Một mùi hôi bốc lên từ cống. | 🤢
+bland | /blænd/ | adj. | nhạt nhẽo | The soup was rather bland. | Món súp khá nhạt. | 🥣
+juicy | /ˈdʒuː.si/ | adj. | mọng nước; hấp dẫn | These oranges are sweet and juicy. | Những quả cam này ngọt và mọng nước. | 🍊
+crisp | /krɪsp/ | adj. | giòn; trong lành | I love crisp apples. | Tôi thích táo giòn. | 🍏
+spice | /spaɪs/ | n. | gia vị | Cinnamon is my favourite spice. | Quế là gia vị tôi thích nhất. | 🌶️
+@lesson Feeling things | Cảm nhận
+discomfort | /dɪˈskʌm.fɚt/ | n. | sự khó chịu | You may feel some discomfort after the injection. | Bạn có thể thấy hơi khó chịu sau khi tiêm. | 😣
+tender | /ˈten.dɚ/ | adj. | mềm; đau khi chạm; dịu dàng | The meat was tender and tasty. | Thịt mềm và ngon. | 🥩
+tasteless | /ˈteɪst.ləs/ | adj. | nhạt; thiếu tế nhị | The soup was tasteless, and his joke was tasteless too. | Món súp nhạt, câu đùa của anh ta cũng thiếu tế nhị. | 🥄
+coldness | /ˈkoʊld.nəs/ | n. | sự lạnh lùng; cái lạnh | I was hurt by the coldness of her reply. | Tôi tổn thương vì câu trả lời lạnh lùng của cô ấy. | 🧊
+coolness | /ˈkuːl.nəs/ | n. | sự mát mẻ; sự điềm tĩnh | We enjoyed the coolness of the evening air. | Chúng tôi tận hưởng không khí mát mẻ buổi tối. | 🍃
+clumsiness | /ˈklʌm.zi.nəs/ | n. | sự vụng về | His clumsiness broke three plates. | Sự vụng về của anh ấy làm vỡ ba cái đĩa. | 🍽️
+craziness | /ˈkreɪ.zi.nəs/ | n. | sự điên rồ | The craziness of the city tires me. | Sự điên cuồng của thành phố làm tôi mệt. | 🌆
+stupidity | /stuːˈpɪd.ə.t̬i/ | n. | sự ngu ngốc | I couldn't believe my own stupidity. | Tôi không tin nổi sự ngốc nghếch của mình. | 🤦

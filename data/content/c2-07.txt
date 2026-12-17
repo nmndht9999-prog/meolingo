@@ -1,0 +1,99 @@
+# MeoLingo – nội dung từ vựng C2 (đợt 7: thái độ, giá trị, mức độ)
+# Nguồn danh sách từ: Cambridge English Vocabulary Profile (englishprofile.org), cấp C2, chưa dạy ở A1–C1.
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C2
+
+@topic c2-values | Values & Attitudes | Giá trị & thái độ | 🧩 | C2185B
+@lesson What matters | Điều quan trọng
+paramount | /ˈper.ə.maʊnt/ | adj. | tối quan trọng | Safety is paramount. | An toàn là trên hết. | 🥇
+indispensable | /ˌɪn.dɪˈspen.sə.bəl/ | adj. | không thể thiếu | A good dictionary is indispensable for learners. | Một cuốn từ điển tốt là không thể thiếu với người học. | 📙
+vitally | /ˈvaɪ.t̬əl.i/ | adv. | cực kỳ (quan trọng) | It is vitally important to drink water. | Uống nước là cực kỳ quan trọng. | 💧
+committed | /kəˈmɪt̬.ɪd/ | adj. | tận tâm, gắn bó | She is a committed teacher. | Cô ấy là một giáo viên tận tâm. | 🍎
+unconditional | /ˌʌn.kənˈdɪʃ.ən.əl/ | adj. | vô điều kiện | A mother's love is unconditional. | Tình yêu của mẹ là vô điều kiện. | 💗
+dignified | /ˈdɪɡ.nə.faɪd/ | adj. | trang nghiêm, đường hoàng | He made a dignified speech after losing. | Ông ấy có bài phát biểu đường hoàng sau khi thua. | 🎩
+discreet | /dɪˈskriːt/ | adj. | kín đáo, thận trọng | Please be discreet – don't tell anyone. | Hãy kín đáo – đừng kể với ai. | 🤫
+broadminded | /ˌbrɑːdˈmaɪn.dɪd/ | adj. | cởi mở, phóng khoáng | My parents are quite broadminded. | Bố mẹ tôi khá phóng khoáng. | 🌈
+@lesson Money and things | Tiền và vật chất
+materialism | /məˈtɪr.i.ə.lɪ.zəm/ | n. | chủ nghĩa vật chất | The film criticises modern materialism. | Bộ phim phê phán lối sống vật chất hiện đại. | 🛍️
+materialist | /məˈtɪr.i.ə.lɪst/ | n., adj. | người trọng vật chất | He is a materialist who loves expensive things. | Anh ta là người trọng vật chất, thích đồ đắt tiền. | 💰
+materialistic | /məˌtɪr.i.əˈlɪs.tɪk/ | adj. | thực dụng, trọng vật chất | Children today are too materialistic, some say. | Có người cho rằng trẻ em ngày nay quá trọng vật chất. | 🧸
+tangible | /ˈtæn.dʒə.bəl/ | adj. | hữu hình, rõ ràng | The plan has brought tangible benefits. | Kế hoạch đã đem lại lợi ích rõ ràng. | ✋
+fulfilling | /fʊlˈfɪl.ɪŋ/ | adj. | mang lại sự thỏa mãn | Nursing is hard but fulfilling work. | Điều dưỡng là công việc vất vả nhưng nhiều ý nghĩa. | 🌟
+fulfilment | /fʊlˈfɪl.mənt/ | n. | sự mãn nguyện; sự thực hiện | She found fulfilment in helping others. | Cô ấy tìm thấy sự mãn nguyện khi giúp người khác. | 😊
+attainable | /əˈteɪ.nə.bəl/ | adj. | có thể đạt được | Set goals that are attainable. | Hãy đặt mục tiêu có thể đạt được. | 🎯
+unattainable | /ˌʌn.əˈteɪ.nə.bəl/ | adj. | không thể đạt được | For many, owning a house seems unattainable. | Với nhiều người, sở hữu nhà dường như ngoài tầm với. | 🏔️
+@lesson Bad and harsh | Tồi tệ và khắc nghiệt
+appalling | /əˈpɑː.lɪŋ/ | adj. | kinh khủng | The living conditions were appalling. | Điều kiện sống thật kinh khủng. | 😧
+grim | /ɡrɪm/ | adj. | nghiệt ngã, u ám | The news from the hospital was grim. | Tin từ bệnh viện rất u ám. | 🌧️
+inhuman | /ɪnˈhjuː.mən/ | adj. | vô nhân tính | Prisoners suffered inhuman treatment. | Tù nhân bị đối xử vô nhân tính. | ⛓️
+intolerable | /ɪnˈtɑː.lɚ.ə.bəl/ | adj. | không thể chịu nổi | The noise became intolerable. | Tiếng ồn trở nên không thể chịu nổi. | 🔊
+relentless | /rɪˈlent.ləs/ | adj. | không ngừng, dai dẳng | The relentless rain lasted all week. | Mưa dai dẳng suốt cả tuần. | 🌧️
+relentlessly | /rɪˈlent.ləs.li/ | adv. | không ngừng nghỉ | She worked relentlessly to finish the book. | Cô ấy làm việc không ngừng nghỉ để hoàn thành cuốn sách. | ✍️
+detrimental | /ˌdet.rəˈmen.t̬əl/ | adj. | có hại | Too much screen time is detrimental to sleep. | Dùng màn hình quá nhiều có hại cho giấc ngủ. | 📵
+doom | /duːm/ | n. | số phận bi đát, diệt vong | The film is full of doom and gloom. | Bộ phim đầy u ám và bi quan. | ☠️
+@lesson Unpleasant | Khó chịu
+tiresome | /ˈtaɪr.səm/ | adj. | phiền phức, chán ngắt | His constant complaining is tiresome. | Việc anh ta than phiền liên tục thật phiền. | 😮‍💨
+troublesome | /ˈtrʌb.əl.səm/ | adj. | gây rắc rối | My old car has been troublesome. | Chiếc xe cũ của tôi gây nhiều rắc rối. | 🚗
+off-putting | /ˌɑːfˈpʊt̬.ɪŋ/ | adj. | gây khó chịu, làm mất hứng | His rude manner is off-putting. | Thái độ thô lỗ của anh ta làm người ta mất thiện cảm. | 🙅
+senseless | /ˈsens.ləs/ | adj. | vô nghĩa; bất tỉnh | It was a senseless act of violence. | Đó là một hành vi bạo lực vô nghĩa. | ❌
+twisted | /ˈtwɪs.tɪd/ | adj. | xoắn; méo mó, bệnh hoạn | The bike's wheel was twisted after the crash. | Bánh xe đạp bị vặn méo sau vụ va chạm. | 🌀
+rash | /ræʃ/ | adj., n. | hấp tấp; phát ban | Don't make a rash decision. | Đừng quyết định hấp tấp. | 🔴
+short-sighted | /ˌʃɔːrtˈsaɪ.t̬ɪd/ | adj. | cận thị; thiển cận | Cutting school budgets is short-sighted. | Cắt ngân sách giáo dục là thiển cận. | 👓
+stereotypical | /ˌster.i.əˈtɪp.ɪ.kəl/ | adj. | rập khuôn | The film uses stereotypical characters. | Bộ phim dùng các nhân vật rập khuôn. | 📦
+@lesson Mixed up | Rối rắm
+muddle | /ˈmʌd.əl/ | n. | sự lộn xộn | My papers are in a muddle. | Giấy tờ của tôi lộn xộn hết cả. | 🗂️
+muddled | /ˈmʌd.əld/ | adj. | rối rắm | His explanation was muddled. | Lời giải thích của anh ta rối rắm. | 😵
+unbalanced | /ʌnˈbæl.ənst/ | adj. | mất cân bằng; thiên lệch | The report gives an unbalanced view. | Bản báo cáo đưa ra góc nhìn thiên lệch. | ⚖️
+uneven | /ʌnˈiː.vən/ | adj. | không bằng phẳng; không đều | Be careful – the floor is uneven. | Cẩn thận – sàn nhà không bằng phẳng. | 🪜
+blunt | /blʌnt/ | adj. | cùn; thẳng thừng | To be blunt, your work is not good enough. | Nói thẳng, bài làm của bạn chưa đủ tốt. | 🔪
+blank | /blæŋk/ | adj. | trống; ngây ra | My mind went blank in the exam. | Đầu óc tôi trống rỗng trong phòng thi. | ⬜
+idle | /ˈaɪ.dəl/ | adj. | nhàn rỗi; không hoạt động | The machines stood idle during the strike. | Máy móc nằm im trong thời gian đình công. | 💤
+backward | /ˈbæk.wɚd/ | adj. | lạc hậu; về phía sau | He left without a backward glance. | Anh ấy ra đi không ngoái lại. | ⏪
+
+@topic c2-degree | Degree & Distance | Mức độ & khoảng cách | 📏 | C2185B
+@lesson How much | Mức độ
+utter | /ˈʌt̬.ɚ/ | adj., v. | hoàn toàn; thốt ra | The party was an utter disaster. | Bữa tiệc là một thảm họa hoàn toàn. | 💥
+wildly | /ˈwaɪld.li/ | adv. | cực kỳ; điên cuồng | The film was wildly popular. | Bộ phim cực kỳ nổi tiếng. | 🎉
+scarcely | /ˈskers.li/ | adv. | hầu như không | I could scarcely believe my eyes. | Tôi gần như không tin vào mắt mình. | 👀
+hopelessly | /ˈhoʊ.pləs.li/ | adv. | vô vọng | We got hopelessly lost in the forest. | Chúng tôi lạc hẳn trong rừng. | 🧭
+severity | /səˈver.ə.t̬i/ | n. | mức độ nghiêm trọng | Doctors did not realise the severity of the illness. | Bác sĩ không nhận ra mức độ nghiêm trọng của bệnh. | 🌡️
+impossibility | /ɪmˌpɑː.səˈbɪl.ə.t̬i/ | n. | điều không thể | Finishing today is an impossibility. | Xong trong hôm nay là điều không thể. | 🚫
+unimaginable | /ˌʌn.ɪˈmædʒ.ɪ.nə.bəl/ | adj. | không thể tưởng tượng | The war caused unimaginable suffering. | Chiến tranh gây ra đau khổ không thể tưởng tượng. | 😶
+irresistible | /ˌɪr.ɪˈzɪs.tə.bəl/ | adj. | không cưỡng lại được | The smell of fresh bread is irresistible. | Mùi bánh mì mới nướng thật khó cưỡng. | 🥖
+@lesson Near and far | Gần và xa
+proximity | /prɑːkˈsɪm.ə.t̬i/ | n. | sự gần gũi (về vị trí) | The hotel is in close proximity to the beach. | Khách sạn nằm rất gần bãi biển. | 📍
+faraway | /ˌfɑːr.əˈweɪ/ | adj. | xa xôi | She dreamed of faraway places. | Cô ấy mơ về những miền đất xa xôi. | 🗺️
+secluded | /sɪˈkluː.dɪd/ | adj. | hẻo lánh, biệt lập | We found a secluded beach. | Chúng tôi tìm thấy một bãi biển hẻo lánh. | 🏝️
+solitary | /ˈsɑː.lə.ter.i/ | adj. | cô độc, đơn lẻ | He lives a solitary life in the mountains. | Ông ấy sống cô độc trên núi. | 🧍
+stranded | /ˈstræn.dɪd/ | adj. | mắc kẹt | We were stranded at the airport for two days. | Chúng tôi bị kẹt ở sân bay hai ngày. | 🛫
+circular | /ˈsɝː.kjə.lɚ/ | adj. | tròn; vòng tròn | We followed a circular walk around the lake. | Chúng tôi đi theo một lối đi vòng quanh hồ. | ⭕
+indefinitely | /ɪnˈdef.ən.ət.li/ | adv. | vô thời hạn | The match was postponed indefinitely. | Trận đấu bị hoãn vô thời hạn. | ♾️
+unavoidably | /ˌʌn.əˈvɔɪ.də.bli/ | adv. | bất khả kháng | I was unavoidably delayed. | Tôi bị trễ vì lý do bất khả kháng. | ⏱️
+@lesson Hard to catch | Khó nắm bắt
+elusive | /iˈluː.sɪv/ | adj. | khó nắm bắt | Success remained elusive for the team. | Thành công vẫn ngoài tầm với của đội. | 🦋
+hinder | /ˈhɪn.dɚ/ | v. | cản trở | Bad weather hindered the rescue. | Thời tiết xấu cản trở công tác cứu hộ. | 🚧
+lure | /lʊr/ | v., n. | dụ dỗ; sức hút | Low prices lure customers into the shop. | Giá rẻ dụ khách vào cửa hàng. | 🎣
+spur | /spɝː/ | v. | thúc đẩy | The prize spurred her to work harder. | Giải thưởng thúc đẩy cô ấy làm việc chăm hơn. | 🐎
+emit | /iˈmɪt/ | v. | phát ra, thải ra | Cars emit harmful gases. | Ô tô thải ra khí độc hại. | 🌫️
+suspense | /səˈspens/ | n. | sự hồi hộp | The film keeps you in suspense until the end. | Bộ phim giữ bạn hồi hộp đến cuối. | 🍿
+fictional | /ˈfɪk.ʃən.əl/ | adj. | hư cấu | Sherlock Holmes is a fictional detective. | Sherlock Holmes là một thám tử hư cấu. | 🕵️
+imitation | /ˌɪm.əˈteɪ.ʃən/ | n. | sự bắt chước; đồ giả | It's not real leather, just an imitation. | Đó không phải da thật, chỉ là đồ giả. | 👜
+@lesson Growing and doing well | Phát triển tốt
+thriving | /ˈθraɪ.vɪŋ/ | adj. | phát đạt, phát triển mạnh | The town has a thriving tourist industry. | Thị trấn có ngành du lịch phát triển mạnh. | 🌳
+swift | /swɪft/ | adj. | nhanh chóng | We need a swift decision. | Chúng ta cần quyết định nhanh. | 🕊️
+flair | /fler/ | n. | năng khiếu | She has a flair for languages. | Cô ấy có năng khiếu ngoại ngữ. | 🎨
+animated | /ˈæn.ə.meɪ.t̬ɪd/ | adj. | sôi nổi; hoạt hình | They had an animated discussion. | Họ có một cuộc thảo luận sôi nổi. | 🎬
+structured | /ˈstrʌk.tʃɚd/ | adj. | có cấu trúc | The course is well structured. | Khóa học được thiết kế có cấu trúc tốt. | 🧱
+hierarchical | /ˌhaɪ.əˈrɑːr.kɪ.kəl/ | adj. | phân cấp | The army is a hierarchical organization. | Quân đội là tổ chức phân cấp. | 🔺
+would-be | /ˈwʊd.biː/ | adj. | muốn trở thành, tương lai | The course is for would-be teachers. | Khóa học dành cho người muốn trở thành giáo viên. | 🎓
+spotless | /ˈspɑːt.ləs/ | adj. | sạch bong | The kitchen was spotless. | Nhà bếp sạch bong. | ✨
+@lesson Other useful words | Từ hữu ích khác
+redundant | /rɪˈdʌn.dənt/ | adj. | dư thừa; bị cho thôi việc | Two hundred workers were made redundant. | Hai trăm công nhân bị cho thôi việc. | 📦
+resemblance | /rɪˈzem.bləns/ | n. | sự giống nhau | There is a strong resemblance between the sisters. | Hai chị em rất giống nhau. | 👯
+reproduction | /ˌriː.prəˈdʌk.ʃən/ | n. | sự sinh sản; bản sao | The painting is a reproduction, not the original. | Bức tranh là bản sao, không phải bản gốc. | 🖼️
+spiritually | /ˈspɪr.ɪ.tʃu.ə.li/ | adv. | về mặt tinh thần | The trip was spiritually rewarding. | Chuyến đi bổ ích về mặt tinh thần. | 🕯️
+grounds | /ɡraʊndz/ | n. | lý do; khuôn viên | He was dismissed on the grounds of bad behaviour. | Anh ta bị sa thải với lý do cư xử tệ. | 🏫
+guts | /ɡʌts/ | n. | lòng can đảm; ruột | It takes guts to speak in public. | Phải có gan mới dám nói trước đám đông. | 🦁
+tire | /taɪr/ | v. | làm mệt; chán | She never tires of hearing that song. | Cô ấy không bao giờ chán nghe bài hát đó. | 🎵
+cricket | /ˈkrɪk.ɪt/ | n. | môn cricket; con dế | Cricket is popular in England and India. | Cricket phổ biến ở Anh và Ấn Độ. | 🏏

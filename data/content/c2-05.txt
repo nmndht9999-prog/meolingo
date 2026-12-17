@@ -1,0 +1,155 @@
+# MeoLingo – nội dung từ vựng C2 (đợt 5: tư duy, ngôn ngữ, tâm lý)
+# Nguồn danh sách từ: Cambridge English Vocabulary Profile (englishprofile.org), cấp C2, chưa dạy ở A1–C1.
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level C2
+
+@topic c2-reasoning | Reasoning | Lập luận | 🧠 | C2185B
+@lesson Logic | Logic
+logically | /ˈlɑː.dʒɪ.kəl.i/ | adv. | một cách logic | Try to think logically about the problem. | Hãy thử suy nghĩ logic về vấn đề. | 🧮
+deduction | /dɪˈdʌk.ʃən/ | n. | sự suy luận; khoản khấu trừ | By careful deduction, the detective found the thief. | Bằng suy luận cẩn thận, thám tử tìm ra kẻ trộm. | 🔍
+plausible | /ˈplɑː.zə.bəl/ | adj. | hợp lý, đáng tin | Her excuse sounded plausible. | Lời bào chữa của cô ấy nghe có vẻ hợp lý. | 🤔
+analogous | /əˈnæl.ə.ɡəs/ | adj. | tương tự | The heart is analogous to a pump. | Trái tim tương tự như một cái bơm. | ❤️
+paradox | /ˈper.ə.dɑːks/ | n. | nghịch lý | It's a paradox that the more you rest, the more tired you feel. | Nghịch lý là càng nghỉ càng thấy mệt. | ☯️
+paradoxical | /ˌper.əˈdɑːk.sɪ.kəl/ | adj. | nghịch lý | It seems paradoxical, but less can be more. | Nghe có vẻ nghịch lý, nhưng ít có khi lại là nhiều. | 🔀
+coherence | /koʊˈhɪr.əns/ | n. | sự mạch lạc | The essay lacks coherence. | Bài luận thiếu mạch lạc. | 🧵
+simplification | /ˌsɪm.plə.fɪˈkeɪ.ʃən/ | n. | sự đơn giản hóa | That is a simplification of a complex issue. | Đó là cách đơn giản hóa một vấn đề phức tạp. | ✂️
+@lesson Proof and doubt | Bằng chứng và nghi ngờ
+conclusive | /kənˈkluː.sɪv/ | adj. | có tính kết luận, xác đáng | There is no conclusive proof that he did it. | Không có bằng chứng xác đáng rằng anh ta làm việc đó. | 🧾
+conclusively | /kənˈkluː.sɪv.li/ | adv. | một cách dứt khoát | The test proved conclusively that she was right. | Cuộc thử nghiệm chứng minh dứt khoát rằng cô ấy đúng. | ✔️
+definitive | /dɪˈfɪn.ə.t̬ɪv/ | adj. | dứt khoát; chuẩn mực nhất | This is the definitive guide to the city. | Đây là cẩm nang chuẩn nhất về thành phố. | 📘
+indisputable | /ˌɪn.dɪˈspjuː.t̬ə.bəl/ | adj. | không thể chối cãi | It is indisputable that smoking is harmful. | Không thể chối cãi rằng hút thuốc có hại. | 🔒
+undeniably | /ˌʌn.dɪˈnaɪ.ə.bli/ | adv. | không thể phủ nhận | The hotel is undeniably expensive. | Khách sạn đắt, điều đó không thể phủ nhận. | 💯
+undoubted | /ʌnˈdaʊ.t̬ɪd/ | adj. | không còn nghi ngờ | She has undoubted talent. | Cô ấy có tài năng không cần bàn cãi. | 🌟
+dubious | /ˈduː.bi.əs/ | adj. | đáng ngờ; nghi ngờ | I'm dubious about his story. | Tôi nghi ngờ câu chuyện của anh ta. | 🤨
+questionable | /ˈkwes.tʃə.nə.bəl/ | adj. | đáng ngờ, còn bàn cãi | His methods are questionable. | Phương pháp của anh ta còn đáng ngờ. | ❓
+@lesson Points of view | Quan điểm
+standpoint | /ˈstænd.pɔɪnt/ | n. | lập trường, góc độ | From a financial standpoint, the plan makes sense. | Xét về góc độ tài chính, kế hoạch hợp lý. | 🧭
+presumption | /prɪˈzʌmp.ʃən/ | n. | sự giả định; sự tự tiện | There is a presumption of innocence until proven guilty. | Người ta được coi là vô tội cho đến khi bị chứng minh có tội. | ⚖️
+unbiased | /ʌnˈbaɪ.əst/ | adj. | khách quan, không thiên vị | We need unbiased information. | Chúng ta cần thông tin khách quan. | 🎚️
+validity | /vəˈlɪd.ə.t̬i/ | n. | tính hợp lệ; tính đúng đắn | Some experts question the validity of the test. | Một số chuyên gia nghi ngờ tính đúng đắn của bài kiểm tra. | ✅
+theoretically | /ˌθiː.əˈret̬.ɪ.kəl.i/ | adv. | về lý thuyết | Theoretically, the plan should work. | Về lý thuyết, kế hoạch sẽ thành công. | 📐
+philosophical | /ˌfɪl.əˈsɑː.fɪ.kəl/ | adj. | thuộc triết học; bình thản | He was philosophical about losing the game. | Anh ấy bình thản khi thua trận. | 🏺
+thinker | /ˈθɪŋ.kɚ/ | n. | nhà tư tưởng | She is one of the great thinkers of our time. | Bà ấy là một trong những nhà tư tưởng lớn của thời đại. | 💭
+intellect | /ˈɪn.t̬əl.ekt/ | n. | trí tuệ | She is a woman of great intellect. | Bà ấy là người phụ nữ rất trí tuệ. | 🎓
+@lesson Thinking deeply | Suy nghĩ sâu
+ponder | /ˈpɑːn.dɚ/ | v. | cân nhắc, suy ngẫm | He pondered the question for a long time. | Anh ấy suy ngẫm câu hỏi rất lâu. | 🤔
+pinpoint | /ˈpɪn.pɔɪnt/ | v. | xác định chính xác | Doctors could not pinpoint the cause. | Bác sĩ không xác định được chính xác nguyên nhân. | 📌
+recollect | /ˌrek.əˈlekt/ | v. | nhớ lại | I don't recollect meeting him. | Tôi không nhớ đã gặp anh ấy. | 🧠
+recollection | /ˌrek.əˈlek.ʃən/ | n. | ký ức; sự hồi tưởng | I have no recollection of the accident. | Tôi không còn chút ký ức nào về vụ tai nạn. | 🗃️
+intuition | /ˌɪn.tuˈɪʃ.ən/ | n. | trực giác | My intuition told me something was wrong. | Trực giác mách bảo tôi có gì đó không ổn. | 🔮
+intellectually | /ˌɪn.t̬əlˈek.tʃu.ə.li/ | adv. | về mặt trí tuệ | The course is intellectually demanding. | Khóa học đòi hỏi nhiều về trí tuệ. | 📚
+inconceivable | /ˌɪn.kənˈsiː.və.bəl/ | adj. | không thể tưởng tượng | It is inconceivable that he would lie to us. | Không thể tưởng tượng anh ấy lại nói dối chúng ta. | 🤯
+inexplicable | /ˌɪn.ɪkˈsplɪk.ə.bəl/ | adj. | không thể giải thích | For some inexplicable reason, the lights went out. | Vì một lý do khó hiểu nào đó, đèn tắt phụt. | 💡
+@lesson Mistakes in thinking | Sai lầm khi suy nghĩ
+misinterpret | /ˌmɪs.ɪnˈtɝː.prət/ | v. | hiểu sai | He misinterpreted my silence as anger. | Anh ấy hiểu sai sự im lặng của tôi là tức giận. | 🙃
+misinterpretation | /ˌmɪs.ɪn.tɝː.prəˈteɪ.ʃən/ | n. | sự hiểu sai | The rules are open to misinterpretation. | Quy định dễ bị hiểu sai. | 🔄
+contradiction | /ˌkɑːn.trəˈdɪk.ʃən/ | n. | sự mâu thuẫn | There is a contradiction between his words and actions. | Lời nói và việc làm của anh ta mâu thuẫn nhau. | ⚔️
+contradictory | /ˌkɑːn.trəˈdɪk.tɚ.i/ | adj. | mâu thuẫn | We received contradictory instructions. | Chúng tôi nhận được những chỉ dẫn mâu thuẫn. | ↔️
+omission | /oʊˈmɪʃ.ən/ | n. | sự bỏ sót | The list has one important omission. | Danh sách bỏ sót một mục quan trọng. | 🕳️
+conception | /kənˈsep.ʃən/ | n. | quan niệm; sự hình thành | Children have a different conception of time. | Trẻ em có quan niệm khác về thời gian. | 💭
+superficial | /ˌsuː.pɚˈfɪʃ.əl/ | adj. | hời hợt, bề ngoài | He has only a superficial knowledge of history. | Anh ta chỉ biết lịch sử một cách hời hợt. | 🌊
+superficially | /ˌsuː.pɚˈfɪʃ.əl.i/ | adv. | một cách bề ngoài | Superficially, the two cases look similar. | Nhìn bề ngoài, hai vụ việc có vẻ giống nhau. | 🪞
+
+@topic c2-language | Language & Expression | Ngôn ngữ & diễn đạt | 🗨️ | C2185B
+@lesson Words and meaning | Từ và nghĩa
+synonym | /ˈsɪn.ə.nɪm/ | n. | từ đồng nghĩa | "Big" is a synonym of "large". | "Big" là từ đồng nghĩa của "large". | 🔁
+synonymous | /sɪˈnɑː.nə.məs/ | adj. | đồng nghĩa; gắn liền với | Paris is synonymous with fashion. | Paris gắn liền với thời trang. | 🗼
+literal | /ˈlɪt̬.ɚ.əl/ | adj. | theo nghĩa đen | A literal translation often sounds strange. | Dịch sát nghĩa đen thường nghe lạ. | 🔤
+ambiguity | /ˌæm.bəˈɡjuː.ə.t̬i/ | n. | sự mơ hồ | Clear writing avoids ambiguity. | Viết rõ ràng thì tránh được sự mơ hồ. | ❔
+grammatical | /ɡrəˈmæt̬.ɪ.kəl/ | adj. | thuộc ngữ pháp; đúng ngữ pháp | Your essay has a few grammatical errors. | Bài luận của bạn có vài lỗi ngữ pháp. | 📝
+dialect | /ˈdaɪ.ə.lekt/ | n. | phương ngữ | My grandmother speaks a local dialect. | Bà tôi nói phương ngữ địa phương. | 🗣️
+proverb | /ˈprɑː.vɝːb/ | n. | tục ngữ | "Practice makes perfect" is a well-known proverb. | "Có công mài sắt có ngày nên kim" là một câu tục ngữ nổi tiếng. | 📜
+saying | /ˈseɪ.ɪŋ/ | n. | câu nói, châm ngôn | As the saying goes, time is money. | Như người ta vẫn nói, thời gian là tiền bạc. | 💬
+@lesson Speaking well | Nói hay
+persuasion | /pɚˈsweɪ.ʒən/ | n. | sự thuyết phục | After some persuasion, he agreed to come. | Sau một hồi thuyết phục, anh ấy đồng ý đến. | 🗳️
+expressive | /ɪkˈspres.ɪv/ | adj. | biểu cảm | She has very expressive eyes. | Cô ấy có đôi mắt rất biểu cảm. | 👁️
+compliment | /ˈkɑːm.plə.mənt/ | n. | lời khen | He paid me a compliment on my cooking. | Anh ấy khen món ăn tôi nấu. | 🌷
+complimentary | /ˌkɑːm.pləˈmen.t̬ɚ.i/ | adj. | khen ngợi; miễn phí | The hotel offers complimentary breakfast. | Khách sạn có bữa sáng miễn phí. | 🥐
+exemplify | /ɪɡˈzem.plə.faɪ/ | v. | là ví dụ điển hình | These two buildings exemplify modern design. | Hai tòa nhà này là ví dụ điển hình của thiết kế hiện đại. | 🏢
+portrayal | /pɔːrˈtreɪ.əl/ | n. | sự miêu tả, vai diễn | Her portrayal of the queen won an award. | Vai diễn nữ hoàng của cô ấy đoạt giải. | 🎭
+repetition | /ˌrep.əˈtɪʃ.ən/ | n. | sự lặp lại | Learning words needs a lot of repetition. | Học từ vựng cần lặp lại nhiều. | 🔁
+reproach | /rɪˈproʊtʃ/ | n., v. | sự trách móc | She looked at him with reproach. | Cô ấy nhìn anh với ánh mắt trách móc. | 😞
+@lesson Tone of voice | Giọng điệu
+apologetic | /əˌpɑː.ləˈdʒet̬.ɪk/ | adj. | có ý xin lỗi | He was very apologetic about being late. | Anh ấy rối rít xin lỗi vì đến muộn. | 🙏
+tactless | /ˈtækt.ləs/ | adj. | thiếu tế nhị | It was tactless to ask about her age. | Hỏi tuổi cô ấy là thiếu tế nhị. | 😬
+thoughtless | /ˈθɑːt.ləs/ | adj. | vô tâm, thiếu suy nghĩ | It was thoughtless of me to forget your birthday. | Tôi thật vô tâm khi quên sinh nhật bạn. | 🎂
+thoughtfully | /ˈθɑːt.fəl.i/ | adv. | trầm ngâm; chu đáo | She looked at the picture thoughtfully. | Cô ấy trầm ngâm nhìn bức tranh. | 🖼️
+ironic | /aɪˈrɑː.nɪk/ | adj. | trớ trêu; mỉa mai | It's ironic that the fire station burned down. | Thật trớ trêu là trạm cứu hỏa lại bị cháy. | 🔥
+icily | /ˈaɪ.səl.i/ | adv. | một cách lạnh lùng | "No, thank you," she said icily. | "Không, cảm ơn," cô ấy nói lạnh lùng. | 🧊
+harshly | /ˈhɑːrʃ.li/ | adv. | một cách gay gắt | The critics judged the film harshly. | Giới phê bình đánh giá bộ phim gay gắt. | ⚡
+respectfully | /rɪˈspekt.fəl.i/ | adv. | một cách kính trọng | The students listened respectfully. | Học sinh lắng nghe một cách kính trọng. | 🙇
+@lesson Clear and unclear | Rõ và không rõ
+vaguely | /ˈveɪɡ.li/ | adv. | lờ mờ, mang máng | I vaguely remember the house. | Tôi nhớ mang máng ngôi nhà. | 🌁
+invariably | /ɪnˈver.i.ə.bli/ | adv. | luôn luôn, lúc nào cũng | The train is invariably late on Mondays. | Thứ Hai nào tàu cũng trễ. | 🚆
+oddly | /ˈɑːd.li/ | adv. | lạ thay | Oddly, nobody noticed the mistake. | Lạ thay, không ai nhận ra lỗi sai. | 🤔
+visibly | /ˈvɪz.ə.bli/ | adv. | rõ ràng, thấy rõ | She was visibly upset. | Cô ấy buồn thấy rõ. | 👀
+realistically | /ˌriː.əˈlɪs.tɪ.kəl.i/ | adv. | một cách thực tế | Realistically, we can't finish today. | Nói thực tế, hôm nay chúng ta không xong được. | 📆
+fundamentally | /ˌfʌn.dəˈmen.t̬əl.i/ | adv. | về cơ bản | The two plans are fundamentally different. | Hai kế hoạch khác nhau về cơ bản. | 🧱
+profoundly | /prəˈfaʊnd.li/ | adv. | sâu sắc | The war profoundly changed the country. | Chiến tranh đã thay đổi đất nước sâu sắc. | 🌍
+intensely | /ɪnˈtens.li/ | adv. | mãnh liệt | She disliked him intensely. | Cô ấy ghét anh ta dữ dội. | 🔥
+@lesson Ways of doing things | Cách làm việc
+smoothly | /ˈsmuːð.li/ | adv. | trôi chảy | The meeting went smoothly. | Cuộc họp diễn ra trôi chảy. | 🛼
+swiftly | /ˈswɪft.li/ | adv. | nhanh chóng | The police acted swiftly. | Cảnh sát hành động nhanh chóng. | 🏃
+moderately | /ˈmɑː.dɚ.ət.li/ | adv. | vừa phải | The film was moderately successful. | Bộ phim thành công ở mức vừa phải. | 🎚️
+modestly | /ˈmɑː.dɪst.li/ | adv. | khiêm tốn | He talked modestly about his success. | Anh ấy nói khiêm tốn về thành công của mình. | 🙂
+voluntarily | /ˌvɑː.lənˈter.əl.i/ | adv. | tự nguyện | She left the job voluntarily. | Cô ấy tự nguyện nghỉ việc. | 🙋
+wholeheartedly | /ˌhoʊlˈhɑːr.t̬ɪd.li/ | adv. | hết lòng | I agree wholeheartedly with you. | Tôi hoàn toàn đồng ý với bạn. | ❤️
+decisively | /dɪˈsaɪ.sɪv.li/ | adv. | dứt khoát, quyết đoán | The team won decisively. | Đội thắng một cách áp đảo. | 🏆
+tragically | /ˈtrædʒ.ɪ.kəl.i/ | adv. | một cách bi thảm | Tragically, he died young. | Thật bi thảm, anh ấy mất khi còn trẻ. | 🖤
+
+@topic c2-mind | The Mind | Tâm lý | 🌀 | C2185B
+@lesson Wants and urges | Mong muốn và thôi thúc
+crave | /kreɪv/ | v. | thèm khát | I always crave chocolate in the evening. | Tối nào tôi cũng thèm sô-cô-la. | 🍫
+craving | /ˈkreɪ.vɪŋ/ | n. | cơn thèm | Pregnant women often have strange cravings. | Phụ nữ mang thai thường thèm những món lạ. | 🥒
+impulse | /ˈɪm.pʌls/ | n. | sự bốc đồng, thôi thúc | I bought the dress on impulse. | Tôi mua chiếc váy vì bốc đồng. | ⚡
+compulsive | /kəmˈpʌl.sɪv/ | adj. | không kiềm chế được | He is a compulsive liar. | Anh ta là kẻ nói dối không kiềm chế được. | 🔁
+obsessive | /əbˈses.ɪv/ | adj. | ám ảnh, quá mức | She is obsessive about cleaning. | Cô ấy dọn dẹp đến mức ám ảnh. | 🧽
+whim | /wɪm/ | n. | ý thích chợt nảy ra | We went to Paris on a whim. | Chúng tôi đi Paris theo một ý thích bất chợt. | 🎈
+arouse | /əˈraʊz/ | v. | khơi dậy | His strange behaviour aroused suspicion. | Hành vi lạ của anh ta khơi dậy nghi ngờ. | 👁️
+anticipation | /ænˌtɪs.əˈpeɪ.ʃən/ | n. | sự háo hức chờ đợi | The children waited in anticipation for Christmas. | Bọn trẻ háo hức chờ Giáng sinh. | 🎄
+@lesson Worry and confidence | Lo âu và tự tin
+insecure | /ˌɪn.səˈkjʊr/ | adj. | thiếu tự tin, bất an | She feels insecure about her appearance. | Cô ấy thiếu tự tin về ngoại hình. | 😟
+insecurity | /ˌɪn.səˈkjʊr.ə.t̬i/ | n. | sự bất an | Job insecurity causes a lot of stress. | Việc làm bấp bênh gây nhiều căng thẳng. | 😰
+inferiority | /ɪnˌfɪr.iˈɔːr.ə.t̬i/ | n. | sự thua kém, tự ti | He has a feeling of inferiority. | Anh ấy có cảm giác tự ti. | ⬇️
+inferior | /ɪnˈfɪr.i.ɚ/ | n. | người cấp dưới, kẻ kém hơn | He treats everyone as his inferior. | Anh ta coi ai cũng kém mình. | 🔻
+superiority | /suːˌpɪr.iˈɔːr.ə.t̬i/ | n. | sự vượt trội | The team showed its superiority from the start. | Đội thể hiện sự vượt trội ngay từ đầu. | ⬆️
+fearful | /ˈfɪr.fəl/ | adj. | sợ hãi, e sợ | People were fearful of losing their jobs. | Mọi người sợ mất việc. | 😨
+fearless | /ˈfɪr.ləs/ | adj. | không sợ hãi | The fearless climber reached the top. | Người leo núi gan dạ đã lên tới đỉnh. | 🧗
+hesitation | /ˌhez.əˈteɪ.ʃən/ | n. | sự do dự | She agreed without hesitation. | Cô ấy đồng ý không chút do dự. | ⏸️
+@lesson Shame and stress | Xấu hổ và căng thẳng
+embarrass | /ɪmˈber.əs/ | v. | làm xấu hổ | Please don't embarrass me in front of my friends. | Làm ơn đừng làm tôi xấu hổ trước mặt bạn bè. | 😳
+humiliated | /hjuːˈmɪl.i.eɪ.t̬ɪd/ | adj. | bị bẽ mặt | He felt humiliated when everyone laughed. | Anh ấy thấy bẽ mặt khi mọi người cười. | 😖
+humiliating | /hjuːˈmɪl.i.eɪ.t̬ɪŋ/ | adj. | làm bẽ mặt | It was a humiliating defeat. | Đó là một thất bại nhục nhã. | 🏳️
+frantic | /ˈfræn.t̬ɪk/ | adj. | cuống cuồng | There was a frantic search for the missing child. | Mọi người cuống cuồng tìm đứa trẻ mất tích. | 🏃‍♂️
+frenzy | /ˈfren.zi/ | n. | sự điên cuồng | The fans were in a frenzy. | Người hâm mộ cuồng nhiệt như điên. | 🎉
+desperation | /ˌdes.pəˈreɪ.ʃən/ | n. | sự tuyệt vọng | In desperation, she called the police. | Trong tuyệt vọng, cô ấy gọi cảnh sát. | 🆘
+turmoil | /ˈtɝː.mɔɪl/ | n. | sự hỗn loạn | Her mind was in turmoil. | Tâm trí cô ấy rối bời. | 🌪️
+disturbed | /dɪˈstɝːbd/ | adj. | lo lắng; bất ổn tâm lý | I was disturbed by the news. | Tôi lo lắng trước tin tức đó. | 😧
+@lesson Feeling distant | Xa cách
+detached | /dɪˈtætʃt/ | adj. | tách rời; thờ ơ | He seemed detached from what was happening. | Anh ấy có vẻ dửng dưng với những gì đang diễn ra. | 🧊
+withdrawn | /wɪðˈdrɑːn/ | adj. | khép kín, thu mình | After the divorce, he became quiet and withdrawn. | Sau ly hôn, anh ấy trở nên ít nói và khép kín. | 🐚
+indifferent | /ɪnˈdɪf.ɚ.ənt/ | adj. | thờ ơ | She seemed indifferent to the news. | Cô ấy có vẻ thờ ơ với tin tức. | 😑
+indifference | /ɪnˈdɪf.ɚ.əns/ | n. | sự thờ ơ | His indifference to the problem made me angry. | Sự thờ ơ của anh ta với vấn đề làm tôi tức. | 🫥
+disillusioned | /ˌdɪs.ɪˈluː.ʒənd/ | adj. | vỡ mộng | Many voters are disillusioned with politics. | Nhiều cử tri vỡ mộng với chính trị. | 🎈
+unaffected | /ˌʌn.əˈfek.tɪd/ | adj. | không bị ảnh hưởng | The north of the country was unaffected by the storm. | Miền bắc đất nước không bị ảnh hưởng bởi cơn bão. | 🛡️
+inhibition | /ˌɪn.ɪˈbɪʃ.ən/ | n. | sự e ngại, rụt rè | Dancing helped her lose her inhibitions. | Khiêu vũ giúp cô ấy bớt e ngại. | 💃
+sentimental | /ˌsen.t̬əˈmen.t̬əl/ | adj. | đa cảm; có giá trị tình cảm | The ring has great sentimental value. | Chiếc nhẫn có giá trị tình cảm rất lớn. | 💍
+@lesson The deep mind | Tâm trí sâu thẳm
+subconsciously | /ˌsʌbˈkɑːn.ʃəs.li/ | adv. | trong tiềm thức | Subconsciously, I knew he was lying. | Trong tiềm thức, tôi biết anh ta nói dối. | 🌊
+unconsciously | /ʌnˈkɑːn.ʃəs.li/ | adv. | một cách vô thức | She unconsciously touched her hair. | Cô ấy vô thức chạm vào tóc. | 💤
+innate | /ɪˈneɪt/ | adj. | bẩm sinh | Children have an innate ability to learn languages. | Trẻ em có khả năng học ngôn ngữ bẩm sinh. | 👶
+disposition | /ˌdɪs.pəˈzɪʃ.ən/ | n. | tính khí | She has a cheerful disposition. | Cô ấy có tính khí vui vẻ. | 🌞
+inclination | /ˌɪn.kləˈneɪ.ʃən/ | n. | khuynh hướng, ý muốn | I have no inclination to go out tonight. | Tối nay tôi chẳng muốn ra ngoài. | ↗️
+sensibility | /ˌsen.səˈbɪl.ə.t̬i/ | n. | sự nhạy cảm (nghệ thuật, cảm xúc) | The writer shows great sensibility to the feelings of children. | Nhà văn rất nhạy cảm với cảm xúc của trẻ em. | 🎨
+sane | /seɪn/ | adj. | tỉnh táo, minh mẫn | Music keeps me sane during exams. | Âm nhạc giúp tôi giữ tỉnh táo mùa thi. | 🎧
+insane | /ɪnˈseɪn/ | adj. | điên rồ | It's insane to drive so fast. | Lái nhanh như vậy thật điên rồ. | 🤪
+@lesson Getting along | Hòa hợp
+sympathize | /ˈsɪm.pə.θaɪz/ | v. | thông cảm | I sympathize with your situation. | Tôi thông cảm với hoàn cảnh của bạn. | 🤝
+reconcile | /ˈrek.ən.saɪl/ | v. | hòa giải; dung hòa | The brothers were finally reconciled. | Hai anh em cuối cùng đã làm lành. | 🫂
+receptive | /rɪˈsep.tɪv/ | adj. | dễ tiếp thu | The students were receptive to new ideas. | Học sinh dễ tiếp thu ý tưởng mới. | 📡
+refrain | /rɪˈfreɪn/ | v. | kiềm chế, không làm | Please refrain from smoking. | Vui lòng không hút thuốc. | 🚭
+succumb | /səˈkʌm/ | v. | khuất phục, không cưỡng lại | I succumbed to temptation and ate the cake. | Tôi không cưỡng lại được và ăn chiếc bánh. | 🍰
+inseparable | /ɪnˈsep.ɚ.ə.bəl/ | adj. | không thể tách rời | The two girls are inseparable. | Hai cô bé như hình với bóng. | 👭
+innocence | /ˈɪn.ə.səns/ | n. | sự ngây thơ; sự vô tội | He proved his innocence in court. | Anh ấy chứng minh mình vô tội trước tòa. | 😇
+normality | /nɔːrˈmæl.ə.t̬i/ | n. | sự bình thường | Life slowly returned to normality. | Cuộc sống dần trở lại bình thường. | 🔄

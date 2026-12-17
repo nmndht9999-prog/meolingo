@@ -1,0 +1,149 @@
+# MeoLingo – nội dung từ vựng C2 (đợt 2: tính cách, phẩm chất, cảm xúc)
+# Nguồn danh sách từ: Cambridge English Vocabulary Profile (englishprofile.org), các từ được xếp cấp C2
+# và chưa dạy ở A1–C1. Chỉ lấy từ + cấp độ; nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile. This resource is based on extensive research
+# using the Cambridge Learner Corpus and is part of the English Profile programme. See https://englishprofile.org/
+@level C2
+
+@topic c2-personality | Personality | Tính cách | 🎭 | C2185B
+@lesson Warm and kind | Ấm áp, tử tế
+affectionate | /əˈfek.ʃən.ət/ | adj. | trìu mến, âu yếm | My grandmother is very affectionate with the children. | Bà tôi rất trìu mến với lũ trẻ. | 🤗
+courteous | /ˈkɝː.ti.əs/ | adj. | lịch thiệp, nhã nhặn | The hotel staff were courteous and helpful. | Nhân viên khách sạn lịch sự và nhiệt tình. | 🙇
+faithful | /ˈfeɪθ.fəl/ | adj. | chung thủy, trung thành | The dog stayed faithful to its owner for years. | Con chó trung thành với chủ suốt nhiều năm. | 🐕
+merciful | /ˈmɝː.sɪ.fəl/ | adj. | nhân từ, khoan dung | The judge was merciful and gave him a light sentence. | Thẩm phán khoan dung và cho anh ta án nhẹ. | 🕊️
+tactful | /ˈtækt.fəl/ | adj. | khéo léo, tế nhị | She gave a tactful answer so nobody felt hurt. | Cô ấy trả lời tế nhị để không ai bị tổn thương. | 🤝
+vivacious | /vɪˈveɪ.ʃəs/ | adj. | hoạt bát, sôi nổi | Her vivacious personality makes every party fun. | Tính cách hoạt bát của cô ấy làm bữa tiệc nào cũng vui. | 💃
+outgoing | /ˌaʊtˈɡoʊ.ɪŋ/ | adj. | cởi mở, hướng ngoại | He is outgoing and makes friends easily. | Anh ấy hướng ngoại và dễ kết bạn. | 😄
+carefree | /ˈker.friː/ | adj. | vô tư, không lo nghĩ | We spent a carefree summer by the sea. | Chúng tôi có một mùa hè vô tư bên bờ biển. | 🏖️
+@lesson Clever and careful | Khôn ngoan, cẩn thận
+shrewd | /ʃruːd/ | adj. | sắc sảo, khôn ngoan | She is a shrewd businesswoman who rarely makes mistakes. | Bà ấy là một doanh nhân sắc sảo, hiếm khi sai lầm. | 🦉
+meticulous | /məˈtɪk.jə.ləs/ | adj. | tỉ mỉ, kỹ lưỡng | He keeps meticulous notes of every meeting. | Anh ấy ghi chép tỉ mỉ mọi cuộc họp. | 📝
+observant | /əbˈzɝː.vənt/ | adj. | tinh ý, hay quan sát | An observant guard noticed the open window. | Một bảo vệ tinh ý đã để ý thấy cửa sổ mở. | 👀
+perceptive | /pɚˈsep.tɪv/ | adj. | sâu sắc, nhạy bén | That was a very perceptive comment about the film. | Đó là một nhận xét rất sâu sắc về bộ phim. | 💡
+pragmatic | /præɡˈmæt̬.ɪk/ | adj. | thực tế, thực dụng | We need a pragmatic solution, not a perfect one. | Chúng ta cần một giải pháp thực tế, không phải hoàn hảo. | 🛠️
+resourceful | /rɪˈsɔːrs.fəl/ | adj. | tháo vát | The resourceful students built a boat from old bottles. | Những học sinh tháo vát làm thuyền từ chai cũ. | 🧰
+industrious | /ɪnˈdʌs.tri.əs/ | adj. | cần cù, siêng năng | The farmers were industrious people who worked from dawn. | Những người nông dân cần cù làm việc từ sáng sớm. | 🐜
+sober | /ˈsoʊ.bɚ/ | adj. | tỉnh táo; điềm đạm | He made a sober decision after thinking carefully. | Anh ấy đưa ra quyết định điềm đạm sau khi suy nghĩ kỹ. | 🧘
+@lesson Strong characters | Người cá tính mạnh
+assertive | /əˈsɝː.t̬ɪv/ | adj. | quyết đoán, dám khẳng định | You need to be more assertive in meetings. | Bạn cần quyết đoán hơn trong các cuộc họp. | 🗣️
+forceful | /ˈfɔːrs.fəl/ | adj. | mạnh mẽ, đầy sức thuyết phục | She made a forceful speech against the plan. | Bà ấy có bài phát biểu mạnh mẽ phản đối kế hoạch. | 💪
+charismatic | /ˌker.ɪzˈmæt̬.ɪk/ | adj. | có sức hút | The charismatic leader inspired thousands of people. | Nhà lãnh đạo có sức hút đã truyền cảm hứng cho hàng nghìn người. | ✨
+charisma | /kəˈrɪz.mə/ | n. | sức hút, uy tín cá nhân | The actor has great charisma on stage. | Nam diễn viên có sức hút lớn trên sân khấu. | 🌟
+eccentric | /ɪkˈsen.trɪk/ | adj. | lập dị | My eccentric uncle keeps twenty cats. | Ông chú lập dị của tôi nuôi hai mươi con mèo. | 🎩
+stern | /stɝːn/ | adj. | nghiêm khắc | The teacher gave us a stern warning. | Thầy giáo cảnh cáo chúng tôi một cách nghiêm khắc. | 😠
+pushy | /ˈpʊʃ.i/ | adj. | hay ép buộc, thúc ép | The salesman was too pushy, so I left the shop. | Người bán hàng ép quá nên tôi bỏ đi. | 👉
+workaholic | /ˌwɝː.kəˈhɑː.lɪk/ | n. | người tham công tiếc việc | My father is a workaholic who never takes a holiday. | Bố tôi là người tham công tiếc việc, chẳng bao giờ nghỉ phép. | 💼
+@lesson Difficult people | Người khó chịu
+conceited | /kənˈsiː.t̬ɪd/ | adj. | tự phụ, kiêu ngạo | He is so conceited that he never listens to others. | Anh ta tự phụ đến mức chẳng bao giờ nghe ai. | 😏
+cynical | /ˈsɪn.ɪ.kəl/ | adj. | hoài nghi, yếm thế | Many voters are cynical about politicians' promises. | Nhiều cử tri hoài nghi lời hứa của chính trị gia. | 🙄
+fussy | /ˈfʌs.i/ | adj. | cầu kỳ, khó tính | My son is a fussy eater who hates vegetables. | Con trai tôi kén ăn và ghét rau. | 🥦
+irritable | /ˈɪr.ə.t̬ə.bəl/ | adj. | dễ cáu | I get irritable when I am hungry. | Tôi dễ cáu khi đói. | 😤
+nosy | /ˈnoʊ.zi/ | adj. | tọc mạch | Our nosy neighbour always asks about our visitors. | Người hàng xóm tọc mạch luôn hỏi về khách của chúng tôi. | 👃
+possessive | /pəˈzes.ɪv/ | adj. | chiếm hữu, hay ghen | He became possessive and checked her phone. | Anh ta trở nên chiếm hữu và kiểm tra điện thoại của cô. | 🔒
+sarcastic | /sɑːrˈkæs.tɪk/ | adj. | mỉa mai, châm biếm | "Great job," she said in a sarcastic voice. | "Giỏi lắm," cô ấy nói giọng mỉa mai. | 😒
+snobbish | /ˈsnɑː.bɪʃ/ | adj. | trưởng giả, khinh người | They were snobbish about people from the countryside. | Họ khinh người ở nông thôn. | 🧐
+snob | /snɑːb/ | n. | kẻ trưởng giả, kẻ hợm hĩnh | Don't be a snob – cheap food can be delicious too. | Đừng hợm hĩnh – đồ ăn rẻ cũng có thể ngon. | 🍷
+@lesson Bad behaviour | Cư xử tệ
+cunning | /ˈkʌn.ɪŋ/ | adj. | xảo quyệt, ranh mãnh | The cunning fox tricked the crow. | Con cáo ranh mãnh đã lừa con quạ. | 🦊
+malicious | /məˈlɪʃ.əs/ | adj. | ác ý, hiểm độc | Someone spread malicious rumours about her. | Ai đó tung tin đồn ác ý về cô ấy. | 🐍
+merciless | /ˈmɝː.sɪ.ləs/ | adj. | tàn nhẫn, không khoan nhượng | The merciless sun burned our skin. | Mặt trời gay gắt thiêu đốt da chúng tôi. | ☀️
+ruthless | /ˈruːθ.ləs/ | adj. | tàn nhẫn, nhẫn tâm | The company was ruthless in cutting jobs. | Công ty cắt giảm việc làm một cách nhẫn tâm. | 🔪
+unscrupulous | /ʌnˈskruː.pjə.ləs/ | adj. | vô lương tâm | Unscrupulous landlords charge very high rents. | Những chủ nhà vô lương tâm thu tiền thuê rất cao. | 💸
+wicked | /ˈwɪk.ɪd/ | adj. | độc ác | The wicked queen hated Snow White. | Hoàng hậu độc ác căm ghét Bạch Tuyết. | 👑
+inconsiderate | /ˌɪn.kənˈsɪd.ɚ.ət/ | adj. | thiếu ý tứ, vô tâm | It is inconsiderate to play loud music at night. | Mở nhạc to vào ban đêm là thiếu ý tứ. | 🔊
+disrespectful | /ˌdɪs.rɪˈspekt.fəl/ | adj. | vô lễ, thiếu tôn trọng | It was disrespectful to laugh during the ceremony. | Cười trong buổi lễ là thiếu tôn trọng. | 🙊
+disloyal | /dɪsˈlɔɪ.əl/ | adj. | không trung thành | He felt disloyal for working with the rival team. | Anh ấy thấy mình không trung thành khi làm việc với đội đối thủ. | 🐀
+
+@topic c2-character | Inner Qualities | Phẩm chất bên trong | 🧭 | C2185B
+@lesson Self and confidence | Bản thân và sự tự tin
+self-assured | /ˌself.əˈʃʊrd/ | adj. | tự tin, vững vàng | She gave a calm, self-assured performance. | Cô ấy biểu diễn bình tĩnh và tự tin. | 😎
+self-assurance | /ˌself.əˈʃʊr.əns/ | n. | sự tự tin | He spoke with great self-assurance. | Anh ấy nói với sự tự tin lớn. | 🎤
+self-awareness | /ˌself.əˈwer.nəs/ | n. | sự tự nhận thức | Good leaders need self-awareness. | Lãnh đạo giỏi cần biết tự nhận thức. | 🪞
+self-respect | /ˌself.rɪˈspekt/ | n. | lòng tự trọng | Losing his job hurt his self-respect. | Mất việc làm tổn thương lòng tự trọng của anh ấy. | 🧍
+self-made | /ˌselfˈmeɪd/ | adj. | tự lập thân, tự gây dựng | She is a self-made millionaire. | Bà ấy là triệu phú tự lập thân. | 🏗️
+self-reliant | /ˌself.rɪˈlaɪ.ənt/ | adj. | tự lực | Living alone made him more self-reliant. | Sống một mình khiến anh ấy tự lực hơn. | 🎒
+self-reliance | /ˌself.rɪˈlaɪ.əns/ | n. | sự tự lực | The course teaches children self-reliance. | Khóa học dạy trẻ tính tự lực. | 🏕️
+self-sufficient | /ˌself.səˈfɪʃ.ənt/ | adj. | tự cung tự cấp | The village is almost self-sufficient in food. | Ngôi làng gần như tự cung tự cấp lương thực. | 🌾
+@lesson Strength of mind | Ý chí
+willpower | /ˈwɪlˌpaʊ.ɚ/ | n. | ý chí, nghị lực | It takes willpower to stop eating sugar. | Cần có ý chí để bỏ ăn đường. | 💪
+self-control | /ˌself.kənˈtroʊl/ | n. | sự tự chủ | She lost her self-control and shouted. | Cô ấy mất tự chủ và hét lên. | 🧘
+self-discipline | /ˌselfˈdɪs.ə.plɪn/ | n. | tính kỷ luật tự giác | Studying online needs a lot of self-discipline. | Học trực tuyến cần rất nhiều kỷ luật tự giác. | ⏰
+perseverance | /ˌpɝː.səˈvɪr.əns/ | n. | sự bền chí | With perseverance, she finally passed the exam. | Nhờ bền chí, cuối cùng cô ấy đã đỗ. | 🧗
+persistence | /pɚˈsɪs.təns/ | n. | sự kiên trì | His persistence helped him find a job. | Sự kiên trì giúp anh ấy tìm được việc. | 🐢
+toughness | /ˈtʌf.nəs/ | n. | sự cứng cỏi | The players showed great mental toughness. | Các cầu thủ thể hiện bản lĩnh rất cứng cỏi. | 🥊
+resilient | /rɪˈzɪl.jənt/ | adj. | kiên cường, mau phục hồi | Children are often more resilient than adults. | Trẻ em thường kiên cường hơn người lớn. | 🌱
+stubbornness | /ˈstʌb.ɚn.nəs/ | n. | tính bướng bỉnh | His stubbornness made the argument longer. | Tính bướng bỉnh của anh ta làm cuộc cãi vã kéo dài. | 🐐
+@lesson Good qualities | Đức tính tốt
+humility | /hjuːˈmɪl.ə.t̬i/ | n. | sự khiêm tốn | Despite her fame, she shows great humility. | Dù nổi tiếng, cô ấy rất khiêm tốn. | 🙏
+sincerity | /sɪnˈser.ə.t̬i/ | n. | sự chân thành | Nobody doubted the sincerity of his apology. | Không ai nghi ngờ sự chân thành trong lời xin lỗi của anh ấy. | 💌
+tenderness | /ˈten.dɚ.nəs/ | n. | sự dịu dàng | She held the baby with great tenderness. | Cô ấy bế đứa bé thật dịu dàng. | 👶
+cheerfulness | /ˈtʃɪr.fəl.nəs/ | n. | sự vui vẻ | Her cheerfulness made the hospital less scary. | Sự vui vẻ của cô ấy khiến bệnh viện bớt đáng sợ. | 🌻
+openness | /ˈoʊ.pən.nəs/ | n. | sự cởi mở | I like the openness of people here. | Tôi thích sự cởi mở của người dân nơi đây. | 🚪
+empathy | /ˈem.pə.θi/ | n. | sự đồng cảm | Nurses need empathy for their patients. | Y tá cần đồng cảm với bệnh nhân. | 💞
+tact | /tækt/ | n. | sự khéo léo, tế nhị | It takes tact to tell someone bad news. | Cần khéo léo khi báo tin xấu cho ai đó. | 🤐
+individuality | /ˌɪn.də.vɪdʒ.uˈæl.ə.t̬i/ | n. | cá tính riêng | The school encourages pupils to show their individuality. | Trường khuyến khích học sinh thể hiện cá tính riêng. | 🦄
+@lesson Weak points | Điểm yếu
+vanity | /ˈvæn.ə.t̬i/ | n. | tính phù phiếm, thói khoe mẽ | Buying the expensive car was pure vanity. | Mua chiếc xe đắt tiền chỉ là thói khoe mẽ. | 🪞
+vain | /veɪn/ | adj. | phù phiếm; hão huyền | He is so vain that he checks every mirror. | Anh ta điệu đến mức soi gương nào cũng ngắm. | 💅
+hypocrisy | /hɪˈpɑː.krə.si/ | n. | thói đạo đức giả | It is hypocrisy to talk about saving water and then waste it. | Nói tiết kiệm nước rồi lại lãng phí là đạo đức giả. | 🎭
+hypocritical | /ˌhɪp.əˈkrɪt̬.ɪ.kəl/ | adj. | đạo đức giả | It is hypocritical to complain about pollution and drive everywhere. | Than ô nhiễm mà đi đâu cũng lái xe là đạo đức giả. | 🚗
+immature | /ˌɪm.əˈtʊr/ | adj. | non nớt, chưa chín chắn | It was immature of him to sulk all day. | Anh ta hờn dỗi cả ngày thật là trẻ con. | 🍼
+impulsive | /ɪmˈpʌl.sɪv/ | adj. | bốc đồng | I made an impulsive decision to buy a dog. | Tôi bốc đồng quyết định mua một con chó. | ⚡
+reckless | /ˈrek.ləs/ | adj. | liều lĩnh, khinh suất | He was fined for reckless driving. | Anh ta bị phạt vì lái xe ẩu. | 🏎️
+irrational | /ɪˈræʃ.ən.əl/ | adj. | phi lý | I have an irrational fear of birds. | Tôi sợ chim một cách phi lý. | 🐦
+@lesson Types of people | Kiểu người
+introvert | /ˈɪn.trə.vɝːt/ | n. | người hướng nội | As an introvert, I need quiet time after parties. | Là người hướng nội, tôi cần yên tĩnh sau các bữa tiệc. | 📚
+timid | /ˈtɪm.ɪd/ | adj. | nhút nhát, rụt rè | The timid boy hid behind his mother. | Cậu bé nhút nhát nấp sau lưng mẹ. | 🐭
+reserved | /rɪˈzɝːvd/ | adj. | dè dặt, kín đáo | She is reserved at first but friendly later. | Ban đầu cô ấy dè dặt nhưng sau đó thân thiện. | 🤫
+restless | /ˈrest.ləs/ | adj. | bồn chồn, không yên | The children grew restless during the long speech. | Bọn trẻ bồn chồn trong bài phát biểu dài. | 🌀
+laid-back | /ˌleɪdˈbæk/ | adj. | thoải mái, thong thả | Our boss has a very laid-back style. | Sếp chúng tôi có phong cách rất thoải mái. | 🛋️
+lenient | /ˈliː.ni.ənt/ | adj. | khoan dung, dễ dãi | The teacher was lenient about late homework. | Cô giáo dễ dãi với bài tập nộp muộn. | 🙂
+respectable | /rɪˈspek.tə.bəl/ | adj. | đáng kính, đứng đắn | He comes from a respectable family. | Anh ấy xuất thân từ một gia đình đứng đắn. | 🎩
+wary | /ˈwer.i/ | adj. | cảnh giác, dè chừng | Be wary of strangers who offer free gifts. | Hãy cảnh giác với người lạ tặng quà miễn phí. | ⚠️
+
+@topic c2-feelings | Deep Feelings | Cảm xúc sâu sắc | 💭 | C2185B
+@lesson Joy and wonder | Niềm vui và kinh ngạc
+elated | /iˈleɪ.t̬ɪd/ | adj. | phấn chấn, hân hoan | We were elated when our team won the cup. | Chúng tôi hân hoan khi đội nhà vô địch. | 🥳
+awe | /ɑː/ | n. | sự kính sợ, kinh ngạc | We stood in awe of the huge waterfall. | Chúng tôi đứng kinh ngạc trước thác nước khổng lồ. | 😮
+awesome | /ˈɑː.səm/ | adj. | tuyệt vời; hùng vĩ | The view from the mountain was awesome. | Quang cảnh từ trên núi thật tuyệt vời. | 🏔️
+thrill | /θrɪl/ | v. | làm phấn khích | The news of the baby will thrill her parents. | Tin về em bé sẽ khiến bố mẹ cô ấy phấn khích. | 🎢
+relish | /ˈrel.ɪʃ/ | v., n. | thích thú, tận hưởng | She seemed to relish the challenge. | Cô ấy có vẻ thích thú với thử thách. | 😋
+engrossed | /ɪnˈɡroʊst/ | adj. | mải mê | He was so engrossed in his book that he missed his stop. | Anh ấy mải đọc sách đến lỡ trạm. | 📖
+serene | /səˈriːn/ | adj. | thanh bình, thanh thản | The lake looked serene in the early morning. | Hồ nước trông thanh bình lúc sáng sớm. | 🌅
+serenity | /səˈren.ə.t̬i/ | n. | sự thanh thản | Yoga gives me a feeling of serenity. | Yoga cho tôi cảm giác thanh thản. | 🧘
+@lesson Calm and comfort | Bình yên và an ủi
+tranquility | /træŋˈkwɪl.ə.t̬i/ | n. | sự yên tĩnh | We enjoyed the tranquility of the mountains. | Chúng tôi tận hưởng sự yên tĩnh của núi rừng. | 🏞️
+soothing | /ˈsuː.ðɪŋ/ | adj. | êm dịu, làm dịu | She has a soothing voice. | Cô ấy có giọng nói êm dịu. | 🎶
+comforting | /ˈkʌm.fɚ.t̬ɪŋ/ | adj. | an ủi, dễ chịu | It is comforting to know you are nearby. | Biết bạn ở gần thật an lòng. | ☕
+reassurance | /ˌriː.əˈʃʊr.əns/ | n. | sự trấn an | The doctor gave us reassurance that she would recover. | Bác sĩ trấn an rằng cô ấy sẽ hồi phục. | 🩺
+forgiveness | /fɚˈɡɪv.nəs/ | n. | sự tha thứ | He asked his sister for forgiveness. | Anh ấy xin em gái tha thứ. | 🕊️
+nostalgia | /nɑːˈstæl.dʒə/ | n. | nỗi hoài niệm | Old songs fill me with nostalgia. | Những bài hát cũ làm tôi hoài niệm. | 📻
+nostalgic | /nɑːˈstæl.dʒɪk/ | adj. | hoài cổ, nhớ nhung | Looking at old photos makes me nostalgic. | Xem ảnh cũ khiến tôi nhớ nhung. | 📷
+longing | /ˈlɑːŋ.ɪŋ/ | n. | niềm khao khát, mong nhớ | She felt a deep longing for home. | Cô ấy thấy nhớ nhà da diết. | 🏡
+@lesson Sadness and regret | Buồn và hối tiếc
+sorrow | /ˈsɑːr.oʊ/ | n. | nỗi buồn sâu sắc | The whole town shared the family's sorrow. | Cả thị trấn chia sẻ nỗi buồn với gia đình. | 😢
+remorse | /rɪˈmɔːrs/ | n. | sự ăn năn | The thief showed no remorse for his crime. | Tên trộm không hề ăn năn. | 😔
+weep | /wiːp/ | v. | khóc | She began to weep when she heard the news. | Cô ấy bật khóc khi nghe tin. | 😭
+sadden | /ˈsæd.ən/ | v. | làm buồn | It saddens me to see the old cinema closed. | Tôi buồn khi thấy rạp chiếu phim cũ đóng cửa. | 🎞️
+bleak | /bliːk/ | adj. | ảm đạm | The future looked bleak after the factory closed. | Tương lai trông ảm đạm sau khi nhà máy đóng cửa. | 🌫️
+wretched | /ˈretʃ.ɪd/ | adj. | khốn khổ, tồi tệ | I felt wretched after the flu. | Tôi thấy khổ sở sau trận cúm. | 🤒
+weary | /ˈwɪr.i/ | adj. | mệt mỏi | The weary travellers finally reached the hotel. | Những lữ khách mệt mỏi cuối cùng cũng tới khách sạn. | 🥱
+shattered | /ˈʃæt̬.ɚd/ | adj. | suy sụp; mệt rã rời | She was shattered by the loss of her dog. | Cô ấy suy sụp khi mất con chó. | 💔
+@lesson Anger and dislike | Giận dữ và ghét bỏ
+fury | /ˈfjʊr.i/ | n. | cơn thịnh nộ | He could not hide his fury at the decision. | Anh ấy không giấu nổi cơn giận trước quyết định đó. | 😡
+resent | /rɪˈzent/ | v. | phẫn uất, bực bội | I resent being treated like a child. | Tôi bực khi bị đối xử như trẻ con. | 😤
+resentment | /rɪˈzent.mənt/ | n. | sự oán giận | There is resentment among workers about the pay cut. | Công nhân oán giận vì bị cắt lương. | 😠
+loathe | /loʊð/ | v. | ghê tởm, cực ghét | I loathe waiting in long queues. | Tôi cực ghét xếp hàng dài. | 🚫
+loathing | /ˈloʊ.ðɪŋ/ | n. | sự ghê tởm | She looked at the mess with loathing. | Cô ấy nhìn đống bừa bộn với vẻ ghê tởm. | 🤢
+disgust | /dɪsˈɡʌst/ | n. | sự kinh tởm | He left the room in disgust. | Anh ấy bỏ ra khỏi phòng vì kinh tởm. | 🤮
+irritation | /ˌɪr.əˈteɪ.ʃən/ | n. | sự bực mình; kích ứng | She could not hide her irritation at the delay. | Cô ấy không giấu nổi sự bực mình vì bị trễ. | 😒
+impatience | /ɪmˈpeɪ.ʃəns/ | n. | sự sốt ruột | The crowd showed signs of impatience. | Đám đông có dấu hiệu sốt ruột. | ⏳
+@lesson Shock and fear | Sốc và sợ hãi
+dread | /dred/ | v. | rất sợ, kinh hãi | I dread going to the dentist. | Tôi rất sợ đi nha sĩ. | 😨
+horrified | /ˈhɔːr.ə.faɪd/ | adj. | kinh hoàng | We were horrified by the pictures of the flood. | Chúng tôi kinh hoàng trước hình ảnh trận lũ. | 😱
+horrifying | /ˈhɔːr.ə.faɪ.ɪŋ/ | adj. | khủng khiếp | It was a horrifying accident. | Đó là một tai nạn khủng khiếp. | 🚨
+stunned | /stʌnd/ | adj. | sững sờ | Everyone was stunned by the result. | Mọi người sững sờ trước kết quả. | 😳
+dazed | /deɪzd/ | adj. | choáng váng | He looked dazed after hitting his head. | Anh ấy trông choáng váng sau khi đập đầu. | 💫
+shaken | /ˈʃeɪ.kən/ | adj. | bàng hoàng | She was badly shaken after the accident. | Cô ấy bàng hoàng sau vụ tai nạn. | 😰
+dismay | /dɪˈsmeɪ/ | n. | sự thất vọng, mất tinh thần | To our dismay, the museum was closed. | Chúng tôi thất vọng vì bảo tàng đóng cửa. | 😞
+traumatic | /trɑːˈmæt̬.ɪk/ | adj. | gây sang chấn | Losing a parent is a traumatic experience. | Mất cha mẹ là một trải nghiệm gây sang chấn. | 🩹
