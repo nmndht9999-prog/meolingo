@@ -81,17 +81,17 @@ struct HomeView: View {
         HStack(spacing: 10) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(greeting)
-                    .font(.system(size: 15, weight: .semibold))
+                    .font(.app(15, weight: .semibold))
                     .foregroundColor(Theme.muted)
                 Text("Hôm nay học gì nào?")
-                    .font(.system(size: 25, weight: .heavy))
+                    .font(.app(25, weight: .heavy))
                     .foregroundColor(Theme.ink)
             }
             Spacer()
             HStack(spacing: 3) {
                 Text("🔥")
                 Text("\(store.progress.streak)")
-                    .font(.system(size: 16, weight: .heavy))
+                    .font(.app(16, weight: .heavy))
                     .foregroundColor(Theme.flame)
             }
             .padding(.horizontal, 11)
@@ -116,28 +116,28 @@ struct HomeView: View {
                 HStack(alignment: .top) {
                     VStack(alignment: .leading, spacing: 6) {
                         Text((store.isTopicStarted(ref.topic) ? "ĐANG HỌC" : "BẮT ĐẦU") + " · KHÓA \(ref.topic.level)")
-                            .font(.system(size: 12, weight: .heavy))
+                            .font(.app(12, weight: .heavy))
                             .tracking(1.2)
                             .foregroundColor(Color.white.opacity(0.8))
                         Text(ref.topic.title)
-                            .font(.system(size: 26, weight: .heavy))
+                            .font(.app(26, weight: .heavy))
                             .foregroundColor(.white)
                         Text("Bài \(ref.index + 1)/\(ref.topic.lessons.count) · \(lesson.title)")
-                            .font(.system(size: 15, weight: .semibold))
+                            .font(.app(15, weight: .semibold))
                             .foregroundColor(Color.white.opacity(0.92))
                     }
                     Spacer()
                     ZStack {
                         ProgressRing(value: fraction, color: .white, track: Color.white.opacity(0.25), lineWidth: 8)
                         Text("\(Int(fraction * 100))%")
-                            .font(.system(size: 16, weight: .heavy))
+                            .font(.app(16, weight: .heavy))
                             .foregroundColor(.white)
                     }
                     .frame(width: 66, height: 66)
                 }
                 Spacer(minLength: 12)
                 HStack(alignment: .bottom) {
-                    Text(ref.topic.emoji).font(.system(size: 52))
+                    Text(ref.topic.emoji).font(.app(52))
                     Spacer()
                     StarsView(count: store.lessonProgress(lesson.id).stars, size: 18)
                 }
@@ -170,15 +170,15 @@ struct HomeView: View {
         let code = store.progress.currentLevel
         VStack(alignment: .leading, spacing: 10) {
             Text("TRÌNH ĐỘ \(code)")
-                .font(.system(size: 12, weight: .heavy))
+                .font(.app(12, weight: .heavy))
                 .tracking(1.2)
                 .foregroundColor(Color.white.opacity(0.85))
             if store.canTakeLevelTest(code) {
                 Text("Bạn đã học xong tất cả bài!")
-                    .font(.system(size: 24, weight: .heavy))
+                    .font(.app(24, weight: .heavy))
                     .foregroundColor(.white)
                 Text("Làm bài kiểm tra, đạt từ 80% để mở trình độ tiếp theo.")
-                    .font(.system(size: 15))
+                    .font(.app(15))
                     .foregroundColor(Color.white.opacity(0.92))
                 Spacer(minLength: 8)
                 Button("Làm bài kiểm tra \(code)") {
@@ -188,10 +188,10 @@ struct HomeView: View {
                 .accessibilityIdentifier("home-level-test")
             } else {
                 Text("Nội dung trình độ này đang được soạn")
-                    .font(.system(size: 22, weight: .heavy))
+                    .font(.app(22, weight: .heavy))
                     .foregroundColor(.white)
                 Text("Chọn khóa khác ở tab Khóa học, hoặc ôn thẻ và chơi trò chơi ở tab Ôn tập.")
-                    .font(.system(size: 15))
+                    .font(.app(15))
                     .foregroundColor(Color.white.opacity(0.92))
             }
         }
@@ -215,29 +215,29 @@ struct FeatureBar: View {
     var body: some View {
         HStack(spacing: 14) {
             Text(icon)
-                .font(.system(size: 28))
+                .font(.app(28))
                 .frame(width: 54, height: 54)
                 .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.9)))
             VStack(alignment: .leading, spacing: 3) {
                 Text(title)
-                    .font(.system(size: 17, weight: .heavy))
+                    .font(.app(17, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 Text(subtitle)
-                    .font(.system(size: 13))
+                    .font(.app(13))
                     .foregroundColor(Theme.muted)
                     .lineLimit(1)
             }
             Spacer(minLength: 4)
             if let badge = badge {
                 Text(badge)
-                    .font(.system(size: 13, weight: .heavy))
+                    .font(.app(13, weight: .heavy))
                     .foregroundColor(.white)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
                     .background(Capsule().fill(tint))
             }
             Image(systemName: "chevron.right")
-                .font(.system(size: 14, weight: .bold))
+                .font(.app(14, weight: .bold))
                 .foregroundColor(tint)
         }
         .padding(14)

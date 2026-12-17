@@ -29,7 +29,7 @@ struct GamesSection: View {
                 }
             }
             Text("Chơi xong 1 game cũng tính là 1 hoạt động để giữ chuỗi hôm nay 🔥")
-                .font(.system(size: 13))
+                .font(.app(13))
                 .foregroundColor(Theme.muted)
         }
         .fullScreenCover(item: $launch) { l in
@@ -42,18 +42,18 @@ struct GamesSection: View {
         let kind = dailyKind
         return HStack(spacing: 12) {
             Text(kind.emoji)
-                .font(.system(size: 30))
+                .font(.app(30))
                 .frame(width: 52, height: 52)
                 .background(RoundedRectangle(cornerRadius: 15, style: .continuous).fill(Theme.blue50))
             VStack(alignment: .leading, spacing: 2) {
                 Text(done ? "Thử thách hôm nay · đã xong" : "Thử thách hôm nay")
-                    .font(.system(size: 12, weight: .heavy))
+                    .font(.app(12, weight: .heavy))
                     .foregroundColor(done ? Theme.green700 : Theme.blue700)
                 Text(kind.title)
-                    .font(.system(size: 17, weight: .heavy))
+                    .font(.app(17, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 Text(kind.subtitle)
-                    .font(.system(size: 12.5))
+                    .font(.app(12.5))
                     .foregroundColor(Theme.muted)
             }
             Spacer(minLength: 4)
@@ -76,7 +76,7 @@ struct GamesSection: View {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
                     Text(kind.emoji)
-                        .font(.system(size: 26))
+                        .font(.app(26))
                         .frame(width: 48, height: 48)
                         .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Theme.blue50))
                     Spacer()
@@ -85,15 +85,15 @@ struct GamesSection: View {
                     }
                 }
                 Text(kind.title)
-                    .font(.system(size: 16, weight: .heavy))
+                    .font(.app(16, weight: .heavy))
                     .foregroundColor(locked ? Theme.faint : Theme.ink)
                 Text(locked ? "Chưa mở" : kind.subtitle)
-                    .font(.system(size: 12.5))
+                    .font(.app(12.5))
                     .foregroundColor(Theme.muted)
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
                 Text(store.best(kind) > 0 ? "🏆 Kỷ lục \(store.best(kind))" : "Chưa chơi")
-                    .font(.system(size: 12, weight: .bold))
+                    .font(.app(12, weight: .bold))
                     .foregroundColor(Theme.blue700)
             }
             .padding(14)

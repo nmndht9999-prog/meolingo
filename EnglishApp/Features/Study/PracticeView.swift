@@ -7,36 +7,36 @@ struct QuestionPrompt: View {
     var body: some View {
         VStack(spacing: 14) {
             Text(question.instruction)
-                .font(.system(size: 22, weight: .heavy))
+                .font(.app(22, weight: .heavy))
                 .foregroundColor(Theme.ink)
                 .multilineTextAlignment(.center)
             switch question.kind {
             case .meaning:
                 HStack(spacing: 12) {
                     Text(question.word.en)
-                        .font(.system(size: 36, weight: .heavy))
+                        .font(.app(36, weight: .heavy))
                         .foregroundColor(Theme.blue700)
                     SpeakButton(text: question.word.en, size: 44)
                 }
                 if !question.word.ipa.isEmpty {
-                    Text(question.word.ipa).font(.system(size: 17)).foregroundColor(Theme.muted)
+                    Text(question.word.ipa).font(.app(17)).foregroundColor(Theme.muted)
                 }
             case .word:
-                Text(question.word.emoji).font(.system(size: 56))
+                Text(question.word.emoji).font(.app(56))
                 Text(question.word.vi)
-                    .font(.system(size: 28, weight: .heavy))
+                    .font(.app(28, weight: .heavy))
                     .foregroundColor(Theme.blue700)
                     .multilineTextAlignment(.center)
             case .fill:
                 Text(question.word.blankedExample ?? "")
-                    .font(.system(size: 22, weight: .bold))
+                    .font(.app(22, weight: .bold))
                     .foregroundColor(Theme.ink)
                     .multilineTextAlignment(.center)
                     .padding(16)
                     .frame(maxWidth: .infinity)
                     .cardStyle()
                 Text(question.word.exampleVi)
-                    .font(.system(size: 14))
+                    .font(.app(14))
                     .foregroundColor(Theme.muted)
                     .multilineTextAlignment(.center)
             case .listen:
@@ -103,7 +103,7 @@ struct PracticeView: View {
         VStack(spacing: 18) {
             SessionTopBar(progress: Double(index) / Double(questions.count), label: "\(index + 1)/\(questions.count)") { dismiss() }
             Text("LUYỆN TẬP · CÂU \(index + 1)/\(questions.count)")
-                .font(.system(size: 12.5, weight: .heavy))
+                .font(.app(12.5, weight: .heavy))
                 .tracking(1)
                 .foregroundColor(Theme.orange700)
             QuestionPrompt(question: q)

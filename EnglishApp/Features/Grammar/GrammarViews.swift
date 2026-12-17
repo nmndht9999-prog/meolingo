@@ -41,7 +41,7 @@ struct GrammarPathSection: View {
             SectionHeader(title: "Các bài ngữ pháp", note: "\(lessons.count) bài")
             if filtered.isEmpty {
                 Text("Không có bài phù hợp.")
-                    .font(.system(size: 14))
+                    .font(.app(14))
                     .foregroundColor(Theme.muted)
                     .padding(.vertical, 20)
             }
@@ -63,10 +63,10 @@ struct GrammarPathSection: View {
         let done = store.grammarCompletedCount(level: level)
         return VStack(alignment: .leading, spacing: 6) {
             Text("Ngữ pháp \(level)")
-                .font(.system(size: 18, weight: .heavy))
+                .font(.app(18, weight: .heavy))
                 .foregroundColor(Theme.ink)
             Text("\(done)/\(lessons.count) bài hoàn thành")
-                .font(.system(size: 13.5, weight: .semibold))
+                .font(.app(13.5, weight: .semibold))
                 .foregroundColor(Theme.muted)
             BarView(value: lessons.isEmpty ? 0 : Double(done) / Double(lessons.count),
                     color: Theme.blue500, height: 8)
@@ -85,15 +85,15 @@ struct GrammarPathSection: View {
                 EmojiTile(emoji: "🕰️", tint: Theme.purple500, size: 48)
                 VStack(alignment: .leading, spacing: 3) {
                     Text("Bảng 12 thì")
-                        .font(.system(size: 16, weight: .heavy))
+                        .font(.app(16, weight: .heavy))
                         .foregroundColor(Theme.ink)
                     Text("Xem cả 12 thì và thì nào học ở trình độ nào")
-                        .font(.system(size: 13))
+                        .font(.app(13))
                         .foregroundColor(Theme.muted)
                 }
                 Spacer(minLength: 4)
                 Image(systemName: "chevron.right")
-                    .font(.system(size: 14, weight: .bold))
+                    .font(.app(14, weight: .bold))
                     .foregroundColor(Theme.faint)
             }
             .padding(14)
@@ -111,12 +111,12 @@ struct GrammarPathSection: View {
                 ForEach(items.indices, id: \.self) { i in
                     HStack(alignment: .top, spacing: 12) {
                         Text("\(i + 1)")
-                            .font(.system(size: 13, weight: .heavy))
+                            .font(.app(13, weight: .heavy))
                             .foregroundColor(Theme.purple700)
                             .frame(width: 30, height: 30)
                             .background(RoundedRectangle(cornerRadius: 9, style: .continuous).fill(Theme.purple50))
                         Text(items[i])
-                            .font(.system(size: 14.5, weight: .semibold))
+                            .font(.app(14.5, weight: .semibold))
                             .foregroundColor(Theme.ink)
                             .fixedSize(horizontal: false, vertical: true)
                         Spacer(minLength: 0)
@@ -142,10 +142,10 @@ struct GrammarRow: View {
             badge
             VStack(alignment: .leading, spacing: 3) {
                 Text(lesson.title)
-                    .font(.system(size: 16, weight: .heavy))
+                    .font(.app(16, weight: .heavy))
                     .foregroundColor(unlocked ? Theme.ink : Theme.faint)
                 Text(lesson.subtitle)
-                    .font(.system(size: 13))
+                    .font(.app(13))
                     .foregroundColor(Theme.muted)
             }
             Spacer(minLength: 4)
@@ -161,9 +161,9 @@ struct GrammarRow: View {
             RoundedRectangle(cornerRadius: 13, style: .continuous)
                 .fill(done ? Theme.green500 : Theme.purple50)
             if done {
-                Image(systemName: "checkmark").font(.system(size: 17, weight: .heavy)).foregroundColor(.white)
+                Image(systemName: "checkmark").font(.app(17, weight: .heavy)).foregroundColor(.white)
             } else {
-                Text("\(lesson.order)").font(.system(size: 16, weight: .heavy)).foregroundColor(Theme.purple700)
+                Text("\(lesson.order)").font(.app(16, weight: .heavy)).foregroundColor(Theme.purple700)
             }
         }
         .frame(width: 42, height: 42)
@@ -172,18 +172,18 @@ struct GrammarRow: View {
     @ViewBuilder
     private var status: some View {
         if !unlocked {
-            Image(systemName: "lock.fill").font(.system(size: 16)).foregroundColor(Theme.faint)
+            Image(systemName: "lock.fill").font(.app(16)).foregroundColor(Theme.faint)
         } else if let score = store.grammarScore(lesson) {
             let done = score >= 80
             Text("\(score)%")
-                .font(.system(size: 12.5, weight: .heavy))
+                .font(.app(12.5, weight: .heavy))
                 .foregroundColor(done ? Theme.green700 : Theme.orange700)
                 .padding(.horizontal, 10)
                 .padding(.vertical, 5)
                 .background(Capsule().fill(done ? Theme.green50 : Theme.orange50))
         } else {
             Text("Mới")
-                .font(.system(size: 12, weight: .heavy))
+                .font(.app(12, weight: .heavy))
                 .foregroundColor(Theme.purple700)
                 .padding(.horizontal, 10)
                 .padding(.vertical, 5)
@@ -233,19 +233,19 @@ struct GrammarLessonView: View {
     private var hero: some View {
         VStack(alignment: .leading, spacing: 5) {
             Text("BÀI \(lesson.order) · \(lesson.level)")
-                .font(.system(size: 12, weight: .heavy))
+                .font(.app(12, weight: .heavy))
                 .tracking(0.6)
                 .foregroundColor(Theme.purple700)
             Text(lesson.title)
-                .font(.system(size: 25, weight: .heavy))
+                .font(.app(25, weight: .heavy))
                 .foregroundColor(Theme.ink)
             Text(lesson.intro)
-                .font(.system(size: 15))
+                .font(.app(15))
                 .foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
             if let score = store.grammarScore(lesson) {
                 Text(score >= 80 ? "✓ Đã hoàn thành · cao nhất \(score)%" : "Điểm cao nhất \(score)% · cần 80% để hoàn thành")
-                    .font(.system(size: 13, weight: .bold))
+                    .font(.app(13, weight: .bold))
                     .foregroundColor(score >= 80 ? Theme.green700 : Theme.orange700)
                     .padding(.top, 2)
             }
@@ -258,11 +258,11 @@ struct GrammarLessonView: View {
     private func sectionCard(_ section: GrammarSection, number: Int) -> some View {
         VStack(alignment: .leading, spacing: 9) {
             Text("\(number). \(section.heading)")
-                .font(.system(size: 17, weight: .heavy))
+                .font(.app(17, weight: .heavy))
                 .foregroundColor(Theme.ink)
             if !section.text.isEmpty {
                 Text(section.text)
-                    .font(.system(size: 15))
+                    .font(.app(15))
                     .foregroundColor(Theme.ink.opacity(0.85))
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -270,7 +270,7 @@ struct GrammarLessonView: View {
                 VStack(alignment: .leading, spacing: 5) {
                     ForEach(section.formula, id: \.self) { line in
                         Text(line)
-                            .font(.system(size: 15, weight: .bold))
+                            .font(.app(15, weight: .bold))
                             .foregroundColor(Theme.purple700)
                             .fixedSize(horizontal: false, vertical: true)
                     }
@@ -288,10 +288,10 @@ struct GrammarLessonView: View {
                     SpeakButton(text: example.en, size: 32)
                     VStack(alignment: .leading, spacing: 2) {
                         highlighted(example.en, example.highlight)
-                            .font(.system(size: 16, weight: .bold))
+                            .font(.app(16, weight: .bold))
                             .foregroundColor(Theme.ink)
                         Text(example.vi)
-                            .font(.system(size: 13.5))
+                            .font(.app(13.5))
                             .foregroundColor(Theme.muted)
                     }
                     Spacer(minLength: 0)
@@ -307,7 +307,7 @@ struct GrammarLessonView: View {
     private var mistakes: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text("⚠️ Lỗi hay gặp")
-                .font(.system(size: 17, weight: .heavy))
+                .font(.app(17, weight: .heavy))
                 .foregroundColor(Theme.ink)
             ForEach(lesson.mistakes, id: \.self) { m in
                 VStack(alignment: .leading, spacing: 4) {
@@ -316,9 +316,9 @@ struct GrammarLessonView: View {
                         Text("→").foregroundColor(Theme.muted)
                         Text("✓ \(m.right)").foregroundColor(Theme.green700)
                     }
-                    .font(.system(size: 15, weight: .heavy))
+                    .font(.app(15, weight: .heavy))
                     Text(m.note)
-                        .font(.system(size: 14))
+                        .font(.app(14))
                         .foregroundColor(Theme.ink.opacity(0.8))
                         .fixedSize(horizontal: false, vertical: true)
                 }
@@ -434,11 +434,11 @@ struct GrammarPracticeView: View {
             ScrollView {
                 VStack(spacing: 16) {
                     Text(item.isReview ? "XEM LẠI CÂU SAI" : "NGỮ PHÁP · \(ex.kicker) · CÂU \(mainCount)/\(total)")
-                        .font(.system(size: 12.5, weight: .heavy))
+                        .font(.app(12.5, weight: .heavy))
                         .tracking(1)
                         .foregroundColor(item.isReview ? Theme.orange700 : Theme.purple700)
                     Text(ex.instruction)
-                        .font(.system(size: 22, weight: .heavy))
+                        .font(.app(22, weight: .heavy))
                         .foregroundColor(Theme.ink)
                     prompt(ex)
                     switch ex.type {
@@ -469,7 +469,7 @@ struct GrammarPracticeView: View {
     private func prompt(_ ex: GrammarExercise) -> some View {
         if ex.type == .order {
             Text(ex.vi)
-                .font(.system(size: 18, weight: .bold))
+                .font(.app(18, weight: .bold))
                 .foregroundColor(Theme.ink)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 24)
@@ -484,14 +484,14 @@ struct GrammarPracticeView: View {
                     }
                     if checked { SpeakButton(text: ex.sentence, size: 34) }
                 }
-                .font(.system(size: 21, weight: .bold))
+                .font(.app(21, weight: .bold))
                 .foregroundColor(Theme.ink)
                 .multilineTextAlignment(.center)
                 .padding(16)
                 .frame(maxWidth: .infinity)
                 .cardStyle()
                 Text(ex.vi)
-                    .font(.system(size: 14))
+                    .font(.app(14))
                     .foregroundColor(Theme.muted)
                     .multilineTextAlignment(.center)
             }
@@ -521,7 +521,7 @@ struct GrammarPracticeView: View {
 
     private func fillField(_ ex: GrammarExercise) -> some View {
         TextField("Gõ đáp án", text: $typed)
-            .font(.system(size: 24, weight: .bold))
+            .font(.app(24, weight: .bold))
             .multilineTextAlignment(.center)
             .textInputAutocapitalization(.never)
             .autocorrectionDisabled()
@@ -645,7 +645,7 @@ struct TileButton: View {
     var body: some View {
         Button(action: action) {
             Text(text)
-                .font(.system(size: 18, weight: .bold))
+                .font(.app(18, weight: .bold))
                 .foregroundColor(used ? .clear : Theme.ink)
                 .padding(.horizontal, 14)
                 .padding(.vertical, 9)
@@ -730,7 +730,7 @@ struct TensesView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
                 Text("12 thì là 3 mốc thời gian ghép với 4 dạng. MeoLingo dạy dần theo trình độ: thì dùng nhiều và dễ học trước, thì hiếm gặp sau. Thì đã học xong có dấu ✓.")
-                    .font(.system(size: 14.5))
+                    .font(.app(14.5))
                     .foregroundColor(Theme.muted)
                     .fixedSize(horizontal: false, vertical: true)
                 overview
@@ -758,7 +758,7 @@ struct TensesView: View {
                 Text("")
                 ForEach(aspects, id: \.self) { a in
                     Text(a)
-                        .font(.system(size: 11, weight: .heavy))
+                        .font(.app(11, weight: .heavy))
                         .foregroundColor(Theme.muted)
                         .multilineTextAlignment(.center)
                         .frame(maxWidth: .infinity)
@@ -767,7 +767,7 @@ struct TensesView: View {
             ForEach(times, id: \.self) { time in
                 GridRow {
                     Text(time)
-                        .font(.system(size: 12, weight: .heavy))
+                        .font(.app(12, weight: .heavy))
                         .foregroundColor(Theme.ink)
                         .frame(width: 62, alignment: .leading)
                     ForEach(tenses(time)) { tense in
@@ -775,7 +775,7 @@ struct TensesView: View {
                             withAnimation(.easeOut(duration: 0.2)) { open = tense.id }
                         } label: {
                             Text(isLearned(tense) ? "✓ \(tense.level)" : tense.level)
-                                .font(.system(size: 13, weight: .heavy))
+                                .font(.app(13, weight: .heavy))
                                 .foregroundColor(isLearned(tense) ? .white : levelColor(tense.level))
                                 .frame(maxWidth: .infinity, minHeight: 38)
                                 .background(
@@ -803,24 +803,24 @@ struct TensesView: View {
                 HStack(spacing: 10) {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(tense.name)
-                            .font(.system(size: 16, weight: .heavy))
+                            .font(.app(16, weight: .heavy))
                             .foregroundColor(Theme.ink)
                         Text(tense.en)
-                            .font(.system(size: 13))
+                            .font(.app(13))
                             .foregroundColor(Theme.muted)
                     }
                     Spacer(minLength: 4)
                     if isLearned(tense) {
-                        Image(systemName: "checkmark.circle.fill").font(.system(size: 20)).foregroundColor(Theme.green500)
+                        Image(systemName: "checkmark.circle.fill").font(.app(20)).foregroundColor(Theme.green500)
                     }
                     Text(tense.level)
-                        .font(.system(size: 12, weight: .heavy))
+                        .font(.app(12, weight: .heavy))
                         .foregroundColor(.white)
                         .padding(.horizontal, 9)
                         .padding(.vertical, 4)
                         .background(Capsule().fill(levelColor(tense.level)))
                     Image(systemName: expanded ? "chevron.up" : "chevron.down")
-                        .font(.system(size: 12, weight: .bold))
+                        .font(.app(12, weight: .bold))
                         .foregroundColor(Theme.faint)
                 }
                 .contentShape(Rectangle())
@@ -828,20 +828,20 @@ struct TensesView: View {
             .buttonStyle(.plain)
             if expanded {
                 Text(tense.formula)
-                    .font(.system(size: 15, weight: .bold))
+                    .font(.app(15, weight: .bold))
                     .foregroundColor(Theme.purple700)
                     .padding(10)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Theme.purple50))
                 Text(tense.use)
-                    .font(.system(size: 14.5))
+                    .font(.app(14.5))
                     .foregroundColor(Theme.ink.opacity(0.85))
                     .fixedSize(horizontal: false, vertical: true)
                 HStack(alignment: .top, spacing: 10) {
                     SpeakButton(text: tense.example, size: 32)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(tense.example).font(.system(size: 15.5, weight: .bold)).foregroundColor(Theme.ink)
-                        Text(tense.exampleVi).font(.system(size: 13.5)).foregroundColor(Theme.muted)
+                        Text(tense.example).font(.app(15.5, weight: .bold)).foregroundColor(Theme.ink)
+                        Text(tense.exampleVi).font(.app(13.5)).foregroundColor(Theme.muted)
                     }
                 }
                 if let lesson = store.grammarLesson(tense.lessonId) {
@@ -849,12 +849,12 @@ struct TensesView: View {
                         GrammarLessonView(lesson: lesson)
                     } label: {
                         Text("Mở bài \(lesson.level) · \(lesson.order): \(lesson.title) →")
-                            .font(.system(size: 14.5, weight: .heavy))
+                            .font(.app(14.5, weight: .heavy))
                             .foregroundColor(Theme.purple700)
                     }
                 } else {
                     Text("Sẽ học ở trình độ \(tense.level).")
-                        .font(.system(size: 13.5, weight: .semibold))
+                        .font(.app(13.5, weight: .semibold))
                         .foregroundColor(Theme.faint)
                 }
             }

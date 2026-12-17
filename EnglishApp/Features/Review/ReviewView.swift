@@ -46,19 +46,19 @@ struct ReviewView: View {
         let due = store.dueWords.count
         return VStack(alignment: .leading, spacing: 10) {
             Text("CẦN ÔN HÔM NAY")
-                .font(.system(size: 12, weight: .heavy))
+                .font(.app(12, weight: .heavy))
                 .tracking(1)
                 .foregroundColor(Theme.blue700)
             HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text("\(due)")
-                    .font(.system(size: 34, weight: .heavy))
+                    .font(.app(34, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 Text("thẻ")
-                    .font(.system(size: 17, weight: .bold))
+                    .font(.app(17, weight: .bold))
                     .foregroundColor(Theme.muted)
             }
             Text(due == 0 ? "Bạn đã ôn hết thẻ đến hạn 🎉" : "Ôn đúng lúc giúp nhớ lâu hơn")
-                .font(.system(size: 13.5))
+                .font(.app(13.5))
                 .foregroundColor(Theme.muted)
             Button(due == 0 ? "Đã ôn xong" : "Ôn ngay") { reviewing = true }
                 .buttonStyle(ChunkyButtonStyle.blue.enabled(due > 0))
@@ -72,12 +72,12 @@ struct ReviewView: View {
 
     private func tile(icon: String, title: String, note: String) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            Text(icon).font(.system(size: 26))
+            Text(icon).font(.app(26))
             Text(title)
-                .font(.system(size: 16, weight: .heavy))
+                .font(.app(16, weight: .heavy))
                 .foregroundColor(Theme.ink)
             Text(note)
-                .font(.system(size: 13))
+                .font(.app(13))
                 .foregroundColor(Theme.muted)
         }
         .padding(14)
@@ -106,7 +106,7 @@ struct MistakesView: View {
                              message: "Câu bạn làm sai trong Luyện tập, Nghe chép và Ngữ pháp sẽ được lưu ở đây để làm lại.")
                 } else {
                     Text("Làm lại đúng thì câu sẽ tự rời sổ.")
-                        .font(.system(size: 13.5))
+                        .font(.app(13.5))
                         .foregroundColor(Theme.muted)
                         .padding(.top, 6)
                     VStack(spacing: 10) {
@@ -201,7 +201,7 @@ struct MistakeQuizView: View {
         VStack(spacing: 18) {
             SessionTopBar(progress: Double(index) / Double(questions.count), label: "\(index + 1)/\(questions.count)") { dismiss() }
             Text("LÀM LẠI CÂU SAI · \(index + 1)/\(questions.count)")
-                .font(.system(size: 12.5, weight: .heavy))
+                .font(.app(12.5, weight: .heavy))
                 .tracking(1)
                 .foregroundColor(Theme.blue700)
             QuestionPrompt(question: q)

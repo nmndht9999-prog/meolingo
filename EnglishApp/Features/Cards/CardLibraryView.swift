@@ -36,11 +36,12 @@ struct CardLibraryView: View {
                         adding = true
                     } label: {
                         Image(systemName: "plus")
-                            .font(.system(size: 16, weight: .bold))
+                            .font(.app(16, weight: .bold))
                             .foregroundColor(.white)
                             .frame(width: 34, height: 34)
                             .background(Circle().fill(Theme.blue700))
                     }
+                    .accessibilityLabel("Thêm thẻ")
                     .accessibilityIdentifier("add-card")
                 }
             }
@@ -61,8 +62,8 @@ struct CardLibraryView: View {
 
     private func stat(_ value: String, _ label: String, _ color: Color) -> some View {
         VStack(spacing: 2) {
-            Text(value).font(.system(size: 22, weight: .heavy)).foregroundColor(color)
-            Text(label).font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.muted)
+            Text(value).font(.app(22, weight: .heavy)).foregroundColor(color)
+            Text(label).font(.app(12, weight: .semibold)).foregroundColor(Theme.muted)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 12)
@@ -121,10 +122,10 @@ struct DeckRow: View {
             EmojiTile(emoji: topic.emoji, tint: topic.tint, size: 50)
             VStack(alignment: .leading, spacing: 6) {
                 Text(topic.title)
-                    .font(.system(size: 16, weight: .heavy))
+                    .font(.app(16, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 Text("\(states.count)/\(words.count) thẻ đã học · \(topic.level)")
-                    .font(.system(size: 12.5))
+                    .font(.app(12.5))
                     .foregroundColor(Theme.muted)
                 GeometryReader { geo in
                     HStack(spacing: 0) {
@@ -137,7 +138,7 @@ struct DeckRow: View {
                 .frame(height: 6)
             }
             Image(systemName: "chevron.right")
-                .font(.system(size: 13, weight: .bold))
+                .font(.app(13, weight: .bold))
                 .foregroundColor(Theme.faint)
         }
         .padding(14)
@@ -153,15 +154,15 @@ struct WordRow: View {
     var body: some View {
         let state = store.cardState(word.id)
         HStack(spacing: 12) {
-            Text(word.emoji).font(.system(size: 26)).frame(width: 40)
+            Text(word.emoji).font(.app(26)).frame(width: 40)
             VStack(alignment: .leading, spacing: 2) {
                 HStack(spacing: 6) {
-                    Text(word.en).font(.system(size: 16, weight: .heavy)).foregroundColor(Theme.ink)
+                    Text(word.en).font(.app(16, weight: .heavy)).foregroundColor(Theme.ink)
                     if !word.ipa.isEmpty {
-                        Text(word.ipa).font(.system(size: 12.5)).foregroundColor(Theme.faint)
+                        Text(word.ipa).font(.app(12.5)).foregroundColor(Theme.faint)
                     }
                 }
-                Text(word.vi).font(.system(size: 13.5)).foregroundColor(Theme.muted).lineLimit(1)
+                Text(word.vi).font(.app(13.5)).foregroundColor(Theme.muted).lineLimit(1)
             }
             Spacer(minLength: 4)
             statusTag(state)
@@ -193,7 +194,7 @@ struct WordRow: View {
             return s.box >= 3 ? ("Thuộc", Theme.green700) : ("Đang học", Theme.orange700)
         }()
         Text(info.0)
-            .font(.system(size: 11, weight: .heavy))
+            .font(.app(11, weight: .heavy))
             .foregroundColor(info.1)
             .padding(.horizontal, 7)
             .padding(.vertical, 3)

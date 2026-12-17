@@ -58,24 +58,24 @@ struct SpeakingView: View {
                 dismiss()
             }
             Text("LUYỆN NÓI · TỪ \(index + 1)/\(words.count)")
-                .font(.system(size: 12.5, weight: .heavy))
+                .font(.app(12.5, weight: .heavy))
                 .tracking(1)
                 .foregroundColor(Theme.green700)
 
             VStack(spacing: 8) {
-                Text(word.emoji).font(.system(size: 52))
+                Text(word.emoji).font(.app(52))
                 Text(word.en)
-                    .font(.system(size: 40, weight: .heavy))
+                    .font(.app(40, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 if !word.ipa.isEmpty {
-                    Text(word.ipa).font(.system(size: 19)).foregroundColor(Theme.muted)
+                    Text(word.ipa).font(.app(19)).foregroundColor(Theme.muted)
                 }
-                Text(word.vi).font(.system(size: 15, weight: .semibold)).foregroundColor(Theme.muted)
+                Text(word.vi).font(.app(15, weight: .semibold)).foregroundColor(Theme.muted)
                 Button {
                     store.speak(word.en)
                 } label: {
                     Label("Nghe mẫu", systemImage: "speaker.wave.2.fill")
-                        .font(.system(size: 14, weight: .bold))
+                        .font(.app(14, weight: .bold))
                         .foregroundColor(Theme.blue700)
                         .padding(.horizontal, 14)
                         .padding(.vertical, 8)
@@ -87,7 +87,7 @@ struct SpeakingView: View {
                     showCriteria = true
                 } label: {
                     Label("Tiêu chí chấm (Cambridge)", systemImage: "info.circle")
-                        .font(.system(size: 12.5, weight: .semibold))
+                        .font(.app(12.5, weight: .semibold))
                         .foregroundColor(Theme.muted)
                 }
                 .buttonStyle(.plain)
@@ -103,7 +103,7 @@ struct SpeakingView: View {
 
             micButton
             Text(checker.phase == .listening ? "Đang nghe… chạm để dừng" : "Phát âm đạt \(Self.passMark)% trở lên để qua từ")
-                .font(.system(size: 13, weight: .semibold))
+                .font(.app(13, weight: .semibold))
                 .foregroundColor(Theme.muted)
                 .padding(.bottom, 18)
         }
@@ -122,16 +122,16 @@ struct SpeakingView: View {
                     ZStack {
                         ProgressRing(value: Double(score) / 100, color: ok ? Theme.green500 : Theme.orange500, lineWidth: 8)
                         Text("\(score)%")
-                            .font(.system(size: 17, weight: .heavy))
+                            .font(.app(17, weight: .heavy))
                             .foregroundColor(ok ? Theme.green700 : Theme.orange700)
                     }
                     .frame(width: 66, height: 66)
                     VStack(alignment: .leading, spacing: 3) {
                         Text(ok ? "Tuyệt vời! Phát âm chuẩn" : "Gần đúng rồi, thử lại nhé")
-                            .font(.system(size: 17, weight: .heavy))
+                            .font(.app(17, weight: .heavy))
                             .foregroundColor(ok ? Theme.green700 : Theme.orange700)
                         Text(checker.heard.isEmpty ? "App chưa nghe rõ, hãy nói to và gần micro hơn." : "App nghe được: “\(checker.heard)”")
-                            .font(.system(size: 13.5))
+                            .font(.app(13.5))
                             .foregroundColor(Theme.muted)
                     }
                     Spacer(minLength: 0)
@@ -145,7 +145,7 @@ struct SpeakingView: View {
                 } else {
                     HStack(spacing: 10) {
                         Text("Lần thử \(attempt)/\(Self.maxTries)")
-                            .font(.system(size: 13, weight: .bold))
+                            .font(.app(13, weight: .bold))
                             .foregroundColor(Theme.muted)
                         Spacer()
                         if attempt >= Self.maxTries {
@@ -153,7 +153,7 @@ struct SpeakingView: View {
                                 store.markForReview(word.id)
                                 advance()
                             }
-                            .font(.system(size: 14, weight: .bold))
+                            .font(.app(14, weight: .bold))
                             .foregroundColor(Theme.red500)
                         }
                     }
@@ -171,7 +171,7 @@ struct SpeakingView: View {
             toggleMic()
         } label: {
             Image(systemName: listening ? "stop.fill" : "mic.fill")
-                .font(.system(size: 38, weight: .bold))
+                .font(.app(38, weight: .bold))
                 .foregroundColor(.white)
                 .frame(width: 96, height: 96)
                 .background(Circle().fill(listening ? Theme.red500 : Theme.green500))
@@ -219,13 +219,13 @@ struct SpeakingView: View {
     private var permissionView: some View {
         VStack(spacing: 16) {
             Spacer()
-            Text("🎤").font(.system(size: 60))
+            Text("🎤").font(.app(60))
             Text("Cần quyền micro và nhận giọng nói")
-                .font(.system(size: 22, weight: .heavy))
+                .font(.app(22, weight: .heavy))
                 .foregroundColor(Theme.ink)
                 .multilineTextAlignment(.center)
             Text("MeoLingo dùng micro để nghe bạn phát âm và chấm điểm ngay trên máy. Hãy bật quyền trong Cài đặt.")
-                .font(.system(size: 15))
+                .font(.app(15))
                 .foregroundColor(Theme.muted)
                 .multilineTextAlignment(.center)
             Spacer()
@@ -234,7 +234,7 @@ struct SpeakingView: View {
             }
             .buttonStyle(ChunkyButtonStyle.green)
             Button("Để sau") { dismiss() }
-                .font(.system(size: 15, weight: .bold))
+                .font(.app(15, weight: .bold))
                 .foregroundColor(Theme.blue700)
         }
         .padding(24)
@@ -274,7 +274,7 @@ struct CriteriaBands: View {
     private func row(_ title: String, band: Int?, note: String) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 10) {
             Text(title)
-                .font(.system(size: 13, weight: .heavy))
+                .font(.app(13, weight: .heavy))
                 .foregroundColor(Theme.ink)
                 .frame(width: 72, alignment: .leading)
             HStack(spacing: 3) {
@@ -285,7 +285,7 @@ struct CriteriaBands: View {
                 }
             }
             Text(note)
-                .font(.system(size: 12.5))
+                .font(.app(12.5))
                 .foregroundColor(Theme.muted)
                 .fixedSize(horizontal: false, vertical: true)
         }
@@ -305,20 +305,20 @@ struct PronunciationCriteriaSheet: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 16) {
                     Text("Điểm phát âm dựa trên các tiêu chí phát âm mà Cambridge English dùng khi chấm phần thi Nói. Mỗi tiêu chí được chấm theo thang 0–5.")
-                        .font(.system(size: 15))
+                        .font(.app(15))
                         .foregroundColor(Theme.ink)
                     criterion("Dễ hiểu", "Người nghe nhận ra đúng từ bạn nói. App dùng bộ nhận giọng nói của iPhone làm người nghe.", "40%")
                     criterion("Từng âm", "Các nguyên âm, phụ âm được phát ra rõ ràng. App ước lượng qua độ chắc chắn khi nhận giọng.", "40%")
                     criterion("Trọng âm từ", "Nhấn đúng âm tiết, theo dấu ˈ trong phiên âm. Chỉ chấm từ có từ 2 âm tiết, khi app nghe rõ từng âm tiết.", "20%")
                     criterion("Trọng âm câu và ngữ điệu", "Hai tiêu chí này dành cho cả câu nên chưa chấm khi luyện từng từ.", "—")
                     VStack(alignment: .leading, spacing: 6) {
-                        Text("Mức đạt").font(.system(size: 16, weight: .heavy)).foregroundColor(Theme.ink)
+                        Text("Mức đạt").font(.app(16, weight: .heavy)).foregroundColor(Theme.ink)
                         Text("Từ \(SpeakingView.passMark)% trở lên, tương đương mức 4/5: phát âm nhìn chung rõ ràng và chính xác.")
-                            .font(.system(size: 14))
+                            .font(.app(14))
                             .foregroundColor(Theme.muted)
                     }
                     Text("Đây là điểm ước lượng trên máy, giúp bạn luyện tập. Đây không phải điểm thi chính thức của Cambridge.")
-                        .font(.system(size: 12.5))
+                        .font(.app(12.5))
                         .foregroundColor(Theme.faint)
                 }
                 .padding(20)
@@ -334,11 +334,11 @@ struct PronunciationCriteriaSheet: View {
     private func criterion(_ title: String, _ detail: String, _ weight: String) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack {
-                Text(title).font(.system(size: 16, weight: .heavy)).foregroundColor(Theme.ink)
+                Text(title).font(.app(16, weight: .heavy)).foregroundColor(Theme.ink)
                 Spacer()
-                Text(weight).font(.system(size: 13, weight: .bold)).foregroundColor(Theme.blue700)
+                Text(weight).font(.app(13, weight: .bold)).foregroundColor(Theme.blue700)
             }
-            Text(detail).font(.system(size: 14)).foregroundColor(Theme.muted)
+            Text(detail).font(.app(14)).foregroundColor(Theme.muted)
         }
         .padding(14)
         .frame(maxWidth: .infinity, alignment: .leading)

@@ -31,10 +31,10 @@ struct TopicDetailView: View {
             EmojiTile(emoji: topic.emoji, tint: topic.tint, size: 64)
             VStack(alignment: .leading, spacing: 4) {
                 Text(topic.title)
-                    .font(.system(size: 22, weight: .heavy))
+                    .font(.app(22, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 Text(topic.titleVi)
-                    .font(.system(size: 14))
+                    .font(.app(14))
                     .foregroundColor(Theme.muted)
                 HStack(spacing: 6) {
                     tag("\(topic.lessons.count) bài")
@@ -49,7 +49,7 @@ struct TopicDetailView: View {
 
     private func tag(_ text: String) -> some View {
         Text(text)
-            .font(.system(size: 12, weight: .bold))
+            .font(.app(12, weight: .bold))
             .foregroundColor(Theme.ink)
             .padding(.horizontal, 9)
             .padding(.vertical, 4)
@@ -102,11 +102,11 @@ struct TopicDetailView: View {
                     Circle().fill(fill).frame(width: 68, height: 68)
                     Circle().stroke(Color.white.opacity(0.5), lineWidth: 3).frame(width: 58, height: 58)
                     if !unlocked {
-                        Image(systemName: "lock.fill").font(.system(size: 22, weight: .bold)).foregroundColor(.white)
+                        Image(systemName: "lock.fill").font(.app(22, weight: .bold)).foregroundColor(.white)
                     } else if p.isCompleted {
-                        Image(systemName: "checkmark").font(.system(size: 26, weight: .black)).foregroundColor(.white)
+                        Image(systemName: "checkmark").font(.app(26, weight: .black)).foregroundColor(.white)
                     } else {
-                        Text("\(i + 1)").font(.system(size: 26, weight: .black)).foregroundColor(.white)
+                        Text("\(i + 1)").font(.app(26, weight: .black)).foregroundColor(.white)
                     }
                 }
                 .overlay(alignment: .top) {
@@ -122,7 +122,7 @@ struct TopicDetailView: View {
                     StarsView(count: p.stars, size: 11)
                 }
                 Text(lesson.title)
-                    .font(.system(size: 12.5, weight: .bold))
+                    .font(.app(12.5, weight: .bold))
                     .foregroundColor(Theme.ink)
                     .lineLimit(1)
                     .padding(.horizontal, 9)
@@ -152,7 +152,7 @@ struct MapBackground: View {
                         Ellipse().fill(Color(hex: "D9CCFF").opacity(0.6))
                             .frame(width: w * 0.7, height: 120)
                             .position(x: i % 2 == 0 ? w * 0.95 : w * 0.05, y: y + 110)
-                        Text("☁️").font(.system(size: 30)).opacity(0.85)
+                        Text("☁️").font(.app(30)).opacity(0.85)
                             .position(x: i % 2 == 0 ? w * 0.82 : w * 0.18, y: y + 40)
                     }
                 }

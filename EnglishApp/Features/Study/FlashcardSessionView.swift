@@ -40,7 +40,7 @@ struct FlashcardSessionView: View {
                 VStack(spacing: 18) {
                     SessionTopBar(progress: Double(known) / Double(max(total, 1)), label: "\(known)/\(total)") { dismiss() }
                     Text(modeLabel)
-                        .font(.system(size: 12.5, weight: .heavy))
+                        .font(.app(12.5, weight: .heavy))
                         .tracking(1)
                         .foregroundColor(Theme.blue700)
                     card(queue[0])
@@ -88,28 +88,28 @@ struct FlashcardSessionView: View {
     private func front(_ word: Word) -> some View {
         VStack(spacing: 14) {
             Spacer()
-            Text(word.emoji).font(.system(size: 70))
+            Text(word.emoji).font(.app(70))
             if englishFirst {
                 Text(word.en)
-                    .font(.system(size: 40, weight: .heavy))
+                    .font(.app(40, weight: .heavy))
                     .foregroundColor(Theme.ink)
                     .multilineTextAlignment(.center)
                 if !word.ipa.isEmpty {
-                    Text(word.ipa).font(.system(size: 18)).foregroundColor(Theme.muted)
+                    Text(word.ipa).font(.app(18)).foregroundColor(Theme.muted)
                 }
                 SpeakButton(text: word.en, size: 52)
             } else {
                 Text(word.vi)
-                    .font(.system(size: 32, weight: .heavy))
+                    .font(.app(32, weight: .heavy))
                     .foregroundColor(Theme.ink)
                     .multilineTextAlignment(.center)
                 if !word.pos.isEmpty {
-                    Text(word.pos).font(.system(size: 16, weight: .semibold)).foregroundColor(Theme.muted)
+                    Text(word.pos).font(.app(16, weight: .semibold)).foregroundColor(Theme.muted)
                 }
             }
             Spacer()
             Text("Chạm vào thẻ để lật")
-                .font(.system(size: 13, weight: .semibold))
+                .font(.app(13, weight: .semibold))
                 .foregroundColor(Theme.faint)
                 .padding(.bottom, 18)
         }
@@ -122,7 +122,7 @@ struct FlashcardSessionView: View {
             Spacer()
             if !word.pos.isEmpty {
                 Text(word.pos)
-                    .font(.system(size: 13, weight: .heavy))
+                    .font(.app(13, weight: .heavy))
                     .foregroundColor(Theme.blue700)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 4)
@@ -130,15 +130,15 @@ struct FlashcardSessionView: View {
             }
             if englishFirst {
                 Text(word.vi)
-                    .font(.system(size: 30, weight: .heavy))
+                    .font(.app(30, weight: .heavy))
                     .foregroundColor(Theme.ink)
                     .multilineTextAlignment(.center)
             } else {
                 Text(word.en)
-                    .font(.system(size: 38, weight: .heavy))
+                    .font(.app(38, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 if !word.ipa.isEmpty {
-                    Text(word.ipa).font(.system(size: 18)).foregroundColor(Theme.muted)
+                    Text(word.ipa).font(.app(18)).foregroundColor(Theme.muted)
                 }
                 SpeakButton(text: word.en, size: 48)
             }
@@ -146,13 +146,13 @@ struct FlashcardSessionView: View {
                 VStack(alignment: .leading, spacing: 6) {
                     HStack(alignment: .top) {
                         Text(word.example)
-                            .font(.system(size: 16, weight: .semibold))
+                            .font(.app(16, weight: .semibold))
                             .foregroundColor(Theme.ink)
                         Spacer(minLength: 6)
                         SpeakButton(text: word.example, size: 34)
                     }
                     Text(word.exampleVi)
-                        .font(.system(size: 14))
+                        .font(.app(14))
                         .foregroundColor(Theme.muted)
                 }
                 .padding(14)
@@ -179,8 +179,8 @@ struct FlashcardSessionView: View {
     private func rateButton(_ title: String, note: String, color: Color, bg: Color, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             VStack(spacing: 3) {
-                Text(title).font(.system(size: 16, weight: .heavy))
-                Text(note).font(.system(size: 11.5, weight: .semibold)).opacity(0.8)
+                Text(title).font(.app(16, weight: .heavy))
+                Text(note).font(.app(11.5, weight: .semibold)).opacity(0.8)
             }
             .foregroundColor(color)
             .frame(maxWidth: .infinity, minHeight: 64)

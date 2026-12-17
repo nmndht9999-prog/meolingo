@@ -10,18 +10,19 @@ struct GameHeader: View {
         HStack(spacing: 12) {
             Button(action: onClose) {
                 Image(systemName: "xmark")
-                    .font(.system(size: 15, weight: .bold))
+                    .font(.app(15, weight: .bold))
                     .foregroundColor(Theme.muted)
                     .frame(width: 36, height: 36)
                     .background(Circle().fill(Color.white))
             }
+            .accessibilityLabel("Đóng")
             .accessibilityIdentifier("game-close")
             Text(title)
-                .font(.system(size: 18, weight: .heavy))
+                .font(.app(18, weight: .heavy))
                 .foregroundColor(Theme.ink)
             Spacer()
             Text(info)
-                .font(.system(size: 15, weight: .heavy))
+                .font(.app(15, weight: .heavy))
                 .foregroundColor(Theme.purple500)
                 .monospacedDigit()
                 .padding(.horizontal, 12)
@@ -62,7 +63,7 @@ struct MatchGameView: View {
         VStack(spacing: 14) {
             GameHeader(title: "🧩 Ghép đôi", info: "\(points) điểm · \(seconds)s", onClose: onClose)
             Text("Vòng \(roundIndex + 1)/\(max(rounds.count, 1)) · Chạm một từ rồi chạm nghĩa của nó")
-                .font(.system(size: 13.5, weight: .semibold))
+                .font(.app(13.5, weight: .semibold))
                 .foregroundColor(Theme.muted)
             HStack(alignment: .top, spacing: 12) {
                 VStack(spacing: 10) {
@@ -174,11 +175,11 @@ struct UnscrambleGameView: View {
             if list.indices.contains(index) {
                 let word = list[index]
                 Text("Từ \(index + 1)/\(list.count)")
-                    .font(.system(size: 13.5, weight: .semibold))
+                    .font(.app(13.5, weight: .semibold))
                     .foregroundColor(Theme.muted)
-                Text(word.emoji).font(.system(size: 54))
+                Text(word.emoji).font(.app(54))
                 Text(word.vi)
-                    .font(.system(size: 24, weight: .heavy))
+                    .font(.app(24, weight: .heavy))
                     .foregroundColor(Theme.ink)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 20)
@@ -218,7 +219,7 @@ struct UnscrambleGameView: View {
                     }
                 } label: {
                     Text(letter.map { String($0.char) } ?? "")
-                        .font(.system(size: total > 8 ? 18 : 22, weight: .heavy))
+                        .font(.app(total > 8 ? 18 : 22, weight: .heavy))
                         .foregroundColor(Theme.ink)
                         .frame(width: total > 8 ? 28 : 36, height: 44)
                         .background(RoundedRectangle(cornerRadius: 10).fill(letter == nil ? Color(hex: "EEF2F8") : Color.white))
@@ -243,7 +244,7 @@ struct UnscrambleGameView: View {
                     checkIfFull()
                 } label: {
                     Text(String(letter.char))
-                        .font(.system(size: 24, weight: .heavy))
+                        .font(.app(24, weight: .heavy))
                         .foregroundColor(used ? Color.clear : Theme.orange700)
                         .frame(width: 52, height: 52)
                         .background(RoundedRectangle(cornerRadius: 14).fill(used ? Color(hex: "EEF2F8") : Theme.orange50))
@@ -313,7 +314,7 @@ struct ListenGameView: View {
             if questions.indices.contains(index) {
                 let q = questions[index]
                 Text("Câu \(index + 1)/\(questions.count)")
-                    .font(.system(size: 13.5, weight: .semibold))
+                    .font(.app(13.5, weight: .semibold))
                     .foregroundColor(Theme.muted)
                 QuestionPrompt(question: q)
                 Spacer(minLength: 0)
@@ -385,27 +386,27 @@ struct TrueFalseGameView: View {
             ZStack {
                 ProgressRing(value: Double(left) / 60, color: left <= 10 ? Theme.red500 : Theme.green500, lineWidth: 8)
                 Text("\(left)")
-                    .font(.system(size: 24, weight: .heavy))
+                    .font(.app(24, weight: .heavy))
                     .foregroundColor(left <= 10 ? Theme.red500 : Theme.ink)
                     .monospacedDigit()
             }
             .frame(width: 74, height: 74)
             if combo >= 3 {
                 Text("🔥 Combo x\(combo)")
-                    .font(.system(size: 14, weight: .heavy))
+                    .font(.app(14, weight: .heavy))
                     .foregroundColor(Theme.flame)
             }
             if let word = word {
                 VStack(spacing: 12) {
                     Text(word.en)
-                        .font(.system(size: 36, weight: .heavy))
+                        .font(.app(36, weight: .heavy))
                         .foregroundColor(Theme.blue700)
                         .multilineTextAlignment(.center)
                     Text("nghĩa là")
-                        .font(.system(size: 14))
+                        .font(.app(14))
                         .foregroundColor(Theme.muted)
                     Text(shown)
-                        .font(.system(size: 26, weight: .heavy))
+                        .font(.app(26, weight: .heavy))
                         .foregroundColor(Theme.ink)
                         .multilineTextAlignment(.center)
                 }

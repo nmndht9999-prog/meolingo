@@ -43,7 +43,7 @@ struct CoursesView: View {
                     .pickerStyle(.segmented)
                     .accessibilityIdentifier("course-program")
                     Text(program.subtitle)
-                        .font(.system(size: 13.5))
+                        .font(.app(13.5))
                         .foregroundColor(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)
                     if program.isAvailable {
@@ -86,36 +86,36 @@ struct CourseRow: View {
 
         return HStack(spacing: 14) {
             Text(info.code)
-                .font(.system(size: 17, weight: .black))
+                .font(.app(17, weight: .black))
                 .foregroundColor(current ? .white : Theme.blue700)
                 .frame(width: 50, height: 50)
                 .background(RoundedRectangle(cornerRadius: 15, style: .continuous).fill(current ? Theme.blue700 : Theme.blue50))
             VStack(alignment: .leading, spacing: 4) {
                 Text(info.name)
-                    .font(.system(size: 16.5, weight: .heavy))
+                    .font(.app(16.5, weight: .heavy))
                     .foregroundColor(unlocked ? Theme.ink : Theme.faint)
                 Text("\(topics) chủ đề · \(grammar) bài ngữ pháp")
-                    .font(.system(size: 12.5))
+                    .font(.app(12.5))
                     .foregroundColor(Theme.muted)
                 BarView(value: fraction, color: Theme.blue500, height: 6)
             }
             Spacer(minLength: 4)
             if passed {
                 Image(systemName: "checkmark.circle.fill")
-                    .font(.system(size: 22))
+                    .font(.app(22))
                     .foregroundColor(Theme.green500)
             } else if !unlocked {
                 Image(systemName: "lock.fill").foregroundColor(Theme.faint)
             } else if current {
                 Text("Đang học")
-                    .font(.system(size: 11.5, weight: .heavy))
+                    .font(.app(11.5, weight: .heavy))
                     .foregroundColor(Theme.blue700)
                     .padding(.horizontal, 9)
                     .padding(.vertical, 4)
                     .background(Capsule().fill(Theme.blue50))
             } else {
                 Image(systemName: "chevron.right")
-                    .font(.system(size: 14, weight: .bold))
+                    .font(.app(14, weight: .bold))
                     .foregroundColor(Theme.faint)
             }
         }
@@ -190,16 +190,16 @@ struct CourseDetailView: View {
         let percent = counts.total == 0 ? 0 : counts.done * 100 / counts.total
         return HStack(spacing: 14) {
             Text(code)
-                .font(.system(size: 20, weight: .black))
+                .font(.app(20, weight: .black))
                 .foregroundColor(.white)
                 .frame(width: 58, height: 58)
                 .background(RoundedRectangle(cornerRadius: 17, style: .continuous).fill(Theme.blue700))
             VStack(alignment: .leading, spacing: 3) {
                 Text(store.level(code)?.name ?? code)
-                    .font(.system(size: 22, weight: .heavy))
+                    .font(.app(22, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 Text("Xong \(counts.done)/\(counts.total) bài từ vựng · \(percent)%")
-                    .font(.system(size: 13))
+                    .font(.app(13))
                     .foregroundColor(Theme.muted)
             }
             Spacer(minLength: 0)
@@ -215,7 +215,7 @@ struct CourseDetailView: View {
                         filter = i
                     } label: {
                         Text(filters[i])
-                            .font(.system(size: 14, weight: .bold))
+                            .font(.app(14, weight: .bold))
                             .foregroundColor(filter == i ? .white : Theme.ink)
                             .padding(.horizontal, 14)
                             .padding(.vertical, 8)
@@ -240,7 +240,7 @@ struct CourseDetailView: View {
             SectionHeader(title: "Chủ đề", note: "\(store.topics(level: code).count) chủ đề")
             if filtered.isEmpty {
                 Text("Không có chủ đề phù hợp.")
-                    .font(.system(size: 14))
+                    .font(.app(14))
                     .foregroundColor(Theme.muted)
                     .padding(.vertical, 20)
             }
@@ -264,18 +264,18 @@ struct CourseDetailView: View {
         let canStart = counts.total > 0 && (store.canTakeLevelTest(code) || passed)
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 10) {
-                Text(passed ? "✅" : "🎯").font(.system(size: 28))
+                Text(passed ? "✅" : "🎯").font(.app(28))
                 VStack(alignment: .leading, spacing: 2) {
                     Text("Bài kiểm tra \(code)")
-                        .font(.system(size: 18, weight: .heavy))
+                        .font(.app(18, weight: .heavy))
                         .foregroundColor(Theme.ink)
                     Text(passed ? "Bạn đã qua khóa này" : (attempts == 0 ? "Chưa làm" : "Đã làm \(attempts) lần"))
-                        .font(.system(size: 13))
+                        .font(.app(13))
                         .foregroundColor(passed ? Theme.green700 : Theme.muted)
                 }
             }
             Text("30 câu: 10 câu từ vựng, 10 câu nghe, 10 câu nói. Đạt từ 80% để qua khóa và mở khóa tiếp theo.")
-                .font(.system(size: 14))
+                .font(.app(14))
                 .foregroundColor(Theme.ink)
                 .fixedSize(horizontal: false, vertical: true)
             if canStart {
@@ -287,7 +287,7 @@ struct CourseDetailView: View {
                 .accessibilityIdentifier("course-test")
             } else {
                 Text(counts.total == 0 ? "Khóa này chưa có nội dung để kiểm tra." : "Học xong tất cả bài từ vựng của khóa để mở bài kiểm tra.")
-                    .font(.system(size: 13.5, weight: .semibold))
+                    .font(.app(13.5, weight: .semibold))
                     .foregroundColor(Theme.muted)
             }
         }
@@ -306,13 +306,13 @@ struct InfoCard: View {
 
     var body: some View {
         VStack(spacing: 10) {
-            Text(emoji).font(.system(size: 44))
+            Text(emoji).font(.app(44))
             Text(title)
-                .font(.system(size: 18, weight: .heavy))
+                .font(.app(18, weight: .heavy))
                 .foregroundColor(Theme.ink)
                 .multilineTextAlignment(.center)
             Text(message)
-                .font(.system(size: 14))
+                .font(.app(14))
                 .foregroundColor(Theme.muted)
                 .multilineTextAlignment(.center)
         }
@@ -332,13 +332,13 @@ struct TopicRow: View {
             EmojiTile(emoji: topic.emoji, size: 52)
             VStack(alignment: .leading, spacing: 3) {
                 Text(topic.title)
-                    .font(.system(size: 16.5, weight: .heavy))
+                    .font(.app(16.5, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 Text(topic.titleVi)
-                    .font(.system(size: 13))
+                    .font(.app(13))
                     .foregroundColor(Theme.muted)
                 Text("\(topic.lessons.count) bài · \(topic.allWords.count) từ · ⭐ \(store.stars(topic))/\(topic.lessons.count * 3)")
-                    .font(.system(size: 12, weight: .semibold))
+                    .font(.app(12, weight: .semibold))
                     .foregroundColor(Theme.faint)
             }
             Spacer(minLength: 4)
@@ -352,19 +352,19 @@ struct TopicRow: View {
     private var status: some View {
         if store.isTopicCompleted(topic) {
             Image(systemName: "checkmark.circle.fill")
-                .font(.system(size: 24))
+                .font(.app(24))
                 .foregroundColor(Theme.green500)
         } else if store.isTopicStarted(topic) {
             ZStack {
                 ProgressRing(value: store.topicFraction(topic), color: Theme.blue500, lineWidth: 5)
                 Text("\(Int(store.topicFraction(topic) * 100))%")
-                    .font(.system(size: 11, weight: .heavy))
+                    .font(.app(11, weight: .heavy))
                     .foregroundColor(Theme.ink)
             }
             .frame(width: 42, height: 42)
         } else {
             Image(systemName: "chevron.right")
-                .font(.system(size: 14, weight: .bold))
+                .font(.app(14, weight: .bold))
                 .foregroundColor(Theme.faint)
         }
     }

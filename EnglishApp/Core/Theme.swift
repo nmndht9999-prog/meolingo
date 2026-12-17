@@ -1,4 +1,19 @@
 import SwiftUI
+import UIKit
+
+extension Font {
+    /// System font that grows with the text size chosen in iPhone Settings (Dynamic Type),
+    /// capped at the largest standard size so layouts with fixed frames still fit.
+    static func app(_ size: CGFloat, weight: Font.Weight = .regular, design: Font.Design = .default) -> Font {
+        .system(size: UIFontMetrics.default.scaledValue(for: size, compatibleWith: cappedTraits), weight: weight, design: design)
+    }
+
+    private static var cappedTraits: UITraitCollection {
+        let current = UIApplication.shared.preferredContentSizeCategory
+        let cap = UIContentSizeCategory.extraExtraExtraLarge
+        return UITraitCollection(preferredContentSizeCategory: current > cap ? cap : current)
+    }
+}
 
 extension Color {
     /// Creates a colour from a hex string such as "2F80ED" or "#2F80ED".
@@ -63,7 +78,7 @@ struct ChunkyButtonStyle: ButtonStyle {
         let pressed = configuration.isPressed && isOn
         let grey = Color(hex: "C5CFDC")
         return configuration.label
-            .font(.system(size: 17, weight: .heavy))
+            .font(.app(17, weight: .heavy))
             .foregroundColor(.white)
             .frame(maxWidth: .infinity)
             .frame(height: height)
@@ -89,7 +104,7 @@ struct SoftButtonStyle: ButtonStyle {
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .font(.system(size: 16, weight: .heavy))
+            .font(.app(16, weight: .heavy))
             .foregroundColor(foreground)
             .frame(maxWidth: .infinity)
             .frame(height: height)

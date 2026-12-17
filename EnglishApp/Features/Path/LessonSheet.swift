@@ -14,10 +14,10 @@ struct LessonSheet: View {
             HStack(alignment: .top) {
                 VStack(alignment: .leading, spacing: 3) {
                     Text("Bài \(ref.index + 1) · \(lesson.title)")
-                        .font(.system(size: 22, weight: .heavy))
+                        .font(.app(22, weight: .heavy))
                         .foregroundColor(Theme.ink)
                     Text("\(lesson.titleVi) · \(lesson.words.count) từ · \(ref.topic.title)")
-                        .font(.system(size: 13.5))
+                        .font(.app(13.5))
                         .foregroundColor(Theme.muted)
                 }
                 Spacer()
@@ -31,7 +31,7 @@ struct LessonSheet: View {
             }
 
             Text(selected.hint)
-                .font(.system(size: 13.5))
+                .font(.app(13.5))
                 .foregroundColor(Theme.muted)
 
             options
@@ -85,23 +85,23 @@ struct LessonSheet: View {
             VStack(alignment: .leading, spacing: 8) {
                 HStack {
                     Image(systemName: activity.icon)
-                        .font(.system(size: 18, weight: .bold))
+                        .font(.app(18, weight: .bold))
                         .foregroundColor(.white)
                         .frame(width: 40, height: 40)
                         .background(RoundedRectangle(cornerRadius: 12, style: .continuous).fill(open ? activity.tint : Color(hex: "B8C3D2")))
                     Spacer()
                     if done {
-                        Image(systemName: "checkmark.circle.fill").foregroundColor(Theme.green500).font(.system(size: 20))
+                        Image(systemName: "checkmark.circle.fill").foregroundColor(Theme.green500).font(.app(20))
                     } else if !open {
                         Image(systemName: "lock.fill").foregroundColor(Theme.faint)
                     }
                 }
                 VStack(alignment: .leading, spacing: 1) {
                     Text(activity.title)
-                        .font(.system(size: 16, weight: .heavy))
+                        .font(.app(16, weight: .heavy))
                         .foregroundColor(open ? Theme.ink : Theme.faint)
                     Text("\(activity.subtitle) · \(status)")
-                        .font(.system(size: 11.5, weight: .semibold))
+                        .font(.app(11.5, weight: .semibold))
                         .foregroundColor(Theme.muted)
                         .lineLimit(1)
                         .minimumScaleFactor(0.8)
@@ -152,7 +152,7 @@ struct LessonSheet: View {
     private func optionRow<Content: View>(_ label: String, @ViewBuilder content: () -> Content) -> some View {
         HStack(spacing: 12) {
             Text(label)
-                .font(.system(size: 14, weight: .bold))
+                .font(.app(14, weight: .bold))
                 .foregroundColor(Theme.ink)
                 .frame(width: 80, alignment: .leading)
             content()

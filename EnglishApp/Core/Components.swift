@@ -43,7 +43,7 @@ struct StarsView: View {
         HStack(spacing: 2) {
             ForEach(0..<total, id: \.self) { i in
                 Image(systemName: "star.fill")
-                    .font(.system(size: size))
+                    .font(.app(size))
                     .foregroundColor(i < count ? Theme.gold : Color(hex: "D5DEEA"))
             }
         }
@@ -60,16 +60,17 @@ struct SessionTopBar: View {
         HStack(spacing: 12) {
             Button(action: onClose) {
                 Image(systemName: "xmark")
-                    .font(.system(size: 15, weight: .bold))
+                    .font(.app(15, weight: .bold))
                     .foregroundColor(Theme.muted)
                     .frame(width: 36, height: 36)
                     .background(Circle().fill(Color.white))
                     .shadow(color: Color.black.opacity(0.06), radius: 4, y: 2)
             }
+            .accessibilityLabel("Đóng")
             .accessibilityIdentifier("session-close")
             BarView(value: progress, color: Theme.orange500, track: Color(hex: "DFE7F2"), height: 12)
             Text(label)
-                .font(.system(size: 14, weight: .heavy))
+                .font(.app(14, weight: .heavy))
                 .foregroundColor(Theme.muted)
                 .monospacedDigit()
         }
@@ -89,12 +90,13 @@ struct SpeakButton: View {
             store.speak(text, slow: slow)
         } label: {
             Image(systemName: slow == true ? "tortoise.fill" : "speaker.wave.2.fill")
-                .font(.system(size: size * 0.4, weight: .bold))
+                .font(.app(size * 0.4, weight: .bold))
                 .foregroundColor(Theme.blue700)
                 .frame(width: size, height: size)
                 .background(Circle().fill(Theme.blue50))
         }
         .buttonStyle(.plain)
+        .accessibilityLabel(slow == true ? "Nghe chậm" : "Nghe phát âm")
     }
 }
 
@@ -109,7 +111,7 @@ struct BigSpeakerButton: View {
                 store.speak(text, slow: false)
             } label: {
                 Image(systemName: "speaker.wave.2.fill")
-                    .font(.system(size: 46, weight: .bold))
+                    .font(.app(46, weight: .bold))
                     .foregroundColor(.white)
                     .frame(width: 116, height: 116)
                     .background(
@@ -119,16 +121,18 @@ struct BigSpeakerButton: View {
                     .background(RoundedRectangle(cornerRadius: 34, style: .continuous).fill(Theme.blue900).offset(y: 7))
             }
             .buttonStyle(.plain)
+            .accessibilityLabel("Nghe lại")
             Button {
                 store.speak(text, slow: true)
             } label: {
                 Text("🐢")
-                    .font(.system(size: 26))
+                    .font(.app(26))
                     .frame(width: 54, height: 54)
                     .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white))
                     .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color(hex: "D6E2F1")).offset(y: 4))
             }
             .buttonStyle(.plain)
+            .accessibilityLabel("Nghe chậm")
         }
     }
 }
@@ -157,7 +161,7 @@ struct OptionButton: View {
     var body: some View {
         Button(action: action) {
             Text(text)
-                .font(.system(size: fontSize, weight: .heavy))
+                .font(.app(fontSize, weight: .heavy))
                 .multilineTextAlignment(.center)
                 .lineLimit(3)
                 .minimumScaleFactor(0.6)
@@ -185,11 +189,11 @@ struct FeedbackPanel: View {
                 Image(systemName: correct ? "checkmark.circle.fill" : "xmark.circle.fill")
                 Text(correct ? "Chính xác!" : "Chưa đúng")
             }
-            .font(.system(size: 21, weight: .heavy))
+            .font(.app(21, weight: .heavy))
             .foregroundColor(correct ? Theme.green700 : Theme.red500)
             if !detail.isEmpty {
                 Text(detail)
-                    .font(.system(size: 15, weight: .semibold))
+                    .font(.app(15, weight: .semibold))
                     .foregroundColor(Theme.ink)
             }
             Button("Tiếp tục", action: onNext)
@@ -233,11 +237,11 @@ struct SessionResultView: View {
                 .frame(height: 150)
                 .rotationEffect(.degrees(passed ? 0 : -6))
             Text(title)
-                .font(.system(size: 27, weight: .heavy))
+                .font(.app(27, weight: .heavy))
                 .foregroundColor(Theme.ink)
                 .multilineTextAlignment(.center)
             Text(subtitle)
-                .font(.system(size: 15))
+                .font(.app(15))
                 .foregroundColor(Theme.muted)
                 .multilineTextAlignment(.center)
             if let score = score {
@@ -259,10 +263,10 @@ struct SessionResultView: View {
                         if let score = score { scoreRing(score, size: 78) }
                         VStack(alignment: .leading, spacing: 4) {
                             Text(title)
-                                .font(.system(size: 22, weight: .heavy))
+                                .font(.app(22, weight: .heavy))
                                 .foregroundColor(Theme.ink)
                             Text(subtitle)
-                                .font(.system(size: 13.5))
+                                .font(.app(13.5))
                                 .foregroundColor(Theme.muted)
                         }
                         Spacer(minLength: 0)
@@ -273,7 +277,7 @@ struct SessionResultView: View {
                         MistakeCard(mistake: m)
                     }
                     Text("Các câu này đã được lưu vào Sổ câu sai ở tab Ôn tập.")
-                        .font(.system(size: 12.5))
+                        .font(.app(12.5))
                         .foregroundColor(Theme.muted)
                 }
                 .padding(.horizontal, 20)
@@ -285,12 +289,12 @@ struct SessionResultView: View {
                     .accessibilityIdentifier("retry-mistakes")
             }
             Button(buttonTitle, action: onDone)
-                .font(.system(size: 16, weight: .bold))
+                .font(.app(16, weight: .bold))
                 .foregroundColor(Theme.blue700)
                 .padding(.vertical, 6)
             if let secondaryTitle = secondaryTitle, let onSecondary = onSecondary {
                 Button(secondaryTitle, action: onSecondary)
-                    .font(.system(size: 15, weight: .semibold))
+                    .font(.app(15, weight: .semibold))
                     .foregroundColor(Theme.muted)
             }
         }
@@ -301,7 +305,7 @@ struct SessionResultView: View {
         ZStack {
             ProgressRing(value: Double(score) / 100, color: passed ? Theme.green500 : Theme.orange500, lineWidth: size > 100 ? 12 : 8)
             Text("\(score)%")
-                .font(.system(size: size > 100 ? 28 : 19, weight: .heavy))
+                .font(.app(size > 100 ? 28 : 19, weight: .heavy))
                 .foregroundColor(passed ? Theme.green700 : Theme.orange700)
         }
         .frame(width: size, height: size)
@@ -313,7 +317,7 @@ struct SessionResultView: View {
             .buttonStyle(ChunkyButtonStyle.blue)
         if let secondaryTitle = secondaryTitle, let onSecondary = onSecondary {
             Button(secondaryTitle, action: onSecondary)
-                .font(.system(size: 15, weight: .bold))
+                .font(.app(15, weight: .bold))
                 .foregroundColor(Theme.blue700)
                 .padding(.top, 4)
         }
@@ -327,11 +331,11 @@ struct MistakeCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 6) {
             Text("\(mistake.sourceTitle) · \(mistake.question)")
-                .font(.system(size: 12, weight: .semibold))
+                .font(.app(12, weight: .semibold))
                 .foregroundColor(Theme.muted)
             if !mistake.prompt.isEmpty {
                 Text(mistake.prompt)
-                    .font(.system(size: 16, weight: .heavy))
+                    .font(.app(16, weight: .heavy))
                     .foregroundColor(Theme.ink)
                     .fixedSize(horizontal: false, vertical: true)
             }
@@ -341,17 +345,17 @@ struct MistakeCard: View {
                     .foregroundColor(Theme.red500)
                     .strikethrough()
             }
-            .font(.system(size: 14, weight: .semibold))
+            .font(.app(14, weight: .semibold))
             HStack(alignment: .firstTextBaseline, spacing: 6) {
                 Text("Đáp án:").foregroundColor(Theme.muted)
                 Text(mistake.rightAnswer)
                     .foregroundColor(Theme.green700)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            .font(.system(size: 14, weight: .bold))
+            .font(.app(14, weight: .bold))
             if !mistake.explain.isEmpty {
                 Text(mistake.explain)
-                    .font(.system(size: 13))
+                    .font(.app(13))
                     .foregroundColor(Theme.ink)
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(9)
@@ -373,11 +377,11 @@ struct SectionHeader: View {
     var body: some View {
         HStack(alignment: .firstTextBaseline) {
             Text(title)
-                .font(.system(size: 19, weight: .heavy))
+                .font(.app(19, weight: .heavy))
                 .foregroundColor(Theme.ink)
             Spacer()
             Text(note)
-                .font(.system(size: 13, weight: .semibold))
+                .font(.app(13, weight: .semibold))
                 .foregroundColor(Theme.muted)
         }
         .padding(.top, 10)
@@ -392,7 +396,7 @@ struct EmojiTile: View {
 
     var body: some View {
         Text(emoji)
-            .font(.system(size: size * 0.52))
+            .font(.app(size * 0.52))
             .frame(width: size, height: size)
             .background(RoundedRectangle(cornerRadius: size * 0.3, style: .continuous).fill(Color(hex: "F1F4F9")))
     }

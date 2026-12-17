@@ -56,23 +56,24 @@ struct LevelTestView: View {
                 Spacer()
                 Button { dismiss() } label: {
                     Image(systemName: "xmark")
-                        .font(.system(size: 15, weight: .bold))
+                        .font(.app(15, weight: .bold))
                         .foregroundColor(Theme.muted)
                         .frame(width: 36, height: 36)
                         .background(Circle().fill(Color.white))
                 }
+                .accessibilityLabel("Đóng")
             }
             Spacer()
             Text(level.code)
-                .font(.system(size: 34, weight: .black))
+                .font(.app(34, weight: .black))
                 .foregroundColor(.white)
                 .frame(width: 90, height: 90)
                 .background(RoundedRectangle(cornerRadius: 28, style: .continuous).fill(level.tint))
             Text("Bài kiểm tra \(level.code)")
-                .font(.system(size: 28, weight: .heavy))
+                .font(.app(28, weight: .heavy))
                 .foregroundColor(Theme.ink)
             Text("Đạt từ \(Self.passPercent)% để mở trình độ tiếp theo.")
-                .font(.system(size: 15))
+                .font(.app(15))
                 .foregroundColor(Theme.muted)
             VStack(spacing: 0) {
                 introRow("📖", "10 câu từ vựng", "Chọn nghĩa, chọn từ, điền từ")
@@ -83,7 +84,7 @@ struct LevelTestView: View {
             }
             .cardStyle()
             Text("Đáp án chỉ hiện ở cuối bài. Làm lại bao nhiêu lần cũng được.")
-                .font(.system(size: 13))
+                .font(.app(13))
                 .foregroundColor(Theme.muted)
                 .multilineTextAlignment(.center)
             Spacer()
@@ -96,10 +97,10 @@ struct LevelTestView: View {
 
     private func introRow(_ icon: String, _ title: String, _ subtitle: String) -> some View {
         HStack(spacing: 12) {
-            Text(icon).font(.system(size: 24)).frame(width: 32)
+            Text(icon).font(.app(24)).frame(width: 32)
             VStack(alignment: .leading, spacing: 1) {
-                Text(title).font(.system(size: 15, weight: .heavy)).foregroundColor(Theme.ink)
-                Text(subtitle).font(.system(size: 12.5)).foregroundColor(Theme.muted)
+                Text(title).font(.app(15, weight: .heavy)).foregroundColor(Theme.ink)
+                Text(subtitle).font(.app(12.5)).foregroundColor(Theme.muted)
             }
             Spacer()
         }
@@ -160,7 +161,7 @@ struct LevelTestView: View {
                     dismiss()
                 }
                 Text("\(section) · KIỂM TRA \(level.code)")
-                    .font(.system(size: 12.5, weight: .heavy))
+                    .font(.app(12.5, weight: .heavy))
                     .tracking(1)
                     .foregroundColor(Theme.orange700)
                 switch items[index] {
@@ -200,14 +201,14 @@ struct LevelTestView: View {
         let listening = checker.phase == .listening
         return VStack(spacing: 16) {
             Text("Đọc to từ này")
-                .font(.system(size: 22, weight: .heavy))
+                .font(.app(22, weight: .heavy))
                 .foregroundColor(Theme.ink)
             VStack(spacing: 6) {
-                Text(word.en).font(.system(size: 38, weight: .heavy)).foregroundColor(Theme.ink)
+                Text(word.en).font(.app(38, weight: .heavy)).foregroundColor(Theme.ink)
                 if !word.ipa.isEmpty {
-                    Text(word.ipa).font(.system(size: 18)).foregroundColor(Theme.muted)
+                    Text(word.ipa).font(.app(18)).foregroundColor(Theme.muted)
                 }
-                Text(word.vi).font(.system(size: 14.5, weight: .semibold)).foregroundColor(Theme.muted)
+                Text(word.vi).font(.app(14.5, weight: .semibold)).foregroundColor(Theme.muted)
             }
             .padding(.vertical, 20)
             .frame(maxWidth: .infinity)
@@ -217,7 +218,7 @@ struct LevelTestView: View {
                 Waveform(level: checker.level).frame(height: 60).padding(.horizontal, 40)
             } else if spokenScore != nil {
                 Label("Đã ghi âm", systemImage: "checkmark.circle.fill")
-                    .font(.system(size: 15, weight: .bold))
+                    .font(.app(15, weight: .bold))
                     .foregroundColor(Theme.green700)
             }
             Spacer(minLength: 0)
@@ -232,7 +233,7 @@ struct LevelTestView: View {
                 }
             } label: {
                 Image(systemName: listening ? "stop.fill" : "mic.fill")
-                    .font(.system(size: 34, weight: .bold))
+                    .font(.app(34, weight: .bold))
                     .foregroundColor(.white)
                     .frame(width: 86, height: 86)
                     .background(Circle().fill(listening ? Theme.red500 : Theme.green500))
@@ -242,7 +243,7 @@ struct LevelTestView: View {
             .accessibilityIdentifier("test-mic")
             .disabled(!listening && speakTries >= 2)
             Text(speakTries >= 2 ? "Đã hết 2 lần ghi âm" : "Chạm để nói · tối đa 2 lần")
-                .font(.system(size: 13, weight: .semibold))
+                .font(.app(13, weight: .semibold))
                 .foregroundColor(Theme.muted)
             Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
                 checker.cancel()
@@ -293,13 +294,13 @@ struct LevelTestView: View {
                     .frame(height: 130)
                     .padding(.top, 30)
                 Text(passed ? "Chúc mừng! 🎉" : "Chưa đạt lần này")
-                    .font(.system(size: 28, weight: .heavy))
+                    .font(.app(28, weight: .heavy))
                     .foregroundColor(Theme.ink)
                 ZStack {
                     ProgressRing(value: Double(percent) / 100, color: passed ? Theme.green500 : Theme.orange500, lineWidth: 12)
                     VStack(spacing: 0) {
-                        Text("\(percent)%").font(.system(size: 28, weight: .heavy))
-                        Text("\(correct)/\(items.count) câu").font(.system(size: 12, weight: .semibold)).foregroundColor(Theme.muted)
+                        Text("\(percent)%").font(.app(28, weight: .heavy))
+                        Text("\(correct)/\(items.count) câu").font(.app(12, weight: .semibold)).foregroundColor(Theme.muted)
                     }
                     .foregroundColor(passed ? Theme.green700 : Theme.orange700)
                 }
@@ -308,16 +309,16 @@ struct LevelTestView: View {
                     if let next = next {
                         HStack(spacing: 12) {
                             Text(next.code)
-                                .font(.system(size: 17, weight: .black))
+                                .font(.app(17, weight: .black))
                                 .foregroundColor(.white)
                                 .frame(width: 48, height: 48)
                                 .background(RoundedRectangle(cornerRadius: 15).fill(next.tint))
                             VStack(alignment: .leading, spacing: 2) {
                                 Text("Đã mở khoá \(next.code) · \(next.name)")
-                                    .font(.system(size: 16, weight: .heavy))
+                                    .font(.app(16, weight: .heavy))
                                     .foregroundColor(Theme.ink)
                                 Text(store.topics(level: next.code).isEmpty ? "Nội dung \(next.code) đang được soạn, sẽ có trong bản cập nhật." : "\(next.oxfordWords) từ mới đang chờ bạn")
-                                    .font(.system(size: 12.5))
+                                    .font(.app(12.5))
                                     .foregroundColor(Theme.muted)
                             }
                             Spacer()
@@ -326,11 +327,11 @@ struct LevelTestView: View {
                         .cardStyle(Theme.green50, border: Color(hex: "BCEBCF"))
                     }
                     Text("Bạn nhận huy hiệu Trình độ \(level.code) 🏅")
-                        .font(.system(size: 14, weight: .semibold))
+                        .font(.app(14, weight: .semibold))
                         .foregroundColor(Theme.muted)
                 } else {
                     Text("Cần đạt \(Self.passPercent)%. Các từ làm sai đã vào danh sách ôn — ôn lại rồi thử lần nữa nhé!")
-                        .font(.system(size: 14.5))
+                        .font(.app(14.5))
                         .foregroundColor(Theme.muted)
                         .multilineTextAlignment(.center)
                 }
@@ -346,7 +347,7 @@ struct LevelTestView: View {
                         build(speaking: checker.authorized == true)
                         phase = .running
                     }
-                    .font(.system(size: 15, weight: .bold))
+                    .font(.app(15, weight: .bold))
                     .foregroundColor(Theme.blue700)
                 }
             }

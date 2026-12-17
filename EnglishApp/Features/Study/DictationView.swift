@@ -63,17 +63,17 @@ struct DictationView: View {
         VStack(spacing: 18) {
             SessionTopBar(progress: Double(index) / Double(words.count), label: "\(index + 1)/\(words.count)") { dismiss() }
             Text("NGHE CHÉP · TỪ \(index + 1)/\(words.count)")
-                .font(.system(size: 12.5, weight: .heavy))
+                .font(.app(12.5, weight: .heavy))
                 .tracking(1)
                 .foregroundColor(Theme.purple500)
             Text("Nghe và gõ lại từ")
-                .font(.system(size: 22, weight: .heavy))
+                .font(.app(22, weight: .heavy))
                 .foregroundColor(Theme.ink)
             BigSpeakerButton(text: word.en)
                 .padding(.vertical, 6)
 
             TextField("Gõ từ bạn nghe được", text: $typed)
-                .font(.system(size: 26, weight: .bold))
+                .font(.app(26, weight: .bold))
                 .multilineTextAlignment(.center)
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
@@ -93,20 +93,20 @@ struct DictationView: View {
             if store.hasHomophone(word) && !showHint && !checked {
                 // "week" and "weak" sound the same: the meaning tells which one to write.
                 Text("Nghĩa: \(word.vi) · có từ khác đọc giống hệt")
-                    .font(.system(size: 14, weight: .semibold))
+                    .font(.app(14, weight: .semibold))
                     .foregroundColor(Theme.purple500)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 20)
             }
             if showHint && !checked {
                 Text("Gợi ý: \(word.vi) · \(word.en.count) ký tự · bắt đầu bằng “\(String(word.en.prefix(1)))”")
-                    .font(.system(size: 14, weight: .semibold))
+                    .font(.app(14, weight: .semibold))
                     .foregroundColor(Theme.purple500)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 20)
             } else if !checked {
                 Button("💡 Gợi ý") { showHint = true }
-                    .font(.system(size: 15, weight: .bold))
+                    .font(.app(15, weight: .bold))
                     .foregroundColor(Theme.purple500)
             }
 

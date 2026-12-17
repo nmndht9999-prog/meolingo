@@ -46,11 +46,11 @@ private struct ToastOverlay: View {
                     .transition(.opacity)
                 VStack(spacing: 10) {
                     Text(toast.title)
-                        .font(.system(size: 20, weight: .heavy, design: .rounded))
+                        .font(.app(20, weight: .heavy, design: .rounded))
                         .foregroundColor(Theme.ink)
                         .multilineTextAlignment(.center)
                     Text(toast.message)
-                        .font(.system(size: 15, weight: .medium))
+                        .font(.app(15, weight: .medium))
                         .foregroundColor(Theme.muted)
                         .multilineTextAlignment(.center)
                     Button("Tuyệt!") { dismiss() }
