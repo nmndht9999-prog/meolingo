@@ -12,7 +12,7 @@ targets:
       - path: EnglishApp/Resources/Audio
         type: folder
     scheme:
-      testTargets: [EnglishAppUITests]
+      testTargets: [EnglishAppUITests, EnglishAppTests]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.englishapp.learn
@@ -41,3 +41,16 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: "5.0"
         TEST_TARGET_NAME: EnglishApp
+  EnglishAppTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [EnglishAppTests]
+    dependencies:
+      - target: EnglishApp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.englishapp.learn.tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/EnglishApp.app/EnglishApp"
+        BUNDLE_LOADER: "$(TEST_HOST)"

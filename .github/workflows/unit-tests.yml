@@ -1,0 +1,41 @@
+name: Unit tests
+
+# Runs EnglishAppTests (grading rules and checks over all bundled content) on an iPhone simulator.
+# Start it by hand: gh workflow run unit-tests.yml   (each run uses macOS minutes)
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Pick an iPhone simulator
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devices"]
+          pairs = [(rt, d) for rt, ds in devices.items() if "iOS" in rt for d in ds]
+          phones = [p for p in pairs if p[1]["name"].startswith("iPhone")]
+          print(sorted(phones, key=lambda p: p[0])[-1][1]["udid"])
+          ')
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+
+      - name: Run unit tests
+        run: |
+          set -o pipefail
+          xcodebuild test \
+            -project EnglishApp.xcodeproj \
+            -scheme EnglishApp \
+            -destination "id=$UDID" \
+            -only-testing:EnglishAppTests \
+            CODE_SIGN_IDENTITY="-" \
+            | tee test.log | grep -E "error:|Test Case|Executed|TEST (SUCCEEDED|FAILED)"
