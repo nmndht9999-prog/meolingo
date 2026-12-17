@@ -1,0 +1,142 @@
+# MeoLingo – nội dung B2 bổ sung (tiếp) theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level B2
+
+@topic b2-evp-areas | In Many Ways | Ở nhiều phương diện | 🧭 | 6C4AB6
+@lesson Mind and body | Tinh thần và thể chất
+mentally | /ˈmen.t̬əl.i/ | adv. | về tinh thần | Exercise keeps you mentally healthy. | Tập thể dục giúp tinh thần khỏe mạnh. | 🧠
+physically | /ˈfɪz.ɪ.kəl.i/ | adv. | về thể chất | The job is physically hard. | Công việc vất vả về thể chất. | 💪
+emotionally | /ɪˈmoʊ.ʃən.əl.i/ | adv. | về cảm xúc | She was emotionally tired after the funeral. | Cô ấy kiệt sức về cảm xúc sau tang lễ. | 💔
+psychologically | /ˌsaɪ.kəˈlɑː.dʒɪ.kəl.i/ | adv. | về mặt tâm lý | The war affected him psychologically. | Chiến tranh ảnh hưởng đến anh ấy về mặt tâm lý. | 🧩
+morally | /ˈmɔːr.əl.i/ | adv. | về mặt đạo đức | It is morally wrong to lie. | Nói dối là sai về mặt đạo đức. | ⚖️
+financially | /faɪˈnæn.ʃəl.i/ | adv. | về mặt tài chính | They are financially secure. | Họ ổn định về tài chính. | 💰
+culturally | /ˈkʌl.tʃɚ.əl.i/ | adv. | về mặt văn hóa | Vietnam is culturally rich. | Việt Nam giàu bản sắc văn hóa. | 🎎
+scientifically | /ˌsaɪ.ənˈtɪf.ɪ.kəl.i/ | adv. | một cách khoa học | The idea has been scientifically tested. | Ý tưởng đã được kiểm chứng khoa học. | 🔬
+@lesson World and nature | Thế giới và thiên nhiên
+globally | /ˈɡloʊ.bəl.i/ | adv. | trên toàn cầu | The brand is known globally. | Thương hiệu được biết đến toàn cầu. | 🌐
+environmentally | /ɪnˌvaɪ.rənˈmen.t̬əl.i/ | adv. | về môi trường | We need environmentally friendly cars. | Chúng ta cần xe thân thiện với môi trường. | 🌱
+ecologically | /ˌiː.kəˈlɑː.dʒɪ.kəl.i/ | adv. | về sinh thái | The area is ecologically important. | Khu vực này quan trọng về sinh thái. | 🦋
+traditionally | /trəˈdɪʃ.ən.əl.i/ | adv. | theo truyền thống | Traditionally, families eat together at Tet. | Theo truyền thống, các gia đình ăn cùng nhau dịp Tết. | 🧧
+electronically | /iˌlekˈtrɑː.nɪ.kəl.i/ | adv. | bằng điện tử | You can pay electronically. | Bạn có thể thanh toán điện tử. | 💳
+artificially | /ˌɑːr.t̬əˈfɪʃ.əl.i/ | adv. | nhân tạo | The juice is artificially coloured. | Nước ép có màu nhân tạo. | 🧪
+densely | /ˈdens.li/ | adv. | dày đặc | Hanoi is densely populated. | Hà Nội dân cư đông đúc. | 🏙️
+legally | /ˈliː.ɡəl.i/ | adv. | hợp pháp | You can legally drive at eighteen. | Bạn được phép lái xe hợp pháp khi mười tám tuổi. | 🚗
+@lesson Doing things well | Làm tốt
+creatively | /kriˈeɪ.t̬ɪv.li/ | adv. | sáng tạo | The children used the boxes creatively. | Bọn trẻ dùng những chiếc hộp một cách sáng tạo. | 🎨
+elegantly | /ˈel.ə.ɡənt.li/ | adv. | thanh lịch | She was elegantly dressed. | Cô ấy ăn mặc thanh lịch. | 👗
+brilliantly | /ˈbrɪl.jənt.li/ | adv. | xuất sắc | He played brilliantly. | Anh ấy chơi xuất sắc. | 🌟
+powerfully | /ˈpaʊ.ɚ.fəl.i/ | adv. | mạnh mẽ | She sang powerfully. | Cô ấy hát đầy nội lực. | 🎤
+independently | /ˌɪn.dɪˈpen.dənt.li/ | adv. | độc lập | The students worked independently. | Học sinh làm việc độc lập. | 🧑‍💻
+actively | /ˈæk.tɪv.li/ | adv. | tích cực | She is actively looking for a job. | Cô ấy đang tích cực tìm việc. | 🔍
+appropriately | /əˈproʊ.pri.ət.li/ | adv. | phù hợp | Please dress appropriately for the interview. | Hãy ăn mặc phù hợp cho buổi phỏng vấn. | 👔
+adequately | /ˈæd.ə.kwət.li/ | adv. | đầy đủ, thỏa đáng | The workers were not adequately trained. | Công nhân không được đào tạo đầy đủ. | ✅
+@lesson How much and how often | Bao nhiêu và thường xuyên
+tremendously | /trɪˈmen.dəs.li/ | adv. | cực kỳ | I enjoyed the show tremendously. | Tôi cực kỳ thích buổi diễn. | 🎉
+extraordinarily | /ɪkˌstrɔːr.dənˈer.əl.i/ | adv. | phi thường | She is extraordinarily talented. | Cô ấy tài năng phi thường. | 🤩
+fantastically | /fænˈtæs.tɪ.kəl.i/ | adv. | tuyệt vời | The team played fantastically. | Đội chơi tuyệt vời. | 🏆
+virtually | /ˈvɝː.tʃu.ə.li/ | adv. | hầu như | The town was virtually empty. | Thị trấn hầu như vắng tanh. | 🏚️
+practically | /ˈpræk.tɪ.kəl.i/ | adv. | gần như; thực tế | I've practically finished. | Tôi gần như xong rồi. | ✔️
+narrowly | /ˈner.oʊ.li/ | adv. | sát nút, suýt | We narrowly missed the train. | Chúng tôi suýt lỡ chuyến tàu. | 🚆
+continuously | /kənˈtɪn.ju.əs.li/ | adv. | liên tục | It rained continuously for three days. | Trời mưa liên tục ba ngày. | 🌧️
+separately | /ˈsep.ɚ.ət.li/ | adv. | riêng rẽ | Wash white clothes separately. | Giặt riêng quần áo trắng. | 🧺
+@lesson Good or bad results | Kết quả tốt hay xấu
+positively | /ˈpɑː.zə.t̬ɪv.li/ | adv. | tích cực | Try to think positively. | Hãy cố suy nghĩ tích cực. | ➕
+negatively | /ˈneɡ.ə.t̬ɪv.li/ | adv. | tiêu cực | Stress affects your health negatively. | Căng thẳng ảnh hưởng tiêu cực đến sức khỏe. | ➖
+comfortably | /ˈkʌmf.tɚ.bli/ | adv. | thoải mái | Are you sitting comfortably? | Bạn ngồi có thoải mái không? | 🛋️
+conveniently | /kənˈviː.ni.ənt.li/ | adv. | tiện lợi | The hotel is conveniently close to the beach. | Khách sạn ở rất tiện, gần bãi biển. | 📍
+suitably | /ˈsuː.t̬ə.bli/ | adv. | thích hợp | Come suitably dressed for the hike. | Hãy mặc đồ thích hợp cho chuyến leo núi. | 🥾
+preferably | /ˈpref.ɚ.ə.bli/ | adv. | tốt hơn là | Call me tomorrow, preferably in the morning. | Gọi cho tôi ngày mai, tốt nhất là buổi sáng. | 📞
+privately | /ˈpraɪ.vət.li/ | adv. | riêng tư | Can we talk privately? | Ta nói chuyện riêng được không? | 🔒
+illegally | /ɪˈliː.ɡəl.i/ | adv. | bất hợp pháp | The car was parked illegally. | Chiếc xe đỗ trái phép. | 🚫
+finely | /ˈfaɪn.li/ | adv. | nhỏ, mịn; tinh tế | Chop the onion finely. | Thái hành thật nhỏ. | 🔪
+
+@topic b2-evp-describing | Describing Things | Miêu tả sự vật | 🔍 | 6C4AB6
+@lesson Wonderful or awful | Tuyệt vời hay tồi tệ
+delightful | /dɪˈlaɪt.fəl/ | adj. | thú vị, dễ thương | We had a delightful evening. | Chúng tôi có một buổi tối thú vị. | 🌸
+thrilling | /ˈθrɪl.ɪŋ/ | adj. | hồi hộp, kịch tính | It was a thrilling match. | Đó là một trận đấu kịch tính. | ⚽
+priceless | /ˈpraɪ.sləs/ | adj. | vô giá | These old photos are priceless to me. | Những tấm ảnh cũ này vô giá với tôi. | 🖼️
+distinguished | /dɪˈstɪŋ.ɡwɪʃt/ | adj. | xuất chúng, đáng kính | He is a distinguished professor. | Ông ấy là một giáo sư xuất chúng. | 🎓
+respected | /rɪˈspek.tɪd/ | adj. | được kính trọng | She is a highly respected doctor. | Bà ấy là bác sĩ rất được kính trọng. | 🩺
+skilful | /ˈskɪl.fəl/ | adj. | khéo léo | He is a skilful player. | Anh ấy là cầu thủ khéo léo. | 🏅
+dreadful | /ˈdred.fəl/ | adj. | khủng khiếp | The weather was dreadful. | Thời tiết thật khủng khiếp. | 🌧️
+terrifying | /ˈter.ə.faɪ.ɪŋ/ | adj. | đáng sợ | The film was terrifying. | Bộ phim thật đáng sợ. | 👻
+@lesson Annoying | Gây khó chịu
+irritating | /ˈɪr.ə.teɪ.t̬ɪŋ/ | adj. | gây bực mình | He has an irritating laugh. | Anh ta có tiếng cười gây khó chịu. | 😒
+outrageous | /ˌaʊtˈreɪ.dʒəs/ | adj. | quá quắt | The prices here are outrageous. | Giá ở đây quá quắt. | 💸
+unbearable | /ʌnˈber.ə.bəl/ | adj. | không chịu nổi | The heat was unbearable. | Cái nóng không chịu nổi. | 🥵
+distressing | /dɪˈstres.ɪŋ/ | adj. | gây đau khổ | The news was very distressing. | Tin tức thật đau lòng. | 😢
+exhausting | /ɪɡˈzɑː.stɪŋ/ | adj. | làm kiệt sức | Moving house is exhausting. | Chuyển nhà làm kiệt sức. | 📦
+worrying | /ˈwɝː.i.ɪŋ/ | adj. | đáng lo | It's worrying that she hasn't called. | Thật đáng lo khi cô ấy chưa gọi. | 😟
+demanding | /dɪˈmæn.dɪŋ/ | adj. | đòi hỏi cao | Teaching is a demanding job. | Dạy học là công việc đòi hỏi cao. | 📋
+tricky | /ˈtrɪk.i/ | adj. | khó, hóc búa | That's a tricky question. | Đó là câu hỏi hóc búa. | 🧩
+@lesson Strange and unusual | Lạ và khác thường
+peculiar | /pɪˈkjuːl.jɚ/ | adj. | kỳ lạ | There's a peculiar smell in here. | Ở đây có mùi lạ. | 👃
+supernatural | /ˌsuː.pɚˈnætʃ.ɚ.əl/ | adj. | siêu nhiên | She likes stories about supernatural powers. | Cô ấy thích truyện về sức mạnh siêu nhiên. | 🔮
+unnatural | /ʌnˈnætʃ.ɚ.əl/ | adj. | không tự nhiên | His smile looked unnatural. | Nụ cười của anh ta trông gượng gạo. | 😬
+unfamiliar | /ˌʌn.fəˈmɪl.jɚ/ | adj. | lạ lẫm | The city was unfamiliar to me. | Thành phố còn lạ lẫm với tôi. | 🗺️
+unpredictable | /ˌʌn.prɪˈdɪk.tə.bəl/ | adj. | khó đoán | The weather here is unpredictable. | Thời tiết ở đây khó đoán. | 🌦️
+uncertain | /ʌnˈsɝː.tən/ | adj. | không chắc chắn | The future of the company is uncertain. | Tương lai công ty còn bấp bênh. | ❓
+unclear | /ʌnˈklɪr/ | adj. | không rõ | The instructions were unclear. | Hướng dẫn không rõ ràng. | 🌫️
+unaware | /ˌʌn.əˈwer/ | adj. | không biết | He was unaware of the danger. | Anh ấy không biết về mối nguy hiểm. | 🙈
+@lesson Not good enough | Chưa đủ tốt
+unsatisfactory | /ˌʌn.sæt̬.ɪsˈfæk.tɚ.i/ | adj. | không đạt yêu cầu | His work was unsatisfactory. | Công việc của anh ấy không đạt yêu cầu. | 👎
+satisfactory | /ˌsæt̬.ɪsˈfæk.tɚ.i/ | adj. | thỏa đáng | The results were satisfactory. | Kết quả ở mức chấp nhận được. | 👍
+unsuccessful | /ˌʌn.səkˈses.fəl/ | adj. | không thành công | Their attempt was unsuccessful. | Nỗ lực của họ không thành công. | ❌
+unreliable | /ˌʌn.rɪˈlaɪə.bəl/ | adj. | không đáng tin cậy | The old car is unreliable. | Chiếc xe cũ không đáng tin cậy. | 🚗
+unrealistic | /ˌʌn.riː.əˈlɪs.tɪk/ | adj. | phi thực tế | That plan is unrealistic. | Kế hoạch đó phi thực tế. | 🎈
+unreasonable | /ʌnˈriː.zən.ə.bəl/ | adj. | vô lý | It's unreasonable to work twelve hours a day. | Làm mười hai tiếng một ngày là vô lý. | 🙅
+unsuitable | /ʌnˈsuː.t̬ə.bəl/ | adj. | không phù hợp | The film is unsuitable for children. | Bộ phim không phù hợp với trẻ em. | 🔞
+unhelpful | /ʌnˈhelp.fəl/ | adj. | không giúp ích | The staff were rude and unhelpful. | Nhân viên thô lỗ và không giúp đỡ. | 😑
+@lesson Popular or not | Được ưa chuộng hay không
+unpopular | /ʌnˈpɑː.pjə.lɚ/ | adj. | không được ưa chuộng | The new tax is very unpopular. | Thuế mới rất không được ưa chuộng. | 📉
+unavailable | /ˌʌn.əˈveɪ.lə.bəl/ | adj. | không có sẵn | The manager is unavailable today. | Hôm nay quản lý không có mặt. | 🚫
+unlimited | /ʌnˈlɪm.ɪ.t̬ɪd/ | adj. | không giới hạn | The plan includes unlimited data. | Gói cước có dữ liệu không giới hạn. | ♾️
+unchanged | /ʌnˈtʃeɪndʒd/ | adj. | không thay đổi | The village has remained unchanged for years. | Ngôi làng vẫn như xưa nhiều năm. | 🏘️
+understandable | /ˌʌn.dɚˈstæn.də.bəl/ | adj. | dễ hiểu | Her anger is understandable. | Cơn giận của cô ấy là dễ hiểu. | 🙂
+inaccurate | /ɪnˈæk.jɚ.ət/ | adj. | không chính xác | The report was inaccurate. | Bản báo cáo không chính xác. | 📄
+inconvenient | /ˌɪn.kənˈviː.ni.ənt/ | adj. | bất tiện | Is this an inconvenient time? | Bây giờ có bất tiện không? | ⏰
+immoral | /ɪˈmɔːr.əl/ | adj. | trái đạo đức | Stealing is immoral. | Trộm cắp là trái đạo đức. | 🚫
+underestimate | /ˌʌn.dɚˈes.tə.meɪt/ | v. | đánh giá thấp | Never underestimate your opponent. | Đừng bao giờ đánh giá thấp đối thủ. | 📉
+
+@topic b2-evp-condition | Shape & Condition | Hình dạng & tình trạng | 🔺 | 6C4AB6
+@lesson Shapes | Hình dạng
+triangle | /ˈtraɪ.æŋ.ɡəl/ | n. | hình tam giác | Draw a triangle on the board. | Vẽ một hình tam giác lên bảng. | 🔺
+oval | /ˈoʊ.vəl/ | adj., n. | hình bầu dục | She has an oval face. | Cô ấy có khuôn mặt trái xoan. | 🥚
+rectangular | /rekˈtæŋ.ɡjə.lɚ/ | adj. | hình chữ nhật | The table is rectangular. | Chiếc bàn hình chữ nhật. | ▭
+decorative | /ˈdek.ɚ.ə.t̬ɪv/ | adj. | để trang trí | The box is decorative, not useful. | Chiếc hộp để trang trí, không dùng được. | 🎀
+breakable | /ˈbreɪ.kə.bəl/ | adj. | dễ vỡ | Pack the breakable things carefully. | Đóng gói đồ dễ vỡ cẩn thận. | 🥂
+rusty | /ˈrʌs.ti/ | adj. | gỉ sét; lụt nghề | My French is a bit rusty. | Tiếng Pháp của tôi hơi mai một. | 🔩
+faulty | /ˈfɑːl.ti/ | adj. | bị lỗi | The fire was caused by faulty wiring. | Vụ cháy do dây điện bị lỗi. | ⚡
+underwater | /ˌʌn.dɚˈwɑː.t̬ɚ/ | adj., adv. | dưới nước | They took underwater photos. | Họ chụp ảnh dưới nước. | 🤿
+@lesson Plans and times | Kế hoạch và thời gian
+scheduled | /ˈskedʒ.uːld/ | adj. | theo lịch trình | The flight is scheduled to leave at noon. | Chuyến bay dự kiến cất cánh lúc trưa. | 🗓️
+last-minute | /ˌlæstˈmɪn.ɪt/ | adj. | vào phút chót | We booked a last-minute holiday. | Chúng tôi đặt một kỳ nghỉ vào phút chót. | ⏱️
+proposed | /prəˈpoʊzd/ | adj. | được đề xuất | Many people oppose the proposed changes. | Nhiều người phản đối những thay đổi được đề xuất. | 📝
+estimated | /ˈes.tə.meɪ.t̬ɪd/ | adj. | ước tính | The estimated cost is ten million. | Chi phí ước tính là mười triệu. | 🧮
+optional | /ˈɑːp.ʃən.əl/ | adj. | không bắt buộc | The trip is optional. | Chuyến đi không bắt buộc. | ☑️
+remaining | /rɪˈmeɪ.nɪŋ/ | adj. | còn lại | Eat the remaining cake tomorrow. | Ăn phần bánh còn lại vào ngày mai. | 🍰
+existing | /ɪɡˈzɪs.tɪŋ/ | adj. | hiện có | We will improve the existing system. | Chúng tôi sẽ cải thiện hệ thống hiện có. | ⚙️
+rearrange | /ˌriː.əˈreɪndʒ/ | v. | sắp xếp lại | We rearranged the furniture. | Chúng tôi sắp xếp lại đồ đạc. | 🛋️
+@lesson Growing and changing | Phát triển và thay đổi
+growing | /ˈɡroʊ.ɪŋ/ | adj. | ngày càng tăng | There is a growing interest in electric cars. | Mối quan tâm tới xe điện ngày càng tăng. | 📈
+gradual | /ˈɡrædʒ.u.əl/ | adj. | dần dần | There has been a gradual change in the weather. | Thời tiết thay đổi dần dần. | 🌗
+developing | /dɪˈvel.ə.pɪŋ/ | adj. | đang phát triển | Many developing countries need clean water. | Nhiều nước đang phát triển cần nước sạch. | 🌍
+developed | /dɪˈvel.əpt/ | adj. | phát triển | Japan is a developed country. | Nhật Bản là nước phát triển. | 🏙️
+improved | /ɪmˈpruːvd/ | adj. | được cải thiện | The new phone has an improved camera. | Điện thoại mới có camera được cải thiện. | 📷
+divided | /dɪˈvaɪ.dɪd/ | adj. | bị chia rẽ | The country is divided on this issue. | Đất nước chia rẽ về vấn đề này. | ➗
+abandoned | /əˈbæn.dənd/ | adj. | bị bỏ hoang | They found an abandoned house. | Họ tìm thấy một ngôi nhà bỏ hoang. | 🏚️
+adopted | /əˈdɑːp.tɪd/ | adj. | được nhận nuôi | She is their adopted daughter. | Cô bé là con gái nuôi của họ. | 👧
+@lesson Full and organised | Đầy đủ và ngăn nắp
+packed | /pækt/ | adj. | chật kín | The train was packed with people. | Con tàu chật kín người. | 🚃
+well-organized | /ˌwelˈɔːr.ɡə.naɪzd/ | adj. | được tổ chức tốt | The event was well-organized. | Sự kiện được tổ chức tốt. | 📋
+disorganized | /dɪˈsɔːr.ɡə.naɪzd/ | adj. | lộn xộn, thiếu tổ chức | The meeting was disorganized. | Cuộc họp thiếu tổ chức. | 🌀
+well-balanced | /ˌwelˈbæl.ənst/ | adj. | cân bằng | Eat a well-balanced diet. | Hãy ăn uống cân bằng. | 🥗
+well-built | /ˌwelˈbɪlt/ | adj. | vạm vỡ; được xây chắc | He is tall and well-built. | Anh ấy cao và vạm vỡ. | 💪
+well-paid | /ˌwelˈpeɪd/ | adj. | được trả lương cao | She has a well-paid job. | Cô ấy có công việc lương cao. | 💵
+economical | /ˌiː.kəˈnɑː.mɪ.kəl/ | adj. | tiết kiệm | This car is very economical. | Chiếc xe này rất tiết kiệm. | ⛽
+dental | /ˈden.t̬əl/ | adj. | thuộc răng | I have a dental appointment today. | Hôm nay tôi có hẹn nha khoa. | 🦷
+@lesson Small or important | Nhỏ hay quan trọng
+trivial | /ˈtrɪv.i.əl/ | adj. | vặt vãnh | Don't worry about trivial problems. | Đừng lo về những chuyện vặt vãnh. | 🤏
+preferable | /ˈpref.ɚ.ə.bəl/ | adj. | thích hơn, tốt hơn | A small car is preferable in the city. | Ở thành phố, xe nhỏ thì tốt hơn. | 🚙
+accidental | /ˌæk.səˈden.t̬əl/ | adj. | tình cờ | Our meeting was accidental. | Cuộc gặp của chúng tôi là tình cờ. | 🎲

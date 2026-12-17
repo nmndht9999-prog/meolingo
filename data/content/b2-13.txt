@@ -1,0 +1,148 @@
+# MeoLingo – nội dung B2 bổ sung theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Từ EVP xếp cấp B2 nhưng không có trong danh sách Oxford 3000/5000. Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level B2
+
+@topic b2-evp-character | Character | Tính cách | 🙂 | 6C4AB6
+@lesson Positive people | Người tích cực
+adventurous | /ədˈven.tʃɚ.əs/ | adj. | thích phiêu lưu | My adventurous sister has visited thirty countries. | Chị tôi thích phiêu lưu và đã đến ba mươi nước. | 🧭
+energetic | /ˌen.ɚˈdʒet̬.ɪk/ | adj. | tràn đầy năng lượng | The children are very energetic in the morning. | Buổi sáng bọn trẻ tràn đầy năng lượng. | ⚡
+hard-working | /ˌhɑːrdˈwɝː.kɪŋ/ | adj. | chăm chỉ | She is a hard-working student. | Cô ấy là học sinh chăm chỉ. | 📚
+caring | /ˈker.ɪŋ/ | adj. | chu đáo, biết quan tâm | He is a caring father. | Anh ấy là người cha chu đáo. | 💗
+devoted | /dɪˈvoʊ.t̬ɪd/ | adj. | tận tụy, hết lòng | She is a devoted mother. | Cô ấy là người mẹ tận tụy. | 🤱
+witty | /ˈwɪt̬.i/ | adj. | dí dỏm | He gave a witty speech. | Anh ấy có bài phát biểu dí dỏm. | 😄
+communicative | /kəˈmjuː.nə.keɪ.t̬ɪv/ | adj. | cởi mở, thích giao tiếp | The new manager is friendly and communicative. | Quản lý mới thân thiện và cởi mở. | 💬
+self-confident | /ˌselfˈkɑːn.fə.dənt/ | adj. | tự tin | She became more self-confident after the course. | Cô ấy tự tin hơn sau khóa học. | 😎
+motivated | /ˈmoʊ.t̬ə.veɪ.t̬ɪd/ | adj. | có động lực | Motivated students learn faster. | Học sinh có động lực học nhanh hơn. | 🚀
+@lesson Difficult people | Người khó chịu
+arrogant | /ˈer.ə.ɡənt/ | adj. | kiêu ngạo | He is too arrogant to say sorry. | Anh ta kiêu ngạo đến mức không chịu xin lỗi. | 😤
+bossy | /ˈbɑː.si/ | adj. | hống hách | My older brother is very bossy. | Anh trai tôi rất hay ra lệnh. | 👉
+bad-tempered | /ˌbædˈtem.pɚd/ | adj. | nóng tính | He is always bad-tempered in the morning. | Sáng nào anh ta cũng cáu kỉnh. | 😠
+greedy | /ˈɡriː.di/ | adj. | tham lam | Don't be greedy – leave some cake for others. | Đừng tham – để phần bánh cho người khác. | 🍰
+stubborn | /ˈstʌb.ɚn/ | adj. | bướng bỉnh | My grandfather is very stubborn. | Ông tôi rất bướng bỉnh. | 🐂
+cheeky | /ˈtʃiː.ki/ | adj. | láu lỉnh, hỗn | The cheeky boy stuck out his tongue. | Thằng bé láu lỉnh lè lưỡi. | 😛
+naughty | /ˈnɑː.t̬i/ | adj. | nghịch ngợm | The naughty puppy chewed my shoes. | Chú chó nghịch ngợm gặm giày tôi. | 🐶
+impolite | /ˌɪm.pəˈlaɪt/ | adj. | bất lịch sự | It is impolite to interrupt. | Ngắt lời người khác là bất lịch sự. | 🙊
+irresponsible | /ˌɪr.ɪˈspɑːn.sə.bəl/ | adj. | vô trách nhiệm | It was irresponsible to leave the child alone. | Bỏ đứa trẻ một mình là vô trách nhiệm. | ⚠️
+@lesson Weak points | Điểm yếu
+childish | /ˈtʃaɪl.dɪʃ/ | adj. | trẻ con | Stop being so childish! | Đừng trẻ con như thế! | 🧸
+foolish | /ˈfuː.lɪʃ/ | adj. | ngốc nghếch | It was foolish to drive in the storm. | Lái xe trong bão là ngốc nghếch. | 🤡
+clumsy | /ˈklʌm.zi/ | adj. | vụng về | I'm so clumsy – I broke another glass. | Tôi vụng quá – lại làm vỡ cái cốc. | 🥛
+cowardly | /ˈkaʊ.ɚd.li/ | adj. | hèn nhát | It was cowardly to run away. | Bỏ chạy là hèn nhát. | 🐔
+coward | /ˈkaʊ.ɚd/ | n. | kẻ hèn nhát | Don't be a coward – tell her the truth. | Đừng hèn thế – nói thật với cô ấy đi. | 😨
+liar | /ˈlaɪ.ɚ/ | n. | kẻ nói dối | Nobody believes him – he is a liar. | Không ai tin hắn – hắn là kẻ nói dối. | 🤥
+pessimistic | /ˌpes.əˈmɪs.tɪk/ | adj. | bi quan | Don't be so pessimistic about the future. | Đừng bi quan về tương lai như vậy. | 🌧️
+inexperienced | /ˌɪn.ɪkˈspɪr.i.ənst/ | adj. | thiếu kinh nghiệm | The team has many inexperienced players. | Đội có nhiều cầu thủ thiếu kinh nghiệm. | 🔰
+overweight | /ˌoʊ.vɚˈweɪt/ | adj. | thừa cân | The doctor said I was overweight. | Bác sĩ bảo tôi thừa cân. | ⚖️
+@lesson How do you feel? | Bạn thấy thế nào?
+amused | /əˈmjuːzd/ | adj. | thích thú | She looked amused by the story. | Cô ấy có vẻ thích thú với câu chuyện. | 😆
+astonished | /əˈstɑː.nɪʃt/ | adj. | kinh ngạc | I was astonished at the price. | Tôi kinh ngạc trước cái giá. | 😲
+fascinated | /ˈfæs.ən.eɪ.t̬ɪd/ | adj. | bị cuốn hút | The children were fascinated by the robot. | Bọn trẻ bị cuốn hút bởi con robot. | 🤖
+puzzled | /ˈpʌz.əld/ | adj. | bối rối | He looked puzzled by the question. | Anh ấy có vẻ bối rối trước câu hỏi. | 🧩
+petrified | /ˈpet.rə.faɪd/ | adj. | sợ chết khiếp | She is petrified of snakes. | Cô ấy sợ rắn chết khiếp. | 🐍
+irritated | /ˈɪr.ə.teɪ.t̬ɪd/ | adj. | bực mình | I was irritated by the noise. | Tôi bực mình vì tiếng ồn. | 😒
+dissatisfied | /dɪsˈsæt̬.ɪs.faɪd/ | adj. | không hài lòng | Many customers were dissatisfied. | Nhiều khách hàng không hài lòng. | 👎
+bothered | /ˈbɑː.ðɚd/ | adj. | bận tâm, phiền | I'm not bothered about the result. | Tôi không bận tâm đến kết quả. | 🤷
+@lesson Unsure | Không chắc chắn
+uneasy | /ʌnˈiː.zi/ | adj. | không yên lòng | I feel uneasy about leaving her alone. | Tôi không yên tâm để cô ấy một mình. | 😟
+unsure | /ʌnˈʃʊr/ | adj. | không chắc | I'm unsure what to do. | Tôi không chắc nên làm gì. | 🤔
+doubtful | /ˈdaʊt.fəl/ | adj. | nghi ngờ, không chắc | It is doubtful that he will come. | Không chắc anh ấy sẽ đến. | ❓
+unwilling | /ʌnˈwɪl.ɪŋ/ | adj. | không sẵn lòng | He was unwilling to help. | Anh ta không sẵn lòng giúp. | 🙅
+dizzy | /ˈdɪz.i/ | adj. | chóng mặt | I feel dizzy when I stand up quickly. | Tôi chóng mặt khi đứng dậy nhanh. | 💫
+addicted | /əˈdɪk.tɪd/ | adj. | nghiện | Many teenagers are addicted to their phones. | Nhiều thiếu niên nghiện điện thoại. | 📱
+addict | /ˈæd.ɪkt/ | n. | người nghiện | He is a coffee addict. | Anh ấy là người nghiện cà phê. | ☕
+smoker | /ˈsmoʊ.kɚ/ | n. | người hút thuốc | My father was a heavy smoker. | Bố tôi từng hút thuốc rất nhiều. | 🚬
+
+@topic b2-evp-emotions | Feelings & Qualities | Cảm xúc & phẩm chất | 💝 | 6C4AB6
+@lesson Good feelings | Cảm xúc tốt
+admiration | /ˌæd.məˈreɪ.ʃən/ | n. | sự ngưỡng mộ | I have great admiration for nurses. | Tôi rất ngưỡng mộ các y tá. | 👏
+amazement | /əˈmeɪz.mənt/ | n. | sự kinh ngạc | She stared in amazement. | Cô ấy nhìn chằm chằm đầy kinh ngạc. | 😮
+astonishment | /əˈstɑː.nɪʃ.mənt/ | n. | sự sửng sốt | To my astonishment, he won. | Tôi sửng sốt khi anh ấy thắng. | 😳
+amusement | /əˈmjuːz.mənt/ | n. | sự thích thú; trò giải trí | We went to an amusement park. | Chúng tôi đến công viên giải trí. | 🎢
+enjoyment | /ɪnˈdʒɔɪ.mənt/ | n. | sự thích thú | Reading gives me a lot of enjoyment. | Đọc sách mang lại cho tôi nhiều niềm vui. | 📖
+eagerness | /ˈiː.ɡɚ.nəs/ | n. | sự háo hức | Her eagerness to learn impressed us. | Sự háo hức học hỏi của cô ấy gây ấn tượng. | 🙋
+warmth | /wɔːrmθ/ | n. | sự ấm áp | I felt the warmth of the fire. | Tôi cảm nhận hơi ấm của ngọn lửa. | 🔥
+greatness | /ˈɡreɪt.nəs/ | n. | sự vĩ đại | We saw the greatness of the old city. | Chúng tôi thấy sự vĩ đại của thành phố cổ. | 🏛️
+@lesson Kindness | Lòng tốt
+kindness | /ˈkaɪnd.nəs/ | n. | lòng tốt | Thank you for your kindness. | Cảm ơn lòng tốt của bạn. | 🤗
+generosity | /ˌdʒen.əˈrɑː.sə.t̬i/ | n. | sự hào phóng | We thank you for your generosity. | Chúng tôi cảm ơn sự hào phóng của bạn. | 🎁
+friendliness | /ˈfrend.li.nəs/ | n. | sự thân thiện | I love the friendliness of the people here. | Tôi thích sự thân thiện của người dân nơi đây. | 😊
+politeness | /pəˈlaɪt.nəs/ | n. | sự lịch sự | Politeness costs nothing. | Lịch sự chẳng tốn gì cả. | 🙇
+bravery | /ˈbreɪ.vɚ.i/ | n. | lòng dũng cảm | The firefighter got a medal for bravery. | Người lính cứu hỏa được trao huân chương dũng cảm. | 🎖️
+self-confidence | /ˌselfˈkɑːn.fə.dəns/ | n. | sự tự tin | Sport helps children build self-confidence. | Thể thao giúp trẻ xây dựng sự tự tin. | 💪
+softness | /ˈsɑːft.nəs/ | n. | sự mềm mại | I love the softness of this blanket. | Tôi thích sự mềm mại của chiếc chăn này. | 🧸
+temptation | /tempˈteɪ.ʃən/ | n. | sự cám dỗ | I couldn't resist the temptation to eat it. | Tôi không cưỡng lại được cám dỗ ăn nó. | 🍫
+@lesson Bad feelings | Cảm xúc xấu
+despair | /dɪˈsper/ | n. | sự tuyệt vọng | He was in despair after losing his job. | Anh ấy tuyệt vọng sau khi mất việc. | 😩
+envy | /ˈen.vi/ | n., v. | sự ghen tị | She looked at his new car with envy. | Cô ấy nhìn chiếc xe mới của anh với vẻ ghen tị. | 💚
+sadness | /ˈsæd.nəs/ | n. | nỗi buồn | There was sadness in her eyes. | Trong mắt cô ấy có nỗi buồn. | 😢
+unhappiness | /ʌnˈhæp.i.nəs/ | n. | sự bất hạnh, không vui | Money can't cure unhappiness. | Tiền không chữa được nỗi bất hạnh. | 🌧️
+dissatisfaction | /ˌdɪs.sæt̬.ɪsˈfæk.ʃən/ | n. | sự không hài lòng | Workers showed their dissatisfaction with pay. | Công nhân bày tỏ sự không hài lòng về lương. | 😤
+temper | /ˈtem.pɚ/ | n. | tính khí; cơn nóng giận | He lost his temper and shouted. | Anh ta nổi nóng và quát lên. | 🌋
+thirst | /θɝːst/ | n. | cơn khát | Water is the best drink for thirst. | Nước là thức uống tốt nhất khi khát. | 💧
+tiredness | /ˈtaɪrd.nəs/ | n. | sự mệt mỏi | Tiredness can cause accidents. | Mệt mỏi có thể gây tai nạn. | 😴
+@lesson Bad habits | Thói xấu
+laziness | /ˈleɪ.zi.nəs/ | n. | sự lười biếng | His laziness made him fail the exam. | Sự lười biếng khiến cậu ấy thi trượt. | 🦥
+carelessness | /ˈker.ləs.nəs/ | n. | sự bất cẩn | The fire was caused by carelessness. | Vụ cháy do bất cẩn gây ra. | 🔥
+dishonesty | /dɪˈsɑː.nə.sti/ | n. | sự không trung thực | Dishonesty can ruin a friendship. | Sự dối trá có thể phá hỏng tình bạn. | 🤥
+cruelty | /ˈkruː.əl.t̬i/ | n. | sự tàn ác | Cruelty to animals is a crime. | Ngược đãi động vật là phạm tội. | 🐾
+exhaustion | /ɪɡˈzɑːs.tʃən/ | n. | sự kiệt sức | The runner collapsed from exhaustion. | Người chạy gục ngã vì kiệt sức. | 🥵
+sickness | /ˈsɪk.nəs/ | n. | bệnh tật, sự ốm | She missed work because of sickness. | Cô ấy nghỉ làm vì ốm. | 🤒
+nerves | /nɝːvz/ | n. | sự hồi hộp, lo lắng | I always get nerves before a test. | Tôi luôn hồi hộp trước bài kiểm tra. | 😬
+nuisance | /ˈnuː.səns/ | n. | điều phiền toái | The noisy dog is a real nuisance. | Con chó ồn ào thật phiền phức. | 🐕
+@lesson Talking about others | Nói về người khác
+gossip | /ˈɡɑː.səp/ | n., v. | chuyện ngồi lê đôi mách | Don't believe the office gossip. | Đừng tin chuyện đồn đại ở văn phòng. | 🗣️
+quarrel | /ˈkwɔːr.əl/ | n., v. | cuộc cãi vã; cãi nhau | The brothers often quarrel about money. | Hai anh em hay cãi nhau về tiền. | 😡
+disgrace | /dɪsˈɡreɪs/ | n. | sự ô nhục | The dirty streets are a disgrace. | Đường phố bẩn thỉu là một sự ô nhục. | 😞
+disapprove | /ˌdɪs.əˈpruːv/ | v. | không tán thành | My parents disapprove of my tattoo. | Bố mẹ không tán thành hình xăm của tôi. | 🙅
+deceive | /dɪˈsiːv/ | v. | lừa dối | He tried to deceive his customers. | Hắn cố lừa dối khách hàng. | 🎭
+amuse | /əˈmjuːz/ | v. | làm vui | The clown tried to amuse the children. | Chú hề cố làm bọn trẻ vui. | 🤡
+socialize | /ˈsoʊ.ʃə.laɪz/ | v. | giao lưu | I like to socialize with my colleagues. | Tôi thích giao lưu với đồng nghiệp. | 🍻
+upbringing | /ˈʌpˌbrɪŋ.ɪŋ/ | n. | sự nuôi dạy | She had a strict upbringing. | Cô ấy được nuôi dạy nghiêm khắc. | 👪
+
+@topic b2-evp-people | Family & Jobs | Gia đình & nghề nghiệp | 👨‍👩‍👧 | 6C4AB6
+@lesson Family by marriage | Gia đình bên chồng, bên vợ
+mother-in-law | /ˈmʌð.ɚ.ɪn.lɑː/ | n. | mẹ chồng, mẹ vợ | My mother-in-law cooks very well. | Mẹ chồng tôi nấu ăn rất ngon. | 👵
+father-in-law | /ˈfɑː.ðɚ.ɪn.lɑː/ | n. | bố chồng, bố vợ | His father-in-law is a doctor. | Bố vợ anh ấy là bác sĩ. | 👴
+brother-in-law | /ˈbrʌð.ɚ.ɪn.lɑː/ | n. | anh/em rể; anh/em chồng, vợ | My brother-in-law lives in Da Nang. | Anh rể tôi sống ở Đà Nẵng. | 👨
+sister-in-law | /ˈsɪs.tɚ.ɪn.lɑː/ | n. | chị/em dâu; chị/em chồng, vợ | My sister-in-law is a teacher. | Chị dâu tôi là giáo viên. | 👩
+son-in-law | /ˈsʌn.ɪn.lɑː/ | n. | con rể | Their son-in-law is very kind. | Con rể của họ rất tốt. | 🤵
+daughter-in-law | /ˈdɑː.t̬ɚ.ɪn.lɑː/ | n. | con dâu | She gets on well with her daughter-in-law. | Bà ấy rất hợp với con dâu. | 👰
+stepfather | /ˈstepˌfɑː.ðɚ/ | n. | bố dượng | Her stepfather taught her to swim. | Bố dượng dạy cô ấy bơi. | 🧔
+stepmother | /ˈstepˌmʌð.ɚ/ | n. | mẹ kế | In the story, Cinderella has a cruel stepmother. | Trong truyện, Lọ Lem có bà mẹ kế độc ác. | 👸
+@lesson People around us | Người quanh ta
+darling | /ˈdɑːr.lɪŋ/ | n. | em yêu, cưng | Good night, darling. | Chúc ngủ ngon, cưng. | 💕
+gentleman | /ˈdʒen.t̬əl.mən/ | n. | quý ông | He is a real gentleman. | Anh ấy là một quý ông thực thụ. | 🎩
+grown-up | /ˈɡroʊn.ʌp/ | n., adj. | người lớn | Ask a grown-up to help you. | Nhờ người lớn giúp nhé. | 🧑
+roommate | /ˈruːm.meɪt/ | n. | bạn cùng phòng | My roommate is from Korea. | Bạn cùng phòng tôi đến từ Hàn Quốc. | 🛏️
+landlady | /ˈlænd.leɪ.di/ | n. | bà chủ nhà (cho thuê) | Our landlady lives downstairs. | Bà chủ nhà sống ở tầng dưới. | 🏠
+helper | /ˈhel.pɚ/ | n. | người giúp | We need helpers for the school party. | Chúng tôi cần người giúp cho tiệc ở trường. | 🙋
+learner | /ˈlɝː.nɚ/ | n. | người học | This book is for learners of English. | Cuốn sách này dành cho người học tiếng Anh. | 📘
+tutor | /ˈtuː.t̬ɚ/ | n. | gia sư | She has a maths tutor. | Cô ấy có gia sư toán. | 👩‍🏫
+@lesson Jobs (1) | Nghề nghiệp (1)
+lecturer | /ˈlek.tʃɚ.ɚ/ | n. | giảng viên | She is a lecturer at the university. | Cô ấy là giảng viên đại học. | 🎓
+presenter | /prɪˈzen.t̬ɚ/ | n. | người dẫn chương trình | The TV presenter asked a funny question. | Người dẫn chương trình hỏi một câu buồn cười. | 🎙️
+entertainer | /ˌen.t̬ɚˈteɪ.nɚ/ | n. | nghệ sĩ giải trí | The entertainer sang and told jokes. | Nghệ sĩ vừa hát vừa kể chuyện cười. | 🎭
+conductor | /kənˈdʌk.tɚ/ | n. | nhạc trưởng; người soát vé | The conductor raised his hands. | Nhạc trưởng giơ tay lên. | 🎼
+inventor | /ɪnˈven.t̬ɚ/ | n. | nhà phát minh | Edison was a famous inventor. | Edison là nhà phát minh nổi tiếng. | 💡
+publisher | /ˈpʌb.lɪ.ʃɚ/ | n. | nhà xuất bản | The publisher liked her novel. | Nhà xuất bản thích cuốn tiểu thuyết của cô ấy. | 📚
+banker | /ˈbæŋ.kɚ/ | n. | chủ ngân hàng, nhân viên ngân hàng | His father is a banker. | Bố anh ấy làm ngân hàng. | 🏦
+manufacturer | /ˌmæn.jəˈfæk.tʃɚ.ɚ/ | n. | nhà sản xuất | The manufacturer recalled the faulty cars. | Nhà sản xuất thu hồi những chiếc xe lỗi. | 🏭
+@lesson Jobs (2) | Nghề nghiệp (2)
+electrician | /ɪˌlekˈtrɪʃ.ən/ | n. | thợ điện | Call an electrician to fix the lights. | Gọi thợ điện sửa đèn. | 💡
+plumber | /ˈplʌm.ɚ/ | n. | thợ sửa ống nước | The plumber fixed the leak. | Thợ sửa ống nước đã chữa chỗ rò. | 🔧
+pharmacist | /ˈfɑːr.mə.sɪst/ | n. | dược sĩ | Ask the pharmacist about the medicine. | Hỏi dược sĩ về thuốc. | 💊
+gardener | /ˈɡɑːrd.nɚ/ | n. | người làm vườn | The gardener cut the grass. | Người làm vườn cắt cỏ. | 🌿
+fisherman | /ˈfɪʃ.ɚ.mən/ | n. | ngư dân | The fisherman caught a big fish. | Người ngư dân bắt được con cá to. | 🎣
+shopkeeper | /ˈʃɑːpˌkiː.pɚ/ | n. | chủ cửa hàng | The shopkeeper gave me a discount. | Chủ cửa hàng giảm giá cho tôi. | 🏪
+supplier | /səˈplaɪ.ɚ/ | n. | nhà cung cấp | We buy rice from a local supplier. | Chúng tôi mua gạo từ nhà cung cấp địa phương. | 🚚
+maker | /ˈmeɪ.kɚ/ | n. | nhà sản xuất, người làm | She is a famous cake maker. | Bà ấy là người làm bánh nổi tiếng. | 🎂
+@lesson Crime at home | Tội phạm ở nhà
+burglar | /ˈbɝː.ɡlɚ/ | n. | kẻ trộm đột nhập | A burglar broke into our house. | Một tên trộm đột nhập vào nhà chúng tôi. | 🦹
+burglary | /ˈbɝː.ɡlɚ.i/ | n. | vụ trộm đột nhập | There was a burglary next door. | Nhà bên cạnh bị trộm. | 🏚️
+burgle | /ˈbɝː.ɡəl/ | v. | đột nhập ăn trộm | Our flat was burgled last night. | Căn hộ chúng tôi bị trộm đêm qua. | 🔓
+disappearance | /ˌdɪs.əˈpɪr.əns/ | n. | sự biến mất | Police are investigating her disappearance. | Cảnh sát đang điều tra sự mất tích của cô ấy. | 🕵️
+interruption | /ˌɪn.t̬əˈrʌp.ʃən/ | n. | sự gián đoạn, ngắt lời | Sorry for the interruption. | Xin lỗi vì đã ngắt lời. | ✋
+belongings | /bɪˈlɑːŋ.ɪŋz/ | n. | đồ đạc cá nhân | Take all your belongings with you. | Mang theo toàn bộ đồ đạc của bạn. | 🎒
+savings | /ˈseɪ.vɪŋz/ | n. | tiền tiết kiệm | She spent all her savings on a car. | Cô ấy tiêu hết tiền tiết kiệm vào chiếc xe. | 🐷
+mankind | /mænˈkaɪnd/ | n. | loài người | The internet changed mankind forever. | Internet đã thay đổi loài người mãi mãi. | 🌍

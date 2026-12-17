@@ -1,0 +1,145 @@
+# MeoLingo – nội dung B2 bổ sung (tiếp) theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level B2
+
+@topic b2-evp-body | Body & Actions | Cơ thể & hành động | 🙆 | 6C4AB6
+@lesson Parts of the body | Bộ phận cơ thể
+eyebrow | /ˈaɪ.braʊ/ | n. | lông mày | She raised one eyebrow in surprise. | Cô ấy nhướng một bên lông mày ngạc nhiên. | 🤨
+eyelash | /ˈaɪ.læʃ/ | n. | lông mi | The baby has long eyelashes. | Em bé có hàng mi dài. | 👁️
+eyelid | /ˈaɪ.lɪd/ | n. | mí mắt | His eyelids were heavy with sleep. | Mí mắt anh ấy nặng trĩu vì buồn ngủ. | 😪
+eyesight | /ˈaɪ.saɪt/ | n. | thị lực | My eyesight is getting worse. | Thị lực của tôi ngày càng kém. | 👓
+jaw | /dʒɑː/ | n. | hàm | He hurt his jaw playing football. | Anh ấy bị đau hàm khi đá bóng. | 🦷
+rib | /rɪb/ | n. | xương sườn | She broke a rib in the accident. | Cô ấy gãy một xương sườn trong tai nạn. | 🩻
+thigh | /θaɪ/ | n. | đùi | Running makes your thighs strong. | Chạy bộ giúp đùi khỏe. | 🦵
+waist | /weɪst/ | n. | vòng eo | She tied a belt around her waist. | Cô ấy thắt thắt lưng quanh eo. | 👗
+@lesson Nails and bones | Móng và xương
+fingernail | /ˈfɪŋ.ɡɚ.neɪl/ | n. | móng tay | Don't bite your fingernails. | Đừng cắn móng tay. | 💅
+toenail | /ˈtoʊ.neɪl/ | n. | móng chân | Cut your toenails straight across. | Cắt móng chân thẳng. | 🦶
+skeleton | /ˈskel.ə.t̬ən/ | n. | bộ xương | The museum has a dinosaur skeleton. | Bảo tàng có bộ xương khủng long. | 💀
+bruise | /bruːz/ | n. | vết bầm | He had a bruise on his knee. | Anh ấy có vết bầm ở đầu gối. | 🟣
+itch | /ɪtʃ/ | n., v. | ngứa | Mosquito bites itch a lot. | Vết muỗi đốt rất ngứa. | 🦟
+swollen | /ˈswoʊ.lən/ | adj. | sưng | Her ankle was swollen. | Mắt cá chân cô ấy bị sưng. | 🦶
+sweat | /swet/ | n., v. | mồ hôi; đổ mồ hôi | I sweat a lot in hot weather. | Trời nóng tôi đổ mồ hôi nhiều. | 💦
+tan | /tæn/ | n. | làn da rám nắng | She came back from holiday with a tan. | Cô ấy đi nghỉ về với làn da rám nắng. | 🏖️
+@lesson Small actions | Hành động nhỏ
+blink | /blɪŋk/ | v. | chớp mắt | He blinked in the bright light. | Anh ấy chớp mắt trước ánh sáng chói. | 😑
+blush | /blʌʃ/ | v. | đỏ mặt | She blushed when he smiled at her. | Cô ấy đỏ mặt khi anh mỉm cười. | 😊
+yawn | /jɑːn/ | v. | ngáp | He yawned during the long meeting. | Anh ấy ngáp trong cuộc họp dài. | 🥱
+sneeze | /sniːz/ | v. | hắt hơi | Dust makes me sneeze. | Bụi làm tôi hắt hơi. | 🤧
+snore | /snɔːr/ | v. | ngáy | My dad snores loudly. | Bố tôi ngáy to. | 😴
+shiver | /ˈʃɪv.ɚ/ | v. | run (vì lạnh, sợ) | We shivered in the cold wind. | Chúng tôi run lên trong gió lạnh. | 🥶
+tremble | /ˈtrem.bəl/ | v. | run rẩy | Her hands trembled with fear. | Tay cô ấy run lên vì sợ. | 😰
+faint | /feɪnt/ | v., adj. | ngất xỉu; mờ nhạt | She fainted in the heat. | Cô ấy ngất vì nóng. | 😵
+@lesson Mouth and voice | Miệng và giọng
+chew | /tʃuː/ | v. | nhai | Chew your food slowly. | Nhai thức ăn từ từ. | 😋
+lick | /lɪk/ | v. | liếm | The cat licked its paw. | Con mèo liếm chân. | 🐈
+whistle | /ˈwɪs.əl/ | v., n. | huýt sáo; cái còi | The referee blew his whistle. | Trọng tài thổi còi. | 📣
+mumble | /ˈmʌm.bəl/ | v. | lầm bầm | Don't mumble – speak clearly. | Đừng lầm bầm – nói rõ ra. | 🤐
+mutter | /ˈmʌt̬.ɚ/ | v. | lẩm bẩm | He muttered something about the weather. | Ông ấy lẩm bẩm gì đó về thời tiết. | 🗯️
+sob | /sɑːb/ | v. | khóc nức nở | The child sobbed after losing her toy. | Đứa bé khóc nức nở vì mất đồ chơi. | 😭
+kneel | /niːl/ | v. | quỳ | He knelt down to tie his shoe. | Anh ấy quỳ xuống buộc dây giày. | 🧎
+paw | /pɑː/ | n. | chân (thú có móng) | The dog gave me its paw. | Con chó đưa chân cho tôi. | 🐾
+@lesson Wet and dry | Ướt và khô
+soaked | /soʊkt/ | adj. | ướt sũng | I got soaked in the rain. | Tôi bị ướt sũng vì mưa. | 🌧️
+soaking | /ˈsoʊ.kɪŋ/ | adj. | ướt đẫm | Your shoes are soaking wet. | Giày của bạn ướt đẫm. | 👟
+damp | /dæmp/ | adj. | ẩm ướt | The towel is still damp. | Khăn tắm vẫn còn ẩm. | 🧺
+waterproof | /ˈwɑː.t̬ɚ.pruːf/ | adj. | không thấm nước | Wear a waterproof jacket. | Mặc áo khoác không thấm nước. | 🧥
+starving | /ˈstɑːr.vɪŋ/ | adj. | đói lả | When's dinner? I'm starving! | Bao giờ ăn tối? Tôi đói lả rồi! | 🍽️
+stuck | /stʌk/ | adj. | mắc kẹt | We were stuck in traffic for an hour. | Chúng tôi bị kẹt xe một tiếng. | 🚗
+undressed | /ʌnˈdrest/ | adj. | không mặc quần áo | The baby is undressed and ready for a bath. | Em bé đã cởi đồ, sẵn sàng tắm. | 🛁
+upright | /ˈʌp.raɪt/ | adj., adv. | thẳng đứng | Please sit upright. | Vui lòng ngồi thẳng. | 🧍
+
+@topic b2-evp-home-food | Home & Food | Nhà cửa & đồ ăn | 🏠 | 6C4AB6
+@lesson Around the house | Quanh nhà
+cellar | /ˈsel.ɚ/ | n. | hầm chứa | We keep wine in the cellar. | Chúng tôi cất rượu dưới hầm. | 🍷
+chimney | /ˈtʃɪm.ni/ | n. | ống khói | Smoke rose from the chimney. | Khói bốc lên từ ống khói. | 🏠
+terrace | /ˈter.əs/ | n. | sân hiên | We had coffee on the terrace. | Chúng tôi uống cà phê trên sân hiên. | ☕
+storey | /ˈstɔːr.i/ | n. | tầng nhà | They live in a ten-storey building, a tall storey block. | Họ sống trong một tòa nhà mười tầng. | 🏢
+hedge | /hedʒ/ | n. | hàng rào cây | He cut the hedge in the garden. | Ông ấy cắt hàng rào cây trong vườn. | 🌳
+stool | /stuːl/ | n. | ghế đẩu | She sat on a stool at the bar. | Cô ấy ngồi ghế đẩu ở quầy. | 🪑
+tray | /treɪ/ | n. | cái khay | He brought the tea on a tray. | Anh ấy bưng trà trên khay. | 🍵
+lid | /lɪd/ | n. | cái nắp | Put the lid on the pot. | Đậy nắp nồi lại. | 🫕
+@lesson Useful things | Đồ dùng hữu ích
+torch | /tɔːrtʃ/ | n. | đèn pin | Take a torch – it's dark outside. | Mang đèn pin – ngoài trời tối. | 🔦
+bulb | /bʌlb/ | n. | bóng đèn; củ | Change the light bulb in the kitchen. | Thay bóng đèn trong bếp. | 💡
+razor | /ˈreɪ.zɚ/ | n. | dao cạo | He bought a new razor. | Anh ấy mua dao cạo mới. | 🪒
+thermometer | /θɚˈmɑː.mə.t̬ɚ/ | n. | nhiệt kế | The nurse checked his temperature with a thermometer. | Y tá đo nhiệt độ cho anh bằng nhiệt kế. | 🌡️
+trolley | /ˈtrɑː.li/ | n. | xe đẩy | Put your bags on a trolley. | Đặt túi lên xe đẩy. | 🛒
+cardboard | /ˈkɑːrd.bɔːrd/ | n. | bìa các-tông | The toys came in a cardboard box. | Đồ chơi đựng trong hộp các-tông. | 📦
+zip | /zɪp/ | n. | khóa kéo | The zip on my bag is broken. | Khóa kéo túi tôi bị hỏng. | 🤐
+laundry | /ˈlɑːn.dri/ | n. | quần áo cần giặt; việc giặt | I do the laundry on Saturdays. | Tôi giặt đồ vào thứ Bảy. | 🧺
+@lesson Clothes | Quần áo
+cardigan | /ˈkɑːr.dɪ.ɡən/ | n. | áo len cài khuy | She put on a warm cardigan. | Cô ấy khoác chiếc áo len cài khuy ấm áp. | 🧥
+denim | /ˈden.ɪm/ | n. | vải bò | He wore a denim jacket. | Anh ấy mặc áo khoác bò. | 👖
+pyjamas | /pəˈdʒɑː.məz/ | n. | bộ đồ ngủ | The children are in their pyjamas. | Bọn trẻ đã mặc đồ ngủ. | 🛌
+hood | /hʊd/ | n. | mũ trùm đầu | Put your hood up – it's raining. | Trùm mũ lên – trời đang mưa. | 🧥
+jewel | /ˈdʒuː.əl/ | n. | đá quý, châu báu | The crown is covered in jewels. | Vương miện gắn đầy châu báu. | 💎
+navy | /ˈneɪ.vi/ | n., adj. | hải quân; màu xanh nước biển đậm | He wore a navy suit. | Anh ấy mặc bộ vest màu xanh đậm. | ⚓
+unfashionable | /ʌnˈfæʃ.ən.ə.bəl/ | adj. | lỗi mốt | Those shoes are unfashionable now. | Đôi giày đó giờ lỗi mốt rồi. | 👞
+unattractive | /ˌʌn.əˈtræk.tɪv/ | adj. | không hấp dẫn | The building is grey and unattractive. | Tòa nhà xám xịt và kém hấp dẫn. | 🏚️
+@lesson Food | Đồ ăn
+aubergine | /ˈoʊ.bɚ.ʒiːn/ | n. | cà tím | We grilled aubergine with garlic. | Chúng tôi nướng cà tím với tỏi. | 🍆
+leek | /liːk/ | n. | tỏi tây | Leek soup is warm and healthy. | Súp tỏi tây ấm và bổ. | 🥬
+berry | /ˈber.i/ | n. | quả mọng | We picked berries in the forest. | Chúng tôi hái quả mọng trong rừng. | 🫐
+cherry | /ˈtʃer.i/ | n. | quả anh đào | A cherry sat on top of the cake. | Một quả anh đào nằm trên đỉnh bánh. | 🍒
+prawn | /prɑːn/ | n. | con tôm | We ordered grilled prawns. | Chúng tôi gọi tôm nướng. | 🦐
+pancake | /ˈpæn.keɪk/ | n. | bánh kếp | We had pancakes with honey. | Chúng tôi ăn bánh kếp với mật ong. | 🥞
+bun | /bʌn/ | n. | bánh mì tròn nhỏ | She bought a sweet bun. | Cô ấy mua một chiếc bánh mì ngọt. | 🥯
+loaf | /loʊf/ | n. | ổ bánh mì | Can you buy a loaf of bread? | Bạn mua giúp một ổ bánh mì nhé? | 🍞
+@lesson In the kitchen | Trong bếp
+pudding | /ˈpʊd.ɪŋ/ | n. | món tráng miệng; bánh pudding | What's for pudding? | Tráng miệng có món gì? | 🍮
+mint | /mɪnt/ | n. | bạc hà | Add fresh mint to the tea. | Thêm bạc hà tươi vào trà. | 🌿
+vinegar | /ˈvɪn.ə.ɡɚ/ | n. | giấm | Mix oil and vinegar for the salad. | Trộn dầu và giấm cho salad. | 🫙
+whisky | /ˈwɪs.ki/ | n. | rượu whisky | Scotland is famous for whisky. | Scotland nổi tiếng về rượu whisky. | 🥃
+pint | /paɪnt/ | n. | panh (khoảng nửa lít) | He ordered a pint of milk. | Anh ấy gọi một panh sữa. | 🥛
+teaspoon | /ˈtiː.spuːn/ | n. | thìa cà phê | Add a teaspoon of sugar. | Thêm một thìa cà phê đường. | 🥄
+canned | /kænd/ | adj. | đóng hộp | We bought canned tomatoes. | Chúng tôi mua cà chua đóng hộp. | 🥫
+boiling | /ˈbɔɪ.lɪŋ/ | adj. | sôi; nóng như thiêu | Pour boiling water over the tea. | Rót nước sôi vào trà. | ♨️
+@lesson Taste and freshness | Vị và độ tươi
+salty | /ˈsɑːl.t̬i/ | adj. | mặn | The soup is too salty. | Món súp mặn quá. | 🧂
+ripe | /raɪp/ | adj. | chín | The bananas are ripe now. | Chuối đã chín rồi. | 🍌
+rotten | /ˈrɑː.tən/ | adj. | thối, hỏng | Throw away the rotten apples. | Vứt những quả táo thối đi. | 🍎
+sparkling | /ˈspɑːr.klɪŋ/ | adj. | có ga; lấp lánh | Would you like still or sparkling water? | Bạn muốn nước lọc hay nước có ga? | 💧
+bakery | /ˈbeɪ.kɚ.i/ | n. | tiệm bánh | The bakery opens at six. | Tiệm bánh mở cửa lúc sáu giờ. | 🥐
+catering | /ˈkeɪ.t̬ɚ.ɪŋ/ | n. | dịch vụ ăn uống | Who is doing the catering for the wedding? | Ai lo phần ăn uống cho đám cưới? | 🍱
+gum | /ɡʌm/ | n. | kẹo cao su; lợi (răng) | Don't chew gum in class. | Đừng nhai kẹo cao su trong lớp. | 🫧
+scent | /sent/ | n. | mùi hương | The scent of flowers filled the air. | Mùi hoa tràn ngập không khí. | 🌺
+
+@topic b2-evp-nature | Nature & Weather | Thiên nhiên & thời tiết | 🦅 | 6C4AB6
+@lesson Wild animals | Động vật hoang dã
+leopard | /ˈlep.ɚd/ | n. | con báo | A leopard can climb trees. | Báo có thể leo cây. | 🐆
+wolf | /wʊlf/ | n. | chó sói | Wolves live in groups. | Chó sói sống theo bầy. | 🐺
+fox | /fɑːks/ | n. | con cáo | A fox came into our garden. | Một con cáo vào vườn nhà chúng tôi. | 🦊
+deer | /dɪr/ | n. | con hươu | We saw deer in the forest. | Chúng tôi thấy hươu trong rừng. | 🦌
+zebra | /ˈziː.brə/ | n. | ngựa vằn | Zebras have black and white stripes. | Ngựa vằn có sọc đen trắng. | 🦓
+crocodile | /ˈkrɑː.kə.daɪl/ | n. | cá sấu | A crocodile was lying in the river. | Một con cá sấu nằm dưới sông. | 🐊
+eagle | /ˈiː.ɡəl/ | n. | đại bàng | The eagle flew high above us. | Con đại bàng bay cao phía trên. | 🦅
+owl | /aʊl/ | n. | con cú | Owls hunt at night. | Cú săn mồi vào ban đêm. | 🦉
+@lesson Small creatures | Sinh vật nhỏ
+crab | /kræb/ | n. | con cua | We ate crab at the seaside. | Chúng tôi ăn cua ở bờ biển. | 🦀
+swan | /swɑːn/ | n. | thiên nga | Two swans swam on the lake. | Hai con thiên nga bơi trên hồ. | 🦢
+wasp | /wɑːsp/ | n. | ong bắp cày | A wasp stung me on the arm. | Một con ong bắp cày đốt vào tay tôi. | 🐝
+endangered | /ɪnˈdeɪn.dʒɚd/ | adj. | có nguy cơ tuyệt chủng | Tigers are an endangered species. | Hổ là loài có nguy cơ tuyệt chủng. | 🐅
+oak | /oʊk/ | n. | cây sồi | An old oak tree stands in the park. | Một cây sồi già đứng trong công viên. | 🌳
+pine | /paɪn/ | n. | cây thông | The hills are covered in pine trees. | Đồi phủ đầy cây thông. | 🌲
+rainbow | /ˈreɪn.boʊ/ | n. | cầu vồng | A rainbow appeared after the rain. | Cầu vồng xuất hiện sau cơn mưa. | 🌈
+volcano | /vɑːlˈkeɪ.noʊ/ | n. | núi lửa | The volcano erupted last year. | Núi lửa phun trào năm ngoái. | 🌋
+@lesson Weather | Thời tiết
+tornado | /tɔːrˈneɪ.doʊ/ | n. | lốc xoáy | A tornado destroyed several houses. | Một cơn lốc xoáy phá hủy vài ngôi nhà. | 🌪️
+stormy | /ˈstɔːr.mi/ | adj. | có bão | It was a dark and stormy night. | Đó là một đêm tối trời giông bão. | ⛈️
+frost | /frɑːst/ | n. | sương giá | There was frost on the car this morning. | Sáng nay có sương giá trên xe. | ❄️
+mist | /mɪst/ | n. | sương mù nhẹ | Mist covered the valley. | Sương phủ kín thung lũng. | 🌫️
+misty | /ˈmɪs.ti/ | adj. | có sương | It was a misty morning. | Đó là một buổi sáng có sương. | 🌁
+muddy | /ˈmʌd.i/ | adj. | lầy lội | Take off your muddy boots. | Cởi đôi ủng dính bùn ra. | 🥾
+sunlight | /ˈsʌn.laɪt/ | n. | ánh nắng mặt trời | Plants need sunlight to grow. | Cây cần ánh nắng để lớn. | ☀️
+moonlight | /ˈmuːn.laɪt/ | n. | ánh trăng | We walked on the beach in the moonlight. | Chúng tôi đi dạo trên bãi biển dưới ánh trăng. | 🌙
+@lesson Day and night | Ngày và đêm
+daylight | /ˈdeɪ.laɪt/ | n. | ánh sáng ban ngày | Let's leave while there is still daylight. | Đi thôi khi trời còn sáng. | 🌤️
+daytime | /ˈdeɪ.taɪm/ | n. | ban ngày | The shop is open in the daytime. | Cửa hàng mở vào ban ngày. | 🏙️
+atom | /ˈæt̬.əm/ | n. | nguyên tử | Everything is made of atoms. | Mọi vật đều được tạo nên từ nguyên tử. | ⚛️
+atomic | /əˈtɑː.mɪk/ | adj. | thuộc nguyên tử | The country has atomic energy. | Nước đó có năng lượng nguyên tử. | ☢️
+genetics | /dʒəˈnet̬.ɪks/ | n. | di truyền học | She studies genetics at university. | Cô ấy học di truyền học ở đại học. | 🧬
+telescope | /ˈtel.ə.skoʊp/ | n. | kính thiên văn | We looked at the moon through a telescope. | Chúng tôi ngắm trăng qua kính thiên văn. | 🔭
+centigrade | /ˈsen.t̬ə.ɡreɪd/ | n., adj. | độ C | Water boils at 100 degrees centigrade. | Nước sôi ở 100 độ C. | 🌡️
+pollute | /pəˈluːt/ | v. | làm ô nhiễm | Factories pollute the river. | Nhà máy làm ô nhiễm dòng sông. | 🏭

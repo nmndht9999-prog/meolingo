@@ -1,0 +1,164 @@
+# MeoLingo – nội dung B2 bổ sung (tiếp) theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level B2
+
+@topic b2-evp-places | Places, Travel & Media | Nơi chốn, du lịch & truyền thông | 🧳 | 6C4AB6
+@lesson Travelling | Đi lại
+crossroads | /ˈkrɑːs.roʊdz/ | n. | ngã tư | Turn right at the crossroads. | Rẽ phải ở ngã tư. | ✖️
+escalator | /ˈes.kə.leɪ.t̬ɚ/ | n. | thang cuốn | Take the escalator to the second floor. | Đi thang cuốn lên tầng hai. | 🛗
+subway | /ˈsʌb.weɪ/ | n. | đường hầm đi bộ; tàu điện ngầm (Mỹ) | Use the subway to cross the road. | Dùng hầm đi bộ để sang đường. | 🚇
+outskirts | /ˈaʊt.skɝːts/ | n. | vùng ngoại ô | They live on the outskirts of the city. | Họ sống ở ngoại ô thành phố. | 🏘️
+surroundings | /səˈraʊn.dɪŋz/ | n. | môi trường xung quanh | The hotel has beautiful surroundings. | Khách sạn có cảnh quan xung quanh rất đẹp. | 🌳
+stopover | /ˈstɑːpˌoʊ.vɚ/ | n. | chặng dừng | We had a stopover in Singapore. | Chúng tôi quá cảnh ở Singapore. | 🛬
+overtake | /ˌoʊ.vɚˈteɪk/ | v. | vượt (xe) | Don't overtake on a bend. | Đừng vượt xe ở khúc cua. | 🚙
+long-distance | /ˌlɑːŋˈdɪs.təns/ | adj. | đường dài | She is a long-distance runner. | Cô ấy là vận động viên chạy đường dài. | 🏃‍♀️
+@lesson Adventure | Phiêu lưu
+yacht | /jɑːt/ | n. | du thuyền | They sailed around the island in a yacht. | Họ đi du thuyền quanh đảo. | 🛥️
+voyage | /ˈvɔɪ.ɪdʒ/ | n. | chuyến đi biển dài | The voyage took three months. | Chuyến hải trình kéo dài ba tháng. | 🚢
+parachute | /ˈper.ə.ʃuːt/ | n. | dù | He jumped from the plane with a parachute. | Anh ấy nhảy khỏi máy bay bằng dù. | 🪂
+trekking | /ˈtrek.ɪŋ/ | n. | đi bộ đường dài | We went trekking in the mountains. | Chúng tôi đi bộ đường dài trên núi. | 🥾
+carnival | /ˈkɑːr.nə.vəl/ | n. | lễ hội đường phố | The carnival had music and dancing. | Lễ hội có âm nhạc và nhảy múa. | 🎭
+tomb | /tuːm/ | n. | lăng mộ | We visited the tomb of the king. | Chúng tôi thăm lăng mộ nhà vua. | 🪦
+trunk | /trʌŋk/ | n. | thân cây; vòi voi; rương | The elephant lifted the log with its trunk. | Con voi nhấc khúc gỗ bằng vòi. | 🐘
+pedal | /ˈped.əl/ | n., v. | bàn đạp; đạp | Push the pedals harder to go faster. | Đạp mạnh hơn để đi nhanh hơn. | 🚲
+@lesson Cars and roads | Xe và đường
+bumper | /ˈbʌm.pɚ/ | n. | cản xe | The car's bumper was damaged. | Cản xe bị hỏng. | 🚘
+bump | /bʌmp/ | n., v. | cú va; va vào | I bumped my head on the door. | Tôi va đầu vào cửa. | 💥
+non-smoking | /ˌnɑːnˈsmoʊ.kɪŋ/ | adj. | không hút thuốc | Is this a non-smoking room? | Đây là phòng không hút thuốc phải không? | 🚭
+x-ray | /ˈeks.reɪ/ | n. | phim chụp X-quang | The doctor looked at the x-ray of my arm. | Bác sĩ xem phim X-quang tay tôi. | 🩻
+winding | /ˈwaɪn.dɪŋ/ | adj. | quanh co | We drove along a winding road. | Chúng tôi lái xe trên con đường quanh co. | 〰️
+vacant | /ˈveɪ.kənt/ | adj. | trống | Are there any vacant rooms? | Còn phòng trống không? | 🈳
+picturesque | /ˌpɪk.tʃɚˈesk/ | adj. | đẹp như tranh | We stayed in a picturesque village. | Chúng tôi ở trong một ngôi làng đẹp như tranh. | 🏡
+breathtaking | /ˈbreθˌteɪ.kɪŋ/ | adj. | đẹp ngoạn mục | The view from the top was breathtaking. | Quang cảnh từ trên đỉnh thật ngoạn mục. | 🏔️
+@lesson Media | Truyền thông
+tabloid | /ˈtæb.lɔɪd/ | n. | báo lá cải | The story was on the front of every tabloid. | Câu chuyện xuất hiện trên trang nhất mọi tờ báo lá cải. | 📰
+bestseller | /ˌbestˈsel.ɚ/ | n. | sách bán chạy | Her first novel was a bestseller. | Cuốn tiểu thuyết đầu tay của cô ấy là sách bán chạy. | 📚
+soundtrack | /ˈsaʊnd.træk/ | n. | nhạc phim | I love the soundtrack of this film. | Tôi thích nhạc phim này. | 🎵
+lyrics | /ˈlɪr.ɪks/ | n. | lời bài hát | She wrote the lyrics for the song. | Cô ấy viết lời cho bài hát. | 🎤
+microphone | /ˈmaɪ.krə.foʊn/ | n. | micrô | Speak into the microphone. | Nói vào micrô. | 🎙️
+telecommunications | /ˌtel.ə.kəˌmjuː.nəˈkeɪ.ʃənz/ | n. | viễn thông | He works in telecommunications. | Anh ấy làm trong ngành viễn thông. | 📡
+hi-tech | /ˌhaɪˈtek/ | adj. | công nghệ cao | The office is full of hi-tech equipment. | Văn phòng đầy thiết bị công nghệ cao. | 🤖
+high-tech | /ˌhaɪˈtek/ | adj. | công nghệ cao | Japan has many high-tech companies. | Nhật Bản có nhiều công ty công nghệ cao. | 💻
+@lesson Computers and office | Máy tính và văn phòng
+cursor | /ˈkɝː.sɚ/ | n. | con trỏ | Move the cursor to the top of the page. | Di con trỏ lên đầu trang. | 🖱️
+browse | /braʊz/ | v. | duyệt (web); xem qua | I browsed the shops but bought nothing. | Tôi dạo xem các cửa hàng nhưng không mua gì. | 🛍️
+spreadsheet | /ˈspred.ʃiːt/ | n. | bảng tính | Put the numbers in a spreadsheet. | Đưa số liệu vào bảng tính. | 📊
+graph | /ɡræf/ | n. | đồ thị | The graph shows rising prices. | Đồ thị cho thấy giá tăng. | 📈
+statistics | /stəˈtɪs.tɪks/ | n. | số liệu thống kê | The statistics show fewer accidents. | Số liệu thống kê cho thấy ít tai nạn hơn. | 📉
+paperwork | /ˈpeɪ.pɚ.wɝːk/ | n. | giấy tờ, thủ tục | I hate doing paperwork. | Tôi ghét làm giấy tờ. | 🗂️
+leaflet | /ˈliː.flət/ | n. | tờ rơi | They handed out leaflets in the street. | Họ phát tờ rơi trên phố. | 📄
+handout | /ˈhænd.aʊt/ | n. | tài liệu phát tay | Please read the handout before class. | Vui lòng đọc tài liệu trước giờ học. | 📃
+@lesson Work and money | Công việc và tiền
+booklet | /ˈbʊk.lət/ | n. | cuốn sách nhỏ | Read the information booklet. | Đọc cuốn sách nhỏ thông tin. | 📘
+bookmark | /ˈbʊk.mɑːrk/ | n. | thẻ đánh dấu trang | Use a bookmark to keep your page. | Dùng thẻ đánh dấu để giữ trang. | 🔖
+overtime | /ˈoʊ.vɚ.taɪm/ | n. | giờ làm thêm | He worked overtime to earn more money. | Anh ấy làm thêm giờ để kiếm thêm tiền. | ⏰
+banking | /ˈbæŋ.kɪŋ/ | n. | ngành ngân hàng | She wants a career in banking. | Cô ấy muốn làm trong ngành ngân hàng. | 🏦
+debit | /ˈdeb.ɪt/ | n. | khoản ghi nợ | I paid with a debit card. | Tôi trả bằng thẻ ghi nợ. | 💳
+salon | /səˈlɑːn/ | n. | tiệm (làm tóc, làm đẹp) | She went to the hair salon. | Cô ấy đến tiệm làm tóc. | 💇‍♀️
+coaching | /ˈkoʊ.tʃɪŋ/ | n. | việc huấn luyện | The team needs better coaching. | Đội cần được huấn luyện tốt hơn. | 🏅
+repay | /rɪˈpeɪ/ | v. | trả lại (tiền) | I will repay the money next week. | Tôi sẽ trả lại tiền vào tuần sau. | 💵
+@lesson Arts and hobbies | Nghệ thuật và sở thích
+cello | /ˈtʃel.oʊ/ | n. | đàn cello | She plays the cello in an orchestra. | Cô ấy chơi cello trong dàn nhạc. | 🎻
+orchestral | /ɔːrˈkes.trəl/ | adj. | thuộc dàn nhạc | I enjoy orchestral music. | Tôi thích nhạc giao hưởng. | 🎼
+rehearsal | /rɪˈhɝː.səl/ | n. | buổi tập dượt | The play's last rehearsal is tonight. | Buổi tập cuối cùng của vở kịch là tối nay. | 🎭
+pottery | /ˈpɑː.t̬ɚ.i/ | n. | đồ gốm; nghề gốm | Bat Trang is famous for pottery. | Bát Tràng nổi tiếng về gốm. | 🏺
+gardening | /ˈɡɑːrd.nɪŋ/ | n. | việc làm vườn | My mother loves gardening. | Mẹ tôi thích làm vườn. | 🪴
+recreation | /ˌrek.riˈeɪ.ʃən/ | n. | sự giải trí | The park is used for recreation. | Công viên dùng để vui chơi giải trí. | 🎡
+semi-final | /ˌsem.iˈfaɪ.nəl/ | n. | trận bán kết | Our team reached the semi-final. | Đội chúng tôi vào đến bán kết. | 🏆
+athletic | /æθˈlet̬.ɪk/ | adj. | khỏe mạnh, lực lưỡng; thuộc điền kinh | He is tall and athletic. | Anh ấy cao và khỏe mạnh. | 🏋️
+gymnastic | /dʒɪmˈnæs.tɪk/ | adj. | thuộc thể dục dụng cụ | She can do amazing gymnastic moves. | Cô ấy làm được những động tác thể dục tuyệt vời. | 🤸‍♀️
+
+@topic b2-evp-language | Language & Grammar Terms | Thuật ngữ ngôn ngữ | ✍️ | 6C4AB6
+@lesson Punctuation | Dấu câu
+apostrophe | /əˈpɑː.strə.fi/ | n. | dấu nháy đơn | "Tom's" has an apostrophe. | "Tom's" có dấu nháy đơn. | ’
+colon | /ˈkoʊ.lən/ | n. | dấu hai chấm | Use a colon before a list. | Dùng dấu hai chấm trước một danh sách. | :
+semicolon | /ˈsem.iˌkoʊ.lən/ | n. | dấu chấm phẩy | A semicolon joins two sentences. | Dấu chấm phẩy nối hai câu. | ;
+hyphen | /ˈhaɪ.fən/ | n. | dấu gạch nối | "Well-known" has a hyphen. | "Well-known" có dấu gạch nối. | ➖
+bracket | /ˈbræk.ɪt/ | n. | dấu ngoặc | Put the extra information in brackets. | Đặt thông tin thêm trong ngoặc. | ( )
+alphabetical | /ˌæl.fəˈbet̬.ɪ.kəl/ | adj. | theo thứ tự chữ cái | The names are in alphabetical order. | Các tên được xếp theo thứ tự chữ cái. | 🔠
+syllable | /ˈsɪl.ə.bəl/ | n. | âm tiết | "Water" has two syllables. | "Water" có hai âm tiết. | 🗣️
+rewrite | /ˌriːˈraɪt/ | v. | viết lại | Rewrite the sentence in the past tense. | Viết lại câu ở thì quá khứ. | ✏️
+@lesson Word parts | Thành phần của từ
+prefix | /ˈpriː.fɪks/ | n. | tiền tố | "Un-" is a common prefix. | "Un-" là tiền tố phổ biến. | ⬅️
+suffix | /ˈsʌf.ɪks/ | n. | hậu tố | "-ness" is a suffix. | "-ness" là một hậu tố. | ➡️
+idiom | /ˈɪd.i.əm/ | n. | thành ngữ | "Break a leg" is an idiom. | "Break a leg" là một thành ngữ. | 💬
+collocation | /ˌkɑː.ləˈkeɪ.ʃən/ | n. | cụm từ cố định | "Make a mistake" is a common collocation. | "Make a mistake" là cụm từ hay đi với nhau. | 🔗
+conjunction | /kənˈdʒʌŋk.ʃən/ | n. | liên từ | "And" and "but" are conjunctions. | "And" và "but" là liên từ. | 🔀
+determiner | /dɪˈtɝː.mɪ.nɚ/ | n. | từ hạn định | "The" and "some" are determiners. | "The" và "some" là từ hạn định. | 🏷️
+transitive | /ˈtræn.sə.t̬ɪv/ | adj. | (động từ) cần tân ngữ | "Eat" can be a transitive verb. | "Eat" có thể là ngoại động từ. | ➡️
+intransitive | /ɪnˈtræn.sə.t̬ɪv/ | adj. | (động từ) không cần tân ngữ | "Sleep" is an intransitive verb. | "Sleep" là nội động từ. | ⏹️
+@lesson Speaking well | Nói tốt
+fluent | /ˈfluː.ənt/ | adj. | trôi chảy | She is fluent in three languages. | Cô ấy nói trôi chảy ba thứ tiếng. | 🗣️
+fluently | /ˈfluː.ənt.li/ | adv. | trôi chảy | He speaks English fluently. | Anh ấy nói tiếng Anh trôi chảy. | 💬
+fluency | /ˈfluː.ən.si/ | n. | sự trôi chảy | Practice improves your fluency. | Luyện tập cải thiện độ trôi chảy. | 📈
+misunderstand | /ˌmɪs.ʌn.dɚˈstænd/ | v. | hiểu lầm | Don't misunderstand me – I like your idea. | Đừng hiểu lầm – tôi thích ý tưởng của bạn. | 🙃
+misunderstanding | /ˌmɪs.ʌn.dɚˈstæn.dɪŋ/ | n. | sự hiểu lầm | It was all a misunderstanding. | Tất cả chỉ là một sự hiểu lầm. | 🤦
+inquire | /ɪnˈkwaɪr/ | v. | hỏi thông tin | I'm calling to inquire about the job. | Tôi gọi để hỏi về công việc. | ☎️
+lastly | /ˈlæst.li/ | adv. | cuối cùng | Lastly, I want to thank my family. | Cuối cùng, tôi muốn cảm ơn gia đình. | 🔚
+anyhow | /ˈen.i.haʊ/ | adv. | dù sao đi nữa | Anyhow, let's start the meeting. | Dù sao thì, ta bắt đầu họp nhé. | 🤷
+@lesson Linking words | Từ nối
+alternatively | /ɑːlˈtɝː.nə.t̬ɪv.li/ | adv. | hoặc là, cách khác | We can take the bus. Alternatively, we can walk. | Ta có thể đi xe buýt. Hoặc là đi bộ. | 🔁
+admittedly | /ədˈmɪt̬.ɪd.li/ | adv. | phải thừa nhận rằng | Admittedly, the hotel was expensive. | Phải thừa nhận là khách sạn đắt. | 🙋
+evidently | /ˈev.ə.dənt.li/ | adv. | rõ ràng là | Evidently, nobody had cleaned the room. | Rõ ràng là chưa ai dọn phòng. | 🔎
+ideally | /aɪˈdiː.əl.i/ | adv. | lý tưởng nhất là | Ideally, you should sleep eight hours. | Lý tưởng nhất là bạn nên ngủ tám tiếng. | 💤
+importantly | /ɪmˈpɔːr.tənt.li/ | adv. | quan trọng là | More importantly, we finished on time. | Quan trọng hơn, chúng ta xong đúng hạn. | ❗
+amongst | /əˈmʌŋst/ | prep. | giữa, trong số | She was amongst the best students. | Cô ấy nằm trong số học sinh giỏi nhất. | 👥
+concerning | /kənˈsɝː.nɪŋ/ | prep. | liên quan đến | I have a question concerning my bill. | Tôi có câu hỏi về hóa đơn. | 🧾
+considering | /kənˈsɪd.ɚ.ɪŋ/ | prep. | xét đến | She did well, considering her age. | Xét về tuổi tác, cô ấy làm khá tốt. | ⚖️
+@lesson More useful words | Từ hữu ích khác
+whichever | /wɪˈtʃev.ɚ/ | det., pron. | cái nào cũng được | Take whichever book you like. | Lấy quyển nào bạn thích cũng được. | 📚
+seldom | /ˈsel.dəm/ | adv. | hiếm khi | We seldom go to the cinema. | Chúng tôi hiếm khi đi xem phim. | 🎬
+hourly | /ˈaʊr.li/ | adj., adv. | hằng giờ | The buses run hourly. | Xe buýt chạy mỗi giờ một chuyến. | ⏱️
+known | /noʊn/ | adj. | được biết đến | It is a known problem. | Đó là vấn đề đã được biết đến. | 📢
+undo | /ʌnˈduː/ | v. | tháo ra; hủy thao tác | Click here to undo your last change. | Bấm vào đây để hủy thay đổi cuối. | ↩️
+untie | /ʌnˈtaɪ/ | v. | cởi (nút, dây) | Can you untie this knot? | Bạn cởi giúp cái nút này được không? | 🪢
+unlock | /ʌnˈlɑːk/ | v. | mở khóa | Use the key to unlock the door. | Dùng chìa để mở khóa cửa. | 🔓
+enclose | /ɪnˈkloʊz/ | v. | gửi kèm; bao quanh | I enclose a copy of my CV. | Tôi gửi kèm một bản sơ yếu lý lịch. | 📎
+
+@topic b2-evp-adverbs | How Things Are Done | Làm việc thế nào | 🎯 | 6C4AB6
+@lesson Calm and careful | Bình tĩnh và cẩn thận
+calmly | /ˈkɑːm.li/ | adv. | bình tĩnh | She spoke calmly to the angry customer. | Cô ấy bình tĩnh nói chuyện với khách hàng đang giận. | 🧘
+gently | /ˈdʒent.li/ | adv. | nhẹ nhàng | Hold the baby gently. | Bế em bé nhẹ nhàng. | 👶
+patiently | /ˈpeɪ.ʃənt.li/ | adv. | kiên nhẫn | We waited patiently for the bus. | Chúng tôi kiên nhẫn chờ xe buýt. | ⏳
+peacefully | /ˈpiːs.fəl.i/ | adv. | yên bình | The baby slept peacefully. | Em bé ngủ yên bình. | 😴
+silently | /ˈsaɪ.lənt.li/ | adv. | lặng lẽ | They walked silently through the forest. | Họ lặng lẽ đi qua khu rừng. | 🤫
+warmly | /ˈwɔːrm.li/ | adv. | nồng nhiệt; ấm áp | They welcomed us warmly. | Họ chào đón chúng tôi nồng nhiệt. | 🤗
+cheerfully | /ˈtʃɪr.fəl.i/ | adv. | vui vẻ | She cheerfully agreed to help. | Cô ấy vui vẻ đồng ý giúp. | 😊
+willingly | /ˈwɪl.ɪŋ.li/ | adv. | sẵn lòng | He willingly gave up his seat. | Anh ấy sẵn lòng nhường chỗ. | 🙌
+@lesson Strong feelings | Cảm xúc mạnh
+furiously | /ˈfjʊr.i.əs.li/ | adv. | giận dữ | He shouted furiously at the referee. | Anh ta giận dữ quát trọng tài. | 😡
+violently | /ˈvaɪə.lənt.li/ | adv. | dữ dội, bạo lực | The ship shook violently in the storm. | Con tàu rung lắc dữ dội trong bão. | 🌊
+aggressively | /əˈɡres.ɪv.li/ | adv. | hung hăng | He drives aggressively. | Anh ta lái xe hung hăng. | 🚗
+cruelly | /ˈkruː.ə.li/ | adv. | tàn nhẫn | The animals were treated cruelly. | Các con vật bị đối xử tàn nhẫn. | 🐕
+passionately | /ˈpæʃ.ən.ət.li/ | adv. | say mê | She talked passionately about art. | Cô ấy nói say mê về nghệ thuật. | ❤️‍🔥
+enthusiastically | /ɪnˌθuː.ziˈæs.tɪ.kəl.i/ | adv. | nhiệt tình | The crowd cheered enthusiastically. | Đám đông cổ vũ nhiệt tình. | 📣
+eagerly | /ˈiː.ɡɚ.li/ | adv. | háo hức | The children waited eagerly for the show. | Bọn trẻ háo hức chờ buổi diễn. | 🤩
+anxiously | /ˈæŋk.ʃəs.li/ | adv. | lo lắng | She waited anxiously for the results. | Cô ấy lo lắng chờ kết quả. | 😟
+@lesson Nervous or proud | Lo lắng hay tự hào
+nervously | /ˈnɝː.vəs.li/ | adv. | hồi hộp | He laughed nervously. | Anh ấy cười hồi hộp. | 😅
+impatiently | /ɪmˈpeɪ.ʃənt.li/ | adv. | sốt ruột | She tapped her foot impatiently. | Cô ấy sốt ruột gõ chân. | ⏰
+jealously | /ˈdʒel.əs.li/ | adv. | ghen tị | He looked jealously at her new phone. | Cậu ấy nhìn chiếc điện thoại mới của cô với vẻ ghen tị. | 💚
+suspiciously | /səˈspɪʃ.əs.li/ | adv. | đáng ngờ; nghi ngờ | The man looked at us suspiciously. | Người đàn ông nhìn chúng tôi đầy nghi ngờ. | 🕵️
+proudly | /ˈpraʊd.li/ | adv. | tự hào | She proudly showed us her medal. | Cô ấy tự hào khoe huy chương. | 🏅
+boldly | /ˈboʊld.li/ | adv. | táo bạo | He boldly asked for a pay rise. | Anh ấy táo bạo đề nghị tăng lương. | 🦸
+confidently | /ˈkɑːn.fə.dənt.li/ | adv. | tự tin | She answered the questions confidently. | Cô ấy tự tin trả lời các câu hỏi. | 😎
+innocently | /ˈɪn.ə.sənt.li/ | adv. | ngây thơ | "What cake?" he asked innocently. | "Bánh gì cơ?" cậu ấy hỏi ngây thơ. | 😇
+@lesson Careless or kind | Bất cẩn hay tử tế
+carelessly | /ˈker.ləs.li/ | adv. | bất cẩn | He carelessly left the door open. | Anh ấy bất cẩn để cửa mở. | 🚪
+foolishly | /ˈfuː.lɪʃ.li/ | adv. | dại dột | I foolishly lost my passport. | Tôi dại dột làm mất hộ chiếu. | 🛂
+wrongly | /ˈrɑːŋ.li/ | adv. | sai | He was wrongly accused of stealing. | Anh ấy bị buộc tội ăn cắp oan. | ❌
+rightly | /ˈraɪt.li/ | adv. | đúng đắn | She was rightly proud of her work. | Cô ấy tự hào về công việc là đúng. | ✅
+unfairly | /ʌnˈfer.li/ | adv. | bất công | He felt he was treated unfairly. | Anh ấy thấy mình bị đối xử bất công. | ⚖️
+generously | /ˈdʒen.ɚ.əs.li/ | adv. | hào phóng | They gave generously to the charity. | Họ quyên góp hào phóng cho tổ chức từ thiện. | 💝
+nicely | /ˈnaɪs.li/ | adv. | tử tế; đẹp | Ask nicely and I'll help you. | Hỏi tử tế thì tôi giúp. | 🙂
+casually | /ˈkæʒ.u.ə.li/ | adv. | thoải mái, tùy ý | He was dressed casually in jeans. | Anh ấy ăn mặc thoải mái với quần bò. | 👕
+@lesson Fast and clear | Nhanh và rõ
+promptly | /ˈprɑːmpt.li/ | adv. | ngay lập tức; đúng giờ | The meeting started promptly at nine. | Cuộc họp bắt đầu đúng chín giờ. | ⏱️
+sharply | /ˈʃɑːrp.li/ | adv. | đột ngột, mạnh | Prices rose sharply last year. | Giá tăng mạnh năm ngoái. | 📈
+tightly | /ˈtaɪt.li/ | adv. | chặt | Hold my hand tightly. | Nắm chặt tay tôi. | ✊
+brightly | /ˈbraɪt.li/ | adv. | sáng chói; tươi tắn | The sun shone brightly. | Mặt trời chiếu sáng rực rỡ. | ☀️
+vividly | /ˈvɪv.ɪd.li/ | adv. | sống động, rõ nét | I vividly remember my first day at school. | Tôi nhớ rõ ngày đầu tiên đi học. | 🖼️
+vivid | /ˈvɪv.ɪd/ | adj. | sống động | She has a vivid imagination. | Cô ấy có trí tưởng tượng phong phú. | 🎨
+strangely | /ˈstreɪndʒ.li/ | adv. | lạ lùng | He was acting strangely. | Anh ta cư xử lạ lùng. | 🤨
+unexpectedly | /ˌʌn.ɪkˈspek.tɪd.li/ | adv. | bất ngờ | My uncle arrived unexpectedly. | Chú tôi đến bất ngờ. | 🎁

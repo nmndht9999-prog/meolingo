@@ -22,7 +22,7 @@
   {
    "code": "B2",
    "name": "Trung cao cấp",
-   "oxfordWords": 1296,
+   "oxfordWords": 1793,
    "color": "7C4DEB"
   },
   {
@@ -46213,6 +46213,5530 @@
        "example": "I need to get rid of these old clothes.",
        "exampleVi": "Tôi cần dọn bỏ đống quần áo cũ này.",
        "emoji": "🗑️"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-character",
+   "level": "B2",
+   "title": "Character",
+   "titleVi": "Tính cách",
+   "emoji": "🙂",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-character-1",
+     "title": "Positive people",
+     "titleVi": "Người tích cực",
+     "words": [
+      {
+       "id": "adventurous",
+       "en": "adventurous",
+       "ipa": "/ədˈven.tʃɚ.əs/",
+       "pos": "adj.",
+       "vi": "thích phiêu lưu",
+       "example": "My adventurous sister has visited thirty countries.",
+       "exampleVi": "Chị tôi thích phiêu lưu và đã đến ba mươi nước.",
+       "emoji": "🧭"
+      },
+      {
+       "id": "energetic",
+       "en": "energetic",
+       "ipa": "/ˌen.ɚˈdʒet̬.ɪk/",
+       "pos": "adj.",
+       "vi": "tràn đầy năng lượng",
+       "example": "The children are very energetic in the morning.",
+       "exampleVi": "Buổi sáng bọn trẻ tràn đầy năng lượng.",
+       "emoji": "⚡"
+      },
+      {
+       "id": "hard-working",
+       "en": "hard-working",
+       "ipa": "/ˌhɑːrdˈwɝː.kɪŋ/",
+       "pos": "adj.",
+       "vi": "chăm chỉ",
+       "example": "She is a hard-working student.",
+       "exampleVi": "Cô ấy là học sinh chăm chỉ.",
+       "emoji": "📚"
+      },
+      {
+       "id": "caring",
+       "en": "caring",
+       "ipa": "/ˈker.ɪŋ/",
+       "pos": "adj.",
+       "vi": "chu đáo, biết quan tâm",
+       "example": "He is a caring father.",
+       "exampleVi": "Anh ấy là người cha chu đáo.",
+       "emoji": "💗"
+      },
+      {
+       "id": "devoted",
+       "en": "devoted",
+       "ipa": "/dɪˈvoʊ.t̬ɪd/",
+       "pos": "adj.",
+       "vi": "tận tụy, hết lòng",
+       "example": "She is a devoted mother.",
+       "exampleVi": "Cô ấy là người mẹ tận tụy.",
+       "emoji": "🤱"
+      },
+      {
+       "id": "witty",
+       "en": "witty",
+       "ipa": "/ˈwɪt̬.i/",
+       "pos": "adj.",
+       "vi": "dí dỏm",
+       "example": "He gave a witty speech.",
+       "exampleVi": "Anh ấy có bài phát biểu dí dỏm.",
+       "emoji": "😄"
+      },
+      {
+       "id": "communicative",
+       "en": "communicative",
+       "ipa": "/kəˈmjuː.nə.keɪ.t̬ɪv/",
+       "pos": "adj.",
+       "vi": "cởi mở, thích giao tiếp",
+       "example": "The new manager is friendly and communicative.",
+       "exampleVi": "Quản lý mới thân thiện và cởi mở.",
+       "emoji": "💬"
+      },
+      {
+       "id": "self-confident",
+       "en": "self-confident",
+       "ipa": "/ˌselfˈkɑːn.fə.dənt/",
+       "pos": "adj.",
+       "vi": "tự tin",
+       "example": "She became more self-confident after the course.",
+       "exampleVi": "Cô ấy tự tin hơn sau khóa học.",
+       "emoji": "😎"
+      },
+      {
+       "id": "motivated",
+       "en": "motivated",
+       "ipa": "/ˈmoʊ.t̬ə.veɪ.t̬ɪd/",
+       "pos": "adj.",
+       "vi": "có động lực",
+       "example": "Motivated students learn faster.",
+       "exampleVi": "Học sinh có động lực học nhanh hơn.",
+       "emoji": "🚀"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-character-2",
+     "title": "Difficult people",
+     "titleVi": "Người khó chịu",
+     "words": [
+      {
+       "id": "arrogant",
+       "en": "arrogant",
+       "ipa": "/ˈer.ə.ɡənt/",
+       "pos": "adj.",
+       "vi": "kiêu ngạo",
+       "example": "He is too arrogant to say sorry.",
+       "exampleVi": "Anh ta kiêu ngạo đến mức không chịu xin lỗi.",
+       "emoji": "😤"
+      },
+      {
+       "id": "bossy",
+       "en": "bossy",
+       "ipa": "/ˈbɑː.si/",
+       "pos": "adj.",
+       "vi": "hống hách",
+       "example": "My older brother is very bossy.",
+       "exampleVi": "Anh trai tôi rất hay ra lệnh.",
+       "emoji": "👉"
+      },
+      {
+       "id": "bad-tempered",
+       "en": "bad-tempered",
+       "ipa": "/ˌbædˈtem.pɚd/",
+       "pos": "adj.",
+       "vi": "nóng tính",
+       "example": "He is always bad-tempered in the morning.",
+       "exampleVi": "Sáng nào anh ta cũng cáu kỉnh.",
+       "emoji": "😠"
+      },
+      {
+       "id": "greedy",
+       "en": "greedy",
+       "ipa": "/ˈɡriː.di/",
+       "pos": "adj.",
+       "vi": "tham lam",
+       "example": "Don't be greedy – leave some cake for others.",
+       "exampleVi": "Đừng tham – để phần bánh cho người khác.",
+       "emoji": "🍰"
+      },
+      {
+       "id": "stubborn",
+       "en": "stubborn",
+       "ipa": "/ˈstʌb.ɚn/",
+       "pos": "adj.",
+       "vi": "bướng bỉnh",
+       "example": "My grandfather is very stubborn.",
+       "exampleVi": "Ông tôi rất bướng bỉnh.",
+       "emoji": "🐂"
+      },
+      {
+       "id": "cheeky",
+       "en": "cheeky",
+       "ipa": "/ˈtʃiː.ki/",
+       "pos": "adj.",
+       "vi": "láu lỉnh, hỗn",
+       "example": "The cheeky boy stuck out his tongue.",
+       "exampleVi": "Thằng bé láu lỉnh lè lưỡi.",
+       "emoji": "😛"
+      },
+      {
+       "id": "naughty",
+       "en": "naughty",
+       "ipa": "/ˈnɑː.t̬i/",
+       "pos": "adj.",
+       "vi": "nghịch ngợm",
+       "example": "The naughty puppy chewed my shoes.",
+       "exampleVi": "Chú chó nghịch ngợm gặm giày tôi.",
+       "emoji": "🐶"
+      },
+      {
+       "id": "impolite",
+       "en": "impolite",
+       "ipa": "/ˌɪm.pəˈlaɪt/",
+       "pos": "adj.",
+       "vi": "bất lịch sự",
+       "example": "It is impolite to interrupt.",
+       "exampleVi": "Ngắt lời người khác là bất lịch sự.",
+       "emoji": "🙊"
+      },
+      {
+       "id": "irresponsible",
+       "en": "irresponsible",
+       "ipa": "/ˌɪr.ɪˈspɑːn.sə.bəl/",
+       "pos": "adj.",
+       "vi": "vô trách nhiệm",
+       "example": "It was irresponsible to leave the child alone.",
+       "exampleVi": "Bỏ đứa trẻ một mình là vô trách nhiệm.",
+       "emoji": "⚠️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-character-3",
+     "title": "Weak points",
+     "titleVi": "Điểm yếu",
+     "words": [
+      {
+       "id": "childish",
+       "en": "childish",
+       "ipa": "/ˈtʃaɪl.dɪʃ/",
+       "pos": "adj.",
+       "vi": "trẻ con",
+       "example": "Stop being so childish!",
+       "exampleVi": "Đừng trẻ con như thế!",
+       "emoji": "🧸"
+      },
+      {
+       "id": "foolish",
+       "en": "foolish",
+       "ipa": "/ˈfuː.lɪʃ/",
+       "pos": "adj.",
+       "vi": "ngốc nghếch",
+       "example": "It was foolish to drive in the storm.",
+       "exampleVi": "Lái xe trong bão là ngốc nghếch.",
+       "emoji": "🤡"
+      },
+      {
+       "id": "clumsy",
+       "en": "clumsy",
+       "ipa": "/ˈklʌm.zi/",
+       "pos": "adj.",
+       "vi": "vụng về",
+       "example": "I'm so clumsy – I broke another glass.",
+       "exampleVi": "Tôi vụng quá – lại làm vỡ cái cốc.",
+       "emoji": "🥛"
+      },
+      {
+       "id": "cowardly",
+       "en": "cowardly",
+       "ipa": "/ˈkaʊ.ɚd.li/",
+       "pos": "adj.",
+       "vi": "hèn nhát",
+       "example": "It was cowardly to run away.",
+       "exampleVi": "Bỏ chạy là hèn nhát.",
+       "emoji": "🐔"
+      },
+      {
+       "id": "coward",
+       "en": "coward",
+       "ipa": "/ˈkaʊ.ɚd/",
+       "pos": "n.",
+       "vi": "kẻ hèn nhát",
+       "example": "Don't be a coward – tell her the truth.",
+       "exampleVi": "Đừng hèn thế – nói thật với cô ấy đi.",
+       "emoji": "😨"
+      },
+      {
+       "id": "liar",
+       "en": "liar",
+       "ipa": "/ˈlaɪ.ɚ/",
+       "pos": "n.",
+       "vi": "kẻ nói dối",
+       "example": "Nobody believes him – he is a liar.",
+       "exampleVi": "Không ai tin hắn – hắn là kẻ nói dối.",
+       "emoji": "🤥"
+      },
+      {
+       "id": "pessimistic",
+       "en": "pessimistic",
+       "ipa": "/ˌpes.əˈmɪs.tɪk/",
+       "pos": "adj.",
+       "vi": "bi quan",
+       "example": "Don't be so pessimistic about the future.",
+       "exampleVi": "Đừng bi quan về tương lai như vậy.",
+       "emoji": "🌧️"
+      },
+      {
+       "id": "inexperienced",
+       "en": "inexperienced",
+       "ipa": "/ˌɪn.ɪkˈspɪr.i.ənst/",
+       "pos": "adj.",
+       "vi": "thiếu kinh nghiệm",
+       "example": "The team has many inexperienced players.",
+       "exampleVi": "Đội có nhiều cầu thủ thiếu kinh nghiệm.",
+       "emoji": "🔰"
+      },
+      {
+       "id": "overweight",
+       "en": "overweight",
+       "ipa": "/ˌoʊ.vɚˈweɪt/",
+       "pos": "adj.",
+       "vi": "thừa cân",
+       "example": "The doctor said I was overweight.",
+       "exampleVi": "Bác sĩ bảo tôi thừa cân.",
+       "emoji": "⚖️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-character-4",
+     "title": "How do you feel?",
+     "titleVi": "Bạn thấy thế nào?",
+     "words": [
+      {
+       "id": "amused",
+       "en": "amused",
+       "ipa": "/əˈmjuːzd/",
+       "pos": "adj.",
+       "vi": "thích thú",
+       "example": "She looked amused by the story.",
+       "exampleVi": "Cô ấy có vẻ thích thú với câu chuyện.",
+       "emoji": "😆"
+      },
+      {
+       "id": "astonished",
+       "en": "astonished",
+       "ipa": "/əˈstɑː.nɪʃt/",
+       "pos": "adj.",
+       "vi": "kinh ngạc",
+       "example": "I was astonished at the price.",
+       "exampleVi": "Tôi kinh ngạc trước cái giá.",
+       "emoji": "😲"
+      },
+      {
+       "id": "fascinated",
+       "en": "fascinated",
+       "ipa": "/ˈfæs.ən.eɪ.t̬ɪd/",
+       "pos": "adj.",
+       "vi": "bị cuốn hút",
+       "example": "The children were fascinated by the robot.",
+       "exampleVi": "Bọn trẻ bị cuốn hút bởi con robot.",
+       "emoji": "🤖"
+      },
+      {
+       "id": "puzzled",
+       "en": "puzzled",
+       "ipa": "/ˈpʌz.əld/",
+       "pos": "adj.",
+       "vi": "bối rối",
+       "example": "He looked puzzled by the question.",
+       "exampleVi": "Anh ấy có vẻ bối rối trước câu hỏi.",
+       "emoji": "🧩"
+      },
+      {
+       "id": "petrified",
+       "en": "petrified",
+       "ipa": "/ˈpet.rə.faɪd/",
+       "pos": "adj.",
+       "vi": "sợ chết khiếp",
+       "example": "She is petrified of snakes.",
+       "exampleVi": "Cô ấy sợ rắn chết khiếp.",
+       "emoji": "🐍"
+      },
+      {
+       "id": "irritated",
+       "en": "irritated",
+       "ipa": "/ˈɪr.ə.teɪ.t̬ɪd/",
+       "pos": "adj.",
+       "vi": "bực mình",
+       "example": "I was irritated by the noise.",
+       "exampleVi": "Tôi bực mình vì tiếng ồn.",
+       "emoji": "😒"
+      },
+      {
+       "id": "dissatisfied",
+       "en": "dissatisfied",
+       "ipa": "/dɪsˈsæt̬.ɪs.faɪd/",
+       "pos": "adj.",
+       "vi": "không hài lòng",
+       "example": "Many customers were dissatisfied.",
+       "exampleVi": "Nhiều khách hàng không hài lòng.",
+       "emoji": "👎"
+      },
+      {
+       "id": "bothered",
+       "en": "bothered",
+       "ipa": "/ˈbɑː.ðɚd/",
+       "pos": "adj.",
+       "vi": "bận tâm, phiền",
+       "example": "I'm not bothered about the result.",
+       "exampleVi": "Tôi không bận tâm đến kết quả.",
+       "emoji": "🤷"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-character-5",
+     "title": "Unsure",
+     "titleVi": "Không chắc chắn",
+     "words": [
+      {
+       "id": "uneasy",
+       "en": "uneasy",
+       "ipa": "/ʌnˈiː.zi/",
+       "pos": "adj.",
+       "vi": "không yên lòng",
+       "example": "I feel uneasy about leaving her alone.",
+       "exampleVi": "Tôi không yên tâm để cô ấy một mình.",
+       "emoji": "😟"
+      },
+      {
+       "id": "unsure",
+       "en": "unsure",
+       "ipa": "/ʌnˈʃʊr/",
+       "pos": "adj.",
+       "vi": "không chắc",
+       "example": "I'm unsure what to do.",
+       "exampleVi": "Tôi không chắc nên làm gì.",
+       "emoji": "🤔"
+      },
+      {
+       "id": "doubtful",
+       "en": "doubtful",
+       "ipa": "/ˈdaʊt.fəl/",
+       "pos": "adj.",
+       "vi": "nghi ngờ, không chắc",
+       "example": "It is doubtful that he will come.",
+       "exampleVi": "Không chắc anh ấy sẽ đến.",
+       "emoji": "❓"
+      },
+      {
+       "id": "unwilling",
+       "en": "unwilling",
+       "ipa": "/ʌnˈwɪl.ɪŋ/",
+       "pos": "adj.",
+       "vi": "không sẵn lòng",
+       "example": "He was unwilling to help.",
+       "exampleVi": "Anh ta không sẵn lòng giúp.",
+       "emoji": "🙅"
+      },
+      {
+       "id": "dizzy",
+       "en": "dizzy",
+       "ipa": "/ˈdɪz.i/",
+       "pos": "adj.",
+       "vi": "chóng mặt",
+       "example": "I feel dizzy when I stand up quickly.",
+       "exampleVi": "Tôi chóng mặt khi đứng dậy nhanh.",
+       "emoji": "💫"
+      },
+      {
+       "id": "addicted",
+       "en": "addicted",
+       "ipa": "/əˈdɪk.tɪd/",
+       "pos": "adj.",
+       "vi": "nghiện",
+       "example": "Many teenagers are addicted to their phones.",
+       "exampleVi": "Nhiều thiếu niên nghiện điện thoại.",
+       "emoji": "📱"
+      },
+      {
+       "id": "addict",
+       "en": "addict",
+       "ipa": "/ˈæd.ɪkt/",
+       "pos": "n.",
+       "vi": "người nghiện",
+       "example": "He is a coffee addict.",
+       "exampleVi": "Anh ấy là người nghiện cà phê.",
+       "emoji": "☕"
+      },
+      {
+       "id": "smoker",
+       "en": "smoker",
+       "ipa": "/ˈsmoʊ.kɚ/",
+       "pos": "n.",
+       "vi": "người hút thuốc",
+       "example": "My father was a heavy smoker.",
+       "exampleVi": "Bố tôi từng hút thuốc rất nhiều.",
+       "emoji": "🚬"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-emotions",
+   "level": "B2",
+   "title": "Feelings & Qualities",
+   "titleVi": "Cảm xúc & phẩm chất",
+   "emoji": "💝",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-emotions-1",
+     "title": "Good feelings",
+     "titleVi": "Cảm xúc tốt",
+     "words": [
+      {
+       "id": "admiration",
+       "en": "admiration",
+       "ipa": "/ˌæd.məˈreɪ.ʃən/",
+       "pos": "n.",
+       "vi": "sự ngưỡng mộ",
+       "example": "I have great admiration for nurses.",
+       "exampleVi": "Tôi rất ngưỡng mộ các y tá.",
+       "emoji": "👏"
+      },
+      {
+       "id": "amazement",
+       "en": "amazement",
+       "ipa": "/əˈmeɪz.mənt/",
+       "pos": "n.",
+       "vi": "sự kinh ngạc",
+       "example": "She stared in amazement.",
+       "exampleVi": "Cô ấy nhìn chằm chằm đầy kinh ngạc.",
+       "emoji": "😮"
+      },
+      {
+       "id": "astonishment",
+       "en": "astonishment",
+       "ipa": "/əˈstɑː.nɪʃ.mənt/",
+       "pos": "n.",
+       "vi": "sự sửng sốt",
+       "example": "To my astonishment, he won.",
+       "exampleVi": "Tôi sửng sốt khi anh ấy thắng.",
+       "emoji": "😳"
+      },
+      {
+       "id": "amusement",
+       "en": "amusement",
+       "ipa": "/əˈmjuːz.mənt/",
+       "pos": "n.",
+       "vi": "sự thích thú; trò giải trí",
+       "example": "We went to an amusement park.",
+       "exampleVi": "Chúng tôi đến công viên giải trí.",
+       "emoji": "🎢"
+      },
+      {
+       "id": "enjoyment",
+       "en": "enjoyment",
+       "ipa": "/ɪnˈdʒɔɪ.mənt/",
+       "pos": "n.",
+       "vi": "sự thích thú",
+       "example": "Reading gives me a lot of enjoyment.",
+       "exampleVi": "Đọc sách mang lại cho tôi nhiều niềm vui.",
+       "emoji": "📖"
+      },
+      {
+       "id": "eagerness",
+       "en": "eagerness",
+       "ipa": "/ˈiː.ɡɚ.nəs/",
+       "pos": "n.",
+       "vi": "sự háo hức",
+       "example": "Her eagerness to learn impressed us.",
+       "exampleVi": "Sự háo hức học hỏi của cô ấy gây ấn tượng.",
+       "emoji": "🙋"
+      },
+      {
+       "id": "warmth",
+       "en": "warmth",
+       "ipa": "/wɔːrmθ/",
+       "pos": "n.",
+       "vi": "sự ấm áp",
+       "example": "I felt the warmth of the fire.",
+       "exampleVi": "Tôi cảm nhận hơi ấm của ngọn lửa.",
+       "emoji": "🔥"
+      },
+      {
+       "id": "greatness",
+       "en": "greatness",
+       "ipa": "/ˈɡreɪt.nəs/",
+       "pos": "n.",
+       "vi": "sự vĩ đại",
+       "example": "We saw the greatness of the old city.",
+       "exampleVi": "Chúng tôi thấy sự vĩ đại của thành phố cổ.",
+       "emoji": "🏛️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-emotions-2",
+     "title": "Kindness",
+     "titleVi": "Lòng tốt",
+     "words": [
+      {
+       "id": "kindness",
+       "en": "kindness",
+       "ipa": "/ˈkaɪnd.nəs/",
+       "pos": "n.",
+       "vi": "lòng tốt",
+       "example": "Thank you for your kindness.",
+       "exampleVi": "Cảm ơn lòng tốt của bạn.",
+       "emoji": "🤗"
+      },
+      {
+       "id": "generosity",
+       "en": "generosity",
+       "ipa": "/ˌdʒen.əˈrɑː.sə.t̬i/",
+       "pos": "n.",
+       "vi": "sự hào phóng",
+       "example": "We thank you for your generosity.",
+       "exampleVi": "Chúng tôi cảm ơn sự hào phóng của bạn.",
+       "emoji": "🎁"
+      },
+      {
+       "id": "friendliness",
+       "en": "friendliness",
+       "ipa": "/ˈfrend.li.nəs/",
+       "pos": "n.",
+       "vi": "sự thân thiện",
+       "example": "I love the friendliness of the people here.",
+       "exampleVi": "Tôi thích sự thân thiện của người dân nơi đây.",
+       "emoji": "😊"
+      },
+      {
+       "id": "politeness",
+       "en": "politeness",
+       "ipa": "/pəˈlaɪt.nəs/",
+       "pos": "n.",
+       "vi": "sự lịch sự",
+       "example": "Politeness costs nothing.",
+       "exampleVi": "Lịch sự chẳng tốn gì cả.",
+       "emoji": "🙇"
+      },
+      {
+       "id": "bravery",
+       "en": "bravery",
+       "ipa": "/ˈbreɪ.vɚ.i/",
+       "pos": "n.",
+       "vi": "lòng dũng cảm",
+       "example": "The firefighter got a medal for bravery.",
+       "exampleVi": "Người lính cứu hỏa được trao huân chương dũng cảm.",
+       "emoji": "🎖️"
+      },
+      {
+       "id": "self-confidence",
+       "en": "self-confidence",
+       "ipa": "/ˌselfˈkɑːn.fə.dəns/",
+       "pos": "n.",
+       "vi": "sự tự tin",
+       "example": "Sport helps children build self-confidence.",
+       "exampleVi": "Thể thao giúp trẻ xây dựng sự tự tin.",
+       "emoji": "💪"
+      },
+      {
+       "id": "softness",
+       "en": "softness",
+       "ipa": "/ˈsɑːft.nəs/",
+       "pos": "n.",
+       "vi": "sự mềm mại",
+       "example": "I love the softness of this blanket.",
+       "exampleVi": "Tôi thích sự mềm mại của chiếc chăn này.",
+       "emoji": "🧸"
+      },
+      {
+       "id": "temptation",
+       "en": "temptation",
+       "ipa": "/tempˈteɪ.ʃən/",
+       "pos": "n.",
+       "vi": "sự cám dỗ",
+       "example": "I couldn't resist the temptation to eat it.",
+       "exampleVi": "Tôi không cưỡng lại được cám dỗ ăn nó.",
+       "emoji": "🍫"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-emotions-3",
+     "title": "Bad feelings",
+     "titleVi": "Cảm xúc xấu",
+     "words": [
+      {
+       "id": "despair",
+       "en": "despair",
+       "ipa": "/dɪˈsper/",
+       "pos": "n.",
+       "vi": "sự tuyệt vọng",
+       "example": "He was in despair after losing his job.",
+       "exampleVi": "Anh ấy tuyệt vọng sau khi mất việc.",
+       "emoji": "😩"
+      },
+      {
+       "id": "envy",
+       "en": "envy",
+       "ipa": "/ˈen.vi/",
+       "pos": "n., v.",
+       "vi": "sự ghen tị",
+       "example": "She looked at his new car with envy.",
+       "exampleVi": "Cô ấy nhìn chiếc xe mới của anh với vẻ ghen tị.",
+       "emoji": "💚"
+      },
+      {
+       "id": "sadness",
+       "en": "sadness",
+       "ipa": "/ˈsæd.nəs/",
+       "pos": "n.",
+       "vi": "nỗi buồn",
+       "example": "There was sadness in her eyes.",
+       "exampleVi": "Trong mắt cô ấy có nỗi buồn.",
+       "emoji": "😢"
+      },
+      {
+       "id": "unhappiness",
+       "en": "unhappiness",
+       "ipa": "/ʌnˈhæp.i.nəs/",
+       "pos": "n.",
+       "vi": "sự bất hạnh, không vui",
+       "example": "Money can't cure unhappiness.",
+       "exampleVi": "Tiền không chữa được nỗi bất hạnh.",
+       "emoji": "🌧️"
+      },
+      {
+       "id": "dissatisfaction",
+       "en": "dissatisfaction",
+       "ipa": "/ˌdɪs.sæt̬.ɪsˈfæk.ʃən/",
+       "pos": "n.",
+       "vi": "sự không hài lòng",
+       "example": "Workers showed their dissatisfaction with pay.",
+       "exampleVi": "Công nhân bày tỏ sự không hài lòng về lương.",
+       "emoji": "😤"
+      },
+      {
+       "id": "temper",
+       "en": "temper",
+       "ipa": "/ˈtem.pɚ/",
+       "pos": "n.",
+       "vi": "tính khí; cơn nóng giận",
+       "example": "He lost his temper and shouted.",
+       "exampleVi": "Anh ta nổi nóng và quát lên.",
+       "emoji": "🌋"
+      },
+      {
+       "id": "thirst",
+       "en": "thirst",
+       "ipa": "/θɝːst/",
+       "pos": "n.",
+       "vi": "cơn khát",
+       "example": "Water is the best drink for thirst.",
+       "exampleVi": "Nước là thức uống tốt nhất khi khát.",
+       "emoji": "💧"
+      },
+      {
+       "id": "tiredness",
+       "en": "tiredness",
+       "ipa": "/ˈtaɪrd.nəs/",
+       "pos": "n.",
+       "vi": "sự mệt mỏi",
+       "example": "Tiredness can cause accidents.",
+       "exampleVi": "Mệt mỏi có thể gây tai nạn.",
+       "emoji": "😴"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-emotions-4",
+     "title": "Bad habits",
+     "titleVi": "Thói xấu",
+     "words": [
+      {
+       "id": "laziness",
+       "en": "laziness",
+       "ipa": "/ˈleɪ.zi.nəs/",
+       "pos": "n.",
+       "vi": "sự lười biếng",
+       "example": "His laziness made him fail the exam.",
+       "exampleVi": "Sự lười biếng khiến cậu ấy thi trượt.",
+       "emoji": "🦥"
+      },
+      {
+       "id": "carelessness",
+       "en": "carelessness",
+       "ipa": "/ˈker.ləs.nəs/",
+       "pos": "n.",
+       "vi": "sự bất cẩn",
+       "example": "The fire was caused by carelessness.",
+       "exampleVi": "Vụ cháy do bất cẩn gây ra.",
+       "emoji": "🔥"
+      },
+      {
+       "id": "dishonesty",
+       "en": "dishonesty",
+       "ipa": "/dɪˈsɑː.nə.sti/",
+       "pos": "n.",
+       "vi": "sự không trung thực",
+       "example": "Dishonesty can ruin a friendship.",
+       "exampleVi": "Sự dối trá có thể phá hỏng tình bạn.",
+       "emoji": "🤥"
+      },
+      {
+       "id": "cruelty",
+       "en": "cruelty",
+       "ipa": "/ˈkruː.əl.t̬i/",
+       "pos": "n.",
+       "vi": "sự tàn ác",
+       "example": "Cruelty to animals is a crime.",
+       "exampleVi": "Ngược đãi động vật là phạm tội.",
+       "emoji": "🐾"
+      },
+      {
+       "id": "exhaustion",
+       "en": "exhaustion",
+       "ipa": "/ɪɡˈzɑːs.tʃən/",
+       "pos": "n.",
+       "vi": "sự kiệt sức",
+       "example": "The runner collapsed from exhaustion.",
+       "exampleVi": "Người chạy gục ngã vì kiệt sức.",
+       "emoji": "🥵"
+      },
+      {
+       "id": "sickness",
+       "en": "sickness",
+       "ipa": "/ˈsɪk.nəs/",
+       "pos": "n.",
+       "vi": "bệnh tật, sự ốm",
+       "example": "She missed work because of sickness.",
+       "exampleVi": "Cô ấy nghỉ làm vì ốm.",
+       "emoji": "🤒"
+      },
+      {
+       "id": "nerves",
+       "en": "nerves",
+       "ipa": "/nɝːvz/",
+       "pos": "n.",
+       "vi": "sự hồi hộp, lo lắng",
+       "example": "I always get nerves before a test.",
+       "exampleVi": "Tôi luôn hồi hộp trước bài kiểm tra.",
+       "emoji": "😬"
+      },
+      {
+       "id": "nuisance",
+       "en": "nuisance",
+       "ipa": "/ˈnuː.səns/",
+       "pos": "n.",
+       "vi": "điều phiền toái",
+       "example": "The noisy dog is a real nuisance.",
+       "exampleVi": "Con chó ồn ào thật phiền phức.",
+       "emoji": "🐕"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-emotions-5",
+     "title": "Talking about others",
+     "titleVi": "Nói về người khác",
+     "words": [
+      {
+       "id": "gossip",
+       "en": "gossip",
+       "ipa": "/ˈɡɑː.səp/",
+       "pos": "n., v.",
+       "vi": "chuyện ngồi lê đôi mách",
+       "example": "Don't believe the office gossip.",
+       "exampleVi": "Đừng tin chuyện đồn đại ở văn phòng.",
+       "emoji": "🗣️"
+      },
+      {
+       "id": "quarrel",
+       "en": "quarrel",
+       "ipa": "/ˈkwɔːr.əl/",
+       "pos": "n., v.",
+       "vi": "cuộc cãi vã; cãi nhau",
+       "example": "The brothers often quarrel about money.",
+       "exampleVi": "Hai anh em hay cãi nhau về tiền.",
+       "emoji": "😡"
+      },
+      {
+       "id": "disgrace",
+       "en": "disgrace",
+       "ipa": "/dɪsˈɡreɪs/",
+       "pos": "n.",
+       "vi": "sự ô nhục",
+       "example": "The dirty streets are a disgrace.",
+       "exampleVi": "Đường phố bẩn thỉu là một sự ô nhục.",
+       "emoji": "😞"
+      },
+      {
+       "id": "disapprove",
+       "en": "disapprove",
+       "ipa": "/ˌdɪs.əˈpruːv/",
+       "pos": "v.",
+       "vi": "không tán thành",
+       "example": "My parents disapprove of my tattoo.",
+       "exampleVi": "Bố mẹ không tán thành hình xăm của tôi.",
+       "emoji": "🙅"
+      },
+      {
+       "id": "deceive",
+       "en": "deceive",
+       "ipa": "/dɪˈsiːv/",
+       "pos": "v.",
+       "vi": "lừa dối",
+       "example": "He tried to deceive his customers.",
+       "exampleVi": "Hắn cố lừa dối khách hàng.",
+       "emoji": "🎭"
+      },
+      {
+       "id": "amuse",
+       "en": "amuse",
+       "ipa": "/əˈmjuːz/",
+       "pos": "v.",
+       "vi": "làm vui",
+       "example": "The clown tried to amuse the children.",
+       "exampleVi": "Chú hề cố làm bọn trẻ vui.",
+       "emoji": "🤡"
+      },
+      {
+       "id": "socialize",
+       "en": "socialize",
+       "ipa": "/ˈsoʊ.ʃə.laɪz/",
+       "pos": "v.",
+       "vi": "giao lưu",
+       "example": "I like to socialize with my colleagues.",
+       "exampleVi": "Tôi thích giao lưu với đồng nghiệp.",
+       "emoji": "🍻"
+      },
+      {
+       "id": "upbringing",
+       "en": "upbringing",
+       "ipa": "/ˈʌpˌbrɪŋ.ɪŋ/",
+       "pos": "n.",
+       "vi": "sự nuôi dạy",
+       "example": "She had a strict upbringing.",
+       "exampleVi": "Cô ấy được nuôi dạy nghiêm khắc.",
+       "emoji": "👪"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-people",
+   "level": "B2",
+   "title": "Family & Jobs",
+   "titleVi": "Gia đình & nghề nghiệp",
+   "emoji": "👨‍👩‍👧",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-people-1",
+     "title": "Family by marriage",
+     "titleVi": "Gia đình bên chồng, bên vợ",
+     "words": [
+      {
+       "id": "mother-in-law",
+       "en": "mother-in-law",
+       "ipa": "/ˈmʌð.ɚ.ɪn.lɑː/",
+       "pos": "n.",
+       "vi": "mẹ chồng, mẹ vợ",
+       "example": "My mother-in-law cooks very well.",
+       "exampleVi": "Mẹ chồng tôi nấu ăn rất ngon.",
+       "emoji": "👵"
+      },
+      {
+       "id": "father-in-law",
+       "en": "father-in-law",
+       "ipa": "/ˈfɑː.ðɚ.ɪn.lɑː/",
+       "pos": "n.",
+       "vi": "bố chồng, bố vợ",
+       "example": "His father-in-law is a doctor.",
+       "exampleVi": "Bố vợ anh ấy là bác sĩ.",
+       "emoji": "👴"
+      },
+      {
+       "id": "brother-in-law",
+       "en": "brother-in-law",
+       "ipa": "/ˈbrʌð.ɚ.ɪn.lɑː/",
+       "pos": "n.",
+       "vi": "anh/em rể; anh/em chồng, vợ",
+       "example": "My brother-in-law lives in Da Nang.",
+       "exampleVi": "Anh rể tôi sống ở Đà Nẵng.",
+       "emoji": "👨"
+      },
+      {
+       "id": "sister-in-law",
+       "en": "sister-in-law",
+       "ipa": "/ˈsɪs.tɚ.ɪn.lɑː/",
+       "pos": "n.",
+       "vi": "chị/em dâu; chị/em chồng, vợ",
+       "example": "My sister-in-law is a teacher.",
+       "exampleVi": "Chị dâu tôi là giáo viên.",
+       "emoji": "👩"
+      },
+      {
+       "id": "son-in-law",
+       "en": "son-in-law",
+       "ipa": "/ˈsʌn.ɪn.lɑː/",
+       "pos": "n.",
+       "vi": "con rể",
+       "example": "Their son-in-law is very kind.",
+       "exampleVi": "Con rể của họ rất tốt.",
+       "emoji": "🤵"
+      },
+      {
+       "id": "daughter-in-law",
+       "en": "daughter-in-law",
+       "ipa": "/ˈdɑː.t̬ɚ.ɪn.lɑː/",
+       "pos": "n.",
+       "vi": "con dâu",
+       "example": "She gets on well with her daughter-in-law.",
+       "exampleVi": "Bà ấy rất hợp với con dâu.",
+       "emoji": "👰"
+      },
+      {
+       "id": "stepfather",
+       "en": "stepfather",
+       "ipa": "/ˈstepˌfɑː.ðɚ/",
+       "pos": "n.",
+       "vi": "bố dượng",
+       "example": "Her stepfather taught her to swim.",
+       "exampleVi": "Bố dượng dạy cô ấy bơi.",
+       "emoji": "🧔"
+      },
+      {
+       "id": "stepmother",
+       "en": "stepmother",
+       "ipa": "/ˈstepˌmʌð.ɚ/",
+       "pos": "n.",
+       "vi": "mẹ kế",
+       "example": "In the story, Cinderella has a cruel stepmother.",
+       "exampleVi": "Trong truyện, Lọ Lem có bà mẹ kế độc ác.",
+       "emoji": "👸"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-people-2",
+     "title": "People around us",
+     "titleVi": "Người quanh ta",
+     "words": [
+      {
+       "id": "darling",
+       "en": "darling",
+       "ipa": "/ˈdɑːr.lɪŋ/",
+       "pos": "n.",
+       "vi": "em yêu, cưng",
+       "example": "Good night, darling.",
+       "exampleVi": "Chúc ngủ ngon, cưng.",
+       "emoji": "💕"
+      },
+      {
+       "id": "gentleman",
+       "en": "gentleman",
+       "ipa": "/ˈdʒen.t̬əl.mən/",
+       "pos": "n.",
+       "vi": "quý ông",
+       "example": "He is a real gentleman.",
+       "exampleVi": "Anh ấy là một quý ông thực thụ.",
+       "emoji": "🎩"
+      },
+      {
+       "id": "grown-up",
+       "en": "grown-up",
+       "ipa": "/ˈɡroʊn.ʌp/",
+       "pos": "n., adj.",
+       "vi": "người lớn",
+       "example": "Ask a grown-up to help you.",
+       "exampleVi": "Nhờ người lớn giúp nhé.",
+       "emoji": "🧑"
+      },
+      {
+       "id": "roommate",
+       "en": "roommate",
+       "ipa": "/ˈruːm.meɪt/",
+       "pos": "n.",
+       "vi": "bạn cùng phòng",
+       "example": "My roommate is from Korea.",
+       "exampleVi": "Bạn cùng phòng tôi đến từ Hàn Quốc.",
+       "emoji": "🛏️"
+      },
+      {
+       "id": "landlady",
+       "en": "landlady",
+       "ipa": "/ˈlænd.leɪ.di/",
+       "pos": "n.",
+       "vi": "bà chủ nhà (cho thuê)",
+       "example": "Our landlady lives downstairs.",
+       "exampleVi": "Bà chủ nhà sống ở tầng dưới.",
+       "emoji": "🏠"
+      },
+      {
+       "id": "helper",
+       "en": "helper",
+       "ipa": "/ˈhel.pɚ/",
+       "pos": "n.",
+       "vi": "người giúp",
+       "example": "We need helpers for the school party.",
+       "exampleVi": "Chúng tôi cần người giúp cho tiệc ở trường.",
+       "emoji": "🙋"
+      },
+      {
+       "id": "learner",
+       "en": "learner",
+       "ipa": "/ˈlɝː.nɚ/",
+       "pos": "n.",
+       "vi": "người học",
+       "example": "This book is for learners of English.",
+       "exampleVi": "Cuốn sách này dành cho người học tiếng Anh.",
+       "emoji": "📘"
+      },
+      {
+       "id": "tutor",
+       "en": "tutor",
+       "ipa": "/ˈtuː.t̬ɚ/",
+       "pos": "n.",
+       "vi": "gia sư",
+       "example": "She has a maths tutor.",
+       "exampleVi": "Cô ấy có gia sư toán.",
+       "emoji": "👩‍🏫"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-people-3",
+     "title": "Jobs (1)",
+     "titleVi": "Nghề nghiệp (1)",
+     "words": [
+      {
+       "id": "lecturer",
+       "en": "lecturer",
+       "ipa": "/ˈlek.tʃɚ.ɚ/",
+       "pos": "n.",
+       "vi": "giảng viên",
+       "example": "She is a lecturer at the university.",
+       "exampleVi": "Cô ấy là giảng viên đại học.",
+       "emoji": "🎓"
+      },
+      {
+       "id": "presenter",
+       "en": "presenter",
+       "ipa": "/prɪˈzen.t̬ɚ/",
+       "pos": "n.",
+       "vi": "người dẫn chương trình",
+       "example": "The TV presenter asked a funny question.",
+       "exampleVi": "Người dẫn chương trình hỏi một câu buồn cười.",
+       "emoji": "🎙️"
+      },
+      {
+       "id": "entertainer",
+       "en": "entertainer",
+       "ipa": "/ˌen.t̬ɚˈteɪ.nɚ/",
+       "pos": "n.",
+       "vi": "nghệ sĩ giải trí",
+       "example": "The entertainer sang and told jokes.",
+       "exampleVi": "Nghệ sĩ vừa hát vừa kể chuyện cười.",
+       "emoji": "🎭"
+      },
+      {
+       "id": "conductor",
+       "en": "conductor",
+       "ipa": "/kənˈdʌk.tɚ/",
+       "pos": "n.",
+       "vi": "nhạc trưởng; người soát vé",
+       "example": "The conductor raised his hands.",
+       "exampleVi": "Nhạc trưởng giơ tay lên.",
+       "emoji": "🎼"
+      },
+      {
+       "id": "inventor",
+       "en": "inventor",
+       "ipa": "/ɪnˈven.t̬ɚ/",
+       "pos": "n.",
+       "vi": "nhà phát minh",
+       "example": "Edison was a famous inventor.",
+       "exampleVi": "Edison là nhà phát minh nổi tiếng.",
+       "emoji": "💡"
+      },
+      {
+       "id": "publisher",
+       "en": "publisher",
+       "ipa": "/ˈpʌb.lɪ.ʃɚ/",
+       "pos": "n.",
+       "vi": "nhà xuất bản",
+       "example": "The publisher liked her novel.",
+       "exampleVi": "Nhà xuất bản thích cuốn tiểu thuyết của cô ấy.",
+       "emoji": "📚"
+      },
+      {
+       "id": "banker",
+       "en": "banker",
+       "ipa": "/ˈbæŋ.kɚ/",
+       "pos": "n.",
+       "vi": "chủ ngân hàng, nhân viên ngân hàng",
+       "example": "His father is a banker.",
+       "exampleVi": "Bố anh ấy làm ngân hàng.",
+       "emoji": "🏦"
+      },
+      {
+       "id": "manufacturer",
+       "en": "manufacturer",
+       "ipa": "/ˌmæn.jəˈfæk.tʃɚ.ɚ/",
+       "pos": "n.",
+       "vi": "nhà sản xuất",
+       "example": "The manufacturer recalled the faulty cars.",
+       "exampleVi": "Nhà sản xuất thu hồi những chiếc xe lỗi.",
+       "emoji": "🏭"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-people-4",
+     "title": "Jobs (2)",
+     "titleVi": "Nghề nghiệp (2)",
+     "words": [
+      {
+       "id": "electrician",
+       "en": "electrician",
+       "ipa": "/ɪˌlekˈtrɪʃ.ən/",
+       "pos": "n.",
+       "vi": "thợ điện",
+       "example": "Call an electrician to fix the lights.",
+       "exampleVi": "Gọi thợ điện sửa đèn.",
+       "emoji": "💡"
+      },
+      {
+       "id": "plumber",
+       "en": "plumber",
+       "ipa": "/ˈplʌm.ɚ/",
+       "pos": "n.",
+       "vi": "thợ sửa ống nước",
+       "example": "The plumber fixed the leak.",
+       "exampleVi": "Thợ sửa ống nước đã chữa chỗ rò.",
+       "emoji": "🔧"
+      },
+      {
+       "id": "pharmacist",
+       "en": "pharmacist",
+       "ipa": "/ˈfɑːr.mə.sɪst/",
+       "pos": "n.",
+       "vi": "dược sĩ",
+       "example": "Ask the pharmacist about the medicine.",
+       "exampleVi": "Hỏi dược sĩ về thuốc.",
+       "emoji": "💊"
+      },
+      {
+       "id": "gardener",
+       "en": "gardener",
+       "ipa": "/ˈɡɑːrd.nɚ/",
+       "pos": "n.",
+       "vi": "người làm vườn",
+       "example": "The gardener cut the grass.",
+       "exampleVi": "Người làm vườn cắt cỏ.",
+       "emoji": "🌿"
+      },
+      {
+       "id": "fisherman",
+       "en": "fisherman",
+       "ipa": "/ˈfɪʃ.ɚ.mən/",
+       "pos": "n.",
+       "vi": "ngư dân",
+       "example": "The fisherman caught a big fish.",
+       "exampleVi": "Người ngư dân bắt được con cá to.",
+       "emoji": "🎣"
+      },
+      {
+       "id": "shopkeeper",
+       "en": "shopkeeper",
+       "ipa": "/ˈʃɑːpˌkiː.pɚ/",
+       "pos": "n.",
+       "vi": "chủ cửa hàng",
+       "example": "The shopkeeper gave me a discount.",
+       "exampleVi": "Chủ cửa hàng giảm giá cho tôi.",
+       "emoji": "🏪"
+      },
+      {
+       "id": "supplier",
+       "en": "supplier",
+       "ipa": "/səˈplaɪ.ɚ/",
+       "pos": "n.",
+       "vi": "nhà cung cấp",
+       "example": "We buy rice from a local supplier.",
+       "exampleVi": "Chúng tôi mua gạo từ nhà cung cấp địa phương.",
+       "emoji": "🚚"
+      },
+      {
+       "id": "maker",
+       "en": "maker",
+       "ipa": "/ˈmeɪ.kɚ/",
+       "pos": "n.",
+       "vi": "nhà sản xuất, người làm",
+       "example": "She is a famous cake maker.",
+       "exampleVi": "Bà ấy là người làm bánh nổi tiếng.",
+       "emoji": "🎂"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-people-5",
+     "title": "Crime at home",
+     "titleVi": "Tội phạm ở nhà",
+     "words": [
+      {
+       "id": "burglar",
+       "en": "burglar",
+       "ipa": "/ˈbɝː.ɡlɚ/",
+       "pos": "n.",
+       "vi": "kẻ trộm đột nhập",
+       "example": "A burglar broke into our house.",
+       "exampleVi": "Một tên trộm đột nhập vào nhà chúng tôi.",
+       "emoji": "🦹"
+      },
+      {
+       "id": "burglary",
+       "en": "burglary",
+       "ipa": "/ˈbɝː.ɡlɚ.i/",
+       "pos": "n.",
+       "vi": "vụ trộm đột nhập",
+       "example": "There was a burglary next door.",
+       "exampleVi": "Nhà bên cạnh bị trộm.",
+       "emoji": "🏚️"
+      },
+      {
+       "id": "burgle",
+       "en": "burgle",
+       "ipa": "/ˈbɝː.ɡəl/",
+       "pos": "v.",
+       "vi": "đột nhập ăn trộm",
+       "example": "Our flat was burgled last night.",
+       "exampleVi": "Căn hộ chúng tôi bị trộm đêm qua.",
+       "emoji": "🔓"
+      },
+      {
+       "id": "disappearance",
+       "en": "disappearance",
+       "ipa": "/ˌdɪs.əˈpɪr.əns/",
+       "pos": "n.",
+       "vi": "sự biến mất",
+       "example": "Police are investigating her disappearance.",
+       "exampleVi": "Cảnh sát đang điều tra sự mất tích của cô ấy.",
+       "emoji": "🕵️"
+      },
+      {
+       "id": "interruption",
+       "en": "interruption",
+       "ipa": "/ˌɪn.t̬əˈrʌp.ʃən/",
+       "pos": "n.",
+       "vi": "sự gián đoạn, ngắt lời",
+       "example": "Sorry for the interruption.",
+       "exampleVi": "Xin lỗi vì đã ngắt lời.",
+       "emoji": "✋"
+      },
+      {
+       "id": "belongings",
+       "en": "belongings",
+       "ipa": "/bɪˈlɑːŋ.ɪŋz/",
+       "pos": "n.",
+       "vi": "đồ đạc cá nhân",
+       "example": "Take all your belongings with you.",
+       "exampleVi": "Mang theo toàn bộ đồ đạc của bạn.",
+       "emoji": "🎒"
+      },
+      {
+       "id": "savings",
+       "en": "savings",
+       "ipa": "/ˈseɪ.vɪŋz/",
+       "pos": "n.",
+       "vi": "tiền tiết kiệm",
+       "example": "She spent all her savings on a car.",
+       "exampleVi": "Cô ấy tiêu hết tiền tiết kiệm vào chiếc xe.",
+       "emoji": "🐷"
+      },
+      {
+       "id": "mankind",
+       "en": "mankind",
+       "ipa": "/mænˈkaɪnd/",
+       "pos": "n.",
+       "vi": "loài người",
+       "example": "The internet changed mankind forever.",
+       "exampleVi": "Internet đã thay đổi loài người mãi mãi.",
+       "emoji": "🌍"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-body",
+   "level": "B2",
+   "title": "Body & Actions",
+   "titleVi": "Cơ thể & hành động",
+   "emoji": "🙆",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-body-1",
+     "title": "Parts of the body",
+     "titleVi": "Bộ phận cơ thể",
+     "words": [
+      {
+       "id": "eyebrow",
+       "en": "eyebrow",
+       "ipa": "/ˈaɪ.braʊ/",
+       "pos": "n.",
+       "vi": "lông mày",
+       "example": "She raised one eyebrow in surprise.",
+       "exampleVi": "Cô ấy nhướng một bên lông mày ngạc nhiên.",
+       "emoji": "🤨"
+      },
+      {
+       "id": "eyelash",
+       "en": "eyelash",
+       "ipa": "/ˈaɪ.læʃ/",
+       "pos": "n.",
+       "vi": "lông mi",
+       "example": "The baby has long eyelashes.",
+       "exampleVi": "Em bé có hàng mi dài.",
+       "emoji": "👁️"
+      },
+      {
+       "id": "eyelid",
+       "en": "eyelid",
+       "ipa": "/ˈaɪ.lɪd/",
+       "pos": "n.",
+       "vi": "mí mắt",
+       "example": "His eyelids were heavy with sleep.",
+       "exampleVi": "Mí mắt anh ấy nặng trĩu vì buồn ngủ.",
+       "emoji": "😪"
+      },
+      {
+       "id": "eyesight",
+       "en": "eyesight",
+       "ipa": "/ˈaɪ.saɪt/",
+       "pos": "n.",
+       "vi": "thị lực",
+       "example": "My eyesight is getting worse.",
+       "exampleVi": "Thị lực của tôi ngày càng kém.",
+       "emoji": "👓"
+      },
+      {
+       "id": "jaw",
+       "en": "jaw",
+       "ipa": "/dʒɑː/",
+       "pos": "n.",
+       "vi": "hàm",
+       "example": "He hurt his jaw playing football.",
+       "exampleVi": "Anh ấy bị đau hàm khi đá bóng.",
+       "emoji": "🦷"
+      },
+      {
+       "id": "rib",
+       "en": "rib",
+       "ipa": "/rɪb/",
+       "pos": "n.",
+       "vi": "xương sườn",
+       "example": "She broke a rib in the accident.",
+       "exampleVi": "Cô ấy gãy một xương sườn trong tai nạn.",
+       "emoji": "🩻"
+      },
+      {
+       "id": "thigh",
+       "en": "thigh",
+       "ipa": "/θaɪ/",
+       "pos": "n.",
+       "vi": "đùi",
+       "example": "Running makes your thighs strong.",
+       "exampleVi": "Chạy bộ giúp đùi khỏe.",
+       "emoji": "🦵"
+      },
+      {
+       "id": "waist",
+       "en": "waist",
+       "ipa": "/weɪst/",
+       "pos": "n.",
+       "vi": "vòng eo",
+       "example": "She tied a belt around her waist.",
+       "exampleVi": "Cô ấy thắt thắt lưng quanh eo.",
+       "emoji": "👗"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-body-2",
+     "title": "Nails and bones",
+     "titleVi": "Móng và xương",
+     "words": [
+      {
+       "id": "fingernail",
+       "en": "fingernail",
+       "ipa": "/ˈfɪŋ.ɡɚ.neɪl/",
+       "pos": "n.",
+       "vi": "móng tay",
+       "example": "Don't bite your fingernails.",
+       "exampleVi": "Đừng cắn móng tay.",
+       "emoji": "💅"
+      },
+      {
+       "id": "toenail",
+       "en": "toenail",
+       "ipa": "/ˈtoʊ.neɪl/",
+       "pos": "n.",
+       "vi": "móng chân",
+       "example": "Cut your toenails straight across.",
+       "exampleVi": "Cắt móng chân thẳng.",
+       "emoji": "🦶"
+      },
+      {
+       "id": "skeleton",
+       "en": "skeleton",
+       "ipa": "/ˈskel.ə.t̬ən/",
+       "pos": "n.",
+       "vi": "bộ xương",
+       "example": "The museum has a dinosaur skeleton.",
+       "exampleVi": "Bảo tàng có bộ xương khủng long.",
+       "emoji": "💀"
+      },
+      {
+       "id": "bruise",
+       "en": "bruise",
+       "ipa": "/bruːz/",
+       "pos": "n.",
+       "vi": "vết bầm",
+       "example": "He had a bruise on his knee.",
+       "exampleVi": "Anh ấy có vết bầm ở đầu gối.",
+       "emoji": "🟣"
+      },
+      {
+       "id": "itch",
+       "en": "itch",
+       "ipa": "/ɪtʃ/",
+       "pos": "n., v.",
+       "vi": "ngứa",
+       "example": "Mosquito bites itch a lot.",
+       "exampleVi": "Vết muỗi đốt rất ngứa.",
+       "emoji": "🦟"
+      },
+      {
+       "id": "swollen",
+       "en": "swollen",
+       "ipa": "/ˈswoʊ.lən/",
+       "pos": "adj.",
+       "vi": "sưng",
+       "example": "Her ankle was swollen.",
+       "exampleVi": "Mắt cá chân cô ấy bị sưng.",
+       "emoji": "🦶"
+      },
+      {
+       "id": "sweat",
+       "en": "sweat",
+       "ipa": "/swet/",
+       "pos": "n., v.",
+       "vi": "mồ hôi; đổ mồ hôi",
+       "example": "I sweat a lot in hot weather.",
+       "exampleVi": "Trời nóng tôi đổ mồ hôi nhiều.",
+       "emoji": "💦"
+      },
+      {
+       "id": "tan",
+       "en": "tan",
+       "ipa": "/tæn/",
+       "pos": "n.",
+       "vi": "làn da rám nắng",
+       "example": "She came back from holiday with a tan.",
+       "exampleVi": "Cô ấy đi nghỉ về với làn da rám nắng.",
+       "emoji": "🏖️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-body-3",
+     "title": "Small actions",
+     "titleVi": "Hành động nhỏ",
+     "words": [
+      {
+       "id": "blink",
+       "en": "blink",
+       "ipa": "/blɪŋk/",
+       "pos": "v.",
+       "vi": "chớp mắt",
+       "example": "He blinked in the bright light.",
+       "exampleVi": "Anh ấy chớp mắt trước ánh sáng chói.",
+       "emoji": "😑"
+      },
+      {
+       "id": "blush",
+       "en": "blush",
+       "ipa": "/blʌʃ/",
+       "pos": "v.",
+       "vi": "đỏ mặt",
+       "example": "She blushed when he smiled at her.",
+       "exampleVi": "Cô ấy đỏ mặt khi anh mỉm cười.",
+       "emoji": "😊"
+      },
+      {
+       "id": "yawn",
+       "en": "yawn",
+       "ipa": "/jɑːn/",
+       "pos": "v.",
+       "vi": "ngáp",
+       "example": "He yawned during the long meeting.",
+       "exampleVi": "Anh ấy ngáp trong cuộc họp dài.",
+       "emoji": "🥱"
+      },
+      {
+       "id": "sneeze",
+       "en": "sneeze",
+       "ipa": "/sniːz/",
+       "pos": "v.",
+       "vi": "hắt hơi",
+       "example": "Dust makes me sneeze.",
+       "exampleVi": "Bụi làm tôi hắt hơi.",
+       "emoji": "🤧"
+      },
+      {
+       "id": "snore",
+       "en": "snore",
+       "ipa": "/snɔːr/",
+       "pos": "v.",
+       "vi": "ngáy",
+       "example": "My dad snores loudly.",
+       "exampleVi": "Bố tôi ngáy to.",
+       "emoji": "😴"
+      },
+      {
+       "id": "shiver",
+       "en": "shiver",
+       "ipa": "/ˈʃɪv.ɚ/",
+       "pos": "v.",
+       "vi": "run (vì lạnh, sợ)",
+       "example": "We shivered in the cold wind.",
+       "exampleVi": "Chúng tôi run lên trong gió lạnh.",
+       "emoji": "🥶"
+      },
+      {
+       "id": "tremble",
+       "en": "tremble",
+       "ipa": "/ˈtrem.bəl/",
+       "pos": "v.",
+       "vi": "run rẩy",
+       "example": "Her hands trembled with fear.",
+       "exampleVi": "Tay cô ấy run lên vì sợ.",
+       "emoji": "😰"
+      },
+      {
+       "id": "faint",
+       "en": "faint",
+       "ipa": "/feɪnt/",
+       "pos": "v., adj.",
+       "vi": "ngất xỉu; mờ nhạt",
+       "example": "She fainted in the heat.",
+       "exampleVi": "Cô ấy ngất vì nóng.",
+       "emoji": "😵"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-body-4",
+     "title": "Mouth and voice",
+     "titleVi": "Miệng và giọng",
+     "words": [
+      {
+       "id": "chew",
+       "en": "chew",
+       "ipa": "/tʃuː/",
+       "pos": "v.",
+       "vi": "nhai",
+       "example": "Chew your food slowly.",
+       "exampleVi": "Nhai thức ăn từ từ.",
+       "emoji": "😋"
+      },
+      {
+       "id": "lick",
+       "en": "lick",
+       "ipa": "/lɪk/",
+       "pos": "v.",
+       "vi": "liếm",
+       "example": "The cat licked its paw.",
+       "exampleVi": "Con mèo liếm chân.",
+       "emoji": "🐈"
+      },
+      {
+       "id": "whistle",
+       "en": "whistle",
+       "ipa": "/ˈwɪs.əl/",
+       "pos": "v., n.",
+       "vi": "huýt sáo; cái còi",
+       "example": "The referee blew his whistle.",
+       "exampleVi": "Trọng tài thổi còi.",
+       "emoji": "📣"
+      },
+      {
+       "id": "mumble",
+       "en": "mumble",
+       "ipa": "/ˈmʌm.bəl/",
+       "pos": "v.",
+       "vi": "lầm bầm",
+       "example": "Don't mumble – speak clearly.",
+       "exampleVi": "Đừng lầm bầm – nói rõ ra.",
+       "emoji": "🤐"
+      },
+      {
+       "id": "mutter",
+       "en": "mutter",
+       "ipa": "/ˈmʌt̬.ɚ/",
+       "pos": "v.",
+       "vi": "lẩm bẩm",
+       "example": "He muttered something about the weather.",
+       "exampleVi": "Ông ấy lẩm bẩm gì đó về thời tiết.",
+       "emoji": "🗯️"
+      },
+      {
+       "id": "sob",
+       "en": "sob",
+       "ipa": "/sɑːb/",
+       "pos": "v.",
+       "vi": "khóc nức nở",
+       "example": "The child sobbed after losing her toy.",
+       "exampleVi": "Đứa bé khóc nức nở vì mất đồ chơi.",
+       "emoji": "😭"
+      },
+      {
+       "id": "kneel",
+       "en": "kneel",
+       "ipa": "/niːl/",
+       "pos": "v.",
+       "vi": "quỳ",
+       "example": "He knelt down to tie his shoe.",
+       "exampleVi": "Anh ấy quỳ xuống buộc dây giày.",
+       "emoji": "🧎"
+      },
+      {
+       "id": "paw",
+       "en": "paw",
+       "ipa": "/pɑː/",
+       "pos": "n.",
+       "vi": "chân (thú có móng)",
+       "example": "The dog gave me its paw.",
+       "exampleVi": "Con chó đưa chân cho tôi.",
+       "emoji": "🐾"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-body-5",
+     "title": "Wet and dry",
+     "titleVi": "Ướt và khô",
+     "words": [
+      {
+       "id": "soaked",
+       "en": "soaked",
+       "ipa": "/soʊkt/",
+       "pos": "adj.",
+       "vi": "ướt sũng",
+       "example": "I got soaked in the rain.",
+       "exampleVi": "Tôi bị ướt sũng vì mưa.",
+       "emoji": "🌧️"
+      },
+      {
+       "id": "soaking",
+       "en": "soaking",
+       "ipa": "/ˈsoʊ.kɪŋ/",
+       "pos": "adj.",
+       "vi": "ướt đẫm",
+       "example": "Your shoes are soaking wet.",
+       "exampleVi": "Giày của bạn ướt đẫm.",
+       "emoji": "👟"
+      },
+      {
+       "id": "damp",
+       "en": "damp",
+       "ipa": "/dæmp/",
+       "pos": "adj.",
+       "vi": "ẩm ướt",
+       "example": "The towel is still damp.",
+       "exampleVi": "Khăn tắm vẫn còn ẩm.",
+       "emoji": "🧺"
+      },
+      {
+       "id": "waterproof",
+       "en": "waterproof",
+       "ipa": "/ˈwɑː.t̬ɚ.pruːf/",
+       "pos": "adj.",
+       "vi": "không thấm nước",
+       "example": "Wear a waterproof jacket.",
+       "exampleVi": "Mặc áo khoác không thấm nước.",
+       "emoji": "🧥"
+      },
+      {
+       "id": "starving",
+       "en": "starving",
+       "ipa": "/ˈstɑːr.vɪŋ/",
+       "pos": "adj.",
+       "vi": "đói lả",
+       "example": "When's dinner? I'm starving!",
+       "exampleVi": "Bao giờ ăn tối? Tôi đói lả rồi!",
+       "emoji": "🍽️"
+      },
+      {
+       "id": "stuck",
+       "en": "stuck",
+       "ipa": "/stʌk/",
+       "pos": "adj.",
+       "vi": "mắc kẹt",
+       "example": "We were stuck in traffic for an hour.",
+       "exampleVi": "Chúng tôi bị kẹt xe một tiếng.",
+       "emoji": "🚗"
+      },
+      {
+       "id": "undressed",
+       "en": "undressed",
+       "ipa": "/ʌnˈdrest/",
+       "pos": "adj.",
+       "vi": "không mặc quần áo",
+       "example": "The baby is undressed and ready for a bath.",
+       "exampleVi": "Em bé đã cởi đồ, sẵn sàng tắm.",
+       "emoji": "🛁"
+      },
+      {
+       "id": "upright",
+       "en": "upright",
+       "ipa": "/ˈʌp.raɪt/",
+       "pos": "adj., adv.",
+       "vi": "thẳng đứng",
+       "example": "Please sit upright.",
+       "exampleVi": "Vui lòng ngồi thẳng.",
+       "emoji": "🧍"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-home-food",
+   "level": "B2",
+   "title": "Home & Food",
+   "titleVi": "Nhà cửa & đồ ăn",
+   "emoji": "🏠",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-home-food-1",
+     "title": "Around the house",
+     "titleVi": "Quanh nhà",
+     "words": [
+      {
+       "id": "cellar",
+       "en": "cellar",
+       "ipa": "/ˈsel.ɚ/",
+       "pos": "n.",
+       "vi": "hầm chứa",
+       "example": "We keep wine in the cellar.",
+       "exampleVi": "Chúng tôi cất rượu dưới hầm.",
+       "emoji": "🍷"
+      },
+      {
+       "id": "chimney",
+       "en": "chimney",
+       "ipa": "/ˈtʃɪm.ni/",
+       "pos": "n.",
+       "vi": "ống khói",
+       "example": "Smoke rose from the chimney.",
+       "exampleVi": "Khói bốc lên từ ống khói.",
+       "emoji": "🏠"
+      },
+      {
+       "id": "terrace",
+       "en": "terrace",
+       "ipa": "/ˈter.əs/",
+       "pos": "n.",
+       "vi": "sân hiên",
+       "example": "We had coffee on the terrace.",
+       "exampleVi": "Chúng tôi uống cà phê trên sân hiên.",
+       "emoji": "☕"
+      },
+      {
+       "id": "storey",
+       "en": "storey",
+       "ipa": "/ˈstɔːr.i/",
+       "pos": "n.",
+       "vi": "tầng nhà",
+       "example": "They live in a ten-storey building, a tall storey block.",
+       "exampleVi": "Họ sống trong một tòa nhà mười tầng.",
+       "emoji": "🏢"
+      },
+      {
+       "id": "hedge",
+       "en": "hedge",
+       "ipa": "/hedʒ/",
+       "pos": "n.",
+       "vi": "hàng rào cây",
+       "example": "He cut the hedge in the garden.",
+       "exampleVi": "Ông ấy cắt hàng rào cây trong vườn.",
+       "emoji": "🌳"
+      },
+      {
+       "id": "stool",
+       "en": "stool",
+       "ipa": "/stuːl/",
+       "pos": "n.",
+       "vi": "ghế đẩu",
+       "example": "She sat on a stool at the bar.",
+       "exampleVi": "Cô ấy ngồi ghế đẩu ở quầy.",
+       "emoji": "🪑"
+      },
+      {
+       "id": "tray",
+       "en": "tray",
+       "ipa": "/treɪ/",
+       "pos": "n.",
+       "vi": "cái khay",
+       "example": "He brought the tea on a tray.",
+       "exampleVi": "Anh ấy bưng trà trên khay.",
+       "emoji": "🍵"
+      },
+      {
+       "id": "lid",
+       "en": "lid",
+       "ipa": "/lɪd/",
+       "pos": "n.",
+       "vi": "cái nắp",
+       "example": "Put the lid on the pot.",
+       "exampleVi": "Đậy nắp nồi lại.",
+       "emoji": "🫕"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-home-food-2",
+     "title": "Useful things",
+     "titleVi": "Đồ dùng hữu ích",
+     "words": [
+      {
+       "id": "torch",
+       "en": "torch",
+       "ipa": "/tɔːrtʃ/",
+       "pos": "n.",
+       "vi": "đèn pin",
+       "example": "Take a torch – it's dark outside.",
+       "exampleVi": "Mang đèn pin – ngoài trời tối.",
+       "emoji": "🔦"
+      },
+      {
+       "id": "bulb",
+       "en": "bulb",
+       "ipa": "/bʌlb/",
+       "pos": "n.",
+       "vi": "bóng đèn; củ",
+       "example": "Change the light bulb in the kitchen.",
+       "exampleVi": "Thay bóng đèn trong bếp.",
+       "emoji": "💡"
+      },
+      {
+       "id": "razor",
+       "en": "razor",
+       "ipa": "/ˈreɪ.zɚ/",
+       "pos": "n.",
+       "vi": "dao cạo",
+       "example": "He bought a new razor.",
+       "exampleVi": "Anh ấy mua dao cạo mới.",
+       "emoji": "🪒"
+      },
+      {
+       "id": "thermometer",
+       "en": "thermometer",
+       "ipa": "/θɚˈmɑː.mə.t̬ɚ/",
+       "pos": "n.",
+       "vi": "nhiệt kế",
+       "example": "The nurse checked his temperature with a thermometer.",
+       "exampleVi": "Y tá đo nhiệt độ cho anh bằng nhiệt kế.",
+       "emoji": "🌡️"
+      },
+      {
+       "id": "trolley",
+       "en": "trolley",
+       "ipa": "/ˈtrɑː.li/",
+       "pos": "n.",
+       "vi": "xe đẩy",
+       "example": "Put your bags on a trolley.",
+       "exampleVi": "Đặt túi lên xe đẩy.",
+       "emoji": "🛒"
+      },
+      {
+       "id": "cardboard",
+       "en": "cardboard",
+       "ipa": "/ˈkɑːrd.bɔːrd/",
+       "pos": "n.",
+       "vi": "bìa các-tông",
+       "example": "The toys came in a cardboard box.",
+       "exampleVi": "Đồ chơi đựng trong hộp các-tông.",
+       "emoji": "📦"
+      },
+      {
+       "id": "zip",
+       "en": "zip",
+       "ipa": "/zɪp/",
+       "pos": "n.",
+       "vi": "khóa kéo",
+       "example": "The zip on my bag is broken.",
+       "exampleVi": "Khóa kéo túi tôi bị hỏng.",
+       "emoji": "🤐"
+      },
+      {
+       "id": "laundry",
+       "en": "laundry",
+       "ipa": "/ˈlɑːn.dri/",
+       "pos": "n.",
+       "vi": "quần áo cần giặt; việc giặt",
+       "example": "I do the laundry on Saturdays.",
+       "exampleVi": "Tôi giặt đồ vào thứ Bảy.",
+       "emoji": "🧺"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-home-food-3",
+     "title": "Clothes",
+     "titleVi": "Quần áo",
+     "words": [
+      {
+       "id": "cardigan",
+       "en": "cardigan",
+       "ipa": "/ˈkɑːr.dɪ.ɡən/",
+       "pos": "n.",
+       "vi": "áo len cài khuy",
+       "example": "She put on a warm cardigan.",
+       "exampleVi": "Cô ấy khoác chiếc áo len cài khuy ấm áp.",
+       "emoji": "🧥"
+      },
+      {
+       "id": "denim",
+       "en": "denim",
+       "ipa": "/ˈden.ɪm/",
+       "pos": "n.",
+       "vi": "vải bò",
+       "example": "He wore a denim jacket.",
+       "exampleVi": "Anh ấy mặc áo khoác bò.",
+       "emoji": "👖"
+      },
+      {
+       "id": "pyjamas",
+       "en": "pyjamas",
+       "ipa": "/pəˈdʒɑː.məz/",
+       "pos": "n.",
+       "vi": "bộ đồ ngủ",
+       "example": "The children are in their pyjamas.",
+       "exampleVi": "Bọn trẻ đã mặc đồ ngủ.",
+       "emoji": "🛌"
+      },
+      {
+       "id": "hood",
+       "en": "hood",
+       "ipa": "/hʊd/",
+       "pos": "n.",
+       "vi": "mũ trùm đầu",
+       "example": "Put your hood up – it's raining.",
+       "exampleVi": "Trùm mũ lên – trời đang mưa.",
+       "emoji": "🧥"
+      },
+      {
+       "id": "jewel",
+       "en": "jewel",
+       "ipa": "/ˈdʒuː.əl/",
+       "pos": "n.",
+       "vi": "đá quý, châu báu",
+       "example": "The crown is covered in jewels.",
+       "exampleVi": "Vương miện gắn đầy châu báu.",
+       "emoji": "💎"
+      },
+      {
+       "id": "navy",
+       "en": "navy",
+       "ipa": "/ˈneɪ.vi/",
+       "pos": "n., adj.",
+       "vi": "hải quân; màu xanh nước biển đậm",
+       "example": "He wore a navy suit.",
+       "exampleVi": "Anh ấy mặc bộ vest màu xanh đậm.",
+       "emoji": "⚓"
+      },
+      {
+       "id": "unfashionable",
+       "en": "unfashionable",
+       "ipa": "/ʌnˈfæʃ.ən.ə.bəl/",
+       "pos": "adj.",
+       "vi": "lỗi mốt",
+       "example": "Those shoes are unfashionable now.",
+       "exampleVi": "Đôi giày đó giờ lỗi mốt rồi.",
+       "emoji": "👞"
+      },
+      {
+       "id": "unattractive",
+       "en": "unattractive",
+       "ipa": "/ˌʌn.əˈtræk.tɪv/",
+       "pos": "adj.",
+       "vi": "không hấp dẫn",
+       "example": "The building is grey and unattractive.",
+       "exampleVi": "Tòa nhà xám xịt và kém hấp dẫn.",
+       "emoji": "🏚️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-home-food-4",
+     "title": "Food",
+     "titleVi": "Đồ ăn",
+     "words": [
+      {
+       "id": "aubergine",
+       "en": "aubergine",
+       "ipa": "/ˈoʊ.bɚ.ʒiːn/",
+       "pos": "n.",
+       "vi": "cà tím",
+       "example": "We grilled aubergine with garlic.",
+       "exampleVi": "Chúng tôi nướng cà tím với tỏi.",
+       "emoji": "🍆"
+      },
+      {
+       "id": "leek",
+       "en": "leek",
+       "ipa": "/liːk/",
+       "pos": "n.",
+       "vi": "tỏi tây",
+       "example": "Leek soup is warm and healthy.",
+       "exampleVi": "Súp tỏi tây ấm và bổ.",
+       "emoji": "🥬"
+      },
+      {
+       "id": "berry",
+       "en": "berry",
+       "ipa": "/ˈber.i/",
+       "pos": "n.",
+       "vi": "quả mọng",
+       "example": "We picked berries in the forest.",
+       "exampleVi": "Chúng tôi hái quả mọng trong rừng.",
+       "emoji": "🫐"
+      },
+      {
+       "id": "cherry",
+       "en": "cherry",
+       "ipa": "/ˈtʃer.i/",
+       "pos": "n.",
+       "vi": "quả anh đào",
+       "example": "A cherry sat on top of the cake.",
+       "exampleVi": "Một quả anh đào nằm trên đỉnh bánh.",
+       "emoji": "🍒"
+      },
+      {
+       "id": "prawn",
+       "en": "prawn",
+       "ipa": "/prɑːn/",
+       "pos": "n.",
+       "vi": "con tôm",
+       "example": "We ordered grilled prawns.",
+       "exampleVi": "Chúng tôi gọi tôm nướng.",
+       "emoji": "🦐"
+      },
+      {
+       "id": "pancake",
+       "en": "pancake",
+       "ipa": "/ˈpæn.keɪk/",
+       "pos": "n.",
+       "vi": "bánh kếp",
+       "example": "We had pancakes with honey.",
+       "exampleVi": "Chúng tôi ăn bánh kếp với mật ong.",
+       "emoji": "🥞"
+      },
+      {
+       "id": "bun",
+       "en": "bun",
+       "ipa": "/bʌn/",
+       "pos": "n.",
+       "vi": "bánh mì tròn nhỏ",
+       "example": "She bought a sweet bun.",
+       "exampleVi": "Cô ấy mua một chiếc bánh mì ngọt.",
+       "emoji": "🥯"
+      },
+      {
+       "id": "loaf",
+       "en": "loaf",
+       "ipa": "/loʊf/",
+       "pos": "n.",
+       "vi": "ổ bánh mì",
+       "example": "Can you buy a loaf of bread?",
+       "exampleVi": "Bạn mua giúp một ổ bánh mì nhé?",
+       "emoji": "🍞"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-home-food-5",
+     "title": "In the kitchen",
+     "titleVi": "Trong bếp",
+     "words": [
+      {
+       "id": "pudding",
+       "en": "pudding",
+       "ipa": "/ˈpʊd.ɪŋ/",
+       "pos": "n.",
+       "vi": "món tráng miệng; bánh pudding",
+       "example": "What's for pudding?",
+       "exampleVi": "Tráng miệng có món gì?",
+       "emoji": "🍮"
+      },
+      {
+       "id": "mint",
+       "en": "mint",
+       "ipa": "/mɪnt/",
+       "pos": "n.",
+       "vi": "bạc hà",
+       "example": "Add fresh mint to the tea.",
+       "exampleVi": "Thêm bạc hà tươi vào trà.",
+       "emoji": "🌿"
+      },
+      {
+       "id": "vinegar",
+       "en": "vinegar",
+       "ipa": "/ˈvɪn.ə.ɡɚ/",
+       "pos": "n.",
+       "vi": "giấm",
+       "example": "Mix oil and vinegar for the salad.",
+       "exampleVi": "Trộn dầu và giấm cho salad.",
+       "emoji": "🫙"
+      },
+      {
+       "id": "whisky",
+       "en": "whisky",
+       "ipa": "/ˈwɪs.ki/",
+       "pos": "n.",
+       "vi": "rượu whisky",
+       "example": "Scotland is famous for whisky.",
+       "exampleVi": "Scotland nổi tiếng về rượu whisky.",
+       "emoji": "🥃"
+      },
+      {
+       "id": "pint",
+       "en": "pint",
+       "ipa": "/paɪnt/",
+       "pos": "n.",
+       "vi": "panh (khoảng nửa lít)",
+       "example": "He ordered a pint of milk.",
+       "exampleVi": "Anh ấy gọi một panh sữa.",
+       "emoji": "🥛"
+      },
+      {
+       "id": "teaspoon",
+       "en": "teaspoon",
+       "ipa": "/ˈtiː.spuːn/",
+       "pos": "n.",
+       "vi": "thìa cà phê",
+       "example": "Add a teaspoon of sugar.",
+       "exampleVi": "Thêm một thìa cà phê đường.",
+       "emoji": "🥄"
+      },
+      {
+       "id": "canned",
+       "en": "canned",
+       "ipa": "/kænd/",
+       "pos": "adj.",
+       "vi": "đóng hộp",
+       "example": "We bought canned tomatoes.",
+       "exampleVi": "Chúng tôi mua cà chua đóng hộp.",
+       "emoji": "🥫"
+      },
+      {
+       "id": "boiling",
+       "en": "boiling",
+       "ipa": "/ˈbɔɪ.lɪŋ/",
+       "pos": "adj.",
+       "vi": "sôi; nóng như thiêu",
+       "example": "Pour boiling water over the tea.",
+       "exampleVi": "Rót nước sôi vào trà.",
+       "emoji": "♨️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-home-food-6",
+     "title": "Taste and freshness",
+     "titleVi": "Vị và độ tươi",
+     "words": [
+      {
+       "id": "salty",
+       "en": "salty",
+       "ipa": "/ˈsɑːl.t̬i/",
+       "pos": "adj.",
+       "vi": "mặn",
+       "example": "The soup is too salty.",
+       "exampleVi": "Món súp mặn quá.",
+       "emoji": "🧂"
+      },
+      {
+       "id": "ripe",
+       "en": "ripe",
+       "ipa": "/raɪp/",
+       "pos": "adj.",
+       "vi": "chín",
+       "example": "The bananas are ripe now.",
+       "exampleVi": "Chuối đã chín rồi.",
+       "emoji": "🍌"
+      },
+      {
+       "id": "rotten",
+       "en": "rotten",
+       "ipa": "/ˈrɑː.tən/",
+       "pos": "adj.",
+       "vi": "thối, hỏng",
+       "example": "Throw away the rotten apples.",
+       "exampleVi": "Vứt những quả táo thối đi.",
+       "emoji": "🍎"
+      },
+      {
+       "id": "sparkling",
+       "en": "sparkling",
+       "ipa": "/ˈspɑːr.klɪŋ/",
+       "pos": "adj.",
+       "vi": "có ga; lấp lánh",
+       "example": "Would you like still or sparkling water?",
+       "exampleVi": "Bạn muốn nước lọc hay nước có ga?",
+       "emoji": "💧"
+      },
+      {
+       "id": "bakery",
+       "en": "bakery",
+       "ipa": "/ˈbeɪ.kɚ.i/",
+       "pos": "n.",
+       "vi": "tiệm bánh",
+       "example": "The bakery opens at six.",
+       "exampleVi": "Tiệm bánh mở cửa lúc sáu giờ.",
+       "emoji": "🥐"
+      },
+      {
+       "id": "catering",
+       "en": "catering",
+       "ipa": "/ˈkeɪ.t̬ɚ.ɪŋ/",
+       "pos": "n.",
+       "vi": "dịch vụ ăn uống",
+       "example": "Who is doing the catering for the wedding?",
+       "exampleVi": "Ai lo phần ăn uống cho đám cưới?",
+       "emoji": "🍱"
+      },
+      {
+       "id": "gum",
+       "en": "gum",
+       "ipa": "/ɡʌm/",
+       "pos": "n.",
+       "vi": "kẹo cao su; lợi (răng)",
+       "example": "Don't chew gum in class.",
+       "exampleVi": "Đừng nhai kẹo cao su trong lớp.",
+       "emoji": "🫧"
+      },
+      {
+       "id": "scent",
+       "en": "scent",
+       "ipa": "/sent/",
+       "pos": "n.",
+       "vi": "mùi hương",
+       "example": "The scent of flowers filled the air.",
+       "exampleVi": "Mùi hoa tràn ngập không khí.",
+       "emoji": "🌺"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-nature",
+   "level": "B2",
+   "title": "Nature & Weather",
+   "titleVi": "Thiên nhiên & thời tiết",
+   "emoji": "🦅",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-nature-1",
+     "title": "Wild animals",
+     "titleVi": "Động vật hoang dã",
+     "words": [
+      {
+       "id": "leopard",
+       "en": "leopard",
+       "ipa": "/ˈlep.ɚd/",
+       "pos": "n.",
+       "vi": "con báo",
+       "example": "A leopard can climb trees.",
+       "exampleVi": "Báo có thể leo cây.",
+       "emoji": "🐆"
+      },
+      {
+       "id": "wolf",
+       "en": "wolf",
+       "ipa": "/wʊlf/",
+       "pos": "n.",
+       "vi": "chó sói",
+       "example": "Wolves live in groups.",
+       "exampleVi": "Chó sói sống theo bầy.",
+       "emoji": "🐺"
+      },
+      {
+       "id": "fox",
+       "en": "fox",
+       "ipa": "/fɑːks/",
+       "pos": "n.",
+       "vi": "con cáo",
+       "example": "A fox came into our garden.",
+       "exampleVi": "Một con cáo vào vườn nhà chúng tôi.",
+       "emoji": "🦊"
+      },
+      {
+       "id": "deer",
+       "en": "deer",
+       "ipa": "/dɪr/",
+       "pos": "n.",
+       "vi": "con hươu",
+       "example": "We saw deer in the forest.",
+       "exampleVi": "Chúng tôi thấy hươu trong rừng.",
+       "emoji": "🦌"
+      },
+      {
+       "id": "zebra",
+       "en": "zebra",
+       "ipa": "/ˈziː.brə/",
+       "pos": "n.",
+       "vi": "ngựa vằn",
+       "example": "Zebras have black and white stripes.",
+       "exampleVi": "Ngựa vằn có sọc đen trắng.",
+       "emoji": "🦓"
+      },
+      {
+       "id": "crocodile",
+       "en": "crocodile",
+       "ipa": "/ˈkrɑː.kə.daɪl/",
+       "pos": "n.",
+       "vi": "cá sấu",
+       "example": "A crocodile was lying in the river.",
+       "exampleVi": "Một con cá sấu nằm dưới sông.",
+       "emoji": "🐊"
+      },
+      {
+       "id": "eagle",
+       "en": "eagle",
+       "ipa": "/ˈiː.ɡəl/",
+       "pos": "n.",
+       "vi": "đại bàng",
+       "example": "The eagle flew high above us.",
+       "exampleVi": "Con đại bàng bay cao phía trên.",
+       "emoji": "🦅"
+      },
+      {
+       "id": "owl",
+       "en": "owl",
+       "ipa": "/aʊl/",
+       "pos": "n.",
+       "vi": "con cú",
+       "example": "Owls hunt at night.",
+       "exampleVi": "Cú săn mồi vào ban đêm.",
+       "emoji": "🦉"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-nature-2",
+     "title": "Small creatures",
+     "titleVi": "Sinh vật nhỏ",
+     "words": [
+      {
+       "id": "crab",
+       "en": "crab",
+       "ipa": "/kræb/",
+       "pos": "n.",
+       "vi": "con cua",
+       "example": "We ate crab at the seaside.",
+       "exampleVi": "Chúng tôi ăn cua ở bờ biển.",
+       "emoji": "🦀"
+      },
+      {
+       "id": "swan",
+       "en": "swan",
+       "ipa": "/swɑːn/",
+       "pos": "n.",
+       "vi": "thiên nga",
+       "example": "Two swans swam on the lake.",
+       "exampleVi": "Hai con thiên nga bơi trên hồ.",
+       "emoji": "🦢"
+      },
+      {
+       "id": "wasp",
+       "en": "wasp",
+       "ipa": "/wɑːsp/",
+       "pos": "n.",
+       "vi": "ong bắp cày",
+       "example": "A wasp stung me on the arm.",
+       "exampleVi": "Một con ong bắp cày đốt vào tay tôi.",
+       "emoji": "🐝"
+      },
+      {
+       "id": "endangered",
+       "en": "endangered",
+       "ipa": "/ɪnˈdeɪn.dʒɚd/",
+       "pos": "adj.",
+       "vi": "có nguy cơ tuyệt chủng",
+       "example": "Tigers are an endangered species.",
+       "exampleVi": "Hổ là loài có nguy cơ tuyệt chủng.",
+       "emoji": "🐅"
+      },
+      {
+       "id": "oak",
+       "en": "oak",
+       "ipa": "/oʊk/",
+       "pos": "n.",
+       "vi": "cây sồi",
+       "example": "An old oak tree stands in the park.",
+       "exampleVi": "Một cây sồi già đứng trong công viên.",
+       "emoji": "🌳"
+      },
+      {
+       "id": "pine",
+       "en": "pine",
+       "ipa": "/paɪn/",
+       "pos": "n.",
+       "vi": "cây thông",
+       "example": "The hills are covered in pine trees.",
+       "exampleVi": "Đồi phủ đầy cây thông.",
+       "emoji": "🌲"
+      },
+      {
+       "id": "rainbow",
+       "en": "rainbow",
+       "ipa": "/ˈreɪn.boʊ/",
+       "pos": "n.",
+       "vi": "cầu vồng",
+       "example": "A rainbow appeared after the rain.",
+       "exampleVi": "Cầu vồng xuất hiện sau cơn mưa.",
+       "emoji": "🌈"
+      },
+      {
+       "id": "volcano",
+       "en": "volcano",
+       "ipa": "/vɑːlˈkeɪ.noʊ/",
+       "pos": "n.",
+       "vi": "núi lửa",
+       "example": "The volcano erupted last year.",
+       "exampleVi": "Núi lửa phun trào năm ngoái.",
+       "emoji": "🌋"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-nature-3",
+     "title": "Weather",
+     "titleVi": "Thời tiết",
+     "words": [
+      {
+       "id": "tornado",
+       "en": "tornado",
+       "ipa": "/tɔːrˈneɪ.doʊ/",
+       "pos": "n.",
+       "vi": "lốc xoáy",
+       "example": "A tornado destroyed several houses.",
+       "exampleVi": "Một cơn lốc xoáy phá hủy vài ngôi nhà.",
+       "emoji": "🌪️"
+      },
+      {
+       "id": "stormy",
+       "en": "stormy",
+       "ipa": "/ˈstɔːr.mi/",
+       "pos": "adj.",
+       "vi": "có bão",
+       "example": "It was a dark and stormy night.",
+       "exampleVi": "Đó là một đêm tối trời giông bão.",
+       "emoji": "⛈️"
+      },
+      {
+       "id": "frost",
+       "en": "frost",
+       "ipa": "/frɑːst/",
+       "pos": "n.",
+       "vi": "sương giá",
+       "example": "There was frost on the car this morning.",
+       "exampleVi": "Sáng nay có sương giá trên xe.",
+       "emoji": "❄️"
+      },
+      {
+       "id": "mist",
+       "en": "mist",
+       "ipa": "/mɪst/",
+       "pos": "n.",
+       "vi": "sương mù nhẹ",
+       "example": "Mist covered the valley.",
+       "exampleVi": "Sương phủ kín thung lũng.",
+       "emoji": "🌫️"
+      },
+      {
+       "id": "misty",
+       "en": "misty",
+       "ipa": "/ˈmɪs.ti/",
+       "pos": "adj.",
+       "vi": "có sương",
+       "example": "It was a misty morning.",
+       "exampleVi": "Đó là một buổi sáng có sương.",
+       "emoji": "🌁"
+      },
+      {
+       "id": "muddy",
+       "en": "muddy",
+       "ipa": "/ˈmʌd.i/",
+       "pos": "adj.",
+       "vi": "lầy lội",
+       "example": "Take off your muddy boots.",
+       "exampleVi": "Cởi đôi ủng dính bùn ra.",
+       "emoji": "🥾"
+      },
+      {
+       "id": "sunlight",
+       "en": "sunlight",
+       "ipa": "/ˈsʌn.laɪt/",
+       "pos": "n.",
+       "vi": "ánh nắng mặt trời",
+       "example": "Plants need sunlight to grow.",
+       "exampleVi": "Cây cần ánh nắng để lớn.",
+       "emoji": "☀️"
+      },
+      {
+       "id": "moonlight",
+       "en": "moonlight",
+       "ipa": "/ˈmuːn.laɪt/",
+       "pos": "n.",
+       "vi": "ánh trăng",
+       "example": "We walked on the beach in the moonlight.",
+       "exampleVi": "Chúng tôi đi dạo trên bãi biển dưới ánh trăng.",
+       "emoji": "🌙"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-nature-4",
+     "title": "Day and night",
+     "titleVi": "Ngày và đêm",
+     "words": [
+      {
+       "id": "daylight",
+       "en": "daylight",
+       "ipa": "/ˈdeɪ.laɪt/",
+       "pos": "n.",
+       "vi": "ánh sáng ban ngày",
+       "example": "Let's leave while there is still daylight.",
+       "exampleVi": "Đi thôi khi trời còn sáng.",
+       "emoji": "🌤️"
+      },
+      {
+       "id": "daytime",
+       "en": "daytime",
+       "ipa": "/ˈdeɪ.taɪm/",
+       "pos": "n.",
+       "vi": "ban ngày",
+       "example": "The shop is open in the daytime.",
+       "exampleVi": "Cửa hàng mở vào ban ngày.",
+       "emoji": "🏙️"
+      },
+      {
+       "id": "atom",
+       "en": "atom",
+       "ipa": "/ˈæt̬.əm/",
+       "pos": "n.",
+       "vi": "nguyên tử",
+       "example": "Everything is made of atoms.",
+       "exampleVi": "Mọi vật đều được tạo nên từ nguyên tử.",
+       "emoji": "⚛️"
+      },
+      {
+       "id": "atomic",
+       "en": "atomic",
+       "ipa": "/əˈtɑː.mɪk/",
+       "pos": "adj.",
+       "vi": "thuộc nguyên tử",
+       "example": "The country has atomic energy.",
+       "exampleVi": "Nước đó có năng lượng nguyên tử.",
+       "emoji": "☢️"
+      },
+      {
+       "id": "genetics",
+       "en": "genetics",
+       "ipa": "/dʒəˈnet̬.ɪks/",
+       "pos": "n.",
+       "vi": "di truyền học",
+       "example": "She studies genetics at university.",
+       "exampleVi": "Cô ấy học di truyền học ở đại học.",
+       "emoji": "🧬"
+      },
+      {
+       "id": "telescope",
+       "en": "telescope",
+       "ipa": "/ˈtel.ə.skoʊp/",
+       "pos": "n.",
+       "vi": "kính thiên văn",
+       "example": "We looked at the moon through a telescope.",
+       "exampleVi": "Chúng tôi ngắm trăng qua kính thiên văn.",
+       "emoji": "🔭"
+      },
+      {
+       "id": "centigrade",
+       "en": "centigrade",
+       "ipa": "/ˈsen.t̬ə.ɡreɪd/",
+       "pos": "n., adj.",
+       "vi": "độ C",
+       "example": "Water boils at 100 degrees centigrade.",
+       "exampleVi": "Nước sôi ở 100 độ C.",
+       "emoji": "🌡️"
+      },
+      {
+       "id": "pollute",
+       "en": "pollute",
+       "ipa": "/pəˈluːt/",
+       "pos": "v.",
+       "vi": "làm ô nhiễm",
+       "example": "Factories pollute the river.",
+       "exampleVi": "Nhà máy làm ô nhiễm dòng sông.",
+       "emoji": "🏭"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-places",
+   "level": "B2",
+   "title": "Places, Travel & Media",
+   "titleVi": "Nơi chốn, du lịch & truyền thông",
+   "emoji": "🧳",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-places-1",
+     "title": "Travelling",
+     "titleVi": "Đi lại",
+     "words": [
+      {
+       "id": "crossroads",
+       "en": "crossroads",
+       "ipa": "/ˈkrɑːs.roʊdz/",
+       "pos": "n.",
+       "vi": "ngã tư",
+       "example": "Turn right at the crossroads.",
+       "exampleVi": "Rẽ phải ở ngã tư.",
+       "emoji": "✖️"
+      },
+      {
+       "id": "escalator",
+       "en": "escalator",
+       "ipa": "/ˈes.kə.leɪ.t̬ɚ/",
+       "pos": "n.",
+       "vi": "thang cuốn",
+       "example": "Take the escalator to the second floor.",
+       "exampleVi": "Đi thang cuốn lên tầng hai.",
+       "emoji": "🛗"
+      },
+      {
+       "id": "subway",
+       "en": "subway",
+       "ipa": "/ˈsʌb.weɪ/",
+       "pos": "n.",
+       "vi": "đường hầm đi bộ; tàu điện ngầm (Mỹ)",
+       "example": "Use the subway to cross the road.",
+       "exampleVi": "Dùng hầm đi bộ để sang đường.",
+       "emoji": "🚇"
+      },
+      {
+       "id": "outskirts",
+       "en": "outskirts",
+       "ipa": "/ˈaʊt.skɝːts/",
+       "pos": "n.",
+       "vi": "vùng ngoại ô",
+       "example": "They live on the outskirts of the city.",
+       "exampleVi": "Họ sống ở ngoại ô thành phố.",
+       "emoji": "🏘️"
+      },
+      {
+       "id": "surroundings",
+       "en": "surroundings",
+       "ipa": "/səˈraʊn.dɪŋz/",
+       "pos": "n.",
+       "vi": "môi trường xung quanh",
+       "example": "The hotel has beautiful surroundings.",
+       "exampleVi": "Khách sạn có cảnh quan xung quanh rất đẹp.",
+       "emoji": "🌳"
+      },
+      {
+       "id": "stopover",
+       "en": "stopover",
+       "ipa": "/ˈstɑːpˌoʊ.vɚ/",
+       "pos": "n.",
+       "vi": "chặng dừng",
+       "example": "We had a stopover in Singapore.",
+       "exampleVi": "Chúng tôi quá cảnh ở Singapore.",
+       "emoji": "🛬"
+      },
+      {
+       "id": "overtake",
+       "en": "overtake",
+       "ipa": "/ˌoʊ.vɚˈteɪk/",
+       "pos": "v.",
+       "vi": "vượt (xe)",
+       "example": "Don't overtake on a bend.",
+       "exampleVi": "Đừng vượt xe ở khúc cua.",
+       "emoji": "🚙"
+      },
+      {
+       "id": "long-distance",
+       "en": "long-distance",
+       "ipa": "/ˌlɑːŋˈdɪs.təns/",
+       "pos": "adj.",
+       "vi": "đường dài",
+       "example": "She is a long-distance runner.",
+       "exampleVi": "Cô ấy là vận động viên chạy đường dài.",
+       "emoji": "🏃‍♀️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-places-2",
+     "title": "Adventure",
+     "titleVi": "Phiêu lưu",
+     "words": [
+      {
+       "id": "yacht",
+       "en": "yacht",
+       "ipa": "/jɑːt/",
+       "pos": "n.",
+       "vi": "du thuyền",
+       "example": "They sailed around the island in a yacht.",
+       "exampleVi": "Họ đi du thuyền quanh đảo.",
+       "emoji": "🛥️"
+      },
+      {
+       "id": "voyage",
+       "en": "voyage",
+       "ipa": "/ˈvɔɪ.ɪdʒ/",
+       "pos": "n.",
+       "vi": "chuyến đi biển dài",
+       "example": "The voyage took three months.",
+       "exampleVi": "Chuyến hải trình kéo dài ba tháng.",
+       "emoji": "🚢"
+      },
+      {
+       "id": "parachute",
+       "en": "parachute",
+       "ipa": "/ˈper.ə.ʃuːt/",
+       "pos": "n.",
+       "vi": "dù",
+       "example": "He jumped from the plane with a parachute.",
+       "exampleVi": "Anh ấy nhảy khỏi máy bay bằng dù.",
+       "emoji": "🪂"
+      },
+      {
+       "id": "trekking",
+       "en": "trekking",
+       "ipa": "/ˈtrek.ɪŋ/",
+       "pos": "n.",
+       "vi": "đi bộ đường dài",
+       "example": "We went trekking in the mountains.",
+       "exampleVi": "Chúng tôi đi bộ đường dài trên núi.",
+       "emoji": "🥾"
+      },
+      {
+       "id": "carnival",
+       "en": "carnival",
+       "ipa": "/ˈkɑːr.nə.vəl/",
+       "pos": "n.",
+       "vi": "lễ hội đường phố",
+       "example": "The carnival had music and dancing.",
+       "exampleVi": "Lễ hội có âm nhạc và nhảy múa.",
+       "emoji": "🎭"
+      },
+      {
+       "id": "tomb",
+       "en": "tomb",
+       "ipa": "/tuːm/",
+       "pos": "n.",
+       "vi": "lăng mộ",
+       "example": "We visited the tomb of the king.",
+       "exampleVi": "Chúng tôi thăm lăng mộ nhà vua.",
+       "emoji": "🪦"
+      },
+      {
+       "id": "trunk",
+       "en": "trunk",
+       "ipa": "/trʌŋk/",
+       "pos": "n.",
+       "vi": "thân cây; vòi voi; rương",
+       "example": "The elephant lifted the log with its trunk.",
+       "exampleVi": "Con voi nhấc khúc gỗ bằng vòi.",
+       "emoji": "🐘"
+      },
+      {
+       "id": "pedal",
+       "en": "pedal",
+       "ipa": "/ˈped.əl/",
+       "pos": "n., v.",
+       "vi": "bàn đạp; đạp",
+       "example": "Push the pedals harder to go faster.",
+       "exampleVi": "Đạp mạnh hơn để đi nhanh hơn.",
+       "emoji": "🚲"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-places-3",
+     "title": "Cars and roads",
+     "titleVi": "Xe và đường",
+     "words": [
+      {
+       "id": "bumper",
+       "en": "bumper",
+       "ipa": "/ˈbʌm.pɚ/",
+       "pos": "n.",
+       "vi": "cản xe",
+       "example": "The car's bumper was damaged.",
+       "exampleVi": "Cản xe bị hỏng.",
+       "emoji": "🚘"
+      },
+      {
+       "id": "bump",
+       "en": "bump",
+       "ipa": "/bʌmp/",
+       "pos": "n., v.",
+       "vi": "cú va; va vào",
+       "example": "I bumped my head on the door.",
+       "exampleVi": "Tôi va đầu vào cửa.",
+       "emoji": "💥"
+      },
+      {
+       "id": "non-smoking",
+       "en": "non-smoking",
+       "ipa": "/ˌnɑːnˈsmoʊ.kɪŋ/",
+       "pos": "adj.",
+       "vi": "không hút thuốc",
+       "example": "Is this a non-smoking room?",
+       "exampleVi": "Đây là phòng không hút thuốc phải không?",
+       "emoji": "🚭"
+      },
+      {
+       "id": "x-ray",
+       "en": "x-ray",
+       "ipa": "/ˈeks.reɪ/",
+       "pos": "n.",
+       "vi": "phim chụp X-quang",
+       "example": "The doctor looked at the x-ray of my arm.",
+       "exampleVi": "Bác sĩ xem phim X-quang tay tôi.",
+       "emoji": "🩻"
+      },
+      {
+       "id": "winding",
+       "en": "winding",
+       "ipa": "/ˈwaɪn.dɪŋ/",
+       "pos": "adj.",
+       "vi": "quanh co",
+       "example": "We drove along a winding road.",
+       "exampleVi": "Chúng tôi lái xe trên con đường quanh co.",
+       "emoji": "〰️"
+      },
+      {
+       "id": "vacant",
+       "en": "vacant",
+       "ipa": "/ˈveɪ.kənt/",
+       "pos": "adj.",
+       "vi": "trống",
+       "example": "Are there any vacant rooms?",
+       "exampleVi": "Còn phòng trống không?",
+       "emoji": "🈳"
+      },
+      {
+       "id": "picturesque",
+       "en": "picturesque",
+       "ipa": "/ˌpɪk.tʃɚˈesk/",
+       "pos": "adj.",
+       "vi": "đẹp như tranh",
+       "example": "We stayed in a picturesque village.",
+       "exampleVi": "Chúng tôi ở trong một ngôi làng đẹp như tranh.",
+       "emoji": "🏡"
+      },
+      {
+       "id": "breathtaking",
+       "en": "breathtaking",
+       "ipa": "/ˈbreθˌteɪ.kɪŋ/",
+       "pos": "adj.",
+       "vi": "đẹp ngoạn mục",
+       "example": "The view from the top was breathtaking.",
+       "exampleVi": "Quang cảnh từ trên đỉnh thật ngoạn mục.",
+       "emoji": "🏔️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-places-4",
+     "title": "Media",
+     "titleVi": "Truyền thông",
+     "words": [
+      {
+       "id": "tabloid",
+       "en": "tabloid",
+       "ipa": "/ˈtæb.lɔɪd/",
+       "pos": "n.",
+       "vi": "báo lá cải",
+       "example": "The story was on the front of every tabloid.",
+       "exampleVi": "Câu chuyện xuất hiện trên trang nhất mọi tờ báo lá cải.",
+       "emoji": "📰"
+      },
+      {
+       "id": "bestseller",
+       "en": "bestseller",
+       "ipa": "/ˌbestˈsel.ɚ/",
+       "pos": "n.",
+       "vi": "sách bán chạy",
+       "example": "Her first novel was a bestseller.",
+       "exampleVi": "Cuốn tiểu thuyết đầu tay của cô ấy là sách bán chạy.",
+       "emoji": "📚"
+      },
+      {
+       "id": "soundtrack",
+       "en": "soundtrack",
+       "ipa": "/ˈsaʊnd.træk/",
+       "pos": "n.",
+       "vi": "nhạc phim",
+       "example": "I love the soundtrack of this film.",
+       "exampleVi": "Tôi thích nhạc phim này.",
+       "emoji": "🎵"
+      },
+      {
+       "id": "lyrics",
+       "en": "lyrics",
+       "ipa": "/ˈlɪr.ɪks/",
+       "pos": "n.",
+       "vi": "lời bài hát",
+       "example": "She wrote the lyrics for the song.",
+       "exampleVi": "Cô ấy viết lời cho bài hát.",
+       "emoji": "🎤"
+      },
+      {
+       "id": "microphone",
+       "en": "microphone",
+       "ipa": "/ˈmaɪ.krə.foʊn/",
+       "pos": "n.",
+       "vi": "micrô",
+       "example": "Speak into the microphone.",
+       "exampleVi": "Nói vào micrô.",
+       "emoji": "🎙️"
+      },
+      {
+       "id": "telecommunications",
+       "en": "telecommunications",
+       "ipa": "/ˌtel.ə.kəˌmjuː.nəˈkeɪ.ʃənz/",
+       "pos": "n.",
+       "vi": "viễn thông",
+       "example": "He works in telecommunications.",
+       "exampleVi": "Anh ấy làm trong ngành viễn thông.",
+       "emoji": "📡"
+      },
+      {
+       "id": "hi-tech",
+       "en": "hi-tech",
+       "ipa": "/ˌhaɪˈtek/",
+       "pos": "adj.",
+       "vi": "công nghệ cao",
+       "example": "The office is full of hi-tech equipment.",
+       "exampleVi": "Văn phòng đầy thiết bị công nghệ cao.",
+       "emoji": "🤖"
+      },
+      {
+       "id": "high-tech",
+       "en": "high-tech",
+       "ipa": "/ˌhaɪˈtek/",
+       "pos": "adj.",
+       "vi": "công nghệ cao",
+       "example": "Japan has many high-tech companies.",
+       "exampleVi": "Nhật Bản có nhiều công ty công nghệ cao.",
+       "emoji": "💻"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-places-5",
+     "title": "Computers and office",
+     "titleVi": "Máy tính và văn phòng",
+     "words": [
+      {
+       "id": "cursor",
+       "en": "cursor",
+       "ipa": "/ˈkɝː.sɚ/",
+       "pos": "n.",
+       "vi": "con trỏ",
+       "example": "Move the cursor to the top of the page.",
+       "exampleVi": "Di con trỏ lên đầu trang.",
+       "emoji": "🖱️"
+      },
+      {
+       "id": "browse",
+       "en": "browse",
+       "ipa": "/braʊz/",
+       "pos": "v.",
+       "vi": "duyệt (web); xem qua",
+       "example": "I browsed the shops but bought nothing.",
+       "exampleVi": "Tôi dạo xem các cửa hàng nhưng không mua gì.",
+       "emoji": "🛍️"
+      },
+      {
+       "id": "spreadsheet",
+       "en": "spreadsheet",
+       "ipa": "/ˈspred.ʃiːt/",
+       "pos": "n.",
+       "vi": "bảng tính",
+       "example": "Put the numbers in a spreadsheet.",
+       "exampleVi": "Đưa số liệu vào bảng tính.",
+       "emoji": "📊"
+      },
+      {
+       "id": "graph",
+       "en": "graph",
+       "ipa": "/ɡræf/",
+       "pos": "n.",
+       "vi": "đồ thị",
+       "example": "The graph shows rising prices.",
+       "exampleVi": "Đồ thị cho thấy giá tăng.",
+       "emoji": "📈"
+      },
+      {
+       "id": "statistics",
+       "en": "statistics",
+       "ipa": "/stəˈtɪs.tɪks/",
+       "pos": "n.",
+       "vi": "số liệu thống kê",
+       "example": "The statistics show fewer accidents.",
+       "exampleVi": "Số liệu thống kê cho thấy ít tai nạn hơn.",
+       "emoji": "📉"
+      },
+      {
+       "id": "paperwork",
+       "en": "paperwork",
+       "ipa": "/ˈpeɪ.pɚ.wɝːk/",
+       "pos": "n.",
+       "vi": "giấy tờ, thủ tục",
+       "example": "I hate doing paperwork.",
+       "exampleVi": "Tôi ghét làm giấy tờ.",
+       "emoji": "🗂️"
+      },
+      {
+       "id": "leaflet",
+       "en": "leaflet",
+       "ipa": "/ˈliː.flət/",
+       "pos": "n.",
+       "vi": "tờ rơi",
+       "example": "They handed out leaflets in the street.",
+       "exampleVi": "Họ phát tờ rơi trên phố.",
+       "emoji": "📄"
+      },
+      {
+       "id": "handout",
+       "en": "handout",
+       "ipa": "/ˈhænd.aʊt/",
+       "pos": "n.",
+       "vi": "tài liệu phát tay",
+       "example": "Please read the handout before class.",
+       "exampleVi": "Vui lòng đọc tài liệu trước giờ học.",
+       "emoji": "📃"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-places-6",
+     "title": "Work and money",
+     "titleVi": "Công việc và tiền",
+     "words": [
+      {
+       "id": "booklet",
+       "en": "booklet",
+       "ipa": "/ˈbʊk.lət/",
+       "pos": "n.",
+       "vi": "cuốn sách nhỏ",
+       "example": "Read the information booklet.",
+       "exampleVi": "Đọc cuốn sách nhỏ thông tin.",
+       "emoji": "📘"
+      },
+      {
+       "id": "bookmark",
+       "en": "bookmark",
+       "ipa": "/ˈbʊk.mɑːrk/",
+       "pos": "n.",
+       "vi": "thẻ đánh dấu trang",
+       "example": "Use a bookmark to keep your page.",
+       "exampleVi": "Dùng thẻ đánh dấu để giữ trang.",
+       "emoji": "🔖"
+      },
+      {
+       "id": "overtime",
+       "en": "overtime",
+       "ipa": "/ˈoʊ.vɚ.taɪm/",
+       "pos": "n.",
+       "vi": "giờ làm thêm",
+       "example": "He worked overtime to earn more money.",
+       "exampleVi": "Anh ấy làm thêm giờ để kiếm thêm tiền.",
+       "emoji": "⏰"
+      },
+      {
+       "id": "banking",
+       "en": "banking",
+       "ipa": "/ˈbæŋ.kɪŋ/",
+       "pos": "n.",
+       "vi": "ngành ngân hàng",
+       "example": "She wants a career in banking.",
+       "exampleVi": "Cô ấy muốn làm trong ngành ngân hàng.",
+       "emoji": "🏦"
+      },
+      {
+       "id": "debit",
+       "en": "debit",
+       "ipa": "/ˈdeb.ɪt/",
+       "pos": "n.",
+       "vi": "khoản ghi nợ",
+       "example": "I paid with a debit card.",
+       "exampleVi": "Tôi trả bằng thẻ ghi nợ.",
+       "emoji": "💳"
+      },
+      {
+       "id": "salon",
+       "en": "salon",
+       "ipa": "/səˈlɑːn/",
+       "pos": "n.",
+       "vi": "tiệm (làm tóc, làm đẹp)",
+       "example": "She went to the hair salon.",
+       "exampleVi": "Cô ấy đến tiệm làm tóc.",
+       "emoji": "💇‍♀️"
+      },
+      {
+       "id": "coaching",
+       "en": "coaching",
+       "ipa": "/ˈkoʊ.tʃɪŋ/",
+       "pos": "n.",
+       "vi": "việc huấn luyện",
+       "example": "The team needs better coaching.",
+       "exampleVi": "Đội cần được huấn luyện tốt hơn.",
+       "emoji": "🏅"
+      },
+      {
+       "id": "repay",
+       "en": "repay",
+       "ipa": "/rɪˈpeɪ/",
+       "pos": "v.",
+       "vi": "trả lại (tiền)",
+       "example": "I will repay the money next week.",
+       "exampleVi": "Tôi sẽ trả lại tiền vào tuần sau.",
+       "emoji": "💵"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-places-7",
+     "title": "Arts and hobbies",
+     "titleVi": "Nghệ thuật và sở thích",
+     "words": [
+      {
+       "id": "cello",
+       "en": "cello",
+       "ipa": "/ˈtʃel.oʊ/",
+       "pos": "n.",
+       "vi": "đàn cello",
+       "example": "She plays the cello in an orchestra.",
+       "exampleVi": "Cô ấy chơi cello trong dàn nhạc.",
+       "emoji": "🎻"
+      },
+      {
+       "id": "orchestral",
+       "en": "orchestral",
+       "ipa": "/ɔːrˈkes.trəl/",
+       "pos": "adj.",
+       "vi": "thuộc dàn nhạc",
+       "example": "I enjoy orchestral music.",
+       "exampleVi": "Tôi thích nhạc giao hưởng.",
+       "emoji": "🎼"
+      },
+      {
+       "id": "rehearsal",
+       "en": "rehearsal",
+       "ipa": "/rɪˈhɝː.səl/",
+       "pos": "n.",
+       "vi": "buổi tập dượt",
+       "example": "The play's last rehearsal is tonight.",
+       "exampleVi": "Buổi tập cuối cùng của vở kịch là tối nay.",
+       "emoji": "🎭"
+      },
+      {
+       "id": "pottery",
+       "en": "pottery",
+       "ipa": "/ˈpɑː.t̬ɚ.i/",
+       "pos": "n.",
+       "vi": "đồ gốm; nghề gốm",
+       "example": "Bat Trang is famous for pottery.",
+       "exampleVi": "Bát Tràng nổi tiếng về gốm.",
+       "emoji": "🏺"
+      },
+      {
+       "id": "gardening",
+       "en": "gardening",
+       "ipa": "/ˈɡɑːrd.nɪŋ/",
+       "pos": "n.",
+       "vi": "việc làm vườn",
+       "example": "My mother loves gardening.",
+       "exampleVi": "Mẹ tôi thích làm vườn.",
+       "emoji": "🪴"
+      },
+      {
+       "id": "recreation",
+       "en": "recreation",
+       "ipa": "/ˌrek.riˈeɪ.ʃən/",
+       "pos": "n.",
+       "vi": "sự giải trí",
+       "example": "The park is used for recreation.",
+       "exampleVi": "Công viên dùng để vui chơi giải trí.",
+       "emoji": "🎡"
+      },
+      {
+       "id": "semi-final",
+       "en": "semi-final",
+       "ipa": "/ˌsem.iˈfaɪ.nəl/",
+       "pos": "n.",
+       "vi": "trận bán kết",
+       "example": "Our team reached the semi-final.",
+       "exampleVi": "Đội chúng tôi vào đến bán kết.",
+       "emoji": "🏆"
+      },
+      {
+       "id": "athletic",
+       "en": "athletic",
+       "ipa": "/æθˈlet̬.ɪk/",
+       "pos": "adj.",
+       "vi": "khỏe mạnh, lực lưỡng; thuộc điền kinh",
+       "example": "He is tall and athletic.",
+       "exampleVi": "Anh ấy cao và khỏe mạnh.",
+       "emoji": "🏋️"
+      },
+      {
+       "id": "gymnastic",
+       "en": "gymnastic",
+       "ipa": "/dʒɪmˈnæs.tɪk/",
+       "pos": "adj.",
+       "vi": "thuộc thể dục dụng cụ",
+       "example": "She can do amazing gymnastic moves.",
+       "exampleVi": "Cô ấy làm được những động tác thể dục tuyệt vời.",
+       "emoji": "🤸‍♀️"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-language",
+   "level": "B2",
+   "title": "Language & Grammar Terms",
+   "titleVi": "Thuật ngữ ngôn ngữ",
+   "emoji": "✍️",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-language-1",
+     "title": "Punctuation",
+     "titleVi": "Dấu câu",
+     "words": [
+      {
+       "id": "apostrophe",
+       "en": "apostrophe",
+       "ipa": "/əˈpɑː.strə.fi/",
+       "pos": "n.",
+       "vi": "dấu nháy đơn",
+       "example": "\"Tom's\" has an apostrophe.",
+       "exampleVi": "\"Tom's\" có dấu nháy đơn.",
+       "emoji": "’"
+      },
+      {
+       "id": "colon",
+       "en": "colon",
+       "ipa": "/ˈkoʊ.lən/",
+       "pos": "n.",
+       "vi": "dấu hai chấm",
+       "example": "Use a colon before a list.",
+       "exampleVi": "Dùng dấu hai chấm trước một danh sách.",
+       "emoji": ":"
+      },
+      {
+       "id": "semicolon",
+       "en": "semicolon",
+       "ipa": "/ˈsem.iˌkoʊ.lən/",
+       "pos": "n.",
+       "vi": "dấu chấm phẩy",
+       "example": "A semicolon joins two sentences.",
+       "exampleVi": "Dấu chấm phẩy nối hai câu.",
+       "emoji": ";"
+      },
+      {
+       "id": "hyphen",
+       "en": "hyphen",
+       "ipa": "/ˈhaɪ.fən/",
+       "pos": "n.",
+       "vi": "dấu gạch nối",
+       "example": "\"Well-known\" has a hyphen.",
+       "exampleVi": "\"Well-known\" có dấu gạch nối.",
+       "emoji": "➖"
+      },
+      {
+       "id": "bracket",
+       "en": "bracket",
+       "ipa": "/ˈbræk.ɪt/",
+       "pos": "n.",
+       "vi": "dấu ngoặc",
+       "example": "Put the extra information in brackets.",
+       "exampleVi": "Đặt thông tin thêm trong ngoặc.",
+       "emoji": "( )"
+      },
+      {
+       "id": "alphabetical",
+       "en": "alphabetical",
+       "ipa": "/ˌæl.fəˈbet̬.ɪ.kəl/",
+       "pos": "adj.",
+       "vi": "theo thứ tự chữ cái",
+       "example": "The names are in alphabetical order.",
+       "exampleVi": "Các tên được xếp theo thứ tự chữ cái.",
+       "emoji": "🔠"
+      },
+      {
+       "id": "syllable",
+       "en": "syllable",
+       "ipa": "/ˈsɪl.ə.bəl/",
+       "pos": "n.",
+       "vi": "âm tiết",
+       "example": "\"Water\" has two syllables.",
+       "exampleVi": "\"Water\" có hai âm tiết.",
+       "emoji": "🗣️"
+      },
+      {
+       "id": "rewrite",
+       "en": "rewrite",
+       "ipa": "/ˌriːˈraɪt/",
+       "pos": "v.",
+       "vi": "viết lại",
+       "example": "Rewrite the sentence in the past tense.",
+       "exampleVi": "Viết lại câu ở thì quá khứ.",
+       "emoji": "✏️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-language-2",
+     "title": "Word parts",
+     "titleVi": "Thành phần của từ",
+     "words": [
+      {
+       "id": "prefix",
+       "en": "prefix",
+       "ipa": "/ˈpriː.fɪks/",
+       "pos": "n.",
+       "vi": "tiền tố",
+       "example": "\"Un-\" is a common prefix.",
+       "exampleVi": "\"Un-\" là tiền tố phổ biến.",
+       "emoji": "⬅️"
+      },
+      {
+       "id": "suffix",
+       "en": "suffix",
+       "ipa": "/ˈsʌf.ɪks/",
+       "pos": "n.",
+       "vi": "hậu tố",
+       "example": "\"-ness\" is a suffix.",
+       "exampleVi": "\"-ness\" là một hậu tố.",
+       "emoji": "➡️"
+      },
+      {
+       "id": "idiom",
+       "en": "idiom",
+       "ipa": "/ˈɪd.i.əm/",
+       "pos": "n.",
+       "vi": "thành ngữ",
+       "example": "\"Break a leg\" is an idiom.",
+       "exampleVi": "\"Break a leg\" là một thành ngữ.",
+       "emoji": "💬"
+      },
+      {
+       "id": "collocation",
+       "en": "collocation",
+       "ipa": "/ˌkɑː.ləˈkeɪ.ʃən/",
+       "pos": "n.",
+       "vi": "cụm từ cố định",
+       "example": "\"Make a mistake\" is a common collocation.",
+       "exampleVi": "\"Make a mistake\" là cụm từ hay đi với nhau.",
+       "emoji": "🔗"
+      },
+      {
+       "id": "conjunction",
+       "en": "conjunction",
+       "ipa": "/kənˈdʒʌŋk.ʃən/",
+       "pos": "n.",
+       "vi": "liên từ",
+       "example": "\"And\" and \"but\" are conjunctions.",
+       "exampleVi": "\"And\" và \"but\" là liên từ.",
+       "emoji": "🔀"
+      },
+      {
+       "id": "determiner",
+       "en": "determiner",
+       "ipa": "/dɪˈtɝː.mɪ.nɚ/",
+       "pos": "n.",
+       "vi": "từ hạn định",
+       "example": "\"The\" and \"some\" are determiners.",
+       "exampleVi": "\"The\" và \"some\" là từ hạn định.",
+       "emoji": "🏷️"
+      },
+      {
+       "id": "transitive",
+       "en": "transitive",
+       "ipa": "/ˈtræn.sə.t̬ɪv/",
+       "pos": "adj.",
+       "vi": "(động từ) cần tân ngữ",
+       "example": "\"Eat\" can be a transitive verb.",
+       "exampleVi": "\"Eat\" có thể là ngoại động từ.",
+       "emoji": "➡️"
+      },
+      {
+       "id": "intransitive",
+       "en": "intransitive",
+       "ipa": "/ɪnˈtræn.sə.t̬ɪv/",
+       "pos": "adj.",
+       "vi": "(động từ) không cần tân ngữ",
+       "example": "\"Sleep\" is an intransitive verb.",
+       "exampleVi": "\"Sleep\" là nội động từ.",
+       "emoji": "⏹️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-language-3",
+     "title": "Speaking well",
+     "titleVi": "Nói tốt",
+     "words": [
+      {
+       "id": "fluent",
+       "en": "fluent",
+       "ipa": "/ˈfluː.ənt/",
+       "pos": "adj.",
+       "vi": "trôi chảy",
+       "example": "She is fluent in three languages.",
+       "exampleVi": "Cô ấy nói trôi chảy ba thứ tiếng.",
+       "emoji": "🗣️"
+      },
+      {
+       "id": "fluently",
+       "en": "fluently",
+       "ipa": "/ˈfluː.ənt.li/",
+       "pos": "adv.",
+       "vi": "trôi chảy",
+       "example": "He speaks English fluently.",
+       "exampleVi": "Anh ấy nói tiếng Anh trôi chảy.",
+       "emoji": "💬"
+      },
+      {
+       "id": "fluency",
+       "en": "fluency",
+       "ipa": "/ˈfluː.ən.si/",
+       "pos": "n.",
+       "vi": "sự trôi chảy",
+       "example": "Practice improves your fluency.",
+       "exampleVi": "Luyện tập cải thiện độ trôi chảy.",
+       "emoji": "📈"
+      },
+      {
+       "id": "misunderstand",
+       "en": "misunderstand",
+       "ipa": "/ˌmɪs.ʌn.dɚˈstænd/",
+       "pos": "v.",
+       "vi": "hiểu lầm",
+       "example": "Don't misunderstand me – I like your idea.",
+       "exampleVi": "Đừng hiểu lầm – tôi thích ý tưởng của bạn.",
+       "emoji": "🙃"
+      },
+      {
+       "id": "misunderstanding",
+       "en": "misunderstanding",
+       "ipa": "/ˌmɪs.ʌn.dɚˈstæn.dɪŋ/",
+       "pos": "n.",
+       "vi": "sự hiểu lầm",
+       "example": "It was all a misunderstanding.",
+       "exampleVi": "Tất cả chỉ là một sự hiểu lầm.",
+       "emoji": "🤦"
+      },
+      {
+       "id": "inquire",
+       "en": "inquire",
+       "ipa": "/ɪnˈkwaɪr/",
+       "pos": "v.",
+       "vi": "hỏi thông tin",
+       "example": "I'm calling to inquire about the job.",
+       "exampleVi": "Tôi gọi để hỏi về công việc.",
+       "emoji": "☎️"
+      },
+      {
+       "id": "lastly",
+       "en": "lastly",
+       "ipa": "/ˈlæst.li/",
+       "pos": "adv.",
+       "vi": "cuối cùng",
+       "example": "Lastly, I want to thank my family.",
+       "exampleVi": "Cuối cùng, tôi muốn cảm ơn gia đình.",
+       "emoji": "🔚"
+      },
+      {
+       "id": "anyhow",
+       "en": "anyhow",
+       "ipa": "/ˈen.i.haʊ/",
+       "pos": "adv.",
+       "vi": "dù sao đi nữa",
+       "example": "Anyhow, let's start the meeting.",
+       "exampleVi": "Dù sao thì, ta bắt đầu họp nhé.",
+       "emoji": "🤷"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-language-4",
+     "title": "Linking words",
+     "titleVi": "Từ nối",
+     "words": [
+      {
+       "id": "alternatively",
+       "en": "alternatively",
+       "ipa": "/ɑːlˈtɝː.nə.t̬ɪv.li/",
+       "pos": "adv.",
+       "vi": "hoặc là, cách khác",
+       "example": "We can take the bus. Alternatively, we can walk.",
+       "exampleVi": "Ta có thể đi xe buýt. Hoặc là đi bộ.",
+       "emoji": "🔁"
+      },
+      {
+       "id": "admittedly",
+       "en": "admittedly",
+       "ipa": "/ədˈmɪt̬.ɪd.li/",
+       "pos": "adv.",
+       "vi": "phải thừa nhận rằng",
+       "example": "Admittedly, the hotel was expensive.",
+       "exampleVi": "Phải thừa nhận là khách sạn đắt.",
+       "emoji": "🙋"
+      },
+      {
+       "id": "evidently",
+       "en": "evidently",
+       "ipa": "/ˈev.ə.dənt.li/",
+       "pos": "adv.",
+       "vi": "rõ ràng là",
+       "example": "Evidently, nobody had cleaned the room.",
+       "exampleVi": "Rõ ràng là chưa ai dọn phòng.",
+       "emoji": "🔎"
+      },
+      {
+       "id": "ideally",
+       "en": "ideally",
+       "ipa": "/aɪˈdiː.əl.i/",
+       "pos": "adv.",
+       "vi": "lý tưởng nhất là",
+       "example": "Ideally, you should sleep eight hours.",
+       "exampleVi": "Lý tưởng nhất là bạn nên ngủ tám tiếng.",
+       "emoji": "💤"
+      },
+      {
+       "id": "importantly",
+       "en": "importantly",
+       "ipa": "/ɪmˈpɔːr.tənt.li/",
+       "pos": "adv.",
+       "vi": "quan trọng là",
+       "example": "More importantly, we finished on time.",
+       "exampleVi": "Quan trọng hơn, chúng ta xong đúng hạn.",
+       "emoji": "❗"
+      },
+      {
+       "id": "amongst",
+       "en": "amongst",
+       "ipa": "/əˈmʌŋst/",
+       "pos": "prep.",
+       "vi": "giữa, trong số",
+       "example": "She was amongst the best students.",
+       "exampleVi": "Cô ấy nằm trong số học sinh giỏi nhất.",
+       "emoji": "👥"
+      },
+      {
+       "id": "concerning",
+       "en": "concerning",
+       "ipa": "/kənˈsɝː.nɪŋ/",
+       "pos": "prep.",
+       "vi": "liên quan đến",
+       "example": "I have a question concerning my bill.",
+       "exampleVi": "Tôi có câu hỏi về hóa đơn.",
+       "emoji": "🧾"
+      },
+      {
+       "id": "considering",
+       "en": "considering",
+       "ipa": "/kənˈsɪd.ɚ.ɪŋ/",
+       "pos": "prep.",
+       "vi": "xét đến",
+       "example": "She did well, considering her age.",
+       "exampleVi": "Xét về tuổi tác, cô ấy làm khá tốt.",
+       "emoji": "⚖️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-language-5",
+     "title": "More useful words",
+     "titleVi": "Từ hữu ích khác",
+     "words": [
+      {
+       "id": "whichever",
+       "en": "whichever",
+       "ipa": "/wɪˈtʃev.ɚ/",
+       "pos": "det., pron.",
+       "vi": "cái nào cũng được",
+       "example": "Take whichever book you like.",
+       "exampleVi": "Lấy quyển nào bạn thích cũng được.",
+       "emoji": "📚"
+      },
+      {
+       "id": "seldom",
+       "en": "seldom",
+       "ipa": "/ˈsel.dəm/",
+       "pos": "adv.",
+       "vi": "hiếm khi",
+       "example": "We seldom go to the cinema.",
+       "exampleVi": "Chúng tôi hiếm khi đi xem phim.",
+       "emoji": "🎬"
+      },
+      {
+       "id": "hourly",
+       "en": "hourly",
+       "ipa": "/ˈaʊr.li/",
+       "pos": "adj., adv.",
+       "vi": "hằng giờ",
+       "example": "The buses run hourly.",
+       "exampleVi": "Xe buýt chạy mỗi giờ một chuyến.",
+       "emoji": "⏱️"
+      },
+      {
+       "id": "known",
+       "en": "known",
+       "ipa": "/noʊn/",
+       "pos": "adj.",
+       "vi": "được biết đến",
+       "example": "It is a known problem.",
+       "exampleVi": "Đó là vấn đề đã được biết đến.",
+       "emoji": "📢"
+      },
+      {
+       "id": "undo",
+       "en": "undo",
+       "ipa": "/ʌnˈduː/",
+       "pos": "v.",
+       "vi": "tháo ra; hủy thao tác",
+       "example": "Click here to undo your last change.",
+       "exampleVi": "Bấm vào đây để hủy thay đổi cuối.",
+       "emoji": "↩️"
+      },
+      {
+       "id": "untie",
+       "en": "untie",
+       "ipa": "/ʌnˈtaɪ/",
+       "pos": "v.",
+       "vi": "cởi (nút, dây)",
+       "example": "Can you untie this knot?",
+       "exampleVi": "Bạn cởi giúp cái nút này được không?",
+       "emoji": "🪢"
+      },
+      {
+       "id": "unlock",
+       "en": "unlock",
+       "ipa": "/ʌnˈlɑːk/",
+       "pos": "v.",
+       "vi": "mở khóa",
+       "example": "Use the key to unlock the door.",
+       "exampleVi": "Dùng chìa để mở khóa cửa.",
+       "emoji": "🔓"
+      },
+      {
+       "id": "enclose",
+       "en": "enclose",
+       "ipa": "/ɪnˈkloʊz/",
+       "pos": "v.",
+       "vi": "gửi kèm; bao quanh",
+       "example": "I enclose a copy of my CV.",
+       "exampleVi": "Tôi gửi kèm một bản sơ yếu lý lịch.",
+       "emoji": "📎"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-adverbs",
+   "level": "B2",
+   "title": "How Things Are Done",
+   "titleVi": "Làm việc thế nào",
+   "emoji": "🎯",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-adverbs-1",
+     "title": "Calm and careful",
+     "titleVi": "Bình tĩnh và cẩn thận",
+     "words": [
+      {
+       "id": "calmly",
+       "en": "calmly",
+       "ipa": "/ˈkɑːm.li/",
+       "pos": "adv.",
+       "vi": "bình tĩnh",
+       "example": "She spoke calmly to the angry customer.",
+       "exampleVi": "Cô ấy bình tĩnh nói chuyện với khách hàng đang giận.",
+       "emoji": "🧘"
+      },
+      {
+       "id": "gently",
+       "en": "gently",
+       "ipa": "/ˈdʒent.li/",
+       "pos": "adv.",
+       "vi": "nhẹ nhàng",
+       "example": "Hold the baby gently.",
+       "exampleVi": "Bế em bé nhẹ nhàng.",
+       "emoji": "👶"
+      },
+      {
+       "id": "patiently",
+       "en": "patiently",
+       "ipa": "/ˈpeɪ.ʃənt.li/",
+       "pos": "adv.",
+       "vi": "kiên nhẫn",
+       "example": "We waited patiently for the bus.",
+       "exampleVi": "Chúng tôi kiên nhẫn chờ xe buýt.",
+       "emoji": "⏳"
+      },
+      {
+       "id": "peacefully",
+       "en": "peacefully",
+       "ipa": "/ˈpiːs.fəl.i/",
+       "pos": "adv.",
+       "vi": "yên bình",
+       "example": "The baby slept peacefully.",
+       "exampleVi": "Em bé ngủ yên bình.",
+       "emoji": "😴"
+      },
+      {
+       "id": "silently",
+       "en": "silently",
+       "ipa": "/ˈsaɪ.lənt.li/",
+       "pos": "adv.",
+       "vi": "lặng lẽ",
+       "example": "They walked silently through the forest.",
+       "exampleVi": "Họ lặng lẽ đi qua khu rừng.",
+       "emoji": "🤫"
+      },
+      {
+       "id": "warmly",
+       "en": "warmly",
+       "ipa": "/ˈwɔːrm.li/",
+       "pos": "adv.",
+       "vi": "nồng nhiệt; ấm áp",
+       "example": "They welcomed us warmly.",
+       "exampleVi": "Họ chào đón chúng tôi nồng nhiệt.",
+       "emoji": "🤗"
+      },
+      {
+       "id": "cheerfully",
+       "en": "cheerfully",
+       "ipa": "/ˈtʃɪr.fəl.i/",
+       "pos": "adv.",
+       "vi": "vui vẻ",
+       "example": "She cheerfully agreed to help.",
+       "exampleVi": "Cô ấy vui vẻ đồng ý giúp.",
+       "emoji": "😊"
+      },
+      {
+       "id": "willingly",
+       "en": "willingly",
+       "ipa": "/ˈwɪl.ɪŋ.li/",
+       "pos": "adv.",
+       "vi": "sẵn lòng",
+       "example": "He willingly gave up his seat.",
+       "exampleVi": "Anh ấy sẵn lòng nhường chỗ.",
+       "emoji": "🙌"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-adverbs-2",
+     "title": "Strong feelings",
+     "titleVi": "Cảm xúc mạnh",
+     "words": [
+      {
+       "id": "furiously",
+       "en": "furiously",
+       "ipa": "/ˈfjʊr.i.əs.li/",
+       "pos": "adv.",
+       "vi": "giận dữ",
+       "example": "He shouted furiously at the referee.",
+       "exampleVi": "Anh ta giận dữ quát trọng tài.",
+       "emoji": "😡"
+      },
+      {
+       "id": "violently",
+       "en": "violently",
+       "ipa": "/ˈvaɪə.lənt.li/",
+       "pos": "adv.",
+       "vi": "dữ dội, bạo lực",
+       "example": "The ship shook violently in the storm.",
+       "exampleVi": "Con tàu rung lắc dữ dội trong bão.",
+       "emoji": "🌊"
+      },
+      {
+       "id": "aggressively",
+       "en": "aggressively",
+       "ipa": "/əˈɡres.ɪv.li/",
+       "pos": "adv.",
+       "vi": "hung hăng",
+       "example": "He drives aggressively.",
+       "exampleVi": "Anh ta lái xe hung hăng.",
+       "emoji": "🚗"
+      },
+      {
+       "id": "cruelly",
+       "en": "cruelly",
+       "ipa": "/ˈkruː.ə.li/",
+       "pos": "adv.",
+       "vi": "tàn nhẫn",
+       "example": "The animals were treated cruelly.",
+       "exampleVi": "Các con vật bị đối xử tàn nhẫn.",
+       "emoji": "🐕"
+      },
+      {
+       "id": "passionately",
+       "en": "passionately",
+       "ipa": "/ˈpæʃ.ən.ət.li/",
+       "pos": "adv.",
+       "vi": "say mê",
+       "example": "She talked passionately about art.",
+       "exampleVi": "Cô ấy nói say mê về nghệ thuật.",
+       "emoji": "❤️‍🔥"
+      },
+      {
+       "id": "enthusiastically",
+       "en": "enthusiastically",
+       "ipa": "/ɪnˌθuː.ziˈæs.tɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "nhiệt tình",
+       "example": "The crowd cheered enthusiastically.",
+       "exampleVi": "Đám đông cổ vũ nhiệt tình.",
+       "emoji": "📣"
+      },
+      {
+       "id": "eagerly",
+       "en": "eagerly",
+       "ipa": "/ˈiː.ɡɚ.li/",
+       "pos": "adv.",
+       "vi": "háo hức",
+       "example": "The children waited eagerly for the show.",
+       "exampleVi": "Bọn trẻ háo hức chờ buổi diễn.",
+       "emoji": "🤩"
+      },
+      {
+       "id": "anxiously",
+       "en": "anxiously",
+       "ipa": "/ˈæŋk.ʃəs.li/",
+       "pos": "adv.",
+       "vi": "lo lắng",
+       "example": "She waited anxiously for the results.",
+       "exampleVi": "Cô ấy lo lắng chờ kết quả.",
+       "emoji": "😟"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-adverbs-3",
+     "title": "Nervous or proud",
+     "titleVi": "Lo lắng hay tự hào",
+     "words": [
+      {
+       "id": "nervously",
+       "en": "nervously",
+       "ipa": "/ˈnɝː.vəs.li/",
+       "pos": "adv.",
+       "vi": "hồi hộp",
+       "example": "He laughed nervously.",
+       "exampleVi": "Anh ấy cười hồi hộp.",
+       "emoji": "😅"
+      },
+      {
+       "id": "impatiently",
+       "en": "impatiently",
+       "ipa": "/ɪmˈpeɪ.ʃənt.li/",
+       "pos": "adv.",
+       "vi": "sốt ruột",
+       "example": "She tapped her foot impatiently.",
+       "exampleVi": "Cô ấy sốt ruột gõ chân.",
+       "emoji": "⏰"
+      },
+      {
+       "id": "jealously",
+       "en": "jealously",
+       "ipa": "/ˈdʒel.əs.li/",
+       "pos": "adv.",
+       "vi": "ghen tị",
+       "example": "He looked jealously at her new phone.",
+       "exampleVi": "Cậu ấy nhìn chiếc điện thoại mới của cô với vẻ ghen tị.",
+       "emoji": "💚"
+      },
+      {
+       "id": "suspiciously",
+       "en": "suspiciously",
+       "ipa": "/səˈspɪʃ.əs.li/",
+       "pos": "adv.",
+       "vi": "đáng ngờ; nghi ngờ",
+       "example": "The man looked at us suspiciously.",
+       "exampleVi": "Người đàn ông nhìn chúng tôi đầy nghi ngờ.",
+       "emoji": "🕵️"
+      },
+      {
+       "id": "proudly",
+       "en": "proudly",
+       "ipa": "/ˈpraʊd.li/",
+       "pos": "adv.",
+       "vi": "tự hào",
+       "example": "She proudly showed us her medal.",
+       "exampleVi": "Cô ấy tự hào khoe huy chương.",
+       "emoji": "🏅"
+      },
+      {
+       "id": "boldly",
+       "en": "boldly",
+       "ipa": "/ˈboʊld.li/",
+       "pos": "adv.",
+       "vi": "táo bạo",
+       "example": "He boldly asked for a pay rise.",
+       "exampleVi": "Anh ấy táo bạo đề nghị tăng lương.",
+       "emoji": "🦸"
+      },
+      {
+       "id": "confidently",
+       "en": "confidently",
+       "ipa": "/ˈkɑːn.fə.dənt.li/",
+       "pos": "adv.",
+       "vi": "tự tin",
+       "example": "She answered the questions confidently.",
+       "exampleVi": "Cô ấy tự tin trả lời các câu hỏi.",
+       "emoji": "😎"
+      },
+      {
+       "id": "innocently",
+       "en": "innocently",
+       "ipa": "/ˈɪn.ə.sənt.li/",
+       "pos": "adv.",
+       "vi": "ngây thơ",
+       "example": "\"What cake?\" he asked innocently.",
+       "exampleVi": "\"Bánh gì cơ?\" cậu ấy hỏi ngây thơ.",
+       "emoji": "😇"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-adverbs-4",
+     "title": "Careless or kind",
+     "titleVi": "Bất cẩn hay tử tế",
+     "words": [
+      {
+       "id": "carelessly",
+       "en": "carelessly",
+       "ipa": "/ˈker.ləs.li/",
+       "pos": "adv.",
+       "vi": "bất cẩn",
+       "example": "He carelessly left the door open.",
+       "exampleVi": "Anh ấy bất cẩn để cửa mở.",
+       "emoji": "🚪"
+      },
+      {
+       "id": "foolishly",
+       "en": "foolishly",
+       "ipa": "/ˈfuː.lɪʃ.li/",
+       "pos": "adv.",
+       "vi": "dại dột",
+       "example": "I foolishly lost my passport.",
+       "exampleVi": "Tôi dại dột làm mất hộ chiếu.",
+       "emoji": "🛂"
+      },
+      {
+       "id": "wrongly",
+       "en": "wrongly",
+       "ipa": "/ˈrɑːŋ.li/",
+       "pos": "adv.",
+       "vi": "sai",
+       "example": "He was wrongly accused of stealing.",
+       "exampleVi": "Anh ấy bị buộc tội ăn cắp oan.",
+       "emoji": "❌"
+      },
+      {
+       "id": "rightly",
+       "en": "rightly",
+       "ipa": "/ˈraɪt.li/",
+       "pos": "adv.",
+       "vi": "đúng đắn",
+       "example": "She was rightly proud of her work.",
+       "exampleVi": "Cô ấy tự hào về công việc là đúng.",
+       "emoji": "✅"
+      },
+      {
+       "id": "unfairly",
+       "en": "unfairly",
+       "ipa": "/ʌnˈfer.li/",
+       "pos": "adv.",
+       "vi": "bất công",
+       "example": "He felt he was treated unfairly.",
+       "exampleVi": "Anh ấy thấy mình bị đối xử bất công.",
+       "emoji": "⚖️"
+      },
+      {
+       "id": "generously",
+       "en": "generously",
+       "ipa": "/ˈdʒen.ɚ.əs.li/",
+       "pos": "adv.",
+       "vi": "hào phóng",
+       "example": "They gave generously to the charity.",
+       "exampleVi": "Họ quyên góp hào phóng cho tổ chức từ thiện.",
+       "emoji": "💝"
+      },
+      {
+       "id": "nicely",
+       "en": "nicely",
+       "ipa": "/ˈnaɪs.li/",
+       "pos": "adv.",
+       "vi": "tử tế; đẹp",
+       "example": "Ask nicely and I'll help you.",
+       "exampleVi": "Hỏi tử tế thì tôi giúp.",
+       "emoji": "🙂"
+      },
+      {
+       "id": "casually",
+       "en": "casually",
+       "ipa": "/ˈkæʒ.u.ə.li/",
+       "pos": "adv.",
+       "vi": "thoải mái, tùy ý",
+       "example": "He was dressed casually in jeans.",
+       "exampleVi": "Anh ấy ăn mặc thoải mái với quần bò.",
+       "emoji": "👕"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-adverbs-5",
+     "title": "Fast and clear",
+     "titleVi": "Nhanh và rõ",
+     "words": [
+      {
+       "id": "promptly",
+       "en": "promptly",
+       "ipa": "/ˈprɑːmpt.li/",
+       "pos": "adv.",
+       "vi": "ngay lập tức; đúng giờ",
+       "example": "The meeting started promptly at nine.",
+       "exampleVi": "Cuộc họp bắt đầu đúng chín giờ.",
+       "emoji": "⏱️"
+      },
+      {
+       "id": "sharply",
+       "en": "sharply",
+       "ipa": "/ˈʃɑːrp.li/",
+       "pos": "adv.",
+       "vi": "đột ngột, mạnh",
+       "example": "Prices rose sharply last year.",
+       "exampleVi": "Giá tăng mạnh năm ngoái.",
+       "emoji": "📈"
+      },
+      {
+       "id": "tightly",
+       "en": "tightly",
+       "ipa": "/ˈtaɪt.li/",
+       "pos": "adv.",
+       "vi": "chặt",
+       "example": "Hold my hand tightly.",
+       "exampleVi": "Nắm chặt tay tôi.",
+       "emoji": "✊"
+      },
+      {
+       "id": "brightly",
+       "en": "brightly",
+       "ipa": "/ˈbraɪt.li/",
+       "pos": "adv.",
+       "vi": "sáng chói; tươi tắn",
+       "example": "The sun shone brightly.",
+       "exampleVi": "Mặt trời chiếu sáng rực rỡ.",
+       "emoji": "☀️"
+      },
+      {
+       "id": "vividly",
+       "en": "vividly",
+       "ipa": "/ˈvɪv.ɪd.li/",
+       "pos": "adv.",
+       "vi": "sống động, rõ nét",
+       "example": "I vividly remember my first day at school.",
+       "exampleVi": "Tôi nhớ rõ ngày đầu tiên đi học.",
+       "emoji": "🖼️"
+      },
+      {
+       "id": "vivid",
+       "en": "vivid",
+       "ipa": "/ˈvɪv.ɪd/",
+       "pos": "adj.",
+       "vi": "sống động",
+       "example": "She has a vivid imagination.",
+       "exampleVi": "Cô ấy có trí tưởng tượng phong phú.",
+       "emoji": "🎨"
+      },
+      {
+       "id": "strangely",
+       "en": "strangely",
+       "ipa": "/ˈstreɪndʒ.li/",
+       "pos": "adv.",
+       "vi": "lạ lùng",
+       "example": "He was acting strangely.",
+       "exampleVi": "Anh ta cư xử lạ lùng.",
+       "emoji": "🤨"
+      },
+      {
+       "id": "unexpectedly",
+       "en": "unexpectedly",
+       "ipa": "/ˌʌn.ɪkˈspek.tɪd.li/",
+       "pos": "adv.",
+       "vi": "bất ngờ",
+       "example": "My uncle arrived unexpectedly.",
+       "exampleVi": "Chú tôi đến bất ngờ.",
+       "emoji": "🎁"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-areas",
+   "level": "B2",
+   "title": "In Many Ways",
+   "titleVi": "Ở nhiều phương diện",
+   "emoji": "🧭",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-areas-1",
+     "title": "Mind and body",
+     "titleVi": "Tinh thần và thể chất",
+     "words": [
+      {
+       "id": "mentally",
+       "en": "mentally",
+       "ipa": "/ˈmen.t̬əl.i/",
+       "pos": "adv.",
+       "vi": "về tinh thần",
+       "example": "Exercise keeps you mentally healthy.",
+       "exampleVi": "Tập thể dục giúp tinh thần khỏe mạnh.",
+       "emoji": "🧠"
+      },
+      {
+       "id": "physically",
+       "en": "physically",
+       "ipa": "/ˈfɪz.ɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "về thể chất",
+       "example": "The job is physically hard.",
+       "exampleVi": "Công việc vất vả về thể chất.",
+       "emoji": "💪"
+      },
+      {
+       "id": "emotionally",
+       "en": "emotionally",
+       "ipa": "/ɪˈmoʊ.ʃən.əl.i/",
+       "pos": "adv.",
+       "vi": "về cảm xúc",
+       "example": "She was emotionally tired after the funeral.",
+       "exampleVi": "Cô ấy kiệt sức về cảm xúc sau tang lễ.",
+       "emoji": "💔"
+      },
+      {
+       "id": "psychologically",
+       "en": "psychologically",
+       "ipa": "/ˌsaɪ.kəˈlɑː.dʒɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "về mặt tâm lý",
+       "example": "The war affected him psychologically.",
+       "exampleVi": "Chiến tranh ảnh hưởng đến anh ấy về mặt tâm lý.",
+       "emoji": "🧩"
+      },
+      {
+       "id": "morally",
+       "en": "morally",
+       "ipa": "/ˈmɔːr.əl.i/",
+       "pos": "adv.",
+       "vi": "về mặt đạo đức",
+       "example": "It is morally wrong to lie.",
+       "exampleVi": "Nói dối là sai về mặt đạo đức.",
+       "emoji": "⚖️"
+      },
+      {
+       "id": "financially",
+       "en": "financially",
+       "ipa": "/faɪˈnæn.ʃəl.i/",
+       "pos": "adv.",
+       "vi": "về mặt tài chính",
+       "example": "They are financially secure.",
+       "exampleVi": "Họ ổn định về tài chính.",
+       "emoji": "💰"
+      },
+      {
+       "id": "culturally",
+       "en": "culturally",
+       "ipa": "/ˈkʌl.tʃɚ.əl.i/",
+       "pos": "adv.",
+       "vi": "về mặt văn hóa",
+       "example": "Vietnam is culturally rich.",
+       "exampleVi": "Việt Nam giàu bản sắc văn hóa.",
+       "emoji": "🎎"
+      },
+      {
+       "id": "scientifically",
+       "en": "scientifically",
+       "ipa": "/ˌsaɪ.ənˈtɪf.ɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "một cách khoa học",
+       "example": "The idea has been scientifically tested.",
+       "exampleVi": "Ý tưởng đã được kiểm chứng khoa học.",
+       "emoji": "🔬"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-areas-2",
+     "title": "World and nature",
+     "titleVi": "Thế giới và thiên nhiên",
+     "words": [
+      {
+       "id": "globally",
+       "en": "globally",
+       "ipa": "/ˈɡloʊ.bəl.i/",
+       "pos": "adv.",
+       "vi": "trên toàn cầu",
+       "example": "The brand is known globally.",
+       "exampleVi": "Thương hiệu được biết đến toàn cầu.",
+       "emoji": "🌐"
+      },
+      {
+       "id": "environmentally",
+       "en": "environmentally",
+       "ipa": "/ɪnˌvaɪ.rənˈmen.t̬əl.i/",
+       "pos": "adv.",
+       "vi": "về môi trường",
+       "example": "We need environmentally friendly cars.",
+       "exampleVi": "Chúng ta cần xe thân thiện với môi trường.",
+       "emoji": "🌱"
+      },
+      {
+       "id": "ecologically",
+       "en": "ecologically",
+       "ipa": "/ˌiː.kəˈlɑː.dʒɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "về sinh thái",
+       "example": "The area is ecologically important.",
+       "exampleVi": "Khu vực này quan trọng về sinh thái.",
+       "emoji": "🦋"
+      },
+      {
+       "id": "traditionally",
+       "en": "traditionally",
+       "ipa": "/trəˈdɪʃ.ən.əl.i/",
+       "pos": "adv.",
+       "vi": "theo truyền thống",
+       "example": "Traditionally, families eat together at Tet.",
+       "exampleVi": "Theo truyền thống, các gia đình ăn cùng nhau dịp Tết.",
+       "emoji": "🧧"
+      },
+      {
+       "id": "electronically",
+       "en": "electronically",
+       "ipa": "/iˌlekˈtrɑː.nɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "bằng điện tử",
+       "example": "You can pay electronically.",
+       "exampleVi": "Bạn có thể thanh toán điện tử.",
+       "emoji": "💳"
+      },
+      {
+       "id": "artificially",
+       "en": "artificially",
+       "ipa": "/ˌɑːr.t̬əˈfɪʃ.əl.i/",
+       "pos": "adv.",
+       "vi": "nhân tạo",
+       "example": "The juice is artificially coloured.",
+       "exampleVi": "Nước ép có màu nhân tạo.",
+       "emoji": "🧪"
+      },
+      {
+       "id": "densely",
+       "en": "densely",
+       "ipa": "/ˈdens.li/",
+       "pos": "adv.",
+       "vi": "dày đặc",
+       "example": "Hanoi is densely populated.",
+       "exampleVi": "Hà Nội dân cư đông đúc.",
+       "emoji": "🏙️"
+      },
+      {
+       "id": "legally",
+       "en": "legally",
+       "ipa": "/ˈliː.ɡəl.i/",
+       "pos": "adv.",
+       "vi": "hợp pháp",
+       "example": "You can legally drive at eighteen.",
+       "exampleVi": "Bạn được phép lái xe hợp pháp khi mười tám tuổi.",
+       "emoji": "🚗"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-areas-3",
+     "title": "Doing things well",
+     "titleVi": "Làm tốt",
+     "words": [
+      {
+       "id": "creatively",
+       "en": "creatively",
+       "ipa": "/kriˈeɪ.t̬ɪv.li/",
+       "pos": "adv.",
+       "vi": "sáng tạo",
+       "example": "The children used the boxes creatively.",
+       "exampleVi": "Bọn trẻ dùng những chiếc hộp một cách sáng tạo.",
+       "emoji": "🎨"
+      },
+      {
+       "id": "elegantly",
+       "en": "elegantly",
+       "ipa": "/ˈel.ə.ɡənt.li/",
+       "pos": "adv.",
+       "vi": "thanh lịch",
+       "example": "She was elegantly dressed.",
+       "exampleVi": "Cô ấy ăn mặc thanh lịch.",
+       "emoji": "👗"
+      },
+      {
+       "id": "brilliantly",
+       "en": "brilliantly",
+       "ipa": "/ˈbrɪl.jənt.li/",
+       "pos": "adv.",
+       "vi": "xuất sắc",
+       "example": "He played brilliantly.",
+       "exampleVi": "Anh ấy chơi xuất sắc.",
+       "emoji": "🌟"
+      },
+      {
+       "id": "powerfully",
+       "en": "powerfully",
+       "ipa": "/ˈpaʊ.ɚ.fəl.i/",
+       "pos": "adv.",
+       "vi": "mạnh mẽ",
+       "example": "She sang powerfully.",
+       "exampleVi": "Cô ấy hát đầy nội lực.",
+       "emoji": "🎤"
+      },
+      {
+       "id": "independently",
+       "en": "independently",
+       "ipa": "/ˌɪn.dɪˈpen.dənt.li/",
+       "pos": "adv.",
+       "vi": "độc lập",
+       "example": "The students worked independently.",
+       "exampleVi": "Học sinh làm việc độc lập.",
+       "emoji": "🧑‍💻"
+      },
+      {
+       "id": "actively",
+       "en": "actively",
+       "ipa": "/ˈæk.tɪv.li/",
+       "pos": "adv.",
+       "vi": "tích cực",
+       "example": "She is actively looking for a job.",
+       "exampleVi": "Cô ấy đang tích cực tìm việc.",
+       "emoji": "🔍"
+      },
+      {
+       "id": "appropriately",
+       "en": "appropriately",
+       "ipa": "/əˈproʊ.pri.ət.li/",
+       "pos": "adv.",
+       "vi": "phù hợp",
+       "example": "Please dress appropriately for the interview.",
+       "exampleVi": "Hãy ăn mặc phù hợp cho buổi phỏng vấn.",
+       "emoji": "👔"
+      },
+      {
+       "id": "adequately",
+       "en": "adequately",
+       "ipa": "/ˈæd.ə.kwət.li/",
+       "pos": "adv.",
+       "vi": "đầy đủ, thỏa đáng",
+       "example": "The workers were not adequately trained.",
+       "exampleVi": "Công nhân không được đào tạo đầy đủ.",
+       "emoji": "✅"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-areas-4",
+     "title": "How much and how often",
+     "titleVi": "Bao nhiêu và thường xuyên",
+     "words": [
+      {
+       "id": "tremendously",
+       "en": "tremendously",
+       "ipa": "/trɪˈmen.dəs.li/",
+       "pos": "adv.",
+       "vi": "cực kỳ",
+       "example": "I enjoyed the show tremendously.",
+       "exampleVi": "Tôi cực kỳ thích buổi diễn.",
+       "emoji": "🎉"
+      },
+      {
+       "id": "extraordinarily",
+       "en": "extraordinarily",
+       "ipa": "/ɪkˌstrɔːr.dənˈer.əl.i/",
+       "pos": "adv.",
+       "vi": "phi thường",
+       "example": "She is extraordinarily talented.",
+       "exampleVi": "Cô ấy tài năng phi thường.",
+       "emoji": "🤩"
+      },
+      {
+       "id": "fantastically",
+       "en": "fantastically",
+       "ipa": "/fænˈtæs.tɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "tuyệt vời",
+       "example": "The team played fantastically.",
+       "exampleVi": "Đội chơi tuyệt vời.",
+       "emoji": "🏆"
+      },
+      {
+       "id": "virtually",
+       "en": "virtually",
+       "ipa": "/ˈvɝː.tʃu.ə.li/",
+       "pos": "adv.",
+       "vi": "hầu như",
+       "example": "The town was virtually empty.",
+       "exampleVi": "Thị trấn hầu như vắng tanh.",
+       "emoji": "🏚️"
+      },
+      {
+       "id": "practically",
+       "en": "practically",
+       "ipa": "/ˈpræk.tɪ.kəl.i/",
+       "pos": "adv.",
+       "vi": "gần như; thực tế",
+       "example": "I've practically finished.",
+       "exampleVi": "Tôi gần như xong rồi.",
+       "emoji": "✔️"
+      },
+      {
+       "id": "narrowly",
+       "en": "narrowly",
+       "ipa": "/ˈner.oʊ.li/",
+       "pos": "adv.",
+       "vi": "sát nút, suýt",
+       "example": "We narrowly missed the train.",
+       "exampleVi": "Chúng tôi suýt lỡ chuyến tàu.",
+       "emoji": "🚆"
+      },
+      {
+       "id": "continuously",
+       "en": "continuously",
+       "ipa": "/kənˈtɪn.ju.əs.li/",
+       "pos": "adv.",
+       "vi": "liên tục",
+       "example": "It rained continuously for three days.",
+       "exampleVi": "Trời mưa liên tục ba ngày.",
+       "emoji": "🌧️"
+      },
+      {
+       "id": "separately",
+       "en": "separately",
+       "ipa": "/ˈsep.ɚ.ət.li/",
+       "pos": "adv.",
+       "vi": "riêng rẽ",
+       "example": "Wash white clothes separately.",
+       "exampleVi": "Giặt riêng quần áo trắng.",
+       "emoji": "🧺"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-areas-5",
+     "title": "Good or bad results",
+     "titleVi": "Kết quả tốt hay xấu",
+     "words": [
+      {
+       "id": "positively",
+       "en": "positively",
+       "ipa": "/ˈpɑː.zə.t̬ɪv.li/",
+       "pos": "adv.",
+       "vi": "tích cực",
+       "example": "Try to think positively.",
+       "exampleVi": "Hãy cố suy nghĩ tích cực.",
+       "emoji": "➕"
+      },
+      {
+       "id": "negatively",
+       "en": "negatively",
+       "ipa": "/ˈneɡ.ə.t̬ɪv.li/",
+       "pos": "adv.",
+       "vi": "tiêu cực",
+       "example": "Stress affects your health negatively.",
+       "exampleVi": "Căng thẳng ảnh hưởng tiêu cực đến sức khỏe.",
+       "emoji": "➖"
+      },
+      {
+       "id": "comfortably",
+       "en": "comfortably",
+       "ipa": "/ˈkʌmf.tɚ.bli/",
+       "pos": "adv.",
+       "vi": "thoải mái",
+       "example": "Are you sitting comfortably?",
+       "exampleVi": "Bạn ngồi có thoải mái không?",
+       "emoji": "🛋️"
+      },
+      {
+       "id": "conveniently",
+       "en": "conveniently",
+       "ipa": "/kənˈviː.ni.ənt.li/",
+       "pos": "adv.",
+       "vi": "tiện lợi",
+       "example": "The hotel is conveniently close to the beach.",
+       "exampleVi": "Khách sạn ở rất tiện, gần bãi biển.",
+       "emoji": "📍"
+      },
+      {
+       "id": "suitably",
+       "en": "suitably",
+       "ipa": "/ˈsuː.t̬ə.bli/",
+       "pos": "adv.",
+       "vi": "thích hợp",
+       "example": "Come suitably dressed for the hike.",
+       "exampleVi": "Hãy mặc đồ thích hợp cho chuyến leo núi.",
+       "emoji": "🥾"
+      },
+      {
+       "id": "preferably",
+       "en": "preferably",
+       "ipa": "/ˈpref.ɚ.ə.bli/",
+       "pos": "adv.",
+       "vi": "tốt hơn là",
+       "example": "Call me tomorrow, preferably in the morning.",
+       "exampleVi": "Gọi cho tôi ngày mai, tốt nhất là buổi sáng.",
+       "emoji": "📞"
+      },
+      {
+       "id": "privately",
+       "en": "privately",
+       "ipa": "/ˈpraɪ.vət.li/",
+       "pos": "adv.",
+       "vi": "riêng tư",
+       "example": "Can we talk privately?",
+       "exampleVi": "Ta nói chuyện riêng được không?",
+       "emoji": "🔒"
+      },
+      {
+       "id": "illegally",
+       "en": "illegally",
+       "ipa": "/ɪˈliː.ɡəl.i/",
+       "pos": "adv.",
+       "vi": "bất hợp pháp",
+       "example": "The car was parked illegally.",
+       "exampleVi": "Chiếc xe đỗ trái phép.",
+       "emoji": "🚫"
+      },
+      {
+       "id": "finely",
+       "en": "finely",
+       "ipa": "/ˈfaɪn.li/",
+       "pos": "adv.",
+       "vi": "nhỏ, mịn; tinh tế",
+       "example": "Chop the onion finely.",
+       "exampleVi": "Thái hành thật nhỏ.",
+       "emoji": "🔪"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-describing",
+   "level": "B2",
+   "title": "Describing Things",
+   "titleVi": "Miêu tả sự vật",
+   "emoji": "🔍",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-describing-1",
+     "title": "Wonderful or awful",
+     "titleVi": "Tuyệt vời hay tồi tệ",
+     "words": [
+      {
+       "id": "delightful",
+       "en": "delightful",
+       "ipa": "/dɪˈlaɪt.fəl/",
+       "pos": "adj.",
+       "vi": "thú vị, dễ thương",
+       "example": "We had a delightful evening.",
+       "exampleVi": "Chúng tôi có một buổi tối thú vị.",
+       "emoji": "🌸"
+      },
+      {
+       "id": "thrilling",
+       "en": "thrilling",
+       "ipa": "/ˈθrɪl.ɪŋ/",
+       "pos": "adj.",
+       "vi": "hồi hộp, kịch tính",
+       "example": "It was a thrilling match.",
+       "exampleVi": "Đó là một trận đấu kịch tính.",
+       "emoji": "⚽"
+      },
+      {
+       "id": "priceless",
+       "en": "priceless",
+       "ipa": "/ˈpraɪ.sləs/",
+       "pos": "adj.",
+       "vi": "vô giá",
+       "example": "These old photos are priceless to me.",
+       "exampleVi": "Những tấm ảnh cũ này vô giá với tôi.",
+       "emoji": "🖼️"
+      },
+      {
+       "id": "distinguished",
+       "en": "distinguished",
+       "ipa": "/dɪˈstɪŋ.ɡwɪʃt/",
+       "pos": "adj.",
+       "vi": "xuất chúng, đáng kính",
+       "example": "He is a distinguished professor.",
+       "exampleVi": "Ông ấy là một giáo sư xuất chúng.",
+       "emoji": "🎓"
+      },
+      {
+       "id": "respected",
+       "en": "respected",
+       "ipa": "/rɪˈspek.tɪd/",
+       "pos": "adj.",
+       "vi": "được kính trọng",
+       "example": "She is a highly respected doctor.",
+       "exampleVi": "Bà ấy là bác sĩ rất được kính trọng.",
+       "emoji": "🩺"
+      },
+      {
+       "id": "skilful",
+       "en": "skilful",
+       "ipa": "/ˈskɪl.fəl/",
+       "pos": "adj.",
+       "vi": "khéo léo",
+       "example": "He is a skilful player.",
+       "exampleVi": "Anh ấy là cầu thủ khéo léo.",
+       "emoji": "🏅"
+      },
+      {
+       "id": "dreadful",
+       "en": "dreadful",
+       "ipa": "/ˈdred.fəl/",
+       "pos": "adj.",
+       "vi": "khủng khiếp",
+       "example": "The weather was dreadful.",
+       "exampleVi": "Thời tiết thật khủng khiếp.",
+       "emoji": "🌧️"
+      },
+      {
+       "id": "terrifying",
+       "en": "terrifying",
+       "ipa": "/ˈter.ə.faɪ.ɪŋ/",
+       "pos": "adj.",
+       "vi": "đáng sợ",
+       "example": "The film was terrifying.",
+       "exampleVi": "Bộ phim thật đáng sợ.",
+       "emoji": "👻"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-describing-2",
+     "title": "Annoying",
+     "titleVi": "Gây khó chịu",
+     "words": [
+      {
+       "id": "irritating",
+       "en": "irritating",
+       "ipa": "/ˈɪr.ə.teɪ.t̬ɪŋ/",
+       "pos": "adj.",
+       "vi": "gây bực mình",
+       "example": "He has an irritating laugh.",
+       "exampleVi": "Anh ta có tiếng cười gây khó chịu.",
+       "emoji": "😒"
+      },
+      {
+       "id": "outrageous",
+       "en": "outrageous",
+       "ipa": "/ˌaʊtˈreɪ.dʒəs/",
+       "pos": "adj.",
+       "vi": "quá quắt",
+       "example": "The prices here are outrageous.",
+       "exampleVi": "Giá ở đây quá quắt.",
+       "emoji": "💸"
+      },
+      {
+       "id": "unbearable",
+       "en": "unbearable",
+       "ipa": "/ʌnˈber.ə.bəl/",
+       "pos": "adj.",
+       "vi": "không chịu nổi",
+       "example": "The heat was unbearable.",
+       "exampleVi": "Cái nóng không chịu nổi.",
+       "emoji": "🥵"
+      },
+      {
+       "id": "distressing",
+       "en": "distressing",
+       "ipa": "/dɪˈstres.ɪŋ/",
+       "pos": "adj.",
+       "vi": "gây đau khổ",
+       "example": "The news was very distressing.",
+       "exampleVi": "Tin tức thật đau lòng.",
+       "emoji": "😢"
+      },
+      {
+       "id": "exhausting",
+       "en": "exhausting",
+       "ipa": "/ɪɡˈzɑː.stɪŋ/",
+       "pos": "adj.",
+       "vi": "làm kiệt sức",
+       "example": "Moving house is exhausting.",
+       "exampleVi": "Chuyển nhà làm kiệt sức.",
+       "emoji": "📦"
+      },
+      {
+       "id": "worrying",
+       "en": "worrying",
+       "ipa": "/ˈwɝː.i.ɪŋ/",
+       "pos": "adj.",
+       "vi": "đáng lo",
+       "example": "It's worrying that she hasn't called.",
+       "exampleVi": "Thật đáng lo khi cô ấy chưa gọi.",
+       "emoji": "😟"
+      },
+      {
+       "id": "demanding",
+       "en": "demanding",
+       "ipa": "/dɪˈmæn.dɪŋ/",
+       "pos": "adj.",
+       "vi": "đòi hỏi cao",
+       "example": "Teaching is a demanding job.",
+       "exampleVi": "Dạy học là công việc đòi hỏi cao.",
+       "emoji": "📋"
+      },
+      {
+       "id": "tricky",
+       "en": "tricky",
+       "ipa": "/ˈtrɪk.i/",
+       "pos": "adj.",
+       "vi": "khó, hóc búa",
+       "example": "That's a tricky question.",
+       "exampleVi": "Đó là câu hỏi hóc búa.",
+       "emoji": "🧩"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-describing-3",
+     "title": "Strange and unusual",
+     "titleVi": "Lạ và khác thường",
+     "words": [
+      {
+       "id": "peculiar",
+       "en": "peculiar",
+       "ipa": "/pɪˈkjuːl.jɚ/",
+       "pos": "adj.",
+       "vi": "kỳ lạ",
+       "example": "There's a peculiar smell in here.",
+       "exampleVi": "Ở đây có mùi lạ.",
+       "emoji": "👃"
+      },
+      {
+       "id": "supernatural",
+       "en": "supernatural",
+       "ipa": "/ˌsuː.pɚˈnætʃ.ɚ.əl/",
+       "pos": "adj.",
+       "vi": "siêu nhiên",
+       "example": "She likes stories about supernatural powers.",
+       "exampleVi": "Cô ấy thích truyện về sức mạnh siêu nhiên.",
+       "emoji": "🔮"
+      },
+      {
+       "id": "unnatural",
+       "en": "unnatural",
+       "ipa": "/ʌnˈnætʃ.ɚ.əl/",
+       "pos": "adj.",
+       "vi": "không tự nhiên",
+       "example": "His smile looked unnatural.",
+       "exampleVi": "Nụ cười của anh ta trông gượng gạo.",
+       "emoji": "😬"
+      },
+      {
+       "id": "unfamiliar",
+       "en": "unfamiliar",
+       "ipa": "/ˌʌn.fəˈmɪl.jɚ/",
+       "pos": "adj.",
+       "vi": "lạ lẫm",
+       "example": "The city was unfamiliar to me.",
+       "exampleVi": "Thành phố còn lạ lẫm với tôi.",
+       "emoji": "🗺️"
+      },
+      {
+       "id": "unpredictable",
+       "en": "unpredictable",
+       "ipa": "/ˌʌn.prɪˈdɪk.tə.bəl/",
+       "pos": "adj.",
+       "vi": "khó đoán",
+       "example": "The weather here is unpredictable.",
+       "exampleVi": "Thời tiết ở đây khó đoán.",
+       "emoji": "🌦️"
+      },
+      {
+       "id": "uncertain",
+       "en": "uncertain",
+       "ipa": "/ʌnˈsɝː.tən/",
+       "pos": "adj.",
+       "vi": "không chắc chắn",
+       "example": "The future of the company is uncertain.",
+       "exampleVi": "Tương lai công ty còn bấp bênh.",
+       "emoji": "❓"
+      },
+      {
+       "id": "unclear",
+       "en": "unclear",
+       "ipa": "/ʌnˈklɪr/",
+       "pos": "adj.",
+       "vi": "không rõ",
+       "example": "The instructions were unclear.",
+       "exampleVi": "Hướng dẫn không rõ ràng.",
+       "emoji": "🌫️"
+      },
+      {
+       "id": "unaware",
+       "en": "unaware",
+       "ipa": "/ˌʌn.əˈwer/",
+       "pos": "adj.",
+       "vi": "không biết",
+       "example": "He was unaware of the danger.",
+       "exampleVi": "Anh ấy không biết về mối nguy hiểm.",
+       "emoji": "🙈"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-describing-4",
+     "title": "Not good enough",
+     "titleVi": "Chưa đủ tốt",
+     "words": [
+      {
+       "id": "unsatisfactory",
+       "en": "unsatisfactory",
+       "ipa": "/ˌʌn.sæt̬.ɪsˈfæk.tɚ.i/",
+       "pos": "adj.",
+       "vi": "không đạt yêu cầu",
+       "example": "His work was unsatisfactory.",
+       "exampleVi": "Công việc của anh ấy không đạt yêu cầu.",
+       "emoji": "👎"
+      },
+      {
+       "id": "satisfactory",
+       "en": "satisfactory",
+       "ipa": "/ˌsæt̬.ɪsˈfæk.tɚ.i/",
+       "pos": "adj.",
+       "vi": "thỏa đáng",
+       "example": "The results were satisfactory.",
+       "exampleVi": "Kết quả ở mức chấp nhận được.",
+       "emoji": "👍"
+      },
+      {
+       "id": "unsuccessful",
+       "en": "unsuccessful",
+       "ipa": "/ˌʌn.səkˈses.fəl/",
+       "pos": "adj.",
+       "vi": "không thành công",
+       "example": "Their attempt was unsuccessful.",
+       "exampleVi": "Nỗ lực của họ không thành công.",
+       "emoji": "❌"
+      },
+      {
+       "id": "unreliable",
+       "en": "unreliable",
+       "ipa": "/ˌʌn.rɪˈlaɪə.bəl/",
+       "pos": "adj.",
+       "vi": "không đáng tin cậy",
+       "example": "The old car is unreliable.",
+       "exampleVi": "Chiếc xe cũ không đáng tin cậy.",
+       "emoji": "🚗"
+      },
+      {
+       "id": "unrealistic",
+       "en": "unrealistic",
+       "ipa": "/ˌʌn.riː.əˈlɪs.tɪk/",
+       "pos": "adj.",
+       "vi": "phi thực tế",
+       "example": "That plan is unrealistic.",
+       "exampleVi": "Kế hoạch đó phi thực tế.",
+       "emoji": "🎈"
+      },
+      {
+       "id": "unreasonable",
+       "en": "unreasonable",
+       "ipa": "/ʌnˈriː.zən.ə.bəl/",
+       "pos": "adj.",
+       "vi": "vô lý",
+       "example": "It's unreasonable to work twelve hours a day.",
+       "exampleVi": "Làm mười hai tiếng một ngày là vô lý.",
+       "emoji": "🙅"
+      },
+      {
+       "id": "unsuitable",
+       "en": "unsuitable",
+       "ipa": "/ʌnˈsuː.t̬ə.bəl/",
+       "pos": "adj.",
+       "vi": "không phù hợp",
+       "example": "The film is unsuitable for children.",
+       "exampleVi": "Bộ phim không phù hợp với trẻ em.",
+       "emoji": "🔞"
+      },
+      {
+       "id": "unhelpful",
+       "en": "unhelpful",
+       "ipa": "/ʌnˈhelp.fəl/",
+       "pos": "adj.",
+       "vi": "không giúp ích",
+       "example": "The staff were rude and unhelpful.",
+       "exampleVi": "Nhân viên thô lỗ và không giúp đỡ.",
+       "emoji": "😑"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-describing-5",
+     "title": "Popular or not",
+     "titleVi": "Được ưa chuộng hay không",
+     "words": [
+      {
+       "id": "unpopular",
+       "en": "unpopular",
+       "ipa": "/ʌnˈpɑː.pjə.lɚ/",
+       "pos": "adj.",
+       "vi": "không được ưa chuộng",
+       "example": "The new tax is very unpopular.",
+       "exampleVi": "Thuế mới rất không được ưa chuộng.",
+       "emoji": "📉"
+      },
+      {
+       "id": "unavailable",
+       "en": "unavailable",
+       "ipa": "/ˌʌn.əˈveɪ.lə.bəl/",
+       "pos": "adj.",
+       "vi": "không có sẵn",
+       "example": "The manager is unavailable today.",
+       "exampleVi": "Hôm nay quản lý không có mặt.",
+       "emoji": "🚫"
+      },
+      {
+       "id": "unlimited",
+       "en": "unlimited",
+       "ipa": "/ʌnˈlɪm.ɪ.t̬ɪd/",
+       "pos": "adj.",
+       "vi": "không giới hạn",
+       "example": "The plan includes unlimited data.",
+       "exampleVi": "Gói cước có dữ liệu không giới hạn.",
+       "emoji": "♾️"
+      },
+      {
+       "id": "unchanged",
+       "en": "unchanged",
+       "ipa": "/ʌnˈtʃeɪndʒd/",
+       "pos": "adj.",
+       "vi": "không thay đổi",
+       "example": "The village has remained unchanged for years.",
+       "exampleVi": "Ngôi làng vẫn như xưa nhiều năm.",
+       "emoji": "🏘️"
+      },
+      {
+       "id": "understandable",
+       "en": "understandable",
+       "ipa": "/ˌʌn.dɚˈstæn.də.bəl/",
+       "pos": "adj.",
+       "vi": "dễ hiểu",
+       "example": "Her anger is understandable.",
+       "exampleVi": "Cơn giận của cô ấy là dễ hiểu.",
+       "emoji": "🙂"
+      },
+      {
+       "id": "inaccurate",
+       "en": "inaccurate",
+       "ipa": "/ɪnˈæk.jɚ.ət/",
+       "pos": "adj.",
+       "vi": "không chính xác",
+       "example": "The report was inaccurate.",
+       "exampleVi": "Bản báo cáo không chính xác.",
+       "emoji": "📄"
+      },
+      {
+       "id": "inconvenient",
+       "en": "inconvenient",
+       "ipa": "/ˌɪn.kənˈviː.ni.ənt/",
+       "pos": "adj.",
+       "vi": "bất tiện",
+       "example": "Is this an inconvenient time?",
+       "exampleVi": "Bây giờ có bất tiện không?",
+       "emoji": "⏰"
+      },
+      {
+       "id": "immoral",
+       "en": "immoral",
+       "ipa": "/ɪˈmɔːr.əl/",
+       "pos": "adj.",
+       "vi": "trái đạo đức",
+       "example": "Stealing is immoral.",
+       "exampleVi": "Trộm cắp là trái đạo đức.",
+       "emoji": "🚫"
+      },
+      {
+       "id": "underestimate",
+       "en": "underestimate",
+       "ipa": "/ˌʌn.dɚˈes.tə.meɪt/",
+       "pos": "v.",
+       "vi": "đánh giá thấp",
+       "example": "Never underestimate your opponent.",
+       "exampleVi": "Đừng bao giờ đánh giá thấp đối thủ.",
+       "emoji": "📉"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b2-evp-condition",
+   "level": "B2",
+   "title": "Shape & Condition",
+   "titleVi": "Hình dạng & tình trạng",
+   "emoji": "🔺",
+   "color": "6C4AB6",
+   "lessons": [
+    {
+     "id": "b2-evp-condition-1",
+     "title": "Shapes",
+     "titleVi": "Hình dạng",
+     "words": [
+      {
+       "id": "triangle",
+       "en": "triangle",
+       "ipa": "/ˈtraɪ.æŋ.ɡəl/",
+       "pos": "n.",
+       "vi": "hình tam giác",
+       "example": "Draw a triangle on the board.",
+       "exampleVi": "Vẽ một hình tam giác lên bảng.",
+       "emoji": "🔺"
+      },
+      {
+       "id": "oval",
+       "en": "oval",
+       "ipa": "/ˈoʊ.vəl/",
+       "pos": "adj., n.",
+       "vi": "hình bầu dục",
+       "example": "She has an oval face.",
+       "exampleVi": "Cô ấy có khuôn mặt trái xoan.",
+       "emoji": "🥚"
+      },
+      {
+       "id": "rectangular",
+       "en": "rectangular",
+       "ipa": "/rekˈtæŋ.ɡjə.lɚ/",
+       "pos": "adj.",
+       "vi": "hình chữ nhật",
+       "example": "The table is rectangular.",
+       "exampleVi": "Chiếc bàn hình chữ nhật.",
+       "emoji": "▭"
+      },
+      {
+       "id": "decorative",
+       "en": "decorative",
+       "ipa": "/ˈdek.ɚ.ə.t̬ɪv/",
+       "pos": "adj.",
+       "vi": "để trang trí",
+       "example": "The box is decorative, not useful.",
+       "exampleVi": "Chiếc hộp để trang trí, không dùng được.",
+       "emoji": "🎀"
+      },
+      {
+       "id": "breakable",
+       "en": "breakable",
+       "ipa": "/ˈbreɪ.kə.bəl/",
+       "pos": "adj.",
+       "vi": "dễ vỡ",
+       "example": "Pack the breakable things carefully.",
+       "exampleVi": "Đóng gói đồ dễ vỡ cẩn thận.",
+       "emoji": "🥂"
+      },
+      {
+       "id": "rusty",
+       "en": "rusty",
+       "ipa": "/ˈrʌs.ti/",
+       "pos": "adj.",
+       "vi": "gỉ sét; lụt nghề",
+       "example": "My French is a bit rusty.",
+       "exampleVi": "Tiếng Pháp của tôi hơi mai một.",
+       "emoji": "🔩"
+      },
+      {
+       "id": "faulty",
+       "en": "faulty",
+       "ipa": "/ˈfɑːl.ti/",
+       "pos": "adj.",
+       "vi": "bị lỗi",
+       "example": "The fire was caused by faulty wiring.",
+       "exampleVi": "Vụ cháy do dây điện bị lỗi.",
+       "emoji": "⚡"
+      },
+      {
+       "id": "underwater",
+       "en": "underwater",
+       "ipa": "/ˌʌn.dɚˈwɑː.t̬ɚ/",
+       "pos": "adj., adv.",
+       "vi": "dưới nước",
+       "example": "They took underwater photos.",
+       "exampleVi": "Họ chụp ảnh dưới nước.",
+       "emoji": "🤿"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-condition-2",
+     "title": "Plans and times",
+     "titleVi": "Kế hoạch và thời gian",
+     "words": [
+      {
+       "id": "scheduled",
+       "en": "scheduled",
+       "ipa": "/ˈskedʒ.uːld/",
+       "pos": "adj.",
+       "vi": "theo lịch trình",
+       "example": "The flight is scheduled to leave at noon.",
+       "exampleVi": "Chuyến bay dự kiến cất cánh lúc trưa.",
+       "emoji": "🗓️"
+      },
+      {
+       "id": "last-minute",
+       "en": "last-minute",
+       "ipa": "/ˌlæstˈmɪn.ɪt/",
+       "pos": "adj.",
+       "vi": "vào phút chót",
+       "example": "We booked a last-minute holiday.",
+       "exampleVi": "Chúng tôi đặt một kỳ nghỉ vào phút chót.",
+       "emoji": "⏱️"
+      },
+      {
+       "id": "proposed",
+       "en": "proposed",
+       "ipa": "/prəˈpoʊzd/",
+       "pos": "adj.",
+       "vi": "được đề xuất",
+       "example": "Many people oppose the proposed changes.",
+       "exampleVi": "Nhiều người phản đối những thay đổi được đề xuất.",
+       "emoji": "📝"
+      },
+      {
+       "id": "estimated",
+       "en": "estimated",
+       "ipa": "/ˈes.tə.meɪ.t̬ɪd/",
+       "pos": "adj.",
+       "vi": "ước tính",
+       "example": "The estimated cost is ten million.",
+       "exampleVi": "Chi phí ước tính là mười triệu.",
+       "emoji": "🧮"
+      },
+      {
+       "id": "optional",
+       "en": "optional",
+       "ipa": "/ˈɑːp.ʃən.əl/",
+       "pos": "adj.",
+       "vi": "không bắt buộc",
+       "example": "The trip is optional.",
+       "exampleVi": "Chuyến đi không bắt buộc.",
+       "emoji": "☑️"
+      },
+      {
+       "id": "remaining",
+       "en": "remaining",
+       "ipa": "/rɪˈmeɪ.nɪŋ/",
+       "pos": "adj.",
+       "vi": "còn lại",
+       "example": "Eat the remaining cake tomorrow.",
+       "exampleVi": "Ăn phần bánh còn lại vào ngày mai.",
+       "emoji": "🍰"
+      },
+      {
+       "id": "existing",
+       "en": "existing",
+       "ipa": "/ɪɡˈzɪs.tɪŋ/",
+       "pos": "adj.",
+       "vi": "hiện có",
+       "example": "We will improve the existing system.",
+       "exampleVi": "Chúng tôi sẽ cải thiện hệ thống hiện có.",
+       "emoji": "⚙️"
+      },
+      {
+       "id": "rearrange",
+       "en": "rearrange",
+       "ipa": "/ˌriː.əˈreɪndʒ/",
+       "pos": "v.",
+       "vi": "sắp xếp lại",
+       "example": "We rearranged the furniture.",
+       "exampleVi": "Chúng tôi sắp xếp lại đồ đạc.",
+       "emoji": "🛋️"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-condition-3",
+     "title": "Growing and changing",
+     "titleVi": "Phát triển và thay đổi",
+     "words": [
+      {
+       "id": "growing",
+       "en": "growing",
+       "ipa": "/ˈɡroʊ.ɪŋ/",
+       "pos": "adj.",
+       "vi": "ngày càng tăng",
+       "example": "There is a growing interest in electric cars.",
+       "exampleVi": "Mối quan tâm tới xe điện ngày càng tăng.",
+       "emoji": "📈"
+      },
+      {
+       "id": "gradual",
+       "en": "gradual",
+       "ipa": "/ˈɡrædʒ.u.əl/",
+       "pos": "adj.",
+       "vi": "dần dần",
+       "example": "There has been a gradual change in the weather.",
+       "exampleVi": "Thời tiết thay đổi dần dần.",
+       "emoji": "🌗"
+      },
+      {
+       "id": "developing",
+       "en": "developing",
+       "ipa": "/dɪˈvel.ə.pɪŋ/",
+       "pos": "adj.",
+       "vi": "đang phát triển",
+       "example": "Many developing countries need clean water.",
+       "exampleVi": "Nhiều nước đang phát triển cần nước sạch.",
+       "emoji": "🌍"
+      },
+      {
+       "id": "developed",
+       "en": "developed",
+       "ipa": "/dɪˈvel.əpt/",
+       "pos": "adj.",
+       "vi": "phát triển",
+       "example": "Japan is a developed country.",
+       "exampleVi": "Nhật Bản là nước phát triển.",
+       "emoji": "🏙️"
+      },
+      {
+       "id": "improved",
+       "en": "improved",
+       "ipa": "/ɪmˈpruːvd/",
+       "pos": "adj.",
+       "vi": "được cải thiện",
+       "example": "The new phone has an improved camera.",
+       "exampleVi": "Điện thoại mới có camera được cải thiện.",
+       "emoji": "📷"
+      },
+      {
+       "id": "divided",
+       "en": "divided",
+       "ipa": "/dɪˈvaɪ.dɪd/",
+       "pos": "adj.",
+       "vi": "bị chia rẽ",
+       "example": "The country is divided on this issue.",
+       "exampleVi": "Đất nước chia rẽ về vấn đề này.",
+       "emoji": "➗"
+      },
+      {
+       "id": "abandoned",
+       "en": "abandoned",
+       "ipa": "/əˈbæn.dənd/",
+       "pos": "adj.",
+       "vi": "bị bỏ hoang",
+       "example": "They found an abandoned house.",
+       "exampleVi": "Họ tìm thấy một ngôi nhà bỏ hoang.",
+       "emoji": "🏚️"
+      },
+      {
+       "id": "adopted",
+       "en": "adopted",
+       "ipa": "/əˈdɑːp.tɪd/",
+       "pos": "adj.",
+       "vi": "được nhận nuôi",
+       "example": "She is their adopted daughter.",
+       "exampleVi": "Cô bé là con gái nuôi của họ.",
+       "emoji": "👧"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-condition-4",
+     "title": "Full and organised",
+     "titleVi": "Đầy đủ và ngăn nắp",
+     "words": [
+      {
+       "id": "packed",
+       "en": "packed",
+       "ipa": "/pækt/",
+       "pos": "adj.",
+       "vi": "chật kín",
+       "example": "The train was packed with people.",
+       "exampleVi": "Con tàu chật kín người.",
+       "emoji": "🚃"
+      },
+      {
+       "id": "well-organized",
+       "en": "well-organized",
+       "ipa": "/ˌwelˈɔːr.ɡə.naɪzd/",
+       "pos": "adj.",
+       "vi": "được tổ chức tốt",
+       "example": "The event was well-organized.",
+       "exampleVi": "Sự kiện được tổ chức tốt.",
+       "emoji": "📋"
+      },
+      {
+       "id": "disorganized",
+       "en": "disorganized",
+       "ipa": "/dɪˈsɔːr.ɡə.naɪzd/",
+       "pos": "adj.",
+       "vi": "lộn xộn, thiếu tổ chức",
+       "example": "The meeting was disorganized.",
+       "exampleVi": "Cuộc họp thiếu tổ chức.",
+       "emoji": "🌀"
+      },
+      {
+       "id": "well-balanced",
+       "en": "well-balanced",
+       "ipa": "/ˌwelˈbæl.ənst/",
+       "pos": "adj.",
+       "vi": "cân bằng",
+       "example": "Eat a well-balanced diet.",
+       "exampleVi": "Hãy ăn uống cân bằng.",
+       "emoji": "🥗"
+      },
+      {
+       "id": "well-built",
+       "en": "well-built",
+       "ipa": "/ˌwelˈbɪlt/",
+       "pos": "adj.",
+       "vi": "vạm vỡ; được xây chắc",
+       "example": "He is tall and well-built.",
+       "exampleVi": "Anh ấy cao và vạm vỡ.",
+       "emoji": "💪"
+      },
+      {
+       "id": "well-paid",
+       "en": "well-paid",
+       "ipa": "/ˌwelˈpeɪd/",
+       "pos": "adj.",
+       "vi": "được trả lương cao",
+       "example": "She has a well-paid job.",
+       "exampleVi": "Cô ấy có công việc lương cao.",
+       "emoji": "💵"
+      },
+      {
+       "id": "economical",
+       "en": "economical",
+       "ipa": "/ˌiː.kəˈnɑː.mɪ.kəl/",
+       "pos": "adj.",
+       "vi": "tiết kiệm",
+       "example": "This car is very economical.",
+       "exampleVi": "Chiếc xe này rất tiết kiệm.",
+       "emoji": "⛽"
+      },
+      {
+       "id": "dental",
+       "en": "dental",
+       "ipa": "/ˈden.t̬əl/",
+       "pos": "adj.",
+       "vi": "thuộc răng",
+       "example": "I have a dental appointment today.",
+       "exampleVi": "Hôm nay tôi có hẹn nha khoa.",
+       "emoji": "🦷"
+      }
+     ]
+    },
+    {
+     "id": "b2-evp-condition-5",
+     "title": "Small or important",
+     "titleVi": "Nhỏ hay quan trọng",
+     "words": [
+      {
+       "id": "trivial",
+       "en": "trivial",
+       "ipa": "/ˈtrɪv.i.əl/",
+       "pos": "adj.",
+       "vi": "vặt vãnh",
+       "example": "Don't worry about trivial problems.",
+       "exampleVi": "Đừng lo về những chuyện vặt vãnh.",
+       "emoji": "🤏"
+      },
+      {
+       "id": "preferable",
+       "en": "preferable",
+       "ipa": "/ˈpref.ɚ.ə.bəl/",
+       "pos": "adj.",
+       "vi": "thích hơn, tốt hơn",
+       "example": "A small car is preferable in the city.",
+       "exampleVi": "Ở thành phố, xe nhỏ thì tốt hơn.",
+       "emoji": "🚙"
+      },
+      {
+       "id": "accidental",
+       "en": "accidental",
+       "ipa": "/ˌæk.səˈden.t̬əl/",
+       "pos": "adj.",
+       "vi": "tình cờ",
+       "example": "Our meeting was accidental.",
+       "exampleVi": "Cuộc gặp của chúng tôi là tình cờ.",
+       "emoji": "🎲"
       }
      ]
     }
