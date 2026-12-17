@@ -22,7 +22,7 @@
 |---|---|
 | Bố cục | 4 tab: **Trang chủ / Khóa học / Ôn tập / Cá nhân**, mỗi chức năng chỉ ở một chỗ. Một màu xanh chủ đạo trên nền trắng (bản 16/12/2026, mockup `design/redesign-mockup.png`) |
 | Trang chủ | Tiếp tục bài đang học, chuỗi ngày học, số thẻ cần ôn, số câu sai |
-| Khóa học | Nút chuyển **CEFR / TOEIC / IELTS**. CEFR: 6 khóa A1→C2 hiện rõ; vào một khóa có **Từ vựng / Ngữ pháp / Kiểm tra**, lọc, tìm kiếm. TOEIC và IELTS đang là chỗ "sắp có": thêm nội dung thì bật `CourseProgram.isAvailable` trong `Features/Courses/CoursesView.swift` |
+| Khóa học | Nút chuyển **CEFR / TOEIC / IELTS**. CEFR: 6 khóa A1→C2 hiện rõ; vào một khóa có **Từ vựng / Ngữ pháp / Đọc & Viết / Kiểm tra**, lọc, tìm kiếm. TOEIC và IELTS đang là chỗ "sắp có": thêm nội dung thì bật `CourseProgram.isAvailable` trong `Features/Courses/CoursesView.swift` |
 | Bài học từ vựng (LessonSheet) | 4 bước: Thẻ từ (Flashcard) → Luyện tập (trắc nghiệm, mỗi câu chỉ một đáp án đúng theo nghĩa) → Nghe chép (Dictation) → Luyện nói (chấm phát âm) |
 | Ngữ pháp | 68 bài A1–C2. Mỗi bài có giải thích, công thức, ví dụ có giọng đọc, lỗi hay gặp, 10 câu bài tập (4 chọn, 3 điền, 3 xếp câu); đạt 80% là hoàn thành. Có **Bảng 12 thì**, mỗi thì nối tới bài học tương ứng |
 | Luyện nói | Nhận dạng giọng nói ngay trên máy (SFSpeechRecognizer), chấm theo tiêu chí kiểu Cambridge (độ rõ, trọng âm, số âm tiết…) |
@@ -165,7 +165,11 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
   - `data/content/c1-01.txt` … `c1-13.txt`: 1.273 thẻ, 25 chủ đề, 159 bài;
   - 1.295/1.295 mục Oxford C1 đã được dạy (22 từ đã có thẻ từ trước).
 - **Từ vựng C2** (16/12/2026): Oxford không có C2, nên C2 dùng **Academic Word List** (Coxhead 2000, Đại học Victoria Wellington), lưu ở `data/awl-words.json` kèm nguồn. Dạy 62 từ đầu mục AWL chưa có ở A1–C1 (bỏ maximise/minimise/utilise vì trùng dạng -ize). File `data/content/c2-01.txt`: 2 chủ đề, 8 bài, có giọng đọc. `build_content.py` kiểm tra cấp C2 theo danh sách AWL.
-- Tổng: 127 chủ đề, 627 bài, 5.015 thẻ từ. A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
+- **Cambridge English Vocabulary Profile (EVP)** (17/12/2026): lấy từ englishprofile.org (xem không cần đăng nhập; chỉ chép từ + cấp, không chép định nghĩa; app miễn phí, phi thương mại; ghi nguồn đúng điều khoản ở đầu mỗi file). `data/evp-c2-words.json`: 1.705 từ đơn cấp C2; `data/evp-words.json`: 1.384 từ A1–C1 không có trong Oxford. Đã dạy hết (bỏ chữ viết tắt, từ nhạy cảm, tên thương hiệu): C2 thêm 691 từ (`c2-02`…`c2-07`), A1–C1 thêm 1.384 từ (`a1-12`, `a2-07`, `b1-08/09`, `b2-13`…`b2-16`, `c1-14`…`c1-17`). `build_content.py` chấp nhận từ có trong Oxford **hoặc** EVP đúng cấp.
+- **Đọc & Viết** (17/12/2026): `data/tools/build_skills.py` → `EnglishApp/Resources/skills.json`. Mỗi cấp 3 bài đọc (4 câu hỏi có giải thích) và 1 bộ 6 câu viết (dịch Việt → Anh, nhiều đáp án được chấp nhận; câu đúng ý nhưng khác chữ người học tự xác nhận). Bài kiểm tra trình độ có thêm 1 bài đọc và điểm riêng từng kỹ năng.
+- **Cỡ chữ** theo cài đặt iPhone (Dynamic Type, `Font.app` trong `Theme.swift`, giới hạn xxxLarge); nhãn VoiceOver cho nút biểu tượng.
+- **Kiểm thử tự động** `EnglishAppTests/LogicTests.swift` (chấm câu viết, ngữ pháp, đáp án trắc nghiệm duy nhất trên toàn bộ nội dung…). Chạy tay: `gh workflow run unit-tests.yml` (tốn phút macOS).
+- Tổng: 180 chủ đề, 885 bài, 7.090 thẻ từ (A1 910, A2 950, B1 986, B2 1.793, C1 1.698, C2 753). A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
 
 ### Đang dở
 - Không có việc nào dở dang trong code.
@@ -203,7 +207,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 | "Rút gọn mệnh đề quan hệ" là bài riêng ở B2 | Chủ dự án yêu cầu |
 | Mở hết khóa (`unlockAll = true`) | Để bạn bè trải nghiệm toàn bộ app |
 | Từ nhiều nghĩa gộp vào **một thẻ** | Chủ dự án chọn (15/12/2026) |
-| Dừng sau A2 | Chủ dự án cũ yêu cầu. Chủ dự án mới đã cho làm B1, B2, C1 (15/12/2026); C2 làm theo Academic Word List (16/12/2026) |
+| Dừng sau A2 | Chủ dự án cũ yêu cầu. Chủ dự án mới đã cho làm B1, B2, C1 (15/12/2026); C2 theo Academic Word List (16/12/2026) rồi Cambridge EVP (17/12/2026, chủ dự án chọn Cambridge, app không bán) |
 | Từ vựng và chương trình phải có nguồn sách chính thống | Chủ dự án mới yêu cầu (15/12/2026). Giao diện thì chỉ cần dễ nhìn |
 | Video giới thiệu phải quay app thật | Chủ dự án từ chối video dựng từ ảnh mockup |
 
