@@ -22,7 +22,6 @@ struct MeoLingoApp: App {
 
 struct RootView: View {
     @EnvironmentObject var store: AppStore
-    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var tab = 0
 
     var body: some View {
@@ -41,8 +40,8 @@ struct RootView: View {
                 .tag(3)
         }
         .tint(Theme.blue700)
-        // Font.app reads the text size when a view is drawn: rebuild the screens when it changes.
-        .id(typeSize)
+        // Text grows with the iPhone text size setting, up to a size the layouts still fit.
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
         .onAppear { ToastWindow.shared.install(store: store) }
     }
 }

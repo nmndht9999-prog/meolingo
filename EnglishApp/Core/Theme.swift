@@ -1,17 +1,23 @@
 import SwiftUI
-import UIKit
 
 extension Font {
-    /// System font that grows with the text size chosen in iPhone Settings (Dynamic Type),
-    /// capped at the largest standard size so layouts with fixed frames still fit.
+    /// System font that grows with the text size chosen in iPhone Settings (Dynamic Type), like
+    /// `.system(size:weight:)` at the standard size. The app caps the growth with `.dynamicTypeSize`.
     static func app(_ size: CGFloat, weight: Font.Weight = .regular, design: Font.Design = .default) -> Font {
-        .system(size: UIFontMetrics.default.scaledValue(for: size, compatibleWith: cappedTraits), weight: weight, design: design)
+        Font.custom(".AppleSystemUIFont", size: size, relativeTo: textStyle(for: size)).weight(weight)
     }
 
-    private static var cappedTraits: UITraitCollection {
-        let current = UIApplication.shared.preferredContentSizeCategory
-        let cap = UIContentSizeCategory.extraExtraExtraLarge
-        return UITraitCollection(preferredContentSizeCategory: current > cap ? cap : current)
+    /// The text style whose scaling curve suits a font of this size.
+    private static func textStyle(for size: CGFloat) -> Font.TextStyle {
+        switch size {
+        case 30...: return .largeTitle
+        case 24..<30: return .title
+        case 20..<24: return .title3
+        case 17..<20: return .body
+        case 15..<17: return .subheadline
+        case 13..<15: return .footnote
+        default: return .caption
+        }
     }
 }
 
