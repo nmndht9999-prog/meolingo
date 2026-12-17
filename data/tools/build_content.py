@@ -28,6 +28,8 @@ LEVELS = [  # word counts come from the Oxford lists (lowest level of each headw
 ]
 AWL = ROOT / "data" / "awl-words.json"
 EVP_C2 = ROOT / "data" / "evp-c2-words.json"
+# Cambridge EVP words for A1–C1 that the Oxford lists do not have (word + lowest EVP level).
+EVP = ROOT / "data" / "evp-words.json"
 
 
 def main():
@@ -40,6 +42,8 @@ def main():
 
     awl = {e["word"].lower() for e in json.loads(AWL.read_text(encoding="utf-8"))["words"]}
     evp_c2 = {e["word"].lower() for e in json.loads(EVP_C2.read_text(encoding="utf-8"))["words"]}
+    for e in json.loads(EVP.read_text(encoding="utf-8"))["words"]:
+        oxford.setdefault(e["word"].lower(), []).append(e["level"])
 
     topics, errors, seen = [], [], set()
     for path in sorted(SRC.glob("*.txt")):
@@ -78,7 +82,7 @@ def main():
                 if key not in awl and key not in evp_c2:
                     errors.append(f"{where}: '{en}' is neither EVP C2 nor in the Academic Word List")
             elif not levels:
-                errors.append(f"{where}: '{en}' is not in the Oxford 3000/5000 list")
+                errors.append(f"{where}: '{en}' is not in the Oxford 3000/5000 list or Cambridge EVP")
             elif ORDER.index(min(levels, key=ORDER.index)) > ORDER.index(level):
                 errors.append(f"{where}: '{en}' is Oxford {min(levels)} but taught at {level}")
             if en.lower() not in ex.lower() and not any(f in ex.lower() for f in irregular_forms(en)):

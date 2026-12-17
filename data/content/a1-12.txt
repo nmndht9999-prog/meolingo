@@ -1,0 +1,18 @@
+# MeoLingo – nội dung A1 bổ sung theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Từ EVP xếp cấp A1 nhưng không có trong danh sách Oxford 3000. Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level A1
+
+@topic a1-more-everyday | More Everyday Words | Từ thường ngày bổ sung | 🧺 | 2F80ED
+@lesson This and those | Cái này, những cái kia
+these | /ðiːz/ | det., pron. | những cái này | These shoes are new. | Đôi giày này mới. | 👟
+those | /ðoʊz/ | det., pron. | những cái kia | Who are those people? | Những người kia là ai? | 👥
+alright | /ɑːlˈraɪt/ | adj., adv. | ổn, được | Are you alright? | Bạn ổn chứ? | 👌
+glasses | /ˈɡlæs.ɪz/ | n. | kính đeo mắt | My dad wears glasses. | Bố tôi đeo kính. | 👓
+beard | /bɪrd/ | n. | râu quai nón | My grandfather has a white beard. | Ông tôi có bộ râu trắng. | 🧔
+@lesson Fun and people | Vui chơi và con người
+doll | /dɑːl/ | n. | búp bê | She plays with her doll. | Cô bé chơi búp bê. | 🪆
+picnic | /ˈpɪk.nɪk/ | n. | buổi dã ngoại | We had a picnic in the park. | Chúng tôi đi dã ngoại ở công viên. | 🧺
+zoo | /zuː/ | n. | sở thú | We saw lions at the zoo. | Chúng tôi thấy sư tử ở sở thú. | 🦁
+waitress | /ˈweɪ.trəs/ | n. | nữ phục vụ bàn | The waitress brought our food. | Cô phục vụ mang đồ ăn ra. | 🍽️
+nationality | /ˌnæʃ.əˈnæl.ə.t̬i/ | n. | quốc tịch | What is your nationality? | Quốc tịch của bạn là gì? | 🛂

@@ -1,0 +1,190 @@
+# MeoLingo – nội dung A2 bổ sung theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Từ EVP xếp cấp A2 nhưng không có trong danh sách Oxford 3000. Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level A2
+
+@topic a2-evp-food | Food & Snacks | Món ăn & đồ ăn vặt | 🍔 | 14A3B8
+@lesson Fast food | Đồ ăn nhanh
+burger | /ˈbɝː.ɡɚ/ | n. | bánh mì kẹp thịt | I'd like a burger and chips. | Cho tôi một bánh mì kẹp thịt và khoai tây chiên. | 🍔
+sausage | /ˈsɑː.sɪdʒ/ | n. | xúc xích | We had sausages for breakfast. | Chúng tôi ăn xúc xích bữa sáng. | 🌭
+snack | /snæk/ | n. | đồ ăn vặt | I eat a snack after school. | Tôi ăn vặt sau giờ học. | 🍿
+cola | /ˈkoʊ.lə/ | n. | nước cô-la | Can I have a cola, please? | Cho tôi một lon cô-la nhé? | 🥤
+lemonade | /ˌlem.əˈneɪd/ | n. | nước chanh | Mum made fresh lemonade. | Mẹ pha nước chanh tươi. | 🍋
+pasta | /ˈpɑː.stə/ | n. | mì Ý | We often eat pasta with tomato sauce. | Chúng tôi hay ăn mì Ý sốt cà chua. | 🍝
+curry | /ˈkɝː.i/ | n. | món cà ri | This chicken curry is very hot. | Món cà ri gà này rất cay. | 🍛
+sweets | /swiːts/ | n. | kẹo | Don't eat too many sweets. | Đừng ăn nhiều kẹo quá. | 🍬
+@lesson Cooking | Nấu nướng
+boiled | /bɔɪld/ | adj. | luộc | I like boiled eggs. | Tôi thích trứng luộc. | 🥚
+fried | /fraɪd/ | adj. | chiên, rán | Fried rice is my favourite. | Cơm chiên là món tôi thích nhất. | 🍳
+grilled | /ɡrɪld/ | adj. | nướng (vỉ) | She ordered grilled fish. | Cô ấy gọi cá nướng. | 🐟
+roast | /roʊst/ | adj., n. | quay, nướng (lò) | We have roast chicken on Sundays. | Chủ nhật chúng tôi ăn gà quay. | 🍗
+barbecue | /ˈbɑːr.bə.kjuː/ | n. | tiệc nướng ngoài trời | We had a barbecue in the garden. | Chúng tôi tổ chức tiệc nướng ngoài vườn. | 🍖
+omelette | /ˈɑːm.lət/ | n. | trứng tráng | He made a cheese omelette. | Anh ấy làm món trứng tráng phô mai. | 🍳
+toast | /toʊst/ | n. | bánh mì nướng | I have toast and jam for breakfast. | Bữa sáng tôi ăn bánh mì nướng với mứt. | 🍞
+supper | /ˈsʌp.ɚ/ | n. | bữa ăn tối nhẹ | We had soup for supper. | Bữa tối chúng tôi ăn súp. | 🥣
+@lesson Fruit and more | Trái cây và hơn nữa
+grape | /ɡreɪp/ | n. | quả nho | These grapes are very sweet. | Nho này rất ngọt. | 🍇
+mango | /ˈmæŋ.ɡoʊ/ | n. | quả xoài | Vietnamese mangoes are delicious. | Xoài Việt Nam rất ngon. | 🥭
+melon | /ˈmel.ən/ | n. | quả dưa | Melon is good on a hot day. | Dưa rất hợp vào ngày nóng. | 🍈
+pear | /per/ | n. | quả lê | She ate a juicy pear. | Cô ấy ăn một quả lê mọng nước. | 🍐
+mushroom | /ˈmʌʃ.ruːm/ | n. | nấm | Do you like mushroom soup? | Bạn có thích súp nấm không? | 🍄
+garlic | /ˈɡɑːr.lɪk/ | n. | tỏi | Add some garlic to the pan. | Cho ít tỏi vào chảo. | 🧄
+chilli | /ˈtʃɪl.i/ | n. | ớt | This sauce has a lot of chilli. | Nước sốt này có nhiều ớt. | 🌶️
+honey | /ˈhʌn.i/ | n. | mật ong | I put honey in my tea. | Tôi cho mật ong vào trà. | 🍯
+@lesson Breakfast table | Bàn ăn sáng
+cereal | /ˈsɪr.i.əl/ | n. | ngũ cốc ăn sáng | The children eat cereal with milk. | Bọn trẻ ăn ngũ cốc với sữa. | 🥣
+yogurt | /ˈjoʊ.ɡɚt/ | n. | sữa chua | I eat yogurt every morning. | Sáng nào tôi cũng ăn sữa chua. | 🥛
+ham | /hæm/ | n. | giăm bông | I'd like a ham sandwich. | Cho tôi một bánh mì kẹp giăm bông. | 🥪
+steak | /steɪk/ | n. | bít tết | He ordered a steak with salad. | Anh ấy gọi bít tết kèm salad. | 🥩
+mug | /mʌɡ/ | n. | cốc có quai | She drinks coffee from a big mug. | Cô ấy uống cà phê bằng cốc to. | ☕
+champagne | /ʃæmˈpeɪn/ | n. | rượu sâm panh | They opened champagne at the wedding. | Họ mở sâm panh trong đám cưới. | 🍾
+gram | /ɡræm/ | n. | gam | Add 200 grams of sugar. | Thêm 200 gam đường. | ⚖️
+kilogram | /ˈkɪl.ə.ɡræm/ | n. | ki-lô-gam | The bag weighs one kilogram. | Túi nặng một ki-lô-gam. | 🏋️
+kilo | /ˈkiː.loʊ/ | n. | cân, ký | I bought a kilo of rice. | Tôi mua một ký gạo. | 🍚
+
+@topic a2-evp-home | Home & Things | Nhà & đồ dùng | 🛋️ | 14A3B8
+@lesson In the living room | Trong phòng khách
+sofa | /ˈsoʊ.fə/ | n. | ghế sofa | The cat is sleeping on the sofa. | Con mèo đang ngủ trên sofa. | 🛋️
+armchair | /ˈɑːrm.tʃer/ | n. | ghế bành | Grandpa sits in his armchair. | Ông ngồi trong chiếc ghế bành. | 🪑
+bookcase | /ˈbʊk.keɪs/ | n. | tủ sách | The bookcase is full of novels. | Tủ sách đầy tiểu thuyết. | 📚
+bookshelf | /ˈbʊk.ʃelf/ | n. | giá sách | Put the dictionary on the bookshelf. | Để cuốn từ điển lên giá sách. | 📖
+drawer | /drɔːr/ | n. | ngăn kéo | The spoons are in the top drawer. | Thìa ở ngăn kéo trên cùng. | 🗄️
+pillow | /ˈpɪl.oʊ/ | n. | cái gối | I need a soft pillow. | Tôi cần một cái gối mềm. | 🛏️
+stairs | /sterz/ | n. | cầu thang | Walk up the stairs to the second floor. | Đi cầu thang lên tầng hai. | 🪜
+washing-up | /ˌwɑː.ʃɪŋˈʌp/ | n. | việc rửa bát | I'll do the washing-up after dinner. | Tôi sẽ rửa bát sau bữa tối. | 🍽️
+@lesson In the bathroom | Trong phòng tắm
+shampoo | /ʃæmˈpuː/ | n. | dầu gội | This shampoo smells of apples. | Dầu gội này có mùi táo. | 🧴
+comb | /koʊm/ | n. | cái lược | She put a comb in her bag. | Cô ấy để chiếc lược vào túi. | 🪮
+toothbrush | /ˈtuːθ.brʌʃ/ | n. | bàn chải đánh răng | Don't forget your toothbrush. | Đừng quên bàn chải đánh răng. | 🪥
+toothache | /ˈtuːθ.eɪk/ | n. | đau răng | I have a toothache. | Tôi bị đau răng. | 🦷
+scissors | /ˈsɪz.ɚz/ | n. | cái kéo | Cut the paper with scissors. | Cắt giấy bằng kéo. | ✂️
+ruler | /ˈruː.lɚ/ | n. | thước kẻ | Draw a line with a ruler. | Kẻ một đường bằng thước. | 📏
+folder | /ˈfoʊl.dɚ/ | n. | bìa hồ sơ; thư mục | Save the file in this folder. | Lưu tệp vào thư mục này. | 📁
+calendar | /ˈkæl.ən.dɚ/ | n. | lịch | Write the date on the calendar. | Ghi ngày lên lịch. | 📅
+@lesson Things to carry | Đồ mang theo
+wallet | /ˈwɑː.lɪt/ | n. | ví (nam) | He keeps his money in a wallet. | Anh ấy để tiền trong ví. | 👛
+purse | /pɝːs/ | n. | ví (nữ) | She found some coins in her purse. | Cô ấy thấy vài đồng xu trong ví. | 👛
+handbag | /ˈhænd.bæɡ/ | n. | túi xách tay | Her handbag is red. | Túi xách của cô ấy màu đỏ. | 👜
+suitcase | /ˈsuːt.keɪs/ | n. | va li | My suitcase is too heavy. | Va li của tôi nặng quá. | 🧳
+luggage | /ˈlʌɡ.ɪdʒ/ | n. | hành lý | Please don't leave your luggage here. | Xin đừng để hành lý ở đây. | 🛄
+sunglasses | /ˈsʌnˌɡlæs.ɪz/ | n. | kính râm | Take your sunglasses to the beach. | Mang kính râm ra biển nhé. | 🕶️
+perfume | /ˈpɝː.fjuːm/ | n. | nước hoa | She bought perfume for her mother. | Cô ấy mua nước hoa tặng mẹ. | 🌸
+necklace | /ˈnek.ləs/ | n. | vòng cổ | He gave her a gold necklace. | Anh ấy tặng cô một sợi dây chuyền vàng. | 📿
+@lesson What to wear | Mặc gì
+earring | /ˈɪr.ɪŋ/ | n. | khuyên tai | She lost one earring. | Cô ấy làm rơi một chiếc khuyên tai. | 💎
+scarf | /skɑːrf/ | n. | khăn quàng | Wear a scarf – it's cold. | Quàng khăn vào – trời lạnh đấy. | 🧣
+raincoat | /ˈreɪn.koʊt/ | n. | áo mưa | Take your raincoat today. | Hôm nay nhớ mang áo mưa. | 🧥
+jumper | /ˈdʒʌm.pɚ/ | n. | áo len chui đầu | My grandma knitted this jumper. | Bà tôi đan chiếc áo len này. | 🧶
+shorts | /ʃɔːrts/ | n. | quần short | He wears shorts in summer. | Anh ấy mặc quần short vào mùa hè. | 🩳
+tights | /taɪts/ | n. | quần tất | She wore black tights. | Cô ấy mang quần tất đen. | 🧦
+housewife | /ˈhaʊs.waɪf/ | n. | bà nội trợ | My aunt is a housewife. | Dì tôi là nội trợ. | 🏠
+cleaner | /ˈkliː.nɚ/ | n. | người dọn dẹp; chất tẩy rửa | The cleaner comes on Fridays. | Người dọn dẹp đến vào thứ Sáu. | 🧹
+
+@topic a2-evp-people | People & Jobs | Con người & nghề nghiệp | 👪 | 14A3B8
+@lesson Grandparents | Ông bà
+grandma | /ˈɡræn.mɑː/ | n. | bà | Grandma makes the best cakes. | Bà làm bánh ngon nhất. | 👵
+grandpa | /ˈɡræn.pɑː/ | n. | ông | Grandpa tells funny stories. | Ông kể chuyện rất vui. | 👴
+granny | /ˈɡræn.i/ | n. | bà (thân mật) | We visit Granny every weekend. | Cuối tuần nào chúng tôi cũng thăm bà. | 👵
+granddad | /ˈɡræn.dæd/ | n. | ông (thân mật) | My granddad loves fishing. | Ông tôi thích câu cá. | 🎣
+grandchild | /ˈɡræn.tʃaɪld/ | n. | cháu (của ông bà) | She has one grandchild. | Bà ấy có một đứa cháu. | 👶
+grandson | /ˈɡræn.sʌn/ | n. | cháu trai | Their grandson is ten. | Cháu trai của họ lên mười. | 👦
+granddaughter | /ˈɡræn.dɑː.t̬ɚ/ | n. | cháu gái | His granddaughter plays the piano. | Cháu gái ông ấy chơi piano. | 👧
+surname | /ˈsɝː.neɪm/ | n. | họ | What is your surname? | Họ của bạn là gì? | 🪪
+@lesson At school | Ở trường
+classmate | /ˈklæs.meɪt/ | n. | bạn cùng lớp | My classmate helped me. | Bạn cùng lớp đã giúp tôi. | 🧑‍🤝‍🧑
+schoolchild | /ˈskuːl.tʃaɪld/ | n. | học sinh | The schoolchildren went to the museum. | Học sinh đi thăm bảo tàng. | 🎒
+headteacher | /ˌhedˈtiː.tʃɚ/ | n. | hiệu trưởng | The headteacher spoke to the parents. | Hiệu trưởng nói chuyện với phụ huynh. | 👩‍🏫
+beginner | /bɪˈɡɪn.ɚ/ | n. | người mới học | This class is for beginners. | Lớp này dành cho người mới học. | 🔰
+penfriend | /ˈpen.frend/ | n. | bạn qua thư | I have a penfriend in Japan. | Tôi có một người bạn qua thư ở Nhật. | ✉️
+clown | /klaʊn/ | n. | chú hề | The clown made the children laugh. | Chú hề làm bọn trẻ cười. | 🤡
+good-looking | /ˌɡʊdˈlʊk.ɪŋ/ | adj. | ưa nhìn | Her brother is very good-looking. | Anh trai cô ấy rất ưa nhìn. | 😎
+well-known | /ˌwelˈnoʊn/ | adj. | nổi tiếng | She is a well-known singer. | Cô ấy là ca sĩ nổi tiếng. | 🌟
+@lesson Jobs | Nghề nghiệp
+policeman | /pəˈliːs.mən/ | n. | nam cảnh sát | A policeman helped us find the way. | Một chú cảnh sát giúp chúng tôi tìm đường. | 👮‍♂️
+policewoman | /pəˈliːsˌwʊm.ən/ | n. | nữ cảnh sát | The policewoman spoke kindly to the child. | Cô cảnh sát nói chuyện dịu dàng với đứa trẻ. | 👮‍♀️
+receptionist | /rɪˈsep.ʃən.ɪst/ | n. | lễ tân | Ask the receptionist for a key. | Hỏi lễ tân xin chìa khóa. | 🛎️
+salesperson | /ˈseɪlzˌpɝː.sən/ | n. | nhân viên bán hàng | The salesperson showed me some phones. | Nhân viên bán hàng cho tôi xem vài chiếc điện thoại. | 🛍️
+businesswoman | /ˈbɪz.nɪsˌwʊm.ən/ | n. | nữ doanh nhân | She is a successful businesswoman. | Bà ấy là một nữ doanh nhân thành đạt. | 👩‍💼
+footballer | /ˈfʊt.bɑː.lɚ/ | n. | cầu thủ bóng đá | He wants to be a footballer. | Cậu ấy muốn làm cầu thủ bóng đá. | ⚽
+chemist | /ˈkem.ɪst/ | n. | dược sĩ; hiệu thuốc | Buy some medicine at the chemist's. | Mua ít thuốc ở hiệu thuốc. | 💊
+diploma | /dɪˈploʊ.mə/ | n. | văn bằng | She has a diploma in cooking. | Cô ấy có bằng nấu ăn. | 📜
+
+@topic a2-evp-town | Town & Weather | Thành phố & thời tiết | 🏙️ | 14A3B8
+@lesson Places in town | Địa điểm trong thành phố
+bookshop | /ˈbʊk.ʃɑːp/ | n. | hiệu sách | I bought this novel at a bookshop. | Tôi mua cuốn tiểu thuyết này ở hiệu sách. | 📚
+cathedral | /kəˈθiː.drəl/ | n. | nhà thờ lớn | The old cathedral is beautiful. | Nhà thờ lớn cổ kính rất đẹp. | ⛪
+disco | /ˈdɪs.koʊ/ | n. | vũ trường | We danced at the disco. | Chúng tôi nhảy ở vũ trường. | 🪩
+playground | /ˈpleɪ.ɡraʊnd/ | n. | sân chơi | The children play in the playground. | Bọn trẻ chơi ở sân chơi. | 🛝
+roundabout | /ˈraʊnd.ə.baʊt/ | n. | vòng xuyến | Turn left at the roundabout. | Rẽ trái ở vòng xuyến. | 🔄
+motorway | /ˈmoʊ.t̬ɚ.weɪ/ | n. | đường cao tốc | We drove on the motorway. | Chúng tôi lái xe trên đường cao tốc. | 🛣️
+directions | /dɪˈrek.ʃənz/ | n. | sự chỉ đường | Can you give me directions to the station? | Bạn chỉ đường giúp tôi đến nhà ga được không? | 🧭
+sightseeing | /ˈsaɪtˌsiː.ɪŋ/ | n. | đi ngắm cảnh | We went sightseeing in Hanoi. | Chúng tôi đi tham quan Hà Nội. | 📸
+@lesson Getting around | Đi lại
+motorbike | /ˈmoʊ.t̬ɚ.baɪk/ | n. | xe máy | Many people ride a motorbike to work. | Nhiều người đi xe máy đi làm. | 🏍️
+scooter | /ˈskuː.t̬ɚ/ | n. | xe tay ga; xe trượt | She rides a scooter to school. | Cô ấy đi xe tay ga đến trường. | 🛵
+tram | /træm/ | n. | xe điện | Take the tram to the city centre. | Đi xe điện vào trung tâm. | 🚋
+guidebook | /ˈɡaɪd.bʊk/ | n. | sách hướng dẫn du lịch | The guidebook lists good restaurants. | Sách hướng dẫn liệt kê nhà hàng ngon. | 📕
+timetable | /ˈtaɪmˌteɪ.bəl/ | n. | thời gian biểu | Check the bus timetable. | Xem lịch chạy xe buýt. | 🗓️
+postcard | /ˈpoʊst.kɑːrd/ | n. | bưu thiếp | I sent a postcard from Paris. | Tôi gửi một tấm bưu thiếp từ Paris. | 🖼️
+cheque | /tʃek/ | n. | séc | She paid by cheque. | Cô ấy trả bằng séc. | 🧾
+half-price | /ˌhæfˈpraɪs/ | adj. | nửa giá | These shoes are half-price today. | Hôm nay đôi giày này giảm nửa giá. | 🏷️
+@lesson Time and money | Thời gian và tiền
+pence | /pens/ | n. | đồng xu (Anh) | It costs fifty pence. | Nó giá năm mươi xu. | 🪙
+midday | /ˌmɪdˈdeɪ/ | n. | giữa trưa | We stop for lunch at midday. | Chúng tôi nghỉ ăn trưa lúc giữa trưa. | 🕛
+lunchtime | /ˈlʌntʃ.taɪm/ | n. | giờ ăn trưa | I'll call you at lunchtime. | Tôi sẽ gọi bạn vào giờ trưa. | 🍱
+weekday | /ˈwiːk.deɪ/ | n. | ngày trong tuần | The shop is open on weekdays. | Cửa hàng mở cửa các ngày trong tuần. | 📆
+left-hand | /ˈleft.hænd/ | adj. | bên trái | It's on the left-hand side. | Nó ở phía bên trái. | ⬅️
+right-hand | /ˈraɪt.hænd/ | adj. | bên phải | The bank is on the right-hand side. | Ngân hàng ở phía bên phải. | ➡️
+minus | /ˈmaɪ.nəs/ | prep., adj. | trừ; âm | Ten minus four is six. | Mười trừ bốn bằng sáu. | ➖
+aeroplane | /ˈer.ə.pleɪn/ | n. | máy bay | The aeroplane landed safely. | Máy bay hạ cánh an toàn. | ✈️
+@lesson Weather | Thời tiết
+cloudy | /ˈklaʊ.di/ | adj. | nhiều mây | It's cloudy this morning. | Sáng nay trời nhiều mây. | ☁️
+windy | /ˈwɪn.di/ | adj. | có gió | It's too windy to play tennis. | Gió quá, không chơi tennis được. | 🌬️
+fog | /fɑːɡ/ | n. | sương mù | The fog was very thick. | Sương mù rất dày. | 🌫️
+foggy | /ˈfɑː.ɡi/ | adj. | có sương mù | Drive slowly on foggy days. | Lái chậm vào những ngày sương mù. | 🌁
+thunderstorm | /ˈθʌn.dɚ.stɔːrm/ | n. | giông bão | There was a thunderstorm last night. | Đêm qua có giông bão. | ⛈️
+congratulations | /kənˌɡrætʃ.əˈleɪ.ʃənz/ | excl. | xin chúc mừng | Congratulations on your new job! | Chúc mừng bạn có việc mới! | 🎉
+pardon | /ˈpɑːr.dən/ | excl. | xin lỗi, gì cơ ạ? | Pardon? Can you say that again? | Gì cơ ạ? Bạn nói lại được không? | 🙉
+anymore | /ˌen.iˈmɔːr/ | adv. | không còn nữa | She doesn't live here anymore. | Cô ấy không còn sống ở đây nữa. | 🚪
+
+@topic a2-evp-hobbies | Hobbies & Language | Sở thích & ngôn ngữ | 🎨 | 14A3B8
+@lesson Sports | Thể thao
+badminton | /ˈbæd.mɪn.t̬ən/ | n. | cầu lông | We play badminton after work. | Chúng tôi chơi cầu lông sau giờ làm. | 🏸
+volleyball | /ˈvɑː.li.bɑːl/ | n. | bóng chuyền | They play volleyball on the beach. | Họ chơi bóng chuyền trên bãi biển. | 🏐
+cycling | /ˈsaɪ.klɪŋ/ | n. | đạp xe | Cycling is good exercise. | Đạp xe là bài tập tốt. | 🚴
+climbing | /ˈklaɪ.mɪŋ/ | n. | leo núi | He goes climbing in the mountains. | Anh ấy đi leo núi. | 🧗
+walking | /ˈwɑː.kɪŋ/ | n. | đi bộ (thể thao) | Walking is my favourite hobby. | Đi bộ là sở thích của tôi. | 🥾
+surfing | /ˈsɝː.fɪŋ/ | n. | lướt sóng | Surfing is popular in Australia. | Lướt sóng phổ biến ở Úc. | 🏄
+surf | /sɝːf/ | v. | lướt (sóng, mạng) | I like to surf the internet at night. | Tôi thích lướt mạng buổi tối. | 🌊
+snowboarding | /ˈsnoʊ.bɔːr.dɪŋ/ | n. | trượt ván tuyết | They went snowboarding in Japan. | Họ đi trượt ván tuyết ở Nhật. | 🏂
+@lesson Fun and games | Vui chơi
+skate | /skeɪt/ | v. | trượt băng, trượt patin | Can you skate? | Bạn biết trượt patin không? | ⛸️
+skating | /ˈskeɪ.t̬ɪŋ/ | n. | môn trượt băng | We went skating in winter. | Chúng tôi đi trượt băng vào mùa đông. | ⛸️
+skateboard | /ˈskeɪt.bɔːrd/ | n. | ván trượt | He got a skateboard for his birthday. | Cậu ấy được tặng ván trượt dịp sinh nhật. | 🛹
+skateboarding | /ˈskeɪt.bɔːr.dɪŋ/ | n. | trượt ván | Skateboarding is fun but hard. | Trượt ván vui nhưng khó. | 🛹
+chess | /tʃes/ | n. | cờ vua | Do you play chess? | Bạn có chơi cờ vua không? | ♟️
+kite | /kaɪt/ | n. | con diều | The children flew a kite. | Bọn trẻ thả diều. | 🪁
+quiz | /kwɪz/ | n. | câu đố, bài kiểm tra ngắn | We did a quiz about animals. | Chúng tôi làm câu đố về động vật. | ❓
+violin | /ˌvaɪəˈlɪn/ | n. | đàn vi-ô-lông | She plays the violin. | Cô ấy chơi đàn vi-ô-lông. | 🎻
+@lesson Music and animals | Âm nhạc và con vật
+hip-hop | /ˈhɪp.hɑːp/ | n. | nhạc hip-hop | He listens to hip-hop. | Anh ấy nghe nhạc hip-hop. | 🎧
+rap | /ræp/ | n. | nhạc rap | Rap music is popular with teenagers. | Nhạc rap được thiếu niên ưa chuộng. | 🎤
+duck | /dʌk/ | n. | con vịt | There are ducks on the lake. | Có vịt trên hồ. | 🦆
+rabbit | /ˈræb.ɪt/ | n. | con thỏ | My sister has a pet rabbit. | Em gái tôi nuôi một con thỏ. | 🐇
+dinosaur | /ˈdaɪ.nə.sɔːr/ | n. | khủng long | Dinosaurs lived millions of years ago. | Khủng long sống cách đây hàng triệu năm. | 🦕
+blackboard | /ˈblæk.bɔːrd/ | n. | bảng đen | The teacher wrote on the blackboard. | Cô giáo viết lên bảng. | 🧑‍🏫
+centimetre | /ˈsen.t̬əˌmiː.t̬ɚ/ | n. | xen-ti-mét | The line is ten centimetres long. | Đường kẻ dài mười xen-ti-mét. | 📏
+sixth | /sɪksθ/ | adj. | thứ sáu (thứ tự) | We live on the sixth floor. | Chúng tôi sống ở tầng sáu. | 6️⃣
+@lesson Grammar words | Từ ngữ pháp
+noun | /naʊn/ | n. | danh từ | "Cat" is a noun. | "Cat" là một danh từ. | 🔤
+verb | /vɝːb/ | n. | động từ | "Run" is a verb. | "Run" là một động từ. | 🏃
+adjective | /ˈædʒ.ek.tɪv/ | n. | tính từ | "Happy" is an adjective. | "Happy" là một tính từ. | 😊
+adverb | /ˈæd.vɝːb/ | n. | trạng từ | "Quickly" is an adverb. | "Quickly" là một trạng từ. | ⚡
+plural | /ˈplʊr.əl/ | n., adj. | số nhiều | The plural of "child" is "children". | Số nhiều của "child" là "children". | 👨‍👩‍👧
+singular | /ˈsɪŋ.ɡjə.lɚ/ | adj., n. | số ít | "Book" is singular. | "Book" là số ít. | 1️⃣
+superlative | /suːˈpɝː.lə.t̬ɪv/ | n., adj. | so sánh nhất | "Biggest" is a superlative. | "Biggest" là dạng so sánh nhất. | 🏆
+grammar | /ˈɡræm.ɚ/ | n. | ngữ pháp | English grammar is not too hard. | Ngữ pháp tiếng Anh không quá khó. | 📘
+vocabulary | /voʊˈkæb.jə.ler.i/ | n. | từ vựng | Reading helps you learn vocabulary. | Đọc giúp bạn học từ vựng. | 📚
+seventh | /ˈsev.ənθ/ | adj. | thứ bảy (thứ tự) | Today is the seventh of May. | Hôm nay là ngày mùng bảy tháng Năm. | 7️⃣
+eighth | /eɪtθ/ | adj. | thứ tám (thứ tự) | She came eighth in the race. | Cô ấy về thứ tám trong cuộc đua. | 8️⃣
+ninth | /naɪnθ/ | adj. | thứ chín (thứ tự) | His office is on the ninth floor. | Văn phòng anh ấy ở tầng chín. | 9️⃣

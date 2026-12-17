@@ -1,0 +1,175 @@
+# MeoLingo – nội dung B1 bổ sung theo Cambridge English Vocabulary Profile (englishprofile.org)
+# Từ EVP xếp cấp B1 nhưng không có trong danh sách Oxford 3000. Chỉ lấy từ + cấp độ; nghĩa, ví dụ do MeoLingo tự soạn.
+# This resource has made use of the English Vocabulary Profile (Cambridge Learner Corpus, English Profile programme).
+@level B1
+
+@topic b1-evp-kitchen | Food & Kitchen | Đồ ăn & nhà bếp | 🥬 | F2994A
+@lesson Vegetables | Rau củ
+broccoli | /ˈbrɑː.kəl.i/ | n. | bông cải xanh | Steam the broccoli for five minutes. | Hấp bông cải xanh trong năm phút. | 🥦
+cabbage | /ˈkæb.ɪdʒ/ | n. | bắp cải | My grandmother grows cabbage. | Bà tôi trồng bắp cải. | 🥬
+lettuce | /ˈlet̬.ɪs/ | n. | rau xà lách | Wash the lettuce before you eat it. | Rửa xà lách trước khi ăn. | 🥗
+cucumber | /ˈkjuː.kʌm.bɚ/ | n. | dưa chuột | Add some cucumber to the salad. | Thêm ít dưa chuột vào salad. | 🥒
+courgette | /kʊrˈʒet/ | n. | bí ngòi | Fry the courgette in olive oil. | Xào bí ngòi với dầu ô liu. | 🥒
+spinach | /ˈspɪn.ɪtʃ/ | n. | rau chân vịt | Spinach is full of iron. | Rau chân vịt nhiều sắt. | 🥬
+pea | /piː/ | n. | hạt đậu Hà Lan | The soup has peas and carrots. | Súp có đậu Hà Lan và cà rốt. | 🫛
+corn | /kɔːrn/ | n. | ngô | We ate grilled corn at the market. | Chúng tôi ăn ngô nướng ở chợ. | 🌽
+@lesson Fruit | Trái cây
+strawberry | /ˈstrɑː.ber.i/ | n. | dâu tây | I love strawberry ice cream. | Tôi thích kem dâu. | 🍓
+peach | /piːtʃ/ | n. | quả đào | This peach is soft and sweet. | Quả đào này mềm và ngọt. | 🍑
+pineapple | /ˈpaɪnˌæp.əl/ | n. | quả dứa | Pineapple juice is refreshing. | Nước ép dứa rất mát. | 🍍
+coconut | /ˈkoʊ.kə.nʌt/ | n. | quả dừa | We drank coconut water on the beach. | Chúng tôi uống nước dừa trên bãi biển. | 🥥
+olive | /ˈɑː.lɪv/ | n. | quả ô liu | Olive oil is good for cooking. | Dầu ô liu tốt cho nấu ăn. | 🫒
+peanut | /ˈpiː.nʌt/ | n. | lạc, đậu phộng | Some people are allergic to peanuts. | Một số người dị ứng lạc. | 🥜
+sour | /saʊr/ | adj. | chua | Lemons taste sour. | Chanh có vị chua. | 🍋
+tasty | /ˈteɪ.sti/ | adj. | ngon | The soup was really tasty. | Món súp thật ngon. | 😋
+@lesson Meat and fish | Thịt và cá
+bacon | /ˈbeɪ.kən/ | n. | thịt xông khói | He had bacon and eggs. | Anh ấy ăn thịt xông khói và trứng. | 🥓
+pork | /pɔːrk/ | n. | thịt lợn | Many Vietnamese dishes use pork. | Nhiều món Việt dùng thịt lợn. | 🐖
+lamb | /læm/ | n. | thịt cừu; cừu non | We had roast lamb for dinner. | Chúng tôi ăn thịt cừu quay bữa tối. | 🐑
+turkey | /ˈtɝː.ki/ | n. | gà tây | Many families eat turkey at Christmas. | Nhiều gia đình ăn gà tây dịp Giáng sinh. | 🦃
+salmon | /ˈsæm.ən/ | n. | cá hồi | Salmon is rich in healthy oils. | Cá hồi giàu dầu tốt cho sức khỏe. | 🐟
+tuna | /ˈtuː.nə/ | n. | cá ngừ | I made a tuna sandwich. | Tôi làm bánh mì kẹp cá ngừ. | 🐟
+cod | /kɑːd/ | n. | cá tuyết | Fish and chips is often made with cod. | Món cá và khoai tây chiên thường làm bằng cá tuyết. | 🐠
+pie | /paɪ/ | n. | bánh nướng có nhân | Grandma baked an apple pie. | Bà nướng một chiếc bánh táo. | 🥧
+@lesson Eating out | Ăn ngoài
+takeaway | /ˈteɪk.ə.weɪ/ | n. | đồ ăn mang đi | Let's get a takeaway tonight. | Tối nay mua đồ ăn mang về nhé. | 🥡
+vegetarian | /ˌvedʒ.əˈter.i.ən/ | n., adj. | người ăn chay; chay | She has been a vegetarian for years. | Cô ấy ăn chay nhiều năm rồi. | 🥕
+refreshments | /rɪˈfreʃ.mənts/ | n. | đồ ăn uống nhẹ | Refreshments will be served after the talk. | Sau buổi nói chuyện sẽ có đồ ăn nhẹ. | 🧃
+jar | /dʒɑːr/ | n. | lọ, hũ | Open the jar of jam. | Mở hũ mứt ra. | 🫙
+jug | /dʒʌɡ/ | n. | cái bình (có quai) | Put a jug of water on the table. | Đặt một bình nước lên bàn. | 🫗
+saucer | /ˈsɑː.sɚ/ | n. | đĩa lót tách | Put the cup on a saucer. | Đặt tách lên đĩa lót. | 🍵
+bucket | /ˈbʌk.ɪt/ | n. | cái xô | Fill the bucket with water. | Đổ đầy nước vào xô. | 🪣
+basin | /ˈbeɪ.sən/ | n. | chậu rửa | Wash your hands in the basin. | Rửa tay ở chậu. | 🚰
+@lesson Kitchen machines | Đồ dùng nhà bếp
+kettle | /ˈket̬.əl/ | n. | ấm đun nước | Put the kettle on for tea. | Đun ấm nước pha trà đi. | 🫖
+saucepan | /ˈsɑː.spæn/ | n. | cái nồi có cán | Heat the milk in a saucepan. | Đun sữa trong nồi. | 🍲
+freezer | /ˈfriː.zɚ/ | n. | tủ đông | There is ice cream in the freezer. | Có kem trong tủ đông. | 🧊
+dishwasher | /ˈdɪʃˌwɑː.ʃɚ/ | n. | máy rửa bát | Put the plates in the dishwasher. | Cho đĩa vào máy rửa bát. | 🍽️
+grill | /ɡrɪl/ | n., v. | vỉ nướng; nướng | Grill the fish for ten minutes. | Nướng cá trong mười phút. | 🔥
+freezing | /ˈfriː.zɪŋ/ | adj. | lạnh cóng | It's freezing outside! | Ngoài trời lạnh cóng! | 🥶
+disgusting | /dɪsˈɡʌs.tɪŋ/ | adj. | kinh tởm, dở tệ | The food was disgusting. | Đồ ăn dở tệ. | 🤢
+fetch | /fetʃ/ | v. | đi lấy về | Can you fetch some water? | Bạn đi lấy ít nước được không? | 🐕
+
+@topic b1-evp-nature | Animals & Nature | Con vật & thiên nhiên | 🦒 | F2994A
+@lesson Wild animals | Thú hoang dã
+tiger | /ˈtaɪ.ɡɚ/ | n. | con hổ | The tiger is a big cat. | Hổ là loài mèo lớn. | 🐅
+giraffe | /dʒɪˈræf/ | n. | hươu cao cổ | A giraffe has a very long neck. | Hươu cao cổ có chiếc cổ rất dài. | 🦒
+kangaroo | /ˌkæŋ.ɡəˈruː/ | n. | chuột túi | Kangaroos live in Australia. | Chuột túi sống ở Úc. | 🦘
+camel | /ˈkæm.əl/ | n. | lạc đà | Camels can walk for days without water. | Lạc đà có thể đi nhiều ngày không cần nước. | 🐫
+penguin | /ˈpeŋ.ɡwɪn/ | n. | chim cánh cụt | Penguins cannot fly. | Chim cánh cụt không biết bay. | 🐧
+dolphin | /ˈdɑːl.fɪn/ | n. | cá heo | We saw dolphins from the boat. | Chúng tôi thấy cá heo từ trên thuyền. | 🐬
+whale | /weɪl/ | n. | cá voi | The whale is the largest animal. | Cá voi là động vật lớn nhất. | 🐋
+shark | /ʃɑːrk/ | n. | cá mập | A shark swam near the beach. | Một con cá mập bơi gần bãi biển. | 🦈
+@lesson Farm and pets | Nông trại và thú cưng
+goat | /ɡoʊt/ | n. | con dê | The goat eats grass. | Con dê ăn cỏ. | 🐐
+donkey | /ˈdɑːŋ.ki/ | n. | con lừa | The donkey carried the bags. | Con lừa chở các bao hàng. | 🫏
+bull | /bʊl/ | n. | bò đực | The bull ran across the field. | Con bò đực chạy qua cánh đồng. | 🐂
+puppy | /ˈpʌp.i/ | n. | chó con | We got a puppy for Christmas. | Chúng tôi có một chú chó con dịp Giáng sinh. | 🐶
+kitten | /ˈkɪt̬.ən/ | n. | mèo con | The kitten is playing with a ball. | Mèo con đang chơi với quả bóng. | 🐱
+parrot | /ˈper.ət/ | n. | con vẹt | Our parrot can say "hello". | Con vẹt nhà tôi biết nói "hello". | 🦜
+cage | /keɪdʒ/ | n. | cái lồng | The bird is in a cage. | Con chim ở trong lồng. | 🪺
+fountain | /ˈfaʊn.tən/ | n. | đài phun nước | There is a fountain in the square. | Có một đài phun nước ở quảng trường. | ⛲
+@lesson Small creatures | Côn trùng
+ant | /ænt/ | n. | con kiến | Ants are very strong for their size. | Kiến rất khỏe so với kích thước. | 🐜
+butterfly | /ˈbʌt̬.ɚ.flaɪ/ | n. | con bướm | A butterfly landed on the flower. | Một con bướm đậu trên bông hoa. | 🦋
+mosquito | /məˈskiː.t̬oʊ/ | n. | con muỗi | Mosquitoes bite at night. | Muỗi đốt vào ban đêm. | 🦟
+jungle | /ˈdʒʌŋ.ɡəl/ | n. | rừng rậm | Monkeys live in the jungle. | Khỉ sống trong rừng rậm. | 🌴
+rainforest | /ˈreɪn.fɔːr.ɪst/ | n. | rừng mưa nhiệt đới | The Amazon rainforest is huge. | Rừng mưa Amazon rất rộng lớn. | 🌳
+waterfall | /ˈwɑː.t̬ɚ.fɑːl/ | n. | thác nước | We swam under the waterfall. | Chúng tôi bơi dưới thác nước. | 💦
+scenery | /ˈsiː.nɚ.i/ | n. | phong cảnh | The scenery in Sa Pa is beautiful. | Phong cảnh Sa Pa rất đẹp. | 🏞️
+sandy | /ˈsæn.di/ | adj. | có cát | We walked along a sandy beach. | Chúng tôi đi dọc bãi cát. | 🏖️
+@lesson Weather | Thời tiết
+breeze | /briːz/ | n. | làn gió nhẹ | A cool breeze came from the sea. | Một làn gió mát thổi từ biển vào. | 🍃
+thunder | /ˈθʌn.dɚ/ | n. | sấm | The thunder woke me up. | Tiếng sấm đánh thức tôi. | 🌩️
+lightning | /ˈlaɪt.nɪŋ/ | n. | tia chớp | Lightning hit the tall tree. | Sét đánh vào cái cây cao. | ⚡
+humid | /ˈhjuː.mɪd/ | adj. | ẩm ướt, oi | Hanoi is hot and humid in summer. | Hà Nội mùa hè nóng ẩm. | 💧
+rainy | /ˈreɪ.ni/ | adj. | có mưa | We stayed at home on the rainy day. | Ngày mưa chúng tôi ở nhà. | 🌧️
+icy | /ˈaɪ.si/ | adj. | đóng băng; lạnh buốt | The roads are icy – drive carefully. | Đường đóng băng – lái cẩn thận. | 🧊
+sunshine | /ˈsʌn.ʃaɪn/ | n. | ánh nắng | We sat in the sunshine. | Chúng tôi ngồi dưới nắng. | 🌞
+sunrise | /ˈsʌn.raɪz/ | n. | bình minh | We got up early to watch the sunrise. | Chúng tôi dậy sớm ngắm bình minh. | 🌅
+sunset | /ˈsʌn.set/ | n. | hoàng hôn | The sunset over the sea was amazing. | Hoàng hôn trên biển thật tuyệt. | 🌇
+
+@topic b1-evp-health | Body & Feelings | Cơ thể & cảm xúc | 🤒 | F2994A
+@lesson Aches and pains | Đau nhức
+ache | /eɪk/ | n., v. | cơn đau; đau | My legs ache after the run. | Chân tôi đau nhức sau khi chạy. | 🦵
+backache | /ˈbæk.eɪk/ | n. | đau lưng | Sitting too long gives me backache. | Ngồi lâu làm tôi đau lưng. | 🧍
+earache | /ˈɪr.eɪk/ | n. | đau tai | The child has an earache. | Đứa trẻ bị đau tai. | 👂
+cough | /kɑːf/ | n., v. | ho; cơn ho | He has a bad cough. | Anh ấy bị ho nặng. | 😷
+sore | /sɔːr/ | adj. | đau, rát | I have a sore throat. | Tôi bị đau họng. | 🤒
+aspirin | /ˈæs.pɚ.ɪn/ | n. | thuốc aspirin | Take an aspirin for your headache. | Uống một viên aspirin cho đỡ đau đầu. | 💊
+bandage | /ˈbæn.dɪdʒ/ | n. | băng (y tế) | The nurse put a bandage on my arm. | Y tá băng cánh tay cho tôi. | 🩹
+unwell | /ʌnˈwel/ | adj. | không khỏe | She felt unwell and went home. | Cô ấy thấy không khỏe nên về nhà. | 🤧
+@lesson Body and looks | Cơ thể và ngoại hình
+forehead | /ˈfɔːr.hed/ | n. | trán | He touched her forehead to check for fever. | Anh ấy sờ trán cô xem có sốt không. | 🤚
+chin | /tʃɪn/ | n. | cằm | He rested his chin on his hand. | Anh ấy chống cằm. | 🙂
+moustache | /ˈmʌs.tæʃ/ | n. | ria mép | My uncle has a thick moustache. | Chú tôi có bộ ria rậm. | 👨
+bald | /bɑːld/ | adj. | hói | My father went bald early. | Bố tôi hói sớm. | 👨‍🦲
+handsome | /ˈhæn.səm/ | adj. | đẹp trai | The actor is very handsome. | Nam diễn viên rất đẹp trai. | 🤵
+deaf | /def/ | adj. | điếc | My grandfather is a little deaf. | Ông tôi hơi nghễnh ngãng. | 🦻
+wheelchair | /ˈwiːl.tʃer/ | n. | xe lăn | The building has a ramp for wheelchairs. | Tòa nhà có lối dốc cho xe lăn. | ♿
+middle-aged | /ˌmɪd.əlˈeɪdʒd/ | adj. | trung niên | A middle-aged man opened the door. | Một người đàn ông trung niên ra mở cửa. | 🧑
+@lesson Tired and stressed | Mệt và căng thẳng
+exhausted | /ɪɡˈzɑː.stɪd/ | adj. | kiệt sức | I was exhausted after the long trip. | Tôi kiệt sức sau chuyến đi dài. | 😩
+tiring | /ˈtaɪr.ɪŋ/ | adj. | gây mệt mỏi | Teaching is a tiring job. | Dạy học là nghề mệt mỏi. | 🥱
+sleepy | /ˈsliː.pi/ | adj. | buồn ngủ | I feel sleepy after lunch. | Tôi buồn ngủ sau bữa trưa. | 😴
+awake | /əˈweɪk/ | adj. | thức | I was awake all night. | Tôi thức trắng đêm. | 👁️
+stressed | /strest/ | adj. | căng thẳng | She feels stressed before exams. | Cô ấy căng thẳng trước kỳ thi. | 😣
+stressful | /ˈstres.fəl/ | adj. | gây căng thẳng | Moving house is stressful. | Chuyển nhà rất căng thẳng. | 📦
+relaxation | /ˌriː.lækˈseɪ.ʃən/ | n. | sự thư giãn | I listen to music for relaxation. | Tôi nghe nhạc để thư giãn. | 🎧
+terrified | /ˈter.ə.faɪd/ | adj. | khiếp sợ | She is terrified of spiders. | Cô ấy cực sợ nhện. | 😱
+@lesson Healthy or not | Khỏe hay không
+unhealthy | /ʌnˈhel.θi/ | adj. | không lành mạnh | Fast food is unhealthy. | Đồ ăn nhanh không tốt cho sức khỏe. | 🍟
+unfit | /ʌnˈfɪt/ | adj. | không khỏe, không đủ sức | I'm unfit because I never exercise. | Tôi yếu vì không bao giờ tập thể dục. | 🛋️
+jealous | /ˈdʒel.əs/ | adj. | ghen tị | He was jealous of his brother's new bike. | Cậu ấy ghen tị với chiếc xe mới của anh trai. | 😒
+selfish | /ˈsel.fɪʃ/ | adj. | ích kỷ | Don't be selfish – share your sweets. | Đừng ích kỷ – chia kẹo cho bạn đi. | 🙅
+sociable | /ˈsoʊ.ʃə.bəl/ | adj. | hòa đồng | She is friendly and sociable. | Cô ấy thân thiện và hòa đồng. | 🥳
+easygoing | /ˌiː.ziˈɡoʊ.ɪŋ/ | adj. | dễ tính | My dad is very easygoing. | Bố tôi rất dễ tính. | 😌
+hopeless | /ˈhoʊ.pləs/ | adj. | vô vọng; rất kém | I'm hopeless at drawing. | Tôi vẽ rất dở. | 🖍️
+shave | /ʃeɪv/ | v. | cạo râu | He shaves every morning. | Sáng nào anh ấy cũng cạo râu. | 🪒
+
+@topic b1-evp-people | People at Work | Con người & công việc | 👷 | F2994A
+@lesson Shops and services | Cửa hàng và dịch vụ
+baker | /ˈbeɪ.kɚ/ | n. | thợ làm bánh | The baker starts work at four. | Thợ làm bánh bắt đầu làm lúc bốn giờ. | 🥖
+butcher | /ˈbʊtʃ.ɚ/ | n. | người bán thịt | I bought some pork at the butcher's. | Tôi mua ít thịt lợn ở hàng thịt. | 🥩
+barber | /ˈbɑːr.bɚ/ | n. | thợ cắt tóc nam | He goes to the barber every month. | Tháng nào anh ấy cũng đi cắt tóc. | 💈
+hairdresser | /ˈherˌdres.ɚ/ | n. | thợ làm tóc | My hairdresser cut my hair short. | Thợ làm tóc cắt tóc tôi ngắn. | 💇
+barman | /ˈbɑːr.mən/ | n. | người pha chế (nam) | The barman made us a drink. | Anh pha chế làm cho chúng tôi một ly. | 🍸
+postman | /ˈpoʊst.mən/ | n. | người đưa thư | The postman brought a parcel. | Người đưa thư mang đến một bưu kiện. | 📮
+vet | /vet/ | n. | bác sĩ thú y | We took the cat to the vet. | Chúng tôi đưa mèo đi bác sĩ thú y. | 🐾
+builder | /ˈbɪl.dɚ/ | n. | thợ xây | The builders are working on our roof. | Thợ xây đang sửa mái nhà chúng tôi. | 👷
+@lesson Buying and selling | Mua và bán
+salesman | /ˈseɪlz.mən/ | n. | nam nhân viên bán hàng | The salesman showed us a new car. | Anh bán hàng cho chúng tôi xem xe mới. | 🚘
+saleswoman | /ˈseɪlzˌwʊm.ən/ | n. | nữ nhân viên bán hàng | The saleswoman was very helpful. | Chị bán hàng rất nhiệt tình. | 👩‍💼
+seller | /ˈsel.ɚ/ | n. | người bán | The seller lowered the price. | Người bán hạ giá. | 🏷️
+buyer | /ˈbaɪ.ɚ/ | n. | người mua | They found a buyer for their house. | Họ tìm được người mua nhà. | 🏠
+server | /ˈsɝː.vɚ/ | n. | máy chủ; người phục vụ | The website is down because the server failed. | Trang web sập vì máy chủ hỏng. | 🖥️
+examiner | /ɪɡˈzæm.ɪ.nɚ/ | n. | giám khảo | The examiner asked me three questions. | Giám khảo hỏi tôi ba câu. | 📋
+blogger | /ˈblɑː.ɡɚ/ | n. | người viết blog | She is a famous food blogger. | Cô ấy là blogger ẩm thực nổi tiếng. | 💻
+performer | /pɚˈfɔːr.mɚ/ | n. | người biểu diễn | The performers bowed to the audience. | Các nghệ sĩ cúi chào khán giả. | 🎭
+@lesson Sport people | Người chơi thể thao
+goalkeeper | /ˈɡoʊlˌkiː.pɚ/ | n. | thủ môn | The goalkeeper saved the penalty. | Thủ môn cản phá quả phạt đền. | 🥅
+keeper | /ˈkiː.pɚ/ | n. | người trông coi; thủ môn | The zoo keeper feeds the lions. | Người trông sở thú cho sư tử ăn. | 🦁
+swimmer | /ˈswɪm.ɚ/ | n. | người bơi | She is a strong swimmer. | Cô ấy bơi rất giỏi. | 🏊
+cyclist | /ˈsaɪ.klɪst/ | n. | người đi xe đạp | Cyclists should wear helmets. | Người đi xe đạp nên đội mũ bảo hiểm. | 🚴
+rider | /ˈraɪ.dɚ/ | n. | người cưỡi, người lái | The rider fell off his horse. | Người cưỡi ngựa bị ngã. | 🏇
+diver | /ˈdaɪ.vɚ/ | n. | thợ lặn | The diver found an old ship. | Thợ lặn tìm thấy một con tàu cũ. | 🤿
+guitarist | /ɡɪˈtɑːr.ɪst/ | n. | người chơi guitar | He is the band's guitarist. | Anh ấy là tay guitar của ban nhạc. | 🎸
+backpacker | /ˈbækˌpæk.ɚ/ | n. | khách du lịch ba lô | The hostel is full of backpackers. | Nhà nghỉ đầy khách du lịch ba lô. | 🎒
+@lesson Family and others | Gia đình và người khác
+nephew | /ˈnef.juː/ | n. | cháu trai (con anh chị em) | My nephew is five years old. | Cháu trai tôi lên năm. | 👦
+niece | /niːs/ | n. | cháu gái (con anh chị em) | My niece loves dancing. | Cháu gái tôi thích nhảy múa. | 👧
+groom | /ɡruːm/ | n. | chú rể | The groom wore a black suit. | Chú rể mặc bộ vest đen. | 🤵
+babysit | /ˈbeɪ.bi.sɪt/ | v. | trông trẻ | Can you babysit on Saturday? | Thứ Bảy bạn trông trẻ giúp được không? | 👶
+babysitter | /ˈbeɪ.biˌsɪt̬.ɚ/ | n. | người trông trẻ | The babysitter read them a story. | Người trông trẻ đọc truyện cho chúng nghe. | 🍼
+madam | /ˈmæd.əm/ | n. | thưa bà (lời gọi lịch sự) | Can I help you, madam? | Tôi có thể giúp gì bà ạ? | 🙋‍♀️
+foreigner | /ˈfɔːr.ə.nɚ/ | n. | người nước ngoài | Many foreigners visit Hoi An. | Nhiều người nước ngoài đến thăm Hội An. | 🌏
+pedestrian | /pəˈdes.tri.ən/ | n. | người đi bộ | Pedestrians must use the crossing. | Người đi bộ phải đi qua vạch sang đường. | 🚶
+@lesson Crime | Tội phạm
+murderer | /ˈmɝː.dɚ.ɚ/ | n. | kẻ giết người | The police caught the murderer. | Cảnh sát bắt được kẻ giết người. | 🚔
+killer | /ˈkɪl.ɚ/ | n. | kẻ giết người; thứ gây chết | Heart disease is a major killer. | Bệnh tim là nguyên nhân gây tử vong hàng đầu. | ☠️
+lover | /ˈlʌv.ɚ/ | n. | người yêu thích; người tình | He is a music lover. | Anh ấy là người yêu âm nhạc. | 🎶
+forbidden | /fɚˈbɪd.ən/ | adj. | bị cấm | Smoking is forbidden here. | Ở đây cấm hút thuốc. | 🚭
+secretly | /ˈsiː.krət.li/ | adv. | bí mật | She secretly read his diary. | Cô ấy lén đọc nhật ký của anh ta. | 🤫
+honestly | /ˈɑː.nɪst.li/ | adv. | thật lòng mà nói | Honestly, I don't know. | Thật lòng mà nói, tôi không biết. | 🙌
+safely | /ˈseɪf.li/ | adv. | an toàn | The plane landed safely. | Máy bay hạ cánh an toàn. | 🛬
+dangerously | /ˈdeɪn.dʒɚ.əs.li/ | adv. | nguy hiểm | He was driving dangerously fast. | Anh ta lái xe nhanh đến nguy hiểm. | 🚨
