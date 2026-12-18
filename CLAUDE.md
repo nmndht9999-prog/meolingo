@@ -12,7 +12,7 @@
 - Sửa nội dung xong luôn chạy `python -I data/tools/build_content.py` / `build_grammar.py`, rồi `make_audio.py` cho câu mới.
 - Riêng tư:
   - không đưa tên, email chủ dự án ra dịch vụ ngoài;
-  - repo giữ private;
+  - repo **public** từ 18/12/2026 (máy Mac build miễn phí); không commit danh sách từ Oxford/EVP (`data/oxford-words.json`, `data/evp-*.json`, đã .gitignore, chỉ giữ trên máy);
   - không commit `data/oxford-source/`;
   - không commit bí mật.
 - Không nhập mật khẩu hộ. Không tiêu credit trả phí khi chưa hỏi. Tải file về phải xin phép.

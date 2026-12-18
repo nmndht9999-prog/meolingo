@@ -88,7 +88,7 @@ Lần đầu dùng, ứng dụng sẽ hỏi cấp quyền.
 Phải tự làm lại trên tài khoản hoặc máy mới:
 
 1. **Đăng nhập Claude** bằng tài khoản mới. `~/.claude/.credentials.json` cố ý không chép.
-2. **GitHub:** `gh auth login` và `git` dùng tài khoản có quyền vào repo private `truongbuom02-cyber/meolingo`.
+2. **GitHub:** `gh auth login` và `git` dùng tài khoản có quyền push vào repo `truongbuom02-cyber/meolingo` (public từ 18/12/2026).
    - Nếu tài khoản GitHub mới khác chủ repo: chủ repo vào Settings → Collaborators để mời.
 3. **Connector** Gmail, Google Drive… phải kết nối và cấp quyền lại.
 4. **Apple ID trong Sideloadly**, iTunes và iCloud: chủ dự án tự đăng nhập. App đã cài trên iPhone vẫn hết hạn sau 7 ngày như cũ.

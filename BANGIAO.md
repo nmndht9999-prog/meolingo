@@ -14,7 +14,8 @@
   - app hết hạn sau 7 ngày, cài lại là dùng tiếp, dữ liệu vẫn giữ;
   - mỗi Apple ID được tối đa 3 app tự ký.
 - Từ vựng theo **Oxford 3000/5000** (chỉ lấy từ + cấp độ CEFR). Toàn bộ nghĩa tiếng Việt, ví dụ, emoji và giải thích ngữ pháp là **do MeoLingo tự viết**.
-- Repo GitHub **riêng tư (private)**: `truongbuom02-cyber/meolingo`, nhánh `main`.
+- Repo GitHub **public** từ 18/12/2026: `truongbuom02-cyber/meolingo`, nhánh `main`. Lý do: repo private hết phút máy Mac miễn phí, build không chạy. Repo cũ (lịch sử đầy đủ) đổi tên thành `truongbuom02-cyber/meolingo-private`, vẫn private, làm bản lưu.
+- Danh sách từ Oxford và Cambridge EVP (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`) có bản quyền nên **không có trên repo public** (đã gỡ khỏi cả lịch sử, thêm vào `.gitignore`). `build_content.py` và `vocab_coverage.py` cần 3 file này: lấy từ repo `meolingo-private` hoặc máy chủ dự án.
 
 ## 2. Các chức năng
 
@@ -229,7 +230,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 2. **Cho xem giao diện và nội dung trước, duyệt xong mới build** với tính năng lớn: mockup HTML+PNG trong `design/`, trang duyệt nội dung.
 3. Giữ **riêng tư**:
    - không đưa tên, email của chủ dự án vào yêu cầu gửi ra dịch vụ bên ngoài;
-   - repo giữ private;
+   - repo **public** từ 18/12/2026 (máy Mac build miễn phí); không commit danh sách từ Oxford/EVP (`data/oxford-words.json`, `data/evp-*.json`, đã .gitignore, chỉ giữ trên máy);
    - không đẩy PDF Oxford lên GitHub.
 4. **Không nhập mật khẩu** thay chủ dự án: Apple ID, GitHub, Google… họ tự đăng nhập.
 5. **Không tiêu tiền hay credit trả phí** khi chưa hỏi.
@@ -246,7 +247,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 
 | Dịch vụ | Dùng để | Cần làm lại trên tài khoản mới |
 |---|---|---|
-| GitHub, repo private `truongbuom02-cyber/meolingo` | Lưu code, chạy Actions build IPA | `gh auth login` bằng tài khoản có quyền repo. Nếu đổi chủ repo: cấp quyền collaborator |
+| GitHub, repo public `truongbuom02-cyber/meolingo` (bản lưu private: `meolingo-private`) | Lưu code, chạy Actions build IPA | `gh auth login` bằng tài khoản có quyền repo. Nếu đổi chủ repo: cấp quyền collaborator |
 | GitHub Actions | Build IPA, quay demo | Không dùng secret nào (chỉ `GITHUB_TOKEN` mặc định). Không cần cấu hình thêm |
 | Apple ID (miễn phí) + Sideloadly | Ký và cài app lên iPhone | Chủ dự án tự đăng nhập trong Sideloadly |
 | Gmail (connector của Claude) | Từng gửi IPA cho bạn | Kết nối lại connector Gmail trong cài đặt Claude của tài khoản mới |
