@@ -17,3 +17,4 @@ __pycache__/
 data/oxford-words.json
 data/evp-words.json
 data/evp-c2-words.json
+data/evp-phrasal-verbs.json

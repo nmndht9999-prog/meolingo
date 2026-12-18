@@ -1,0 +1,12 @@
+# MeoLingo – Phrasal verbs A1
+# Danh sách cụm + cấp độ theo Cambridge English Vocabulary Profile (englishprofile.org). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# Cùng một cụm có nhiều nghĩa trong EVP (take off, put on, pick up) được gộp vào một thẻ.
+# từ | IPA (Mỹ) | từ loại | nghĩa tiếng Việt | câu ví dụ | dịch câu ví dụ | emoji
+@level A1
+
+@topic a1-phrasal | Phrasal Verbs | Cụm động từ | 🔗 | 22B35E
+@lesson Every day | Mỗi ngày
+come from | /kʌm frʌm/ | phr. v. | đến từ, quê ở | Where do you come from? | Bạn đến từ đâu? | 🌏
+get up | /ɡet ˈʌp/ | phr. v. | thức dậy, ra khỏi giường | I get up at seven every day. | Tôi dậy lúc bảy giờ mỗi ngày. | ⏰
+go out | /ɡoʊ ˈaʊt/ | phr. v. | ra ngoài, đi chơi | We go out on Saturday evenings. | Chúng tôi đi chơi vào tối thứ Bảy. | 🌃
+wake up | /weɪk ˈʌp/ | phr. v. | thức giấc; đánh thức (ai) | I wake up early in summer. | Mùa hè tôi thức dậy sớm. | 😴

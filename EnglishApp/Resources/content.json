@@ -4,13 +4,13 @@
   {
    "code": "A1",
    "name": "Mới bắt đầu",
-   "oxfordWords": 910,
+   "oxfordWords": 914,
    "color": "22B35E"
   },
   {
    "code": "A2",
    "name": "Sơ cấp",
-   "oxfordWords": 950,
+   "oxfordWords": 973,
    "color": "14A3B8"
   },
   {
@@ -10186,6 +10186,63 @@
        "example": "What is your nationality?",
        "exampleVi": "Quốc tịch của bạn là gì?",
        "emoji": "🛂"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-phrasal",
+   "level": "A1",
+   "title": "Phrasal Verbs",
+   "titleVi": "Cụm động từ",
+   "emoji": "🔗",
+   "color": "22B35E",
+   "lessons": [
+    {
+     "id": "a1-phrasal-1",
+     "title": "Every day",
+     "titleVi": "Mỗi ngày",
+     "words": [
+      {
+       "id": "come from",
+       "en": "come from",
+       "ipa": "/kʌm frʌm/",
+       "pos": "phr. v.",
+       "vi": "đến từ, quê ở",
+       "example": "Where do you come from?",
+       "exampleVi": "Bạn đến từ đâu?",
+       "emoji": "🌏"
+      },
+      {
+       "id": "get up",
+       "en": "get up",
+       "ipa": "/ɡet ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "thức dậy, ra khỏi giường",
+       "example": "I get up at seven every day.",
+       "exampleVi": "Tôi dậy lúc bảy giờ mỗi ngày.",
+       "emoji": "⏰"
+      },
+      {
+       "id": "go out",
+       "en": "go out",
+       "ipa": "/ɡoʊ ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "ra ngoài, đi chơi",
+       "example": "We go out on Saturday evenings.",
+       "exampleVi": "Chúng tôi đi chơi vào tối thứ Bảy.",
+       "emoji": "🌃"
+      },
+      {
+       "id": "wake up",
+       "en": "wake up",
+       "ipa": "/weɪk ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "thức giấc; đánh thức (ai)",
+       "example": "I wake up early in summer.",
+       "exampleVi": "Mùa hè tôi thức dậy sớm.",
+       "emoji": "😴"
       }
      ]
     }
@@ -20795,6 +20852,267 @@
        "example": "His office is on the ninth floor.",
        "exampleVi": "Văn phòng anh ấy ở tầng chín.",
        "emoji": "9️⃣"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-phrasal",
+   "level": "A2",
+   "title": "Phrasal Verbs",
+   "titleVi": "Cụm động từ",
+   "emoji": "🔗",
+   "color": "14A3B8",
+   "lessons": [
+    {
+     "id": "a2-phrasal-1",
+     "title": "Coming and going",
+     "titleVi": "Đi và về",
+     "words": [
+      {
+       "id": "come back",
+       "en": "come back",
+       "ipa": "/kʌm ˈbæk/",
+       "pos": "phr. v.",
+       "vi": "quay lại, trở về",
+       "example": "Please come back soon!",
+       "exampleVi": "Nhớ sớm quay lại nhé!",
+       "emoji": "🔙"
+      },
+      {
+       "id": "come in",
+       "en": "come in",
+       "ipa": "/kʌm ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "đi vào; mời vào",
+       "example": "Come in and sit down.",
+       "exampleVi": "Mời vào và ngồi xuống.",
+       "emoji": "🚪"
+      },
+      {
+       "id": "come round",
+       "en": "come round",
+       "ipa": "/kʌm ˈraʊnd/",
+       "pos": "phr. v.",
+       "vi": "ghé chơi (nhà ai)",
+       "example": "Can you come round for dinner tonight?",
+       "exampleVi": "Tối nay bạn ghé nhà mình ăn tối được không?",
+       "emoji": "🏠"
+      },
+      {
+       "id": "go in",
+       "en": "go in",
+       "ipa": "/ɡoʊ ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "đi vào trong",
+       "example": "It's cold, let's go in.",
+       "exampleVi": "Lạnh quá, mình vào trong đi.",
+       "emoji": "➡️"
+      },
+      {
+       "id": "get back",
+       "en": "get back",
+       "ipa": "/ɡet ˈbæk/",
+       "pos": "phr. v.",
+       "vi": "về đến nơi, trở về",
+       "example": "What time did you get back last night?",
+       "exampleVi": "Tối qua mấy giờ bạn về đến nhà?",
+       "emoji": "🕙"
+      },
+      {
+       "id": "get on",
+       "en": "get on",
+       "ipa": "/ɡet ˈɑːn/",
+       "pos": "phr. v.",
+       "vi": "lên (xe buýt, tàu, máy bay)",
+       "example": "We get on the bus outside the school.",
+       "exampleVi": "Chúng tôi lên xe buýt trước cổng trường.",
+       "emoji": "🚌"
+      },
+      {
+       "id": "get off",
+       "en": "get off",
+       "ipa": "/ɡet ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "xuống (xe buýt, tàu)",
+       "example": "Get off the train at the next station.",
+       "exampleVi": "Hãy xuống tàu ở ga tới.",
+       "emoji": "🚉"
+      },
+      {
+       "id": "take off",
+       "en": "take off",
+       "ipa": "/teɪk ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "cởi (quần áo, giày); (máy bay) cất cánh",
+       "example": "Please take off your shoes.",
+       "exampleVi": "Vui lòng cởi giày ra.",
+       "emoji": "✈️"
+      }
+     ]
+    },
+    {
+     "id": "a2-phrasal-2",
+     "title": "At home",
+     "titleVi": "Ở nhà",
+     "words": [
+      {
+       "id": "turn on",
+       "en": "turn on",
+       "ipa": "/tɝːn ˈɑːn/",
+       "pos": "phr. v.",
+       "vi": "bật (đèn, máy)",
+       "example": "Can you turn on the light?",
+       "exampleVi": "Bạn bật đèn lên được không?",
+       "emoji": "💡"
+      },
+      {
+       "id": "turn off",
+       "en": "turn off",
+       "ipa": "/tɝːn ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "tắt (đèn, máy)",
+       "example": "Turn off the TV and go to bed.",
+       "exampleVi": "Tắt TV rồi đi ngủ đi.",
+       "emoji": "📴"
+      },
+      {
+       "id": "put on",
+       "en": "put on",
+       "ipa": "/pʊt ˈɑːn/",
+       "pos": "phr. v.",
+       "vi": "mặc, đội, đeo; trang điểm; bật (nhạc, phim)",
+       "example": "Put on your coat, it's cold.",
+       "exampleVi": "Mặc áo khoác vào, trời lạnh đấy.",
+       "emoji": "🧥"
+      },
+      {
+       "id": "try on",
+       "en": "try on",
+       "ipa": "/traɪ ˈɑːn/",
+       "pos": "phr. v.",
+       "vi": "mặc thử",
+       "example": "Can I try on these jeans?",
+       "exampleVi": "Tôi mặc thử chiếc quần bò này được không?",
+       "emoji": "👖"
+      },
+      {
+       "id": "wash up",
+       "en": "wash up",
+       "ipa": "/wɑːʃ ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "rửa bát đĩa",
+       "example": "I always wash up after dinner.",
+       "exampleVi": "Tôi luôn rửa bát sau bữa tối.",
+       "emoji": "🍽️"
+      },
+      {
+       "id": "lie down",
+       "en": "lie down",
+       "ipa": "/laɪ ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "nằm xuống",
+       "example": "I'm tired, I need to lie down.",
+       "exampleVi": "Tôi mệt, tôi cần nằm xuống một chút.",
+       "emoji": "🛏️"
+      },
+      {
+       "id": "pick up",
+       "en": "pick up",
+       "ipa": "/pɪk ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "nhặt lên, nhấc lên; đón (ai)",
+       "example": "Can you pick up the children from school?",
+       "exampleVi": "Bạn đón bọn trẻ ở trường được không?",
+       "emoji": "🤲"
+      },
+      {
+       "id": "look after",
+       "en": "look after",
+       "ipa": "/lʊk ˈæftɚ/",
+       "pos": "phr. v.",
+       "vi": "chăm sóc, trông nom",
+       "example": "My grandmother helps to look after my baby sister.",
+       "exampleVi": "Bà giúp chăm em gái nhỏ của tôi.",
+       "emoji": "🍼"
+      }
+     ]
+    },
+    {
+     "id": "a2-phrasal-3",
+     "title": "People and things",
+     "titleVi": "Người và đồ vật",
+     "words": [
+      {
+       "id": "belong to",
+       "en": "belong to",
+       "ipa": "/bɪˈlɔːŋ tuː/",
+       "pos": "phr. v.",
+       "vi": "thuộc về, là của (ai)",
+       "example": "Does this bag belong to you?",
+       "exampleVi": "Cái túi này là của bạn phải không?",
+       "emoji": "👜"
+      },
+      {
+       "id": "bring back",
+       "en": "bring back",
+       "ipa": "/brɪŋ ˈbæk/",
+       "pos": "phr. v.",
+       "vi": "mang về; mang trả lại",
+       "example": "Please bring back my book tomorrow.",
+       "exampleVi": "Mai nhớ mang trả sách cho tôi nhé.",
+       "emoji": "📕"
+      },
+      {
+       "id": "give back",
+       "en": "give back",
+       "ipa": "/ɡɪv ˈbæk/",
+       "pos": "phr. v.",
+       "vi": "trả lại",
+       "example": "I will give back your pen after class.",
+       "exampleVi": "Tan học tôi sẽ trả bút cho bạn.",
+       "emoji": "🖊️"
+      },
+      {
+       "id": "call back",
+       "en": "call back",
+       "ipa": "/kɔːl ˈbæk/",
+       "pos": "phr. v.",
+       "vi": "gọi lại",
+       "example": "I'm busy now, can I call back later?",
+       "exampleVi": "Giờ tôi đang bận, lát nữa tôi gọi lại được không?",
+       "emoji": "📞"
+      },
+      {
+       "id": "fill in",
+       "en": "fill in",
+       "ipa": "/fɪl ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "điền (vào mẫu đơn)",
+       "example": "Please fill in this form.",
+       "exampleVi": "Vui lòng điền vào mẫu đơn này.",
+       "emoji": "📝"
+      },
+      {
+       "id": "find out",
+       "en": "find out",
+       "ipa": "/faɪnd ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "tìm hiểu, biết được",
+       "example": "I want to find out more about this school.",
+       "exampleVi": "Tôi muốn tìm hiểu thêm về ngôi trường này.",
+       "emoji": "🔍"
+      },
+      {
+       "id": "grow up",
+       "en": "grow up",
+       "ipa": "/ɡroʊ ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "lớn lên, trưởng thành",
+       "example": "What do you want to be when you grow up?",
+       "exampleVi": "Lớn lên bạn muốn làm nghề gì?",
+       "emoji": "🌱"
       }
      ]
     }

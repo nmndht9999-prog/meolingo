@@ -73,7 +73,7 @@ enum MeaningOverlap {
         ["dad", "father"], ["picture", "photo", "photograph", "painting"], ["hard", "difficult"],
         ["maybe", "probably"], ["also", "too"], ["job", "work"], ["class", "lesson"], ["exam", "test"],
         ["lot", "many", "much"], ["see", "look", "watch"], ["pretty", "beautiful"], ["town", "city"],
-        ["baby", "child"],
+        ["baby", "child"], ["get up", "wake up"],
     ]
 
     private static let groupsByWord: [String: Set<Int>] = {
