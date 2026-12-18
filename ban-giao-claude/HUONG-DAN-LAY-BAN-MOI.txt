@@ -18,7 +18,7 @@ Thực tế hiện nay:
 
 2. TRƯỚC TIÊN: QUYỀN VÀO REPO
 
-Repo là riêng tư (private): truongbuom02-cyber/meolingo
+Repo public: truongbuom02-cyber/meolingo (3 file danh sách từ Oxford/EVP không có trên repo, xin chủ dự án)
 - Tài khoản GitHub của bạn phải được chủ repo mời làm Collaborator (GitHub → repo → Settings → Collaborators). Bạn bấm chấp nhận lời mời trong email.
 - Đăng nhập GitHub CLI trên máy bạn:
     gh auth login

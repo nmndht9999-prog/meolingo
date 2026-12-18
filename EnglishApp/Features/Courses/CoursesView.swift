@@ -17,7 +17,7 @@ enum CourseProgram: String, CaseIterable, Identifiable {
 
     var subtitle: String {
         switch self {
-        case .cefr: return "Khung tham chiếu châu Âu, 6 khóa A1 → C2. Từ vựng theo Oxford 3000 & 5000, C2 theo Academic Word List."
+        case .cefr: return "Khung tham chiếu châu Âu, 6 khóa A1 → C2. Từ vựng theo Oxford 3000 & 5000 và Cambridge English Vocabulary Profile."
         case .toeic: return "Tiếng Anh trong công việc: nghe và đọc theo đề TOEIC Listening & Reading."
         case .ielts: return "Tiếng Anh học thuật: 4 kỹ năng Nghe, Nói, Đọc, Viết theo đề IELTS."
         case .grammar: return "Ngữ pháp theo trình độ A1 → C2, có Bảng 12 thì. Mỗi bài có giải thích, ví dụ và bài tập."

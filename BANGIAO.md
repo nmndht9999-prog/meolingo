@@ -1,7 +1,7 @@
 # BÀN GIAO DỰ ÁN MEOLINGO
 
 > Tài liệu này để một tài khoản Claude mới (hoặc người khác) tiếp tục dự án mà không cần đọc lại lịch sử trò chuyện.
-> Cập nhật: 15/12/2026. Thiết lập Claude đi kèm nằm trong thư mục [`ban-giao-claude/`](ban-giao-claude/).
+> Cập nhật: 18/12/2026. Thiết lập Claude đi kèm nằm trong thư mục [`ban-giao-claude/`](ban-giao-claude/).
 
 ---
 
@@ -14,8 +14,8 @@
   - app hết hạn sau 7 ngày, cài lại là dùng tiếp, dữ liệu vẫn giữ;
   - mỗi Apple ID được tối đa 3 app tự ký.
 - Từ vựng theo **Oxford 3000/5000** (chỉ lấy từ + cấp độ CEFR). Toàn bộ nghĩa tiếng Việt, ví dụ, emoji và giải thích ngữ pháp là **do MeoLingo tự viết**.
-- Repo GitHub **public** từ 18/12/2026: `truongbuom02-cyber/meolingo`, nhánh `main`. Lý do: repo private hết phút máy Mac miễn phí, build không chạy. Repo cũ (lịch sử đầy đủ) đổi tên thành `truongbuom02-cyber/meolingo-private`, vẫn private, làm bản lưu.
-- Danh sách từ Oxford và Cambridge EVP (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`) có bản quyền nên **không có trên repo public** (đã gỡ khỏi cả lịch sử, thêm vào `.gitignore`). `build_content.py` và `vocab_coverage.py` cần 3 file này: lấy từ repo `meolingo-private` hoặc máy chủ dự án.
+- Repo GitHub **public** từ 18/12/2026: `truongbuom02-cyber/meolingo`, nhánh `main`. Lý do: repo private hết phút máy Mac miễn phí, repo public build không tốn phút. Lịch sử đã viết lại ngày 18/12: bản sao clone trước ngày này phải **clone lại**, không `git pull` được.
+- Danh sách từ Oxford và Cambridge EVP (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`) có bản quyền nên **không có trên repo** (đã gỡ khỏi cả lịch sử, thêm vào `.gitignore`). `build_content.py` và `vocab_coverage.py` cần 3 file này: xin chủ dự án, chép vào thư mục `data/`.
 
 ## 2. Các chức năng
 
@@ -23,14 +23,14 @@
 |---|---|
 | Bố cục | 4 tab: **Trang chủ / Khóa học / Ôn tập / Cá nhân**, mỗi chức năng chỉ ở một chỗ. Một màu xanh chủ đạo trên nền trắng (bản 16/12/2026, mockup `design/redesign-mockup.png`) |
 | Trang chủ | Tiếp tục bài đang học, chuỗi ngày học, số thẻ cần ôn, số câu sai |
-| Khóa học | Nút chuyển **CEFR / TOEIC / IELTS / Ngữ pháp**. CEFR: 6 khóa A1→C2 hiện rõ; vào một khóa có **Từ vựng / Đọc & Viết / Kiểm tra**, lọc, tìm kiếm. **Ngữ pháp** là mục riêng (từ 18/12/2026): chọn trình độ A1→C2, lọc bài, Bảng 12 thì (`GrammarProgramSection`). TOEIC và IELTS đang là chỗ "sắp có": thêm nội dung thì bật `CourseProgram.isAvailable` trong `Features/Courses/CoursesView.swift` |
+| Khóa học | Nút chuyển **CEFR / TOEIC / IELTS**. CEFR: 6 khóa A1→C2 hiện rõ; vào một khóa có **Từ vựng / Ngữ pháp / Đọc & Viết / Kiểm tra**, lọc, tìm kiếm. TOEIC và IELTS đang là chỗ "sắp có": thêm nội dung thì bật `CourseProgram.isAvailable` trong `Features/Courses/CoursesView.swift` |
 | Bài học từ vựng (LessonSheet) | 4 bước: Thẻ từ (Flashcard) → Luyện tập (trắc nghiệm, mỗi câu chỉ một đáp án đúng theo nghĩa) → Nghe chép (Dictation) → Luyện nói (chấm phát âm) |
 | Ngữ pháp | 68 bài A1–C2. Mỗi bài có giải thích, công thức, ví dụ có giọng đọc, lỗi hay gặp, 10 câu bài tập (4 chọn, 3 điền, 3 xếp câu); đạt 80% là hoàn thành. Có **Bảng 12 thì**, mỗi thì nối tới bài học tương ứng |
 | Luyện nói | Nhận dạng giọng nói ngay trên máy (SFSpeechRecognizer), chấm theo tiêu chí kiểu Cambridge (độ rõ, trọng âm, số âm tiết…) |
 | Ôn tập | Ôn thẻ đến hạn (lặp lại ngắt quãng), **Sổ câu sai**, Kho thẻ từ (theo chủ đề, thẻ tự thêm, yêu thích), 4 trò chơi + thử thách hôm nay |
 | Xem lại câu sai | Sau Luyện tập, Nghe chép, Ngữ pháp: liệt kê từng câu sai (bạn trả lời gì, đáp án, giải thích), nút làm lại câu sai. Câu sai lưu vào Sổ câu sai đến khi làm lại đúng |
 | Cá nhân | Chuỗi ngày học (đã bỏ Cây học tập theo yêu cầu chủ dự án), 7 ngày qua, kết quả học, huy hiệu, cài đặt giọng đọc |
-| Bài kiểm tra trình độ | 30 câu (từ vựng, nghe, nói), đạt 80% để lên cấp |
+| Bài kiểm tra trình độ | 10 câu từ vựng, 10 nghe, 10 nói và 1 bài đọc hiểu, đạt 80% để lên cấp; kết quả có điểm riêng từng kỹ năng |
 | Giọng đọc | Mọi từ, câu ví dụ, câu ngữ pháp có **bản thu sẵn giọng nữ Mỹ** (Kokoro). Câu không có bản thu (thẻ tự thêm) thì đọc bằng giọng iPhone |
 | Chế độ demo | Dữ liệu mẫu và UI test để quay video giới thiệu trên iPhone ảo |
 
@@ -104,7 +104,7 @@ Mọi lệnh chạy ở thư mục gốc `D:\English App`.
 
 ### 5.1 Lần đầu trên máy mới
 1. Cài Git, GitHub CLI, Python 3.12, ffmpeg (xem `CONG-CU-CAN-CAI.md`).
-2. `gh auth login`, đăng nhập tài khoản GitHub có quyền vào repo `truongbuom02-cyber/meolingo`.
+2. `gh auth login`, đăng nhập tài khoản GitHub có quyền push vào repo `truongbuom02-cyber/meolingo` (chỉ đọc thì không cần quyền).
 3. `git clone https://github.com/truongbuom02-cyber/meolingo.git "D:\English App"`
 4. Chỉ khi cần thu giọng đọc mới: tạo venv Kokoro và tải 2 file mô hình (mục 4 và `CONG-CU-CAN-CAI.md`).
 5. (Tùy chọn) Chép lại `data/oxford-source/*.pdf` nếu cần trích lại danh sách Oxford. File này không có trên GitHub.
@@ -150,7 +150,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 ## 6. Hiện trạng
 
 ### Đã xong
-- App đầy đủ các màn hình ở mục 2. Đã build và cài thử nhiều lần. Bản gần nhất: commit `888403e`, run 49482043142, thành công, IPA 35,7 MB.
+- App đầy đủ các màn hình ở mục 2. Bản gần nhất build thành công trên repo `truongbuom02-cyber/meolingo` (18/12/2026), IPA khoảng 109 MB, 15.319 file giọng đọc. Kiểm thử logic 11/11 đạt; bài `DiagnosticTests` (UI) đạt; ảnh thật các màn học ở `anh-man-hinh/hoc/` (chụp bằng `gh workflow run diag.yml -f test=ScreenshotTests`).
 - Từ vựng A1: 900 từ, 27 chủ đề, 114 bài, có giọng đọc.
 - Ngữ pháp: 68 bài (A1 15, A2 12, B1 14, B2 11, C1 10, C2 6), 680 câu, Bảng 12 thì đã nối đủ, có giọng đọc cho 1.188 câu.
 - **Từ vựng A2** (commit `888403e`), có giọng đọc cho mọi từ và câu ví dụ (tổng 4.530 file âm thanh):
@@ -169,12 +169,14 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 - **Cambridge English Vocabulary Profile (EVP)** (17/12/2026): lấy từ englishprofile.org (xem không cần đăng nhập; chỉ chép từ + cấp, không chép định nghĩa; app miễn phí, phi thương mại; ghi nguồn đúng điều khoản ở đầu mỗi file). `data/evp-c2-words.json`: 1.705 từ đơn cấp C2; `data/evp-words.json`: 1.384 từ A1–C1 không có trong Oxford. Đã dạy hết (bỏ chữ viết tắt, từ nhạy cảm, tên thương hiệu): C2 thêm 691 từ (`c2-02`…`c2-07`), A1–C1 thêm 1.384 từ (`a1-12`, `a2-07`, `b1-08/09`, `b2-13`…`b2-16`, `c1-14`…`c1-17`). `build_content.py` chấp nhận từ có trong Oxford **hoặc** EVP đúng cấp.
 - **Đọc & Viết** (17/12/2026): `data/tools/build_skills.py` → `EnglishApp/Resources/skills.json`. Mỗi cấp 3 bài đọc (4 câu hỏi có giải thích) và 1 bộ 6 câu viết (dịch Việt → Anh, nhiều đáp án được chấp nhận; câu đúng ý nhưng khác chữ người học tự xác nhận). Bài kiểm tra trình độ có thêm 1 bài đọc và điểm riêng từng kỹ năng.
 - **Cỡ chữ** theo cài đặt iPhone (Dynamic Type, `Font.app` trong `Theme.swift`, giới hạn xxxLarge); nhãn VoiceOver cho nút biểu tượng.
+- **Lưu ý video demo (17/12/2026):** trên máy macos-15 của GitHub, `simctl io recordVideo` có lúc chỉ quay được màn hình chính dù app vẫn chạy bình thường (đã kiểm chứng bằng ảnh chụp `XCUIScreen`). Kiểm tra hiển thị bằng `gh workflow run diag.yml` (bài `DiagnosticTests`, có ảnh chụp thật) thay vì xem video.
 - **Kiểm thử tự động** `EnglishAppTests/LogicTests.swift` (chấm câu viết, ngữ pháp, đáp án trắc nghiệm duy nhất trên toàn bộ nội dung…). Chạy tay: `gh workflow run unit-tests.yml` (tốn phút macOS).
 - Tổng: 180 chủ đề, 885 bài, 7.090 thẻ từ (A1 910, A2 950, B1 986, B2 1.793, C1 1.698, C2 753). A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
 
 ### Đang dở
-- Không có việc nào dở dang trong code.
-- Tài liệu bàn giao đã được gửi cho người nhận và đã lấy về máy mới (15/12/2026).
+- Không có việc nào dở dang trong code. Mọi thay đổi đã commit và đẩy lên `truongbuom02-cyber/meolingo`.
+- **Khóa TOEIC (mới đề xuất, chưa duyệt):** theo dạng đề TOEIC Listening & Reading của ETS (7 Part), từ vựng theo TOEIC Service List (Browne & Culligan, giấy phép mở, phải ghi nguồn), mức điểm theo bảng quy đổi TOEIC ↔ CEFR của ETS. Ba khóa 450+ / 650+ / 850+. Bước 1 đề xuất: từ vựng + Part 5 + Part 2 + Part 7 (dùng lại máy chấm ngữ pháp, Đọc hiểu, giọng đọc). **Phải làm mockup và chờ chủ dự án duyệt trước khi build.** Câu hỏi tự soạn, không chép đề của ETS.
+- Kịch bản `ScreenshotTests` chưa vào được bước Luyện tập (ảnh Luyện tập, Nghe chép, Sổ câu sai chưa có); app không lỗi ở đó (đã kiểm chứng bằng `DiagnosticTests`).
 
 > Kiểm tra nhanh trạng thái thật: `git status`, `git log -3`, `python -I data/tools/vocab_coverage.py B1`.
 > Kiểm tra câu nào chưa có giọng đọc: chạy lại `make_audio.py`. Nếu không có file mới thì đã đủ.
@@ -186,8 +188,8 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 
 ### Lỗi và hạn chế còn tồn tại
 - Không có trình biên dịch Swift trên máy. Lỗi biên dịch chỉ lộ ra khi CI chạy.
-- Phần ngữ pháp mới chỉ kiểm tra qua biên dịch và nội dung file IPA, **chưa có xác nhận đã chạy thử trên iPhone**.
-- UI test quay demo (`DemoRecordingTests.swift`) chưa có đường đi qua tab Ngữ pháp.
+- Đã chạy thử trên giả lập iPhone (UI test, ảnh chụp thật), **chưa có xác nhận chạy thử trên iPhone thật**, nhất là chấm phát âm.
+- Video demo trên máy GitHub có thể chỉ quay được màn hình chính (xem lưu ý ở trên); chủ dự án đã bảo bỏ video.
 - 5 thẻ A1 được gộp nghĩa A2 (can, close, last, light, may): câu ví dụ chỉ minh họa nghĩa A1.
 - Apple ID miễn phí: app hết hạn sau 7 ngày, tối đa 3 app.
 - Bản ghi giọng Kokoro đọc theo câu chữ. Từ đồng hình khác cách đọc (close /kloʊz/ và /kloʊs/) chỉ có một bản đọc.
@@ -230,7 +232,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 2. **Cho xem giao diện và nội dung trước, duyệt xong mới build** với tính năng lớn: mockup HTML+PNG trong `design/`, trang duyệt nội dung.
 3. Giữ **riêng tư**:
    - không đưa tên, email của chủ dự án vào yêu cầu gửi ra dịch vụ bên ngoài;
-   - repo **public** từ 18/12/2026 (máy Mac build miễn phí); không commit danh sách từ Oxford/EVP (`data/oxford-words.json`, `data/evp-*.json`, đã .gitignore, chỉ giữ trên máy);
+   - repo **public** từ 18/12/2026; không commit danh sách từ Oxford/EVP (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`, đã .gitignore, chỉ giữ trên máy);
    - không đẩy PDF Oxford lên GitHub.
 4. **Không nhập mật khẩu** thay chủ dự án: Apple ID, GitHub, Google… họ tự đăng nhập.
 5. **Không tiêu tiền hay credit trả phí** khi chưa hỏi.
@@ -247,7 +249,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 
 | Dịch vụ | Dùng để | Cần làm lại trên tài khoản mới |
 |---|---|---|
-| GitHub, repo public `truongbuom02-cyber/meolingo` (bản lưu private: `meolingo-private`) | Lưu code, chạy Actions build IPA | `gh auth login` bằng tài khoản có quyền repo. Nếu đổi chủ repo: cấp quyền collaborator |
+| GitHub, repo public `truongbuom02-cyber/meolingo` | Lưu code, chạy Actions build IPA | `gh auth login` bằng tài khoản có quyền repo. Nếu đổi chủ repo: cấp quyền collaborator |
 | GitHub Actions | Build IPA, quay demo | Không dùng secret nào (chỉ `GITHUB_TOKEN` mặc định). Không cần cấu hình thêm |
 | Apple ID (miễn phí) + Sideloadly | Ký và cài app lên iPhone | Chủ dự án tự đăng nhập trong Sideloadly |
 | Gmail (connector của Claude) | Từng gửi IPA cho bạn | Kết nối lại connector Gmail trong cài đặt Claude của tài khoản mới |

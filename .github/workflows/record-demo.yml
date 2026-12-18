@@ -75,6 +75,15 @@ jobs:
           wc -l marks.log
           ls -la demo.mp4
 
+      - name: Collect app logs and crash reports
+        if: always()
+        run: |
+          mkdir -p diag
+          cp ~/Library/Logs/DiagnosticReports/*EnglishApp* diag/ 2>/dev/null || true
+          xcrun simctl spawn "$UDID" log show --last 30m --style compact \
+            --predicate 'process == "EnglishApp" OR (process == "SpringBoard" AND eventMessage CONTAINS[c] "englishapp")' > diag/app.log 2>&1 || true
+          ls -la diag; tail -5 diag/app.log
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -85,3 +94,4 @@ jobs:
             test.log
             rec.log
             build.log
+            diag/

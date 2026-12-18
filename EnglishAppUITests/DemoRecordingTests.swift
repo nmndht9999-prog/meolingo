@@ -344,7 +344,17 @@ final class DemoRecordingTests: XCTestCase {
         let x = screen.width > 0 ? (f.midX - screen.minX) / screen.width : 0.5
         let y = screen.height > 0 ? (f.midY - screen.minY) / screen.height : 0.5
         log("DEMO|TAP|\(now)|\(String(format: "%.4f", x))|\(String(format: "%.4f", y))|\(name)")
-        element.tap()
+        // A toast fading out can cover the element for a moment: wait, then tap by position if still covered.
+        var waited = 0.0
+        while !element.isHittable && waited < 3 {
+            pause(0.3)
+            waited += 0.3
+        }
+        if element.isHittable {
+            element.tap()
+        } else {
+            element.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+        }
     }
 
     private func swipe(up: Bool) {

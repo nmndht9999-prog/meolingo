@@ -53,6 +53,7 @@ struct LessonSheet: View {
         }
         .padding(20)
         .padding(.top, 10)
+        .toastHost()
         .presentationDetents([.fraction(0.85), .large])
         .onAppear { selected = firstOpenActivity(lesson) }
         .fullScreenCover(item: $running) { activity in

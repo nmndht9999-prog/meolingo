@@ -1,36 +1,11 @@
 import SwiftUI
-import UIKit
 
-/// Shows `AppStore.toast` in its own window above everything, including sheets and full-screen
-/// covers. A plain `.alert` on the root view is dropped while a lesson sheet is open, so the
-/// "Đã giữ chuỗi" messages used to get lost right after an activity.
-final class ToastWindow {
-    static let shared = ToastWindow()
-    private var window: UIWindow?
-
-    func install(store: AppStore) {
-        guard window == nil,
-              let scene = UIApplication.shared.connectedScenes
-                .compactMap({ $0 as? UIWindowScene })
-                .first(where: { $0.activationState == .foregroundActive }) ??
-                UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene }).first
-        else { return }
-        let overlay = PassthroughWindow(windowScene: scene)
-        overlay.windowLevel = .alert + 1
-        overlay.backgroundColor = .clear
-        let host = UIHostingController(rootView: ToastOverlay().environmentObject(store))
-        host.view.backgroundColor = .clear
-        overlay.rootViewController = host
-        overlay.isHidden = false
-        window = overlay
-    }
-}
-
-/// Lets touches through wherever the overlay draws nothing.
-private final class PassthroughWindow: UIWindow {
-    override func hitTest(_ point: CGPoint, with event: UIEvent?) -> UIView? {
-        let hit = super.hitTest(point, with: event)
-        return hit === rootViewController?.view ? nil : hit
+extension View {
+    /// Shows `AppStore.toast` above this view. Attached to the root view and to the lesson sheet, so a
+    /// message raised when an activity ends is seen whether or not the sheet is still open.
+    /// (A separate overlay UIWindow made the whole app disappear from the screen on recent iOS versions.)
+    func toastHost() -> some View {
+        overlay(ToastOverlay())
     }
 }
 
