@@ -12,3 +12,8 @@ data/oxford-source/
 
 # Python cache
 __pycache__/
+
+# Danh sách từ Oxford và Cambridge EVP (có bản quyền): chỉ giữ trên máy để build_content.py kiểm tra, không đưa lên repo public
+data/oxford-words.json
+data/evp-words.json
+data/evp-c2-words.json
