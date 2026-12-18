@@ -2,9 +2,286 @@
  "version": 1,
  "lessons": [
   {
-   "id": "a1-g01",
+   "id": "a1-g16",
    "level": "A1",
    "order": 1,
+   "title": "Loại từ và trật tự câu",
+   "subtitle": "Ai · làm gì · cái gì · ở đâu · khi nào",
+   "intro": "Câu tiếng Anh có trật tự khá cố định: chủ ngữ đứng trước động từ, tân ngữ đứng sau động từ, nơi chốn rồi mới đến thời gian. Biết một từ thuộc loại nào giúp bạn đặt nó đúng chỗ.",
+   "sections": [
+    {
+     "heading": "Các loại từ chính",
+     "text": "Mỗi từ trong câu thuộc một loại. Loại từ quyết định nó đứng ở đâu.",
+     "formula": [
+      "Danh từ (noun): người, vật, nơi chốn – cat, school, Lan",
+      "Đại từ (pronoun): thay cho danh từ – I, she, it, them",
+      "Động từ (verb): hành động, trạng thái – eat, go, be",
+      "Tính từ (adjective): miêu tả danh từ – big, red, happy",
+      "Trạng từ (adverb): bổ nghĩa cho động từ, tính từ – quickly, very, often",
+      "Giới từ (preposition): đứng trước danh từ – in, on, at",
+      "Mạo từ, từ hạn định: a, an, the, my, this",
+      "Liên từ (conjunction): nối từ và câu – and, but, because"
+     ],
+     "examples": [
+      {
+       "en": "My little sister eats an apple every morning.",
+       "vi": "Em gái nhỏ của tôi ăn một quả táo mỗi sáng.",
+       "highlight": "eats"
+      }
+     ]
+    },
+    {
+     "heading": "Trật tự cơ bản",
+     "text": "Giống tiếng Việt: Ai + làm gì + cái gì. Sau đó đến nơi chốn, cuối cùng là thời gian.",
+     "formula": [
+      "Chủ ngữ (S) + Động từ (V) + Tân ngữ (O)",
+      "S + V + O + nơi chốn + thời gian"
+     ],
+     "examples": [
+      {
+       "en": "She drinks milk.",
+       "vi": "Cô ấy uống sữa.",
+       "highlight": "drinks milk"
+      },
+      {
+       "en": "I play football in the park on Sundays.",
+       "vi": "Chủ nhật tôi đá bóng ở công viên.",
+       "highlight": "in the park on Sundays"
+      }
+     ]
+    },
+    {
+     "heading": "Khác với tiếng Việt",
+     "text": "Tiếng Việt hay đặt thời gian ở đầu câu; tiếng Anh thường để cuối câu (để đầu câu thì thêm dấu phẩy). Câu tiếng Anh luôn cần chủ ngữ và động từ, kể cả khi tiếng Việt không có.",
+     "formula": [
+      "Hôm nay trời nóng → It is hot today. (cần It và is)",
+      "Tôi đói → I am hungry. (cần am)"
+     ],
+     "examples": [
+      {
+       "en": "It is hot today.",
+       "vi": "Hôm nay trời nóng.",
+       "highlight": "It is"
+      },
+      {
+       "en": "Tomorrow, we are going to Da Nang.",
+       "vi": "Ngày mai chúng tôi đi Đà Nẵng.",
+       "highlight": "Tomorrow,"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I every day drink coffee.",
+     "right": "I drink coffee every day.",
+     "note": "Thời gian thường đứng cuối câu, không chen giữa chủ ngữ và động từ."
+    },
+    {
+     "wrong": "Is very cold today.",
+     "right": "It is very cold today.",
+     "note": "Câu cần chủ ngữ. Nói về thời tiết dùng It."
+    },
+    {
+     "wrong": "I go at seven o'clock to school.",
+     "right": "I go to school at seven o'clock.",
+     "note": "Nơi chốn đứng trước thời gian."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "She ___ English at school.",
+     "cue": "",
+     "vi": "Cô ấy học tiếng Anh ở trường.",
+     "options": [
+      "learns",
+      "happy",
+      "quickly",
+      "teacher"
+     ],
+     "answers": [
+      "learns"
+     ],
+     "tiles": [],
+     "explain": "Sau chủ ngữ She cần một động từ.",
+     "sentence": "She learns English at school.",
+     "id": "a1-g16-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "We have a ___ house.",
+     "cue": "",
+     "vi": "Chúng tôi có một ngôi nhà to.",
+     "options": [
+      "big",
+      "quickly",
+      "run",
+      "often"
+     ],
+     "answers": [
+      "big"
+     ],
+     "tiles": [],
+     "explain": "Trước danh từ house cần một tính từ.",
+     "sentence": "We have a big house.",
+     "id": "a1-g16-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "Tom ___ hungry.",
+     "cue": "",
+     "vi": "Tom đói.",
+     "options": [
+      "is",
+      "does",
+      "has",
+      "very"
+     ],
+     "answers": [
+      "is"
+     ],
+     "tiles": [],
+     "explain": "hungry là tính từ, cần động từ be đứng trước.",
+     "sentence": "Tom is hungry.",
+     "id": "a1-g16-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "I met Lan ___.",
+     "cue": "",
+     "vi": "Hôm qua tôi gặp Lan ở trường.",
+     "options": [
+      "at school yesterday",
+      "school yesterday at",
+      "at yesterday school",
+      "yesterday school at"
+     ],
+     "answers": [
+      "at school yesterday"
+     ],
+     "tiles": [],
+     "explain": "Nơi chốn (at school) trước, thời gian (yesterday) sau.",
+     "sentence": "I met Lan at school yesterday.",
+     "id": "a1-g16-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "___ is raining.",
+     "cue": "(chủ ngữ)",
+     "vi": "Trời đang mưa.",
+     "options": [],
+     "answers": [
+      "It"
+     ],
+     "tiles": [],
+     "explain": "Nói về thời tiết, tiếng Anh dùng chủ ngữ It.",
+     "sentence": "It is raining.",
+     "id": "a1-g16-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "My brother ___ a doctor.",
+     "cue": "(be)",
+     "vi": "Anh trai tôi là bác sĩ.",
+     "options": [],
+     "answers": [
+      "is"
+     ],
+     "tiles": [],
+     "explain": "Chủ ngữ số ít đi với is.",
+     "sentence": "My brother is a doctor.",
+     "id": "a1-g16-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "I ___ my homework every evening.",
+     "cue": "(do)",
+     "vi": "Tối nào tôi cũng làm bài tập.",
+     "options": [],
+     "answers": [
+      "do"
+     ],
+     "tiles": [],
+     "explain": "Động từ đứng ngay sau chủ ngữ I, ở dạng nguyên mẫu.",
+     "sentence": "I do my homework every evening.",
+     "id": "a1-g16-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Tôi uống trà vào buổi sáng.",
+     "options": [],
+     "answers": [
+      "I drink tea in the morning."
+     ],
+     "tiles": [
+      "I",
+      "drink",
+      "tea",
+      "in",
+      "the",
+      "morning.",
+      "drinks"
+     ],
+     "explain": "S + V + O + thời gian.",
+     "sentence": "I drink tea in the morning.",
+     "id": "a1-g16-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Chúng tôi chơi cầu lông ở công viên vào Chủ nhật.",
+     "options": [],
+     "answers": [
+      "We play badminton in the park on Sundays.",
+      "On Sundays, we play badminton in the park."
+     ],
+     "tiles": [
+      "We",
+      "play",
+      "badminton",
+      "in",
+      "the",
+      "park",
+      "on",
+      "Sundays.",
+      "at"
+     ],
+     "explain": "Nơi chốn (in the park) trước thời gian (on Sundays).",
+     "sentence": "We play badminton in the park on Sundays.",
+     "id": "a1-g16-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Hôm nay trời rất lạnh.",
+     "options": [],
+     "answers": [
+      "It is very cold today.",
+      "Today, it is very cold."
+     ],
+     "tiles": [
+      "It",
+      "is",
+      "very",
+      "cold",
+      "today.",
+      "has"
+     ],
+     "explain": "Câu cần chủ ngữ It và động từ is.",
+     "sentence": "It is very cold today.",
+     "id": "a1-g16-10"
+    }
+   ]
+  },
+  {
+   "id": "a1-g01",
+   "level": "A1",
+   "order": 2,
    "title": "Động từ to be",
    "subtitle": "am · is · are",
    "intro": "“To be” nghĩa là “là”, “thì”, “ở”. Dùng để nói tên, tuổi, nghề nghiệp, quê quán, cảm xúc và nơi chốn.",
@@ -276,7 +553,7 @@
   {
    "id": "a1-g02",
    "level": "A1",
-   "order": 2,
+   "order": 3,
    "title": "Đại từ và sở hữu",
    "subtitle": "I · me · my · Lan's",
    "intro": "Đại từ dùng thay cho tên người, vật. Tiếng Anh có ba dạng: làm chủ ngữ (I), làm tân ngữ (me) và chỉ sở hữu (my).",
@@ -536,7 +813,7 @@
   {
    "id": "a1-g03",
    "level": "A1",
-   "order": 3,
+   "order": 4,
    "title": "Mạo từ a, an, the",
    "subtitle": "a book · an apple · the sun",
    "intro": "Mạo từ đứng trước danh từ. a/an nghĩa là “một” (bất kỳ), còn the dùng khi người nghe biết đó là cái nào.",
@@ -806,7 +1083,7 @@
   {
    "id": "a1-g04",
    "level": "A1",
-   "order": 4,
+   "order": 5,
    "title": "Danh từ số nhiều",
    "subtitle": "cats · boxes · children",
    "intro": "Danh từ đếm được có hai dạng: số ít (một) và số nhiều (từ hai trở lên). Tiếng Việt chỉ thêm “những, các”, còn tiếng Anh đổi chính danh từ.",
@@ -1070,9 +1347,309 @@
    ]
   },
   {
+   "id": "a1-g17",
+   "level": "A1",
+   "order": 6,
+   "title": "Cụm danh từ cơ bản",
+   "subtitle": "a red car · my new phone · two big dogs",
+   "intro": "Cụm danh từ là một nhóm từ có danh từ làm trung tâm. Trong tiếng Anh, từ miêu tả đứng TRƯỚC danh từ, ngược với tiếng Việt.",
+   "sections": [
+    {
+     "heading": "Cấu tạo",
+     "text": "",
+     "formula": [
+      "(a / the / my / this) + (số lượng) + tính từ + DANH TỪ",
+      "a + new + phone → a new phone",
+      "my + two + old + friends → my two old friends"
+     ],
+     "examples": [
+      {
+       "en": "I have a new phone.",
+       "vi": "Tôi có một chiếc điện thoại mới.",
+       "highlight": "a new phone"
+      },
+      {
+       "en": "These are my two old friends.",
+       "vi": "Đây là hai người bạn cũ của tôi.",
+       "highlight": "my two old friends"
+      }
+     ]
+    },
+    {
+     "heading": "Ngược với tiếng Việt",
+     "text": "Tiếng Việt: danh từ trước, tính từ sau (xe đỏ). Tiếng Anh: tính từ trước, danh từ sau (red car).",
+     "formula": [
+      "xe đỏ → a red car",
+      "nhà to → a big house",
+      "cô giáo của tôi → my teacher"
+     ],
+     "examples": [
+      {
+       "en": "She has a red car.",
+       "vi": "Cô ấy có một chiếc xe màu đỏ.",
+       "highlight": "a red car"
+      }
+     ]
+    },
+    {
+     "heading": "Tính từ không đổi",
+     "text": "Tính từ không thêm -s khi danh từ ở số nhiều.",
+     "formula": [
+      "two big dogs (không viết bigs)"
+     ],
+     "examples": [
+      {
+       "en": "There are two big dogs in the garden.",
+       "vi": "Có hai con chó to trong vườn.",
+       "highlight": "two big dogs"
+      }
+     ]
+    },
+    {
+     "heading": "Tính từ sau động từ be",
+     "text": "Tính từ cũng đứng một mình sau be. Lúc này không cần danh từ theo sau.",
+     "formula": [
+      "The house is big.",
+      "My shoes are new."
+     ],
+     "examples": [
+      {
+       "en": "My shoes are new.",
+       "vi": "Giày của tôi còn mới.",
+       "highlight": "are new"
+      }
+     ]
+    },
+    {
+     "heading": "Cụm danh từ đứng ở đâu",
+     "text": "Cụm danh từ làm chủ ngữ (đầu câu), làm tân ngữ (sau động từ) hoặc đứng sau giới từ.",
+     "formula": [
+      "Chủ ngữ: My old teacher lives here.",
+      "Tân ngữ: I like your new bag.",
+      "Sau giới từ: The cat is under the small table."
+     ],
+     "examples": [
+      {
+       "en": "My old teacher lives here.",
+       "vi": "Thầy giáo cũ của tôi sống ở đây.",
+       "highlight": "My old teacher"
+      },
+      {
+       "en": "The cat is under the small table.",
+       "vi": "Con mèo ở dưới cái bàn nhỏ.",
+       "highlight": "the small table"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "I have a car red.",
+     "right": "I have a red car.",
+     "note": "Tính từ đứng trước danh từ."
+    },
+    {
+     "wrong": "They are reds apples.",
+     "right": "They are red apples.",
+     "note": "Tính từ không thêm -s."
+    },
+    {
+     "wrong": "She is a teacher good.",
+     "right": "She is a good teacher.",
+     "note": "a + tính từ + danh từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "He lives in ___.",
+     "cue": "",
+     "vi": "Anh ấy sống trong một ngôi nhà nhỏ.",
+     "options": [
+      "a small house",
+      "a house small",
+      "small a house",
+      "house a small"
+     ],
+     "answers": [
+      "a small house"
+     ],
+     "tiles": [],
+     "explain": "a + tính từ + danh từ.",
+     "sentence": "He lives in a small house.",
+     "id": "a1-g17-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "I bought two ___ books.",
+     "cue": "",
+     "vi": "Tôi mua hai quyển sách thú vị.",
+     "options": [
+      "interesting",
+      "interestings",
+      "interest",
+      "interestingly"
+     ],
+     "answers": [
+      "interesting"
+     ],
+     "tiles": [],
+     "explain": "Trước danh từ cần tính từ, và tính từ không thêm -s.",
+     "sentence": "I bought two interesting books.",
+     "id": "a1-g17-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ is very kind.",
+     "cue": "",
+     "vi": "Cô giáo mới của chúng tôi rất tốt bụng.",
+     "options": [
+      "Our new teacher",
+      "Our teacher new",
+      "New our teacher",
+      "Teacher our new"
+     ],
+     "answers": [
+      "Our new teacher"
+     ],
+     "tiles": [],
+     "explain": "Từ hạn định (our) + tính từ (new) + danh từ (teacher).",
+     "sentence": "Our new teacher is very kind.",
+     "id": "a1-g17-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "My bag is ___.",
+     "cue": "",
+     "vi": "Cặp của tôi màu xanh.",
+     "options": [
+      "blue",
+      "blues",
+      "a blue",
+      "blue it"
+     ],
+     "answers": [
+      "blue"
+     ],
+     "tiles": [],
+     "explain": "Sau be, tính từ đứng một mình, không thêm a hay -s.",
+     "sentence": "My bag is blue.",
+     "id": "a1-g17-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "There are three ___ in the box.",
+     "cue": "(small / ball)",
+     "vi": "Có ba quả bóng nhỏ trong hộp.",
+     "options": [],
+     "answers": [
+      "small balls"
+     ],
+     "tiles": [],
+     "explain": "Tính từ trước danh từ; chỉ danh từ thêm -s.",
+     "sentence": "There are three small balls in the box.",
+     "id": "a1-g17-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "I want ___.",
+     "cue": "(a / cold / drink)",
+     "vi": "Tôi muốn một đồ uống lạnh.",
+     "options": [],
+     "answers": [
+      "a cold drink"
+     ],
+     "tiles": [],
+     "explain": "a + tính từ + danh từ.",
+     "sentence": "I want a cold drink.",
+     "id": "a1-g17-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "Look at ___!",
+     "cue": "(that / beautiful / bird)",
+     "vi": "Nhìn con chim đẹp kia kìa!",
+     "options": [],
+     "answers": [
+      "that beautiful bird"
+     ],
+     "tiles": [],
+     "explain": "Từ hạn định + tính từ + danh từ.",
+     "sentence": "Look at that beautiful bird!",
+     "id": "a1-g17-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Anh ấy có một chiếc xe đạp mới.",
+     "options": [],
+     "answers": [
+      "He has a new bike."
+     ],
+     "tiles": [
+      "He",
+      "has",
+      "a",
+      "new",
+      "bike.",
+      "bikes"
+     ],
+     "explain": "a + tính từ + danh từ.",
+     "sentence": "He has a new bike.",
+     "id": "a1-g17-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Bố tôi đọc một tờ báo cũ.",
+     "options": [],
+     "answers": [
+      "My dad reads an old newspaper."
+     ],
+     "tiles": [
+      "My",
+      "dad",
+      "reads",
+      "an",
+      "old",
+      "newspaper.",
+      "a"
+     ],
+     "explain": "Tính từ old bắt đầu bằng nguyên âm nên dùng an.",
+     "sentence": "My dad reads an old newspaper.",
+     "id": "a1-g17-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Những bông hoa đỏ ở trên bàn.",
+     "options": [],
+     "answers": [
+      "The red flowers are on the table."
+     ],
+     "tiles": [
+      "The",
+      "red",
+      "flowers",
+      "are",
+      "on",
+      "the",
+      "table.",
+      "reds"
+     ],
+     "explain": "Tính từ red đứng trước danh từ và không thêm -s.",
+     "sentence": "The red flowers are on the table.",
+     "id": "a1-g17-10"
+    }
+   ]
+  },
+  {
    "id": "a1-g05",
    "level": "A1",
-   "order": 5,
+   "order": 7,
    "title": "This, that, these, those",
    "subtitle": "Chỉ người và vật gần, xa",
    "intro": "Dùng để chỉ vào người hoặc vật, giống “này” và “kia” trong tiếng Việt.",
@@ -1320,7 +1897,7 @@
   {
    "id": "a1-g06",
    "level": "A1",
-   "order": 6,
+   "order": 8,
    "title": "There is, there are",
    "subtitle": "Có… · some · any",
    "intro": "Dùng để nói ở đâu đó “có” cái gì. Với nghĩa này, đừng dùng have.",
@@ -1581,7 +2158,7 @@
   {
    "id": "a1-g07",
    "level": "A1",
-   "order": 7,
+   "order": 9,
    "title": "Have got / has got",
    "subtitle": "Nói về thứ mình có",
    "intro": "Have got nghĩa là “có”: đồ vật, người thân, đặc điểm cơ thể. Hay dùng trong tiếng Anh Anh. Người Mỹ thường nói have với cùng nghĩa.",
@@ -1834,7 +2411,7 @@
   {
    "id": "a1-g08",
    "level": "A1",
-   "order": 8,
+   "order": 10,
    "title": "Hiện tại đơn: khẳng định",
    "subtitle": "I work · She works",
    "intro": "Thì hiện tại đơn dùng cho thói quen, việc lặp lại hằng ngày và sự thật luôn đúng.",
@@ -2107,7 +2684,7 @@
   {
    "id": "a1-g09",
    "level": "A1",
-   "order": 9,
+   "order": 11,
    "title": "Hiện tại đơn: phủ định, câu hỏi",
    "subtitle": "don't · doesn't · Do…? · Does…?",
    "intro": "Muốn phủ định hoặc hỏi ở thì hiện tại đơn, ta mượn trợ động từ do/does. Động từ chính trở về nguyên mẫu.",
@@ -2376,7 +2953,7 @@
   {
    "id": "a1-g10",
    "level": "A1",
-   "order": 10,
+   "order": 12,
    "title": "Trạng từ tần suất",
    "subtitle": "always · often · never",
    "intro": "Cho biết một việc xảy ra thường xuyên đến mức nào. Hay dùng với thì hiện tại đơn.",
@@ -2644,7 +3221,7 @@
   {
    "id": "a1-g11",
    "level": "A1",
-   "order": 11,
+   "order": 13,
    "title": "Can / can't",
    "subtitle": "Khả năng · xin phép · nhờ vả",
    "intro": "Can nghĩa là “có thể”. Dùng để nói ai biết làm gì, để xin phép và để nhờ người khác.",
@@ -2899,7 +3476,7 @@
   {
    "id": "a1-g12",
    "level": "A1",
-   "order": 12,
+   "order": 14,
    "title": "Hiện tại tiếp diễn",
    "subtitle": "am / is / are + V-ing",
    "intro": "Dùng cho việc đang diễn ra ngay lúc nói, hoặc quanh thời điểm hiện tại.",
@@ -3174,7 +3751,7 @@
   {
    "id": "a1-g13",
    "level": "A1",
-   "order": 13,
+   "order": 15,
    "title": "Câu hỏi Wh-",
    "subtitle": "What · Where · When · Who · Why · How",
    "intro": "Từ để hỏi đứng đầu câu, sau đó là trợ động từ (be, do, does, can) rồi mới đến chủ ngữ.",
@@ -3431,7 +4008,7 @@
   {
    "id": "a1-g14",
    "level": "A1",
-   "order": 14,
+   "order": 16,
    "title": "Giới từ thời gian, nơi chốn",
    "subtitle": "in · on · at · under · next to",
    "intro": "Giới từ đứng trước danh từ để chỉ thời gian (lúc nào) hoặc nơi chốn (ở đâu).",
@@ -3717,7 +4294,7 @@
   {
    "id": "a1-g15",
    "level": "A1",
-   "order": 15,
+   "order": 17,
    "title": "Quá khứ đơn",
    "subtitle": "was · were · -ed · went",
    "intro": "Dùng cho việc đã xảy ra và đã kết thúc trong quá khứ. Hay đi với yesterday, last week, ago, in 2020.",
@@ -6480,9 +7057,305 @@
    ]
   },
   {
-   "id": "a2-g10",
+   "id": "a2-g13",
    "level": "A2",
    "order": 10,
+   "title": "Vị trí trạng từ",
+   "subtitle": "slowly · always · here · yesterday · very · enough",
+   "intro": "Trạng từ có nhiều loại, mỗi loại có chỗ đứng quen thuộc. Quy tắc quan trọng nhất: không đặt trạng từ giữa động từ và tân ngữ.",
+   "sections": [
+    {
+     "heading": "Trạng từ cách thức",
+     "text": "Đứng sau động từ, hoặc sau tân ngữ nếu có.",
+     "formula": [
+      "S + V + trạng từ: She sings beautifully.",
+      "S + V + O + trạng từ: He opened the door slowly."
+     ],
+     "examples": [
+      {
+       "en": "She sings beautifully.",
+       "vi": "Cô ấy hát rất hay.",
+       "highlight": "beautifully"
+      },
+      {
+       "en": "He opened the door slowly.",
+       "vi": "Anh ấy mở cửa từ từ.",
+       "highlight": "slowly"
+      }
+     ]
+    },
+    {
+     "heading": "Trạng từ tần suất",
+     "text": "Đứng trước động từ thường, sau be và sau trợ động từ.",
+     "formula": [
+      "I always walk to school.",
+      "She is never late.",
+      "We have often been there."
+     ],
+     "examples": [
+      {
+       "en": "I always walk to school.",
+       "vi": "Tôi luôn đi bộ đến trường.",
+       "highlight": "always"
+      },
+      {
+       "en": "She is never late.",
+       "vi": "Cô ấy không bao giờ đến muộn.",
+       "highlight": "never"
+      }
+     ]
+    },
+    {
+     "heading": "Nơi chốn và thời gian",
+     "text": "Thường ở cuối câu. Nơi chốn trước thời gian. Thời gian có thể đưa lên đầu câu.",
+     "formula": [
+      "S + V (+ O) + cách thức + nơi chốn + thời gian"
+     ],
+     "examples": [
+      {
+       "en": "She worked hard at the office yesterday.",
+       "vi": "Hôm qua cô ấy làm việc chăm chỉ ở văn phòng.",
+       "highlight": "at the office yesterday"
+      },
+      {
+       "en": "Last week, we visited our grandparents.",
+       "vi": "Tuần trước chúng tôi thăm ông bà.",
+       "highlight": "Last week,"
+      }
+     ]
+    },
+    {
+     "heading": "Trạng từ chỉ mức độ",
+     "text": "very, really, quite, too đứng trước tính từ hoặc trạng từ. Riêng enough đứng SAU tính từ.",
+     "formula": [
+      "very hot · really quickly · quite good · too expensive",
+      "old enough · fast enough"
+     ],
+     "examples": [
+      {
+       "en": "The soup is very hot.",
+       "vi": "Súp rất nóng.",
+       "highlight": "very hot"
+      },
+      {
+       "en": "He isn't old enough to drive.",
+       "vi": "Cậu ấy chưa đủ tuổi lái xe.",
+       "highlight": "old enough"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She speaks very well English.",
+     "right": "She speaks English very well.",
+     "note": "Không đặt trạng từ giữa động từ và tân ngữ."
+    },
+    {
+     "wrong": "I go always to the gym.",
+     "right": "I always go to the gym.",
+     "note": "Trạng từ tần suất đứng trước động từ thường."
+    },
+    {
+     "wrong": "He is enough tall.",
+     "right": "He is tall enough.",
+     "note": "enough đứng sau tính từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "He drives ___.",
+     "cue": "",
+     "vi": "Anh ấy lái xe cẩn thận.",
+     "options": [
+      "carefully",
+      "careful",
+      "care",
+      "cares"
+     ],
+     "answers": [
+      "carefully"
+     ],
+     "tiles": [],
+     "explain": "Bổ nghĩa cho động từ drives cần trạng từ, đặt sau động từ.",
+     "sentence": "He drives carefully.",
+     "id": "a2-g13-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "We ___ have breakfast at home.",
+     "cue": "",
+     "vi": "Chúng tôi thường ăn sáng ở nhà.",
+     "options": [
+      "usually",
+      "usual",
+      "are usually",
+      "usually are"
+     ],
+     "answers": [
+      "usually"
+     ],
+     "tiles": [],
+     "explain": "Trạng từ tần suất đứng trước động từ thường have.",
+     "sentence": "We usually have breakfast at home.",
+     "id": "a2-g13-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "She plays the piano ___.",
+     "cue": "",
+     "vi": "Cô ấy chơi piano rất giỏi.",
+     "options": [
+      "very well",
+      "well very",
+      "very good",
+      "good very"
+     ],
+     "answers": [
+      "very well"
+     ],
+     "tiles": [],
+     "explain": "very đứng trước well; cả cụm đứng sau tân ngữ the piano.",
+     "sentence": "She plays the piano very well.",
+     "id": "a2-g13-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "I met him ___.",
+     "cue": "",
+     "vi": "Sáng nay tôi gặp anh ấy ở thư viện.",
+     "options": [
+      "at the library this morning",
+      "at this morning the library",
+      "library the at this morning",
+      "the library this morning at"
+     ],
+     "answers": [
+      "at the library this morning"
+     ],
+     "tiles": [],
+     "explain": "Nơi chốn trước, thời gian sau.",
+     "sentence": "I met him at the library this morning.",
+     "id": "a2-g13-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "This box isn't big ___.",
+     "cue": "(đủ)",
+     "vi": "Cái hộp này không đủ to.",
+     "options": [],
+     "answers": [
+      "enough"
+     ],
+     "tiles": [],
+     "explain": "enough đứng sau tính từ.",
+     "sentence": "This box isn't big enough.",
+     "id": "a2-g13-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "He answered the question ___.",
+     "cue": "(quick)",
+     "vi": "Anh ấy trả lời câu hỏi rất nhanh.",
+     "options": [],
+     "answers": [
+      "quickly"
+     ],
+     "tiles": [],
+     "explain": "Trạng từ cách thức (quick + -ly) đứng sau tân ngữ.",
+     "sentence": "He answered the question quickly.",
+     "id": "a2-g13-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "The test was ___ difficult.",
+     "cue": "(rất)",
+     "vi": "Bài kiểm tra rất khó.",
+     "options": [],
+     "answers": [
+      "very",
+      "really"
+     ],
+     "tiles": [],
+     "explain": "very đứng trước tính từ.",
+     "sentence": "The test was very difficult.",
+     "id": "a2-g13-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Cô ấy luôn uống cà phê vào buổi sáng.",
+     "options": [],
+     "answers": [
+      "She always drinks coffee in the morning."
+     ],
+     "tiles": [
+      "She",
+      "always",
+      "drinks",
+      "coffee",
+      "in",
+      "the",
+      "morning.",
+      "drink"
+     ],
+     "explain": "Tần suất trước động từ thường; thời gian cuối câu.",
+     "sentence": "She always drinks coffee in the morning.",
+     "id": "a2-g13-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Anh ấy nói tiếng Anh rất tốt.",
+     "options": [],
+     "answers": [
+      "He speaks English very well."
+     ],
+     "tiles": [
+      "He",
+      "speaks",
+      "English",
+      "very",
+      "well.",
+      "good"
+     ],
+     "explain": "very well đứng sau tân ngữ English.",
+     "sentence": "He speaks English very well.",
+     "id": "a2-g13-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Hôm qua chúng tôi chơi bóng đá ở công viên.",
+     "options": [],
+     "answers": [
+      "We played football in the park yesterday.",
+      "Yesterday, we played football in the park."
+     ],
+     "tiles": [
+      "We",
+      "played",
+      "football",
+      "in",
+      "the",
+      "park",
+      "yesterday.",
+      "play"
+     ],
+     "explain": "Nơi chốn trước, thời gian sau.",
+     "sentence": "We played football in the park yesterday.",
+     "id": "a2-g13-10"
+    }
+   ]
+  },
+  {
+   "id": "a2-g10",
+   "level": "A2",
+   "order": 11,
    "title": "Đại từ bất định và phản thân",
    "subtitle": "something · nobody · myself",
    "intro": "Đại từ bất định chỉ người, vật, nơi chốn không xác định. Đại từ phản thân dùng khi chủ ngữ và tân ngữ là một.",
@@ -6755,7 +7628,7 @@
   {
    "id": "a2-g11",
    "level": "A2",
-   "order": 11,
+   "order": 12,
    "title": "Câu điều kiện loại 0 và 1",
    "subtitle": "If you heat ice, it melts · If it rains, I'll stay",
    "intro": "Câu điều kiện có hai phần: mệnh đề if (điều kiện) và mệnh đề chính (kết quả).",
@@ -7021,7 +7894,7 @@
   {
    "id": "a2-g12",
    "level": "A2",
-   "order": 12,
+   "order": 13,
    "title": "Mệnh đề quan hệ cơ bản",
    "subtitle": "who · which · that",
    "intro": "Mệnh đề quan hệ đứng sau danh từ để nói rõ đó là người hay vật nào, giống “người mà…”, “cái mà…” trong tiếng Việt.",
@@ -7277,6 +8150,316 @@
      "explain": "Chỉ con vật: which.",
      "sentence": "The dog which lives next door is very noisy.",
      "id": "a2-g12-10"
+    }
+   ]
+  },
+  {
+   "id": "a2-g14",
+   "level": "A2",
+   "order": 14,
+   "title": "Cụm động từ trong câu",
+   "subtitle": "trợ động từ + not + động từ chính · turn it on",
+   "intro": "Cụm động từ gồm động từ chính và các trợ động từ đứng trước nó (do, be, have, can, will…). Cụm động từ đứng ngay sau chủ ngữ. Khi phủ định hoặc hỏi, mọi thay đổi xảy ra ở trợ động từ đầu tiên.",
+   "sections": [
+    {
+     "heading": "Cấu tạo",
+     "text": "",
+     "formula": [
+      "S + (trợ động từ) + động từ chính + …",
+      "She is reading. · They have finished. · I can swim. · We will go."
+     ],
+     "examples": [
+      {
+       "en": "She is reading a book.",
+       "vi": "Cô ấy đang đọc sách.",
+       "highlight": "is reading"
+      },
+      {
+       "en": "They have finished their homework.",
+       "vi": "Họ đã làm xong bài tập.",
+       "highlight": "have finished"
+      }
+     ]
+    },
+    {
+     "heading": "Vị trí của not",
+     "text": "not đứng ngay sau trợ động từ đầu tiên. Không có trợ động từ thì thêm do / does / did.",
+     "formula": [
+      "I can't swim.",
+      "She does not like fish.",
+      "He has not been here."
+     ],
+     "examples": [
+      {
+       "en": "She doesn't like fish.",
+       "vi": "Cô ấy không thích cá.",
+       "highlight": "doesn't like"
+      },
+      {
+       "en": "We won't be late.",
+       "vi": "Chúng tôi sẽ không đến muộn.",
+       "highlight": "won't be"
+      }
+     ]
+    },
+    {
+     "heading": "Câu hỏi: đảo trợ động từ",
+     "text": "Đưa trợ động từ đầu tiên lên trước chủ ngữ.",
+     "formula": [
+      "You are tired → Are you tired?",
+      "She can drive → Can she drive?",
+      "They live here → Do they live here?"
+     ],
+     "examples": [
+      {
+       "en": "Can she drive?",
+       "vi": "Cô ấy lái xe được không?",
+       "highlight": "Can she drive"
+      },
+      {
+       "en": "Where do they live?",
+       "vi": "Họ sống ở đâu?",
+       "highlight": "do they live"
+      }
+     ]
+    },
+    {
+     "heading": "Trạng từ trong cụm động từ",
+     "text": "always, never, just, already… đứng sau trợ động từ đầu tiên, trước động từ chính.",
+     "formula": [
+      "I have just arrived.",
+      "She will never forget it."
+     ],
+     "examples": [
+      {
+       "en": "I have just arrived.",
+       "vi": "Tôi vừa mới đến.",
+       "highlight": "have just arrived"
+      }
+     ]
+    },
+    {
+     "heading": "Phrasal verb và tân ngữ",
+     "text": "Với turn on, put on, pick up…: danh từ đứng trước hoặc sau tiểu từ đều được, nhưng đại từ (it, them, him) phải đứng giữa.",
+     "formula": [
+      "turn on the light = turn the light on",
+      "turn it on (không nói turn on it)"
+     ],
+     "examples": [
+      {
+       "en": "It's dark. Can you turn it on?",
+       "vi": "Tối quá. Bạn bật nó lên được không?",
+       "highlight": "turn it on"
+      },
+      {
+       "en": "Please pick up your toys.",
+       "vi": "Hãy nhặt đồ chơi của con lên.",
+       "highlight": "pick up your toys"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "She not likes fish.",
+     "right": "She doesn't like fish.",
+     "note": "Phủ định động từ thường cần do / does / did + not."
+    },
+    {
+     "wrong": "You can swim?",
+     "right": "Can you swim?",
+     "note": "Câu hỏi đưa trợ động từ lên trước chủ ngữ."
+    },
+    {
+     "wrong": "Put on it.",
+     "right": "Put it on.",
+     "note": "Đại từ đứng giữa động từ và tiểu từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "He ___ to music now.",
+     "cue": "",
+     "vi": "Bây giờ anh ấy đang nghe nhạc.",
+     "options": [
+      "is listening",
+      "listening",
+      "is listen",
+      "listens is"
+     ],
+     "answers": [
+      "is listening"
+     ],
+     "tiles": [],
+     "explain": "Hiện tại tiếp diễn: be + V-ing.",
+     "sentence": "He is listening to music now.",
+     "id": "a2-g14-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "I ___ finished my project.",
+     "cue": "",
+     "vi": "Tôi vừa làm xong dự án.",
+     "options": [
+      "have just",
+      "just have",
+      "has just",
+      "just has"
+     ],
+     "answers": [
+      "have just"
+     ],
+     "tiles": [],
+     "explain": "just đứng sau trợ động từ have, trước động từ chính.",
+     "sentence": "I have just finished my project.",
+     "id": "a2-g14-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "Your coat is on the chair. ___!",
+     "cue": "",
+     "vi": "Áo khoác của bạn ở trên ghế. Mặc vào đi!",
+     "options": [
+      "Put it on",
+      "Put on it",
+      "It put on",
+      "On put it"
+     ],
+     "answers": [
+      "Put it on"
+     ],
+     "tiles": [],
+     "explain": "Đại từ it đứng giữa put và on.",
+     "sentence": "Your coat is on the chair. Put it on!",
+     "id": "a2-g14-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "___ speak French?",
+     "cue": "",
+     "vi": "Bạn có nói được tiếng Pháp không?",
+     "options": [
+      "Can you",
+      "You can",
+      "Do you can",
+      "You do"
+     ],
+     "answers": [
+      "Can you"
+     ],
+     "tiles": [],
+     "explain": "Đưa trợ động từ can lên trước chủ ngữ.",
+     "sentence": "Can you speak French?",
+     "id": "a2-g14-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "We ___ like horror films.",
+     "cue": "(không, dùng do)",
+     "vi": "Chúng tôi không thích phim kinh dị.",
+     "options": [],
+     "answers": [
+      "don't",
+      "do not"
+     ],
+     "tiles": [],
+     "explain": "Không có trợ động từ thì thêm do + not.",
+     "sentence": "We don't like horror films.",
+     "id": "a2-g14-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "___ she work in a bank?",
+     "cue": "(trợ động từ)",
+     "vi": "Cô ấy có làm ở ngân hàng không?",
+     "options": [],
+     "answers": [
+      "Does"
+     ],
+     "tiles": [],
+     "explain": "Chủ ngữ she, động từ thường: câu hỏi dùng Does.",
+     "sentence": "Does she work in a bank?",
+     "id": "a2-g14-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "The radio is too loud. Please turn ___.",
+     "cue": "(it / down)",
+     "vi": "Đài to quá. Làm ơn vặn nhỏ lại.",
+     "options": [],
+     "answers": [
+      "it down"
+     ],
+     "tiles": [],
+     "explain": "Đại từ it đứng giữa turn và down.",
+     "sentence": "The radio is too loud. Please turn it down.",
+     "id": "a2-g14-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Họ sẽ không đến bữa tiệc.",
+     "options": [],
+     "answers": [
+      "They won't come to the party."
+     ],
+     "tiles": [
+      "They",
+      "won't",
+      "come",
+      "to",
+      "the",
+      "party.",
+      "don't"
+     ],
+     "explain": "won't + động từ nguyên mẫu.",
+     "sentence": "They won't come to the party.",
+     "id": "a2-g14-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Bạn đã bao giờ đến Hà Nội chưa?",
+     "options": [],
+     "answers": [
+      "Have you ever been to Hanoi?"
+     ],
+     "tiles": [
+      "Have",
+      "you",
+      "ever",
+      "been",
+      "to",
+      "Hanoi?",
+      "Did"
+     ],
+     "explain": "Đảo have lên trước chủ ngữ; ever đứng trước động từ chính.",
+     "sentence": "Have you ever been to Hanoi?",
+     "id": "a2-g14-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Cô ấy đang làm bài tập.",
+     "options": [],
+     "answers": [
+      "She is doing her homework."
+     ],
+     "tiles": [
+      "She",
+      "is",
+      "doing",
+      "her",
+      "homework.",
+      "does"
+     ],
+     "explain": "be + V-ing.",
+     "sentence": "She is doing her homework.",
+     "id": "a2-g14-10"
     }
    ]
   },
@@ -10906,6 +12089,830 @@
    ]
   },
   {
+   "id": "b1-g15",
+   "level": "B1",
+   "order": 15,
+   "title": "Trật tự tính từ",
+   "subtitle": "a lovely little garden · a big black leather sofa",
+   "intro": "Khi có nhiều tính từ trước một danh từ, tiếng Anh xếp chúng theo một thứ tự quen thuộc: ý kiến trước, đặc điểm thực tế sau.",
+   "sections": [
+    {
+     "heading": "Thứ tự",
+     "text": "Thường không dùng quá ba tính từ trước một danh từ.",
+     "formula": [
+      "Ý kiến → Kích thước → Tuổi → Hình dạng → Màu → Nguồn gốc → Chất liệu → Mục đích → DANH TỪ",
+      "lovely · big · old · round · red · Italian · wooden · dining → table"
+     ],
+     "examples": [
+      {
+       "en": "She has a lovely little garden.",
+       "vi": "Cô ấy có một khu vườn nhỏ xinh.",
+       "highlight": "lovely little"
+      },
+      {
+       "en": "He bought a big black leather sofa.",
+       "vi": "Anh ấy mua một bộ sofa da màu đen to.",
+       "highlight": "big black leather"
+      }
+     ]
+    },
+    {
+     "heading": "Danh từ đứng trước danh từ",
+     "text": "Danh từ đầu dùng như tính từ để chỉ loại hoặc mục đích. Nó đứng sát danh từ chính và không thêm -s.",
+     "formula": [
+      "a bus stop · a coffee cup · running shoes · a shoe shop (không nói shoes shop)"
+     ],
+     "examples": [
+      {
+       "en": "I need some new running shoes.",
+       "vi": "Tôi cần một đôi giày chạy bộ mới.",
+       "highlight": "new running shoes"
+      },
+      {
+       "en": "Wait for me at the bus stop.",
+       "vi": "Đợi tôi ở bến xe buýt.",
+       "highlight": "bus stop"
+      }
+     ]
+    },
+    {
+     "heading": "Dấu phẩy và and",
+     "text": "Hai tính từ ý kiến có thể ngăn bằng dấu phẩy. Hai màu nối bằng and.",
+     "formula": [
+      "a long, boring film",
+      "a black and white photo"
+     ],
+     "examples": [
+      {
+       "en": "It was a long, boring film.",
+       "vi": "Đó là một bộ phim dài và chán.",
+       "highlight": "long, boring"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "a wooden old table",
+     "right": "an old wooden table",
+     "note": "Tuổi đứng trước chất liệu."
+    },
+    {
+     "wrong": "a red big balloon",
+     "right": "a big red balloon",
+     "note": "Kích thước đứng trước màu."
+    },
+    {
+     "wrong": "a shoes shop",
+     "right": "a shoe shop",
+     "note": "Danh từ đứng trước danh từ khác không thêm -s."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "She wore ___.",
+     "cue": "",
+     "vi": "Cô ấy mặc một chiếc váy lụa trắng tuyệt đẹp.",
+     "options": [
+      "a beautiful white silk dress",
+      "a white beautiful silk dress",
+      "a silk white beautiful dress",
+      "a beautiful silk white dress"
+     ],
+     "answers": [
+      "a beautiful white silk dress"
+     ],
+     "tiles": [],
+     "explain": "Ý kiến → màu → chất liệu.",
+     "sentence": "She wore a beautiful white silk dress.",
+     "id": "b1-g15-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "They live in ___.",
+     "cue": "",
+     "vi": "Họ sống trong một ngôi nhà cổ lớn.",
+     "options": [
+      "a big old house",
+      "an old big house",
+      "a house big old",
+      "an big old house"
+     ],
+     "answers": [
+      "a big old house"
+     ],
+     "tiles": [],
+     "explain": "Kích thước trước tuổi.",
+     "sentence": "They live in a big old house.",
+     "id": "b1-g15-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "I bought ___.",
+     "cue": "",
+     "vi": "Tôi mua một cái túi da của Ý.",
+     "options": [
+      "an Italian leather bag",
+      "a leather Italian bag",
+      "an leather Italian bag",
+      "a bag Italian leather"
+     ],
+     "answers": [
+      "an Italian leather bag"
+     ],
+     "tiles": [],
+     "explain": "Nguồn gốc trước chất liệu.",
+     "sentence": "I bought an Italian leather bag.",
+     "id": "b1-g15-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "Is there a ___ near here?",
+     "cue": "",
+     "vi": "Gần đây có cửa hàng giày không?",
+     "options": [
+      "shoe shop",
+      "shoes shop",
+      "shop shoe",
+      "shop of shoes"
+     ],
+     "answers": [
+      "shoe shop"
+     ],
+     "tiles": [],
+     "explain": "Danh từ chỉ loại (shoe) đứng trước, không thêm -s.",
+     "sentence": "Is there a shoe shop near here?",
+     "id": "b1-g15-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "We stayed in ___.",
+     "cue": "(hotel / small / lovely / a)",
+     "vi": "Chúng tôi ở một khách sạn nhỏ xinh.",
+     "options": [],
+     "answers": [
+      "a lovely small hotel"
+     ],
+     "tiles": [],
+     "explain": "Ý kiến (lovely) trước kích thước (small).",
+     "sentence": "We stayed in a lovely small hotel.",
+     "id": "b1-g15-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "My grandfather has ___.",
+     "cue": "(wooden / an / old / chair)",
+     "vi": "Ông tôi có một chiếc ghế gỗ cũ.",
+     "options": [],
+     "answers": [
+      "an old wooden chair"
+     ],
+     "tiles": [],
+     "explain": "Tuổi (old) trước chất liệu (wooden).",
+     "sentence": "My grandfather has an old wooden chair.",
+     "id": "b1-g15-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "She gave me ___.",
+     "cue": "(cup / coffee / blue / a)",
+     "vi": "Cô ấy đưa tôi một chiếc cốc cà phê màu xanh.",
+     "options": [],
+     "answers": [
+      "a blue coffee cup"
+     ],
+     "tiles": [],
+     "explain": "Màu trước; danh từ chỉ mục đích (coffee) đứng sát danh từ chính.",
+     "sentence": "She gave me a blue coffee cup.",
+     "id": "b1-g15-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Anh ấy có một con chó nhỏ màu nâu.",
+     "options": [],
+     "answers": [
+      "He has a small brown dog."
+     ],
+     "tiles": [
+      "He",
+      "has",
+      "a",
+      "small",
+      "brown",
+      "dog.",
+      "browns"
+     ],
+     "explain": "Kích thước trước màu.",
+     "sentence": "He has a small brown dog.",
+     "id": "b1-g15-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Đó là một bộ phim Pháp cũ rất hay.",
+     "options": [],
+     "answers": [
+      "It is a wonderful old French film."
+     ],
+     "tiles": [
+      "It",
+      "is",
+      "a",
+      "wonderful",
+      "old",
+      "French",
+      "film.",
+      "an"
+     ],
+     "explain": "Ý kiến → tuổi → nguồn gốc.",
+     "sentence": "It is a wonderful old French film.",
+     "id": "b1-g15-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Tôi làm mất cái ví da màu đen.",
+     "options": [],
+     "answers": [
+      "I lost my black leather wallet."
+     ],
+     "tiles": [
+      "I",
+      "lost",
+      "my",
+      "black",
+      "leather",
+      "wallet.",
+      "a"
+     ],
+     "explain": "Màu trước chất liệu.",
+     "sentence": "I lost my black leather wallet.",
+     "id": "b1-g15-10"
+    }
+   ]
+  },
+  {
+   "id": "b1-g16",
+   "level": "B1",
+   "order": 16,
+   "title": "Các mẫu câu cơ bản",
+   "subtitle": "S V · S V O · S V C · S V O O · S V O C",
+   "intro": "Câu tiếng Anh được xây trên vài mẫu cố định. Biết mẫu câu giúp bạn đặt tân ngữ và bổ ngữ đúng chỗ.",
+   "sections": [
+    {
+     "heading": "Năm mẫu câu",
+     "text": "C (bổ ngữ) là tính từ hoặc danh từ nói về chủ ngữ hay tân ngữ.",
+     "formula": [
+      "S + V: The baby is sleeping.",
+      "S + V + O: I love music.",
+      "S + V + C: She looks tired.",
+      "S + V + O + O: He gave me a book.",
+      "S + V + O + C: The news made us happy."
+     ],
+     "examples": [
+      {
+       "en": "She looks tired.",
+       "vi": "Trông cô ấy mệt.",
+       "highlight": "looks tired"
+      },
+      {
+       "en": "The news made us happy.",
+       "vi": "Tin đó làm chúng tôi vui.",
+       "highlight": "made us happy"
+      }
+     ]
+    },
+    {
+     "heading": "Động từ nối + tính từ",
+     "text": "Sau be, look, feel, seem, become, get, sound, taste, smell là tính từ, không phải trạng từ.",
+     "formula": [
+      "This soup tastes good. (không nói tastes well)",
+      "You sound happy."
+     ],
+     "examples": [
+      {
+       "en": "This soup tastes good.",
+       "vi": "Món súp này ngon.",
+       "highlight": "tastes good"
+      }
+     ]
+    },
+    {
+     "heading": "Hai tân ngữ",
+     "text": "Người nhận đứng trước vật; hoặc vật trước, rồi to / for + người.",
+     "formula": [
+      "give / send / show / tell + người + vật = vật + to + người",
+      "buy / make / cook + người + vật = vật + for + người",
+      "Vật là đại từ (it, them) thì dùng to / for: Give it to me."
+     ],
+     "examples": [
+      {
+       "en": "She sent me a message.",
+       "vi": "Cô ấy gửi cho tôi một tin nhắn.",
+       "highlight": "me a message"
+      },
+      {
+       "en": "He bought flowers for his mother.",
+       "vi": "Anh ấy mua hoa cho mẹ.",
+       "highlight": "flowers for his mother"
+      },
+      {
+       "en": "Give it to me.",
+       "vi": "Đưa nó cho tôi.",
+       "highlight": "it to me"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Give to me it.",
+     "right": "Give it to me.",
+     "note": "Vật là đại từ: động từ + it + to + người."
+    },
+    {
+     "wrong": "She explained me the rule.",
+     "right": "She explained the rule to me.",
+     "note": "explain, describe, suggest không đi với hai tân ngữ; dùng to + người."
+    },
+    {
+     "wrong": "You look nicely.",
+     "right": "You look nice.",
+     "note": "Sau look (trông có vẻ) là tính từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "Can you show ___?",
+     "cue": "",
+     "vi": "Bạn cho tôi xem ảnh được không?",
+     "options": [
+      "me your photos",
+      "your photos me",
+      "to me your photos",
+      "me to your photos"
+     ],
+     "answers": [
+      "me your photos"
+     ],
+     "tiles": [],
+     "explain": "show + người + vật.",
+     "sentence": "Can you show me your photos?",
+     "id": "b1-g16-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "This music makes me ___.",
+     "cue": "",
+     "vi": "Bản nhạc này làm tôi buồn ngủ.",
+     "options": [
+      "sleepy",
+      "sleepily",
+      "sleepier than",
+      "sleeps"
+     ],
+     "answers": [
+      "sleepy"
+     ],
+     "tiles": [],
+     "explain": "make + tân ngữ + tính từ.",
+     "sentence": "This music makes me sleepy.",
+     "id": "b1-g16-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "Your idea sounds ___.",
+     "cue": "",
+     "vi": "Ý tưởng của bạn nghe hay đấy.",
+     "options": [
+      "great",
+      "greatly",
+      "greatness",
+      "greats"
+     ],
+     "answers": [
+      "great"
+     ],
+     "tiles": [],
+     "explain": "Sau sound (nghe có vẻ) là tính từ.",
+     "sentence": "Your idea sounds great.",
+     "id": "b1-g16-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "Could you explain ___?",
+     "cue": "",
+     "vi": "Bạn giải thích bài này cho tôi được không?",
+     "options": [
+      "this lesson to me",
+      "me this lesson",
+      "to me this lesson",
+      "this lesson me"
+     ],
+     "answers": [
+      "this lesson to me"
+     ],
+     "tiles": [],
+     "explain": "explain + vật + to + người.",
+     "sentence": "Could you explain this lesson to me?",
+     "id": "b1-g16-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "I lent ___ my bike.",
+     "cue": "(cô ấy)",
+     "vi": "Tôi cho cô ấy mượn xe đạp.",
+     "options": [],
+     "answers": [
+      "her"
+     ],
+     "tiles": [],
+     "explain": "lend + người + vật.",
+     "sentence": "I lent her my bike.",
+     "id": "b1-g16-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "She cooked dinner ___ us.",
+     "cue": "(giới từ)",
+     "vi": "Cô ấy nấu bữa tối cho chúng tôi.",
+     "options": [],
+     "answers": [
+      "for"
+     ],
+     "tiles": [],
+     "explain": "cook + vật + for + người.",
+     "sentence": "She cooked dinner for us.",
+     "id": "b1-g16-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "Please send ___ to me.",
+     "cue": "(nó)",
+     "vi": "Làm ơn gửi nó cho tôi.",
+     "options": [],
+     "answers": [
+      "it"
+     ],
+     "tiles": [],
+     "explain": "Vật là đại từ: send it to me.",
+     "sentence": "Please send it to me.",
+     "id": "b1-g16-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Bố mua cho tôi một chiếc điện thoại mới.",
+     "options": [],
+     "answers": [
+      "Dad bought me a new phone."
+     ],
+     "tiles": [
+      "Dad",
+      "bought",
+      "me",
+      "a",
+      "new",
+      "phone.",
+      "to"
+     ],
+     "explain": "buy + người + vật.",
+     "sentence": "Dad bought me a new phone.",
+     "id": "b1-g16-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Bộ phim làm mọi người khóc.",
+     "options": [],
+     "answers": [
+      "The film made everyone cry."
+     ],
+     "tiles": [
+      "The",
+      "film",
+      "made",
+      "everyone",
+      "cry.",
+      "crying"
+     ],
+     "explain": "make + tân ngữ + động từ nguyên mẫu.",
+     "sentence": "The film made everyone cry.",
+     "id": "b1-g16-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Hôm nay trông bạn rất vui.",
+     "options": [],
+     "answers": [
+      "You look very happy today.",
+      "Today, you look very happy."
+     ],
+     "tiles": [
+      "You",
+      "look",
+      "very",
+      "happy",
+      "today.",
+      "happily"
+     ],
+     "explain": "Sau look là tính từ.",
+     "sentence": "You look very happy today.",
+     "id": "b1-g16-10"
+    }
+   ]
+  },
+  {
+   "id": "b1-g17",
+   "level": "B1",
+   "order": 17,
+   "title": "Chọn loại từ theo vị trí",
+   "subtitle": "decision · careful · carefully · TOEIC",
+   "intro": "Bài thi TOEIC, IELTS hay hỏi chọn đúng dạng từ. Nhìn vị trí chỗ trống để biết cần loại từ nào, rồi nhìn hậu tố để chọn đáp án.",
+   "sections": [
+    {
+     "heading": "Nhìn vị trí",
+     "text": "",
+     "formula": [
+      "Sau a / an / the / my, hoặc làm chủ ngữ → DANH TỪ",
+      "Trước danh từ, hoặc sau be / look / become → TÍNH TỪ",
+      "Bổ nghĩa động từ, đứng trước tính từ, hoặc đầu câu có dấu phẩy → TRẠNG TỪ",
+      "Sau chủ ngữ, sau can / will / to → ĐỘNG TỪ"
+     ],
+     "examples": [
+      {
+       "en": "The decision was difficult.",
+       "vi": "Quyết định đó thật khó.",
+       "highlight": "decision"
+      },
+      {
+       "en": "She is a careful driver.",
+       "vi": "Cô ấy là một người lái xe cẩn thận.",
+       "highlight": "careful"
+      },
+      {
+       "en": "She drives carefully.",
+       "vi": "Cô ấy lái xe cẩn thận.",
+       "highlight": "carefully"
+      }
+     ]
+    },
+    {
+     "heading": "Nhìn hậu tố",
+     "text": "",
+     "formula": [
+      "Danh từ: -tion, -sion, -ment, -ness, -ity, -er / -or, -ance / -ence",
+      "Tính từ: -ful, -less, -ous, -ive, -able, -al, -ic",
+      "Trạng từ: thường là tính từ + -ly",
+      "Động từ: -ise / -ize, -en, -ify"
+     ],
+     "examples": [
+      {
+       "en": "Happiness is important.",
+       "vi": "Hạnh phúc là điều quan trọng.",
+       "highlight": "Happiness"
+      },
+      {
+       "en": "We need to modernise the system.",
+       "vi": "Chúng ta cần hiện đại hoá hệ thống.",
+       "highlight": "modernise"
+      }
+     ]
+    },
+    {
+     "heading": "Một từ, bốn dạng",
+     "text": "Nhiều từ có đủ các dạng. Lưu ý: friendly, lovely, lonely là tính từ dù có -ly.",
+     "formula": [
+      "succeed (v) · success (n) · successful (adj) · successfully (adv)",
+      "decide (v) · decision (n) · decisive (adj) · decisively (adv)"
+     ],
+     "examples": [
+      {
+       "en": "Her business was very successful.",
+       "vi": "Công việc kinh doanh của cô ấy rất thành công.",
+       "highlight": "successful"
+      },
+      {
+       "en": "They finished the project successfully.",
+       "vi": "Họ hoàn thành dự án một cách thành công.",
+       "highlight": "successfully"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "He gave a very clearly explanation.",
+     "right": "He gave a very clear explanation.",
+     "note": "Trước danh từ cần tính từ."
+    },
+    {
+     "wrong": "The manage of the hotel is good.",
+     "right": "The management of the hotel is good.",
+     "note": "Sau the cần danh từ."
+    },
+    {
+     "wrong": "She speaks English fluent.",
+     "right": "She speaks English fluently.",
+     "note": "Bổ nghĩa cho động từ speaks cần trạng từ."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "The ___ of the new road took two years.",
+     "cue": "",
+     "vi": "Việc xây con đường mới mất hai năm.",
+     "options": [
+      "construction",
+      "construct",
+      "constructive",
+      "constructively"
+     ],
+     "answers": [
+      "construction"
+     ],
+     "tiles": [],
+     "explain": "Sau the, trước of cần danh từ (-tion).",
+     "sentence": "The construction of the new road took two years.",
+     "id": "b1-g17-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "Please read the instructions ___.",
+     "cue": "",
+     "vi": "Vui lòng đọc kỹ hướng dẫn.",
+     "options": [
+      "carefully",
+      "careful",
+      "care",
+      "carefulness"
+     ],
+     "answers": [
+      "carefully"
+     ],
+     "tiles": [],
+     "explain": "Bổ nghĩa cho động từ read cần trạng từ.",
+     "sentence": "Please read the instructions carefully.",
+     "id": "b1-g17-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "This is a very ___ book.",
+     "cue": "",
+     "vi": "Đây là một cuốn sách rất hữu ích.",
+     "options": [
+      "useful",
+      "use",
+      "usefully",
+      "usefulness"
+     ],
+     "answers": [
+      "useful"
+     ],
+     "tiles": [],
+     "explain": "Trước danh từ book cần tính từ (-ful).",
+     "sentence": "This is a very useful book.",
+     "id": "b1-g17-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "The company decided to ___ its office.",
+     "cue": "",
+     "vi": "Công ty quyết định mở rộng văn phòng.",
+     "options": [
+      "expand",
+      "expansion",
+      "expansive",
+      "expansively"
+     ],
+     "answers": [
+      "expand"
+     ],
+     "tiles": [],
+     "explain": "Sau to cần động từ nguyên mẫu.",
+     "sentence": "The company decided to expand its office.",
+     "id": "b1-g17-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "Thank you for your ___.",
+     "cue": "(kind)",
+     "vi": "Cảm ơn sự tử tế của bạn.",
+     "options": [],
+     "answers": [
+      "kindness"
+     ],
+     "tiles": [],
+     "explain": "Sau your cần danh từ: kind + -ness.",
+     "sentence": "Thank you for your kindness.",
+     "id": "b1-g17-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "The museum is ___ in summer.",
+     "cue": "(crowd)",
+     "vi": "Bảo tàng đông đúc vào mùa hè.",
+     "options": [],
+     "answers": [
+      "crowded"
+     ],
+     "tiles": [],
+     "explain": "Sau be cần tính từ.",
+     "sentence": "The museum is crowded in summer.",
+     "id": "b1-g17-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "___, nobody was hurt.",
+     "cue": "(lucky)",
+     "vi": "May mắn là không ai bị thương.",
+     "options": [],
+     "answers": [
+      "Luckily"
+     ],
+     "tiles": [],
+     "explain": "Đầu câu, có dấu phẩy: trạng từ.",
+     "sentence": "Luckily, nobody was hurt.",
+     "id": "b1-g17-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Cô ấy là một ca sĩ rất nổi tiếng.",
+     "options": [],
+     "answers": [
+      "She is a very famous singer."
+     ],
+     "tiles": [
+      "She",
+      "is",
+      "a",
+      "very",
+      "famous",
+      "singer.",
+      "famously"
+     ],
+     "explain": "Trước danh từ singer cần tính từ.",
+     "sentence": "She is a very famous singer.",
+     "id": "b1-g17-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Anh ấy trả lời câu hỏi chính xác.",
+     "options": [],
+     "answers": [
+      "He answered the question correctly."
+     ],
+     "tiles": [
+      "He",
+      "answered",
+      "the",
+      "question",
+      "correctly.",
+      "correct"
+     ],
+     "explain": "Bổ nghĩa cho động từ answered cần trạng từ.",
+     "sentence": "He answered the question correctly.",
+     "id": "b1-g17-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Sự giúp đỡ của bạn rất quan trọng.",
+     "options": [],
+     "answers": [
+      "Your help is very important."
+     ],
+     "tiles": [
+      "Your",
+      "help",
+      "is",
+      "very",
+      "important.",
+      "importantly"
+     ],
+     "explain": "Sau be cần tính từ.",
+     "sentence": "Your help is very important.",
+     "id": "b1-g17-10"
+    }
+   ]
+  },
+  {
    "id": "b2-g01",
    "level": "B2",
    "order": 1,
@@ -13840,6 +15847,287 @@
      "explain": "Ngày càng: more and more + tính từ dài.",
      "sentence": "The city is getting more and more crowded.",
      "id": "b2-g11-10"
+    }
+   ]
+  },
+  {
+   "id": "b2-g13",
+   "level": "B2",
+   "order": 12,
+   "title": "Cụm danh từ mở rộng",
+   "subtitle": "the girl in the red dress · something to eat",
+   "intro": "Cụm danh từ có thể rất dài: phần miêu tả đứng trước danh từ (từ hạn định, tính từ) và cả SAU danh từ (cụm giới từ, mệnh đề, phân từ, to V). Động từ luôn chia theo danh từ chính.",
+   "sections": [
+    {
+     "heading": "Phần đứng sau danh từ",
+     "text": "",
+     "formula": [
+      "Cụm giới từ: the girl in the red dress",
+      "Mệnh đề quan hệ: the book (that) I borrowed",
+      "Phân từ: the man sitting by the window · a car made in Japan",
+      "to V: something to eat · a place to stay",
+      "Tính từ đứng sau something / anything / someone: something new"
+     ],
+     "examples": [
+      {
+       "en": "The girl in the red dress is my cousin.",
+       "vi": "Cô gái mặc váy đỏ là em họ tôi.",
+       "highlight": "The girl in the red dress"
+      },
+      {
+       "en": "I need a place to stay.",
+       "vi": "Tôi cần một chỗ để ở.",
+       "highlight": "a place to stay"
+      },
+      {
+       "en": "Did you see anything interesting?",
+       "vi": "Bạn có thấy gì thú vị không?",
+       "highlight": "anything interesting"
+      }
+     ]
+    },
+    {
+     "heading": "Tìm danh từ chính để chia động từ",
+     "text": "Động từ chia theo danh từ chính, không theo danh từ đứng gần nó nhất.",
+     "formula": [
+      "The list of names is on the desk. (list → is)",
+      "The students in my class are friendly. (students → are)"
+     ],
+     "examples": [
+      {
+       "en": "The list of names is on the desk.",
+       "vi": "Danh sách tên ở trên bàn.",
+       "highlight": "list of names is"
+      },
+      {
+       "en": "The price of these shoes is too high.",
+       "vi": "Giá của đôi giày này quá cao.",
+       "highlight": "price of these shoes is"
+      }
+     ]
+    },
+    {
+     "heading": "Cụm danh từ đầy đủ",
+     "text": "từ hạn định + số + tính từ + danh từ phụ + DANH TỪ CHÍNH + phần đứng sau",
+     "formula": [
+      "the two small beach hotels that we booked online",
+      "my three best friends from school"
+     ],
+     "examples": [
+      {
+       "en": "My three best friends from school came to my wedding.",
+       "vi": "Ba người bạn thân nhất thời đi học đến dự đám cưới của tôi.",
+       "highlight": "My three best friends from school"
+      }
+     ]
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "The quality of these products are poor.",
+     "right": "The quality of these products is poor.",
+     "note": "Danh từ chính là quality (số ít)."
+    },
+    {
+     "wrong": "I want something to drink cold.",
+     "right": "I want something cold to drink.",
+     "note": "Tính từ đứng ngay sau something, to V đứng cuối."
+    },
+    {
+     "wrong": "The man sit next to me was friendly.",
+     "right": "The man sitting next to me was friendly.",
+     "note": "Phần đứng sau danh từ dùng V-ing (= who was sitting)."
+    }
+   ],
+   "exercises": [
+    {
+     "type": "choice",
+     "prompt": "The keys to the car ___ on the table.",
+     "cue": "",
+     "vi": "Chìa khoá ô tô ở trên bàn.",
+     "options": [
+      "are",
+      "is",
+      "be",
+      "being"
+     ],
+     "answers": [
+      "are"
+     ],
+     "tiles": [],
+     "explain": "Danh từ chính là keys (số nhiều).",
+     "sentence": "The keys to the car are on the table.",
+     "id": "b2-g13-01"
+    },
+    {
+     "type": "choice",
+     "prompt": "I'd like ___.",
+     "cue": "",
+     "vi": "Tôi muốn thứ gì đó mát để uống.",
+     "options": [
+      "something cool to drink",
+      "cool something to drink",
+      "something to drink cool",
+      "something drink cool"
+     ],
+     "answers": [
+      "something cool to drink"
+     ],
+     "tiles": [],
+     "explain": "something + tính từ + to V.",
+     "sentence": "I'd like something cool to drink.",
+     "id": "b2-g13-02"
+    },
+    {
+     "type": "choice",
+     "prompt": "The woman ___ next door is a nurse.",
+     "cue": "",
+     "vi": "Người phụ nữ sống cạnh nhà là y tá.",
+     "options": [
+      "living",
+      "lives",
+      "live",
+      "to living"
+     ],
+     "answers": [
+      "living"
+     ],
+     "tiles": [],
+     "explain": "Phần đứng sau danh từ dùng V-ing (= who lives).",
+     "sentence": "The woman living next door is a nurse.",
+     "id": "b2-g13-03"
+    },
+    {
+     "type": "choice",
+     "prompt": "Who is the man ___?",
+     "cue": "",
+     "vi": "Người đàn ông mặc áo xanh là ai?",
+     "options": [
+      "in the blue shirt",
+      "the blue shirt in",
+      "in blue the shirt",
+      "blue shirt in the"
+     ],
+     "answers": [
+      "in the blue shirt"
+     ],
+     "tiles": [],
+     "explain": "Cụm giới từ đứng sau danh từ.",
+     "sentence": "Who is the man in the blue shirt?",
+     "id": "b2-g13-04"
+    },
+    {
+     "type": "fill",
+     "prompt": "The number of tourists ___ increasing.",
+     "cue": "(be)",
+     "vi": "Số lượng khách du lịch đang tăng.",
+     "options": [],
+     "answers": [
+      "is"
+     ],
+     "tiles": [],
+     "explain": "Danh từ chính là number (số ít).",
+     "sentence": "The number of tourists is increasing.",
+     "id": "b2-g13-05"
+    },
+    {
+     "type": "fill",
+     "prompt": "This is the film ___ won the prize.",
+     "cue": "(đại từ quan hệ)",
+     "vi": "Đây là bộ phim đã đoạt giải.",
+     "options": [],
+     "answers": [
+      "that",
+      "which"
+     ],
+     "tiles": [],
+     "explain": "Mệnh đề quan hệ đứng sau danh từ film.",
+     "sentence": "This is the film that won the prize.",
+     "id": "b2-g13-06"
+    },
+    {
+     "type": "fill",
+     "prompt": "I have nothing ___ today.",
+     "cue": "(do)",
+     "vi": "Hôm nay tôi không có việc gì để làm.",
+     "options": [],
+     "answers": [
+      "to do"
+     ],
+     "tiles": [],
+     "explain": "nothing + to V.",
+     "sentence": "I have nothing to do today.",
+     "id": "b2-g13-07"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Ngôi nhà có mái đỏ là của chúng tôi.",
+     "options": [],
+     "answers": [
+      "The house with the red roof is ours."
+     ],
+     "tiles": [
+      "The",
+      "house",
+      "with",
+      "the",
+      "red",
+      "roof",
+      "is",
+      "ours.",
+      "are"
+     ],
+     "explain": "Danh từ chính house (số ít) → is.",
+     "sentence": "The house with the red roof is ours.",
+     "id": "b2-g13-08"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Tôi đã đọc cuốn sách bạn đưa tôi.",
+     "options": [],
+     "answers": [
+      "I read the book you gave me."
+     ],
+     "tiles": [
+      "I",
+      "read",
+      "the",
+      "book",
+      "you",
+      "gave",
+      "me.",
+      "gives"
+     ],
+     "explain": "Mệnh đề quan hệ (bỏ that) đứng sau danh từ book.",
+     "sentence": "I read the book you gave me.",
+     "id": "b2-g13-09"
+    },
+    {
+     "type": "order",
+     "prompt": "",
+     "cue": "",
+     "vi": "Những người sống ở đây rất thân thiện.",
+     "options": [],
+     "answers": [
+      "The people living here are very friendly."
+     ],
+     "tiles": [
+      "The",
+      "people",
+      "living",
+      "here",
+      "are",
+      "very",
+      "friendly.",
+      "is"
+     ],
+     "explain": "Danh từ chính people (số nhiều) → are.",
+     "sentence": "The people living here are very friendly.",
+     "id": "b2-g13-10"
     }
    ]
   },

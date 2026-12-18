@@ -679,6 +679,28 @@ import grammar_a2, grammar_b1, grammar_b2, grammar_c1, grammar_c2  # noqa: E402
 LESSONS = A1 + grammar_a2.LESSONS + grammar_b1.LESSONS + grammar_b2.LESSONS + grammar_c1.LESSONS + grammar_c2.LESSONS
 
 
+def _place_word_order(lessons):
+    """Put the word order lessons (grammar_structure.py) after the lesson named in PLACE, then number each
+    level's lessons in list order. Ids never change, so saved scores stay with their lesson."""
+    import grammar_structure
+    out = list(lessons)
+    for new in grammar_structure.LESSONS:
+        after = grammar_structure.PLACE[new["id"]]
+        if after is None:
+            i = next(k for k, l in enumerate(out) if l["level"] == new["level"])
+        else:
+            i = next(k for k, l in enumerate(out) if l["id"] == after) + 1
+        out.insert(i, new)
+    count = {}
+    for lesson in out:
+        count[lesson["level"]] = count.get(lesson["level"], 0) + 1
+        lesson["order"] = count[lesson["level"]]
+    return out
+
+
+LESSONS = _place_word_order(LESSONS)
+
+
 def T(time, name, en, level, formula, use, example, example_vi, lesson=""):
     return {"id": en.lower().replace(" ", "-"), "time": time, "name": name, "en": en, "level": level,
             "lessonId": lesson, "formula": formula, "use": use, "example": example, "exampleVi": example_vi}
