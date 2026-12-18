@@ -14,7 +14,7 @@
   - app hết hạn sau 7 ngày, cài lại là dùng tiếp, dữ liệu vẫn giữ;
   - mỗi Apple ID được tối đa 3 app tự ký.
 - Từ vựng theo **Oxford 3000/5000** (chỉ lấy từ + cấp độ CEFR). Toàn bộ nghĩa tiếng Việt, ví dụ, emoji và giải thích ngữ pháp là **do MeoLingo tự viết**.
-- Repo GitHub **public** từ 18/12/2026: `truongbuom02-cyber/meolingo`, nhánh `main`. Lý do: repo private hết phút máy Mac miễn phí, repo public build không tốn phút. Lịch sử đã viết lại ngày 18/12: bản sao clone trước ngày này phải **clone lại**, không `git pull` được.
+- Repo GitHub **public** từ 18/12/2026: `nmndht9999-prog/meolingo`, nhánh `main`. Lý do: repo private hết phút máy Mac miễn phí, repo public build không tốn phút. Bản lưu private đủ lịch sử: `nmndht9999-prog/meolingo-private` (không push vào). Repo `truongbuom02-cyber/meolingo` là của chủ cũ, không dùng nữa. Lịch sử đã viết lại ngày 18/12: bản sao clone trước ngày này phải **clone lại**, không `git pull` được.
 - Danh sách từ Oxford và Cambridge EVP (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`) có bản quyền nên **không có trên repo** (đã gỡ khỏi cả lịch sử, thêm vào `.gitignore`). `build_content.py` và `vocab_coverage.py` cần 3 file này: xin chủ dự án, chép vào thư mục `data/`.
 
 ## 2. Các chức năng
@@ -104,8 +104,8 @@ Mọi lệnh chạy ở thư mục gốc `D:\English App`.
 
 ### 5.1 Lần đầu trên máy mới
 1. Cài Git, GitHub CLI, Python 3.12, ffmpeg (xem `CONG-CU-CAN-CAI.md`).
-2. `gh auth login`, đăng nhập tài khoản GitHub có quyền push vào repo `truongbuom02-cyber/meolingo` (chỉ đọc thì không cần quyền).
-3. `git clone https://github.com/truongbuom02-cyber/meolingo.git "D:\English App"`
+2. `gh auth login`, đăng nhập tài khoản GitHub có quyền push vào repo `nmndht9999-prog/meolingo` (chỉ đọc thì không cần quyền).
+3. `git clone https://github.com/nmndht9999-prog/meolingo.git "D:\English App"`
 4. Chỉ khi cần thu giọng đọc mới: tạo venv Kokoro và tải 2 file mô hình (mục 4 và `CONG-CU-CAN-CAI.md`).
 5. (Tùy chọn) Chép lại `data/oxford-source/*.pdf` nếu cần trích lại danh sách Oxford. File này không có trên GitHub.
 
@@ -128,10 +128,10 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 2. **Chỉ push, không bấm thêm Run workflow.** Hai lần chạy cùng lúc sẽ hủy lẫn nhau.
 3. Theo dõi:
    ```powershell
-   & "C:/Program Files/GitHub CLI/gh.exe" run list -R truongbuom02-cyber/meolingo -L 2
-   & "C:/Program Files/GitHub CLI/gh.exe" run watch <RUN_ID> -R truongbuom02-cyber/meolingo --exit-status
+   & "C:/Program Files/GitHub CLI/gh.exe" run list -R nmndht9999-prog/meolingo -L 2
+   & "C:/Program Files/GitHub CLI/gh.exe" run watch <RUN_ID> -R nmndht9999-prog/meolingo --exit-status
    ```
-4. Tải IPA: `gh run download <RUN_ID> -R truongbuom02-cyber/meolingo -D <thư mục trống>` cho ra `EnglishApp-ipa/EnglishApp.ipa`.
+4. Tải IPA: `gh run download <RUN_ID> -R nmndht9999-prog/meolingo -D <thư mục trống>` cho ra `EnglishApp-ipa/EnglishApp.ipa`.
 5. Kiểm tra IPA bằng cách giải nén:
    - có `Payload/EnglishApp.app/content.json` và `grammar.json`;
    - số file `Audio/*.m4a` khớp với `index.json`.
@@ -144,13 +144,13 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 4. Gửi cho bạn: gửi file IPA, bạn tự cài bằng Apple ID của họ. Lần trước đã gửi qua Gmail/Google Drive.
 
 ### 5.5 Quay video demo (khi cần)
-- `gh workflow run record-demo.yml -R truongbuom02-cyber/meolingo`, rồi tải artifact `demo-recording` (`demo.mp4`, `marks.log`).
+- `gh workflow run record-demo.yml -R nmndht9999-prog/meolingo`, rồi tải artifact `demo-recording` (`demo.mp4`, `marks.log`).
 - Video giới thiệu dựng bằng HyperFrames trong `video/` hoặc `video-pastel/`: `npm run dev` / `npm run render`.
 
 ## 6. Hiện trạng
 
 ### Đã xong
-- App đầy đủ các màn hình ở mục 2. Bản gần nhất build thành công trên repo `truongbuom02-cyber/meolingo` (18/12/2026), IPA khoảng 109 MB, 15.319 file giọng đọc. Kiểm thử logic 11/11 đạt; bài `DiagnosticTests` (UI) đạt; ảnh thật các màn học ở `anh-man-hinh/hoc/` (chụp bằng `gh workflow run diag.yml -f test=ScreenshotTests`).
+- App đầy đủ các màn hình ở mục 2. Bản gần nhất build thành công trên repo `nmndht9999-prog/meolingo` (18/12/2026), IPA khoảng 109 MB, 15.319 file giọng đọc. Kiểm thử logic 11/11 đạt; bài `DiagnosticTests` (UI) đạt; ảnh thật các màn học ở `anh-man-hinh/hoc/` (chụp bằng `gh workflow run diag.yml -f test=ScreenshotTests`).
 - Từ vựng A1: 900 từ, 27 chủ đề, 114 bài, có giọng đọc.
 - Ngữ pháp: 68 bài (A1 15, A2 12, B1 14, B2 11, C1 10, C2 6), 680 câu, Bảng 12 thì đã nối đủ, có giọng đọc cho 1.188 câu.
 - **Từ vựng A2** (commit `888403e`), có giọng đọc cho mọi từ và câu ví dụ (tổng 4.530 file âm thanh):
@@ -174,7 +174,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 - Tổng: 180 chủ đề, 885 bài, 7.090 thẻ từ (A1 910, A2 950, B1 986, B2 1.793, C1 1.698, C2 753). A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
 
 ### Đang dở
-- Không có việc nào dở dang trong code. Mọi thay đổi đã commit và đẩy lên `truongbuom02-cyber/meolingo`.
+- Không có việc nào dở dang trong code. Mọi thay đổi đã commit và đẩy lên `nmndht9999-prog/meolingo`.
 - **Khóa TOEIC (mới đề xuất, chưa duyệt):** theo dạng đề TOEIC Listening & Reading của ETS (7 Part), từ vựng theo TOEIC Service List (Browne & Culligan, giấy phép mở, phải ghi nguồn), mức điểm theo bảng quy đổi TOEIC ↔ CEFR của ETS. Ba khóa 450+ / 650+ / 850+. Bước 1 đề xuất: từ vựng + Part 5 + Part 2 + Part 7 (dùng lại máy chấm ngữ pháp, Đọc hiểu, giọng đọc). **Phải làm mockup và chờ chủ dự án duyệt trước khi build.** Câu hỏi tự soạn, không chép đề của ETS.
 - Kịch bản `ScreenshotTests` chưa vào được bước Luyện tập (ảnh Luyện tập, Nghe chép, Sổ câu sai chưa có); app không lỗi ở đó (đã kiểm chứng bằng `DiagnosticTests`).
 
@@ -249,7 +249,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 
 | Dịch vụ | Dùng để | Cần làm lại trên tài khoản mới |
 |---|---|---|
-| GitHub, repo public `truongbuom02-cyber/meolingo` | Lưu code, chạy Actions build IPA | `gh auth login` bằng tài khoản có quyền repo. Nếu đổi chủ repo: cấp quyền collaborator |
+| GitHub, repo public `nmndht9999-prog/meolingo` | Lưu code, chạy Actions build IPA | `gh auth login` bằng tài khoản có quyền repo. Nếu đổi chủ repo: cấp quyền collaborator |
 | GitHub Actions | Build IPA, quay demo | Không dùng secret nào (chỉ `GITHUB_TOKEN` mặc định). Không cần cấu hình thêm |
 | Apple ID (miễn phí) + Sideloadly | Ký và cài app lên iPhone | Chủ dự án tự đăng nhập trong Sideloadly |
 | Gmail (connector của Claude) | Từng gửi IPA cho bạn | Kết nối lại connector Gmail trong cài đặt Claude của tài khoản mới |

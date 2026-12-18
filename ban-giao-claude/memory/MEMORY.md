@@ -3,4 +3,4 @@
 - [Level unlock rule](level-unlock-rule.md) — strict order (100% lessons + 80% test) is the design; trial build opens all via AppStore.unlockAll
 - [Promo video uses real app](promo-video-real-app.md) — video must show real app interaction, never mockup images
 - [Official sources required](official-sources-required.md) — vocab from Oxford + Cambridge EVP (owner chose 17/12, app not sold); calm UI, room for TOEIC/IELTS
-- [C2 source & build runner](c2-source-and-build-runner.md) — C2 = Cambridge EVP + AWL; runner macos-15 arm64; repo truongbuom02-cyber/meolingo public from 18/12; Oxford/EVP lists local only
+- [C2 source & build runner](c2-source-and-build-runner.md) — C2 = Cambridge EVP + AWL; runner macos-15 arm64; main repo nmndht9999-prog/meolingo PUBLIC from 18/12 (backup meolingo-private); Oxford/EVP lists local only

@@ -27,5 +27,5 @@ python -I data/tools/build_content.py
 python -I data/tools/vocab_coverage.py B1
 python -I data/tools/build_grammar.py
 & "$env:USERPROFILE\.venvs\kokoro\Scripts\python.exe" data/tools/make_audio.py --models "$env:USERPROFILE\.venvs\kokoro\models"   # cần ffmpeg trong PATH
-& "C:/Program Files/GitHub CLI/gh.exe" run list -R truongbuom02-cyber/meolingo -L 2
+& "C:/Program Files/GitHub CLI/gh.exe" run list -R nmndht9999-prog/meolingo -L 2
 ```

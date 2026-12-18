@@ -6,7 +6,7 @@ Gửi người nhận tiếp dự án và Claude Code của họ. Đọc file n�
 MeoLingo: app học tiếng Anh cho người Việt trên iPhone (SwiftUI). 7.090 từ (Oxford 3000/5000 + Cambridge EVP, A1–C2), 68 bài ngữ pháp, Đọc & Viết, luyện nói chấm phát âm, giọng đọc có sẵn. Build file `.ipa` trên GitHub Actions (không cần Mac), cài bằng Sideloadly.
 
 ## Bước 1. Quyền vào repo
-- Repo **public**: `truongbuom02-cyber/meolingo` (lịch sử viết lại 18/12/2026: bản sao cũ phải clone lại).
+- Repo **public**: `nmndht9999-prog/meolingo` (lịch sử viết lại 18/12/2026: bản sao cũ phải clone lại).
 - 3 file danh sách từ (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`) **không có trên GitHub** vì bản quyền. Xin chủ dự án rồi chép vào `data/`. Thiếu chúng thì app vẫn build được, chỉ không chạy được script kiểm tra nội dung.
 - Chủ repo vào GitHub → repo → **Settings → Collaborators → Add people**, mời tài khoản GitHub của bạn. Bạn chấp nhận lời mời trong email.
 - Lưu ý: số phút build được tính vào **tài khoản chủ repo**. Mỗi lần build IPA khoảng 1 phút máy Mac (tính 10 phút miễn phí). Gói miễn phí 2.000 phút/tháng.
@@ -22,10 +22,10 @@ gh auth login
 Giọng đọc (chỉ cần khi thêm từ mới): Kokoro + ffmpeg, xem file trên.
 
 ## Bước 3. Lấy code
-- **Cách gọn nhất:** `git clone https://github.com/truongbuom02-cyber/meolingo.git` (có đủ code, nội dung, giọng đọc; trừ 3 file danh sách từ).
+- **Cách gọn nhất:** `git clone https://github.com/nmndht9999-prog/meolingo.git` (có đủ code, nội dung, giọng đọc; trừ 3 file danh sách từ).
 - Nếu bạn nhận được file zip thư mục dự án: giải nén, mở PowerShell trong thư mục đó rồi chạy
   ```powershell
-  git init; git remote add origin https://github.com/truongbuom02-cyber/meolingo.git; git fetch origin; git reset --mixed origin/main
+  git init; git remote add origin https://github.com/nmndht9999-prog/meolingo.git; git fetch origin; git reset --mixed origin/main
   ```
   để nối với GitHub (zip không kèm thư mục `.git`).
 - Thư mục `video/`, `video-pastel/` (video giới thiệu) và `anh-man-hinh/` (ảnh chụp app) chỉ có trong zip, không có trên GitHub.
@@ -38,7 +38,7 @@ Giọng đọc (chỉ cần khi thêm từ mới): Kokoro + ffmpeg, xem file tr�
 
 ## Bước 5. Build và cài
 - Build: `git push origin main` → GitHub Actions tự build (workflow `Build IPA`).
-- Tải IPA: `gh run download <RUN_ID> -R truongbuom02-cyber/meolingo -D <thư mục trống>`.
+- Tải IPA: `gh run download <RUN_ID> -R nmndht9999-prog/meolingo -D <thư mục trống>`.
 - Cài lên iPhone bằng Sideloadly + Apple ID miễn phí (hết hạn sau 7 ngày, cài lại là dùng tiếp).
 - Kiểm thử: `gh workflow run unit-tests.yml` (logic), `gh workflow run diag.yml` (UI, có ảnh chụp thật). Không dựa vào video quay màn hình (xem BANGIAO).
 

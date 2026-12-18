@@ -18,7 +18,7 @@ Thực tế hiện nay:
 
 2. TRƯỚC TIÊN: QUYỀN VÀO REPO
 
-Repo public: truongbuom02-cyber/meolingo (3 file danh sách từ Oxford/EVP không có trên repo, xin chủ dự án)
+Repo public: nmndht9999-prog/meolingo (3 file danh sách từ Oxford/EVP không có trên repo, xin chủ dự án)
 - Tài khoản GitHub của bạn phải được chủ repo mời làm Collaborator (GitHub → repo → Settings → Collaborators). Bạn bấm chấp nhận lời mời trong email.
 - Đăng nhập GitHub CLI trên máy bạn:
     gh auth login
@@ -47,12 +47,12 @@ Mở PowerShell trong thư mục dự án và làm lần lượt:
   Bước 5: kiểm tra xong thì xóa thư mục ..\ban-cu-tam (bản cũ, không còn cần).
 
   Nếu git báo thư mục chưa có remote: thêm remote rồi làm lại bước 3
-    git remote add origin https://github.com/truongbuom02-cyber/meolingo.git
+    git remote add origin https://github.com/nmndht9999-prog/meolingo.git
 
 
 4. CÁCH B: LẤY BẢN SẠCH TỪ GITHUB (ĐƠN GIẢN NHẤT)
 
-    gh repo clone truongbuom02-cyber/meolingo "D:\English App"
+    gh repo clone nmndht9999-prog/meolingo "D:\English App"
 
 (Nếu D:\English App đã có, chọn một thư mục khác hoặc đổi tên thư mục cũ trước.)
 
