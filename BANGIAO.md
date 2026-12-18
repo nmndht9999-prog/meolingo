@@ -22,7 +22,7 @@
 |---|---|
 | Bố cục | 4 tab: **Trang chủ / Khóa học / Ôn tập / Cá nhân**, mỗi chức năng chỉ ở một chỗ. Một màu xanh chủ đạo trên nền trắng (bản 16/12/2026, mockup `design/redesign-mockup.png`) |
 | Trang chủ | Tiếp tục bài đang học, chuỗi ngày học, số thẻ cần ôn, số câu sai |
-| Khóa học | Nút chuyển **CEFR / TOEIC / IELTS**. CEFR: 6 khóa A1→C2 hiện rõ; vào một khóa có **Từ vựng / Ngữ pháp / Đọc & Viết / Kiểm tra**, lọc, tìm kiếm. TOEIC và IELTS đang là chỗ "sắp có": thêm nội dung thì bật `CourseProgram.isAvailable` trong `Features/Courses/CoursesView.swift` |
+| Khóa học | Nút chuyển **CEFR / TOEIC / IELTS / Ngữ pháp**. CEFR: 6 khóa A1→C2 hiện rõ; vào một khóa có **Từ vựng / Đọc & Viết / Kiểm tra**, lọc, tìm kiếm. **Ngữ pháp** là mục riêng (từ 18/12/2026): chọn trình độ A1→C2, lọc bài, Bảng 12 thì (`GrammarProgramSection`). TOEIC và IELTS đang là chỗ "sắp có": thêm nội dung thì bật `CourseProgram.isAvailable` trong `Features/Courses/CoursesView.swift` |
 | Bài học từ vựng (LessonSheet) | 4 bước: Thẻ từ (Flashcard) → Luyện tập (trắc nghiệm, mỗi câu chỉ một đáp án đúng theo nghĩa) → Nghe chép (Dictation) → Luyện nói (chấm phát âm) |
 | Ngữ pháp | 68 bài A1–C2. Mỗi bài có giải thích, công thức, ví dụ có giọng đọc, lỗi hay gặp, 10 câu bài tập (4 chọn, 3 điền, 3 xếp câu); đạt 80% là hoàn thành. Có **Bảng 12 thì**, mỗi thì nối tới bài học tương ứng |
 | Luyện nói | Nhận dạng giọng nói ngay trên máy (SFSpeechRecognizer), chấm theo tiêu chí kiểu Cambridge (độ rõ, trọng âm, số âm tiết…) |

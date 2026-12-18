@@ -1,8 +1,8 @@
 import SwiftUI
 
-/// Study programmes shown in the Courses tab. Only CEFR has content for now; TOEIC and IELTS keep their place.
+/// Study programmes shown in the Courses tab. CEFR and Grammar have content; TOEIC and IELTS keep their place.
 enum CourseProgram: String, CaseIterable, Identifiable {
-    case cefr, toeic, ielts
+    case cefr, toeic, ielts, grammar
 
     var id: String { rawValue }
 
@@ -11,6 +11,7 @@ enum CourseProgram: String, CaseIterable, Identifiable {
         case .cefr: return "CEFR"
         case .toeic: return "TOEIC"
         case .ielts: return "IELTS"
+        case .grammar: return "Ngữ pháp"
         }
     }
 
@@ -19,10 +20,11 @@ enum CourseProgram: String, CaseIterable, Identifiable {
         case .cefr: return "Khung tham chiếu châu Âu, 6 khóa A1 → C2. Từ vựng theo Oxford 3000 & 5000, C2 theo Academic Word List."
         case .toeic: return "Tiếng Anh trong công việc: nghe và đọc theo đề TOEIC Listening & Reading."
         case .ielts: return "Tiếng Anh học thuật: 4 kỹ năng Nghe, Nói, Đọc, Viết theo đề IELTS."
+        case .grammar: return "Ngữ pháp theo trình độ A1 → C2, có Bảng 12 thì. Mỗi bài có giải thích, ví dụ và bài tập."
         }
     }
 
-    var isAvailable: Bool { self == .cefr }
+    var isAvailable: Bool { self == .cefr || self == .grammar }
 }
 
 // MARK: - Courses tab
@@ -46,7 +48,9 @@ struct CoursesView: View {
                         .font(.app(13.5))
                         .foregroundColor(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)
-                    if program.isAvailable {
+                    if program == .grammar {
+                        GrammarProgramSection()
+                    } else if program.isAvailable {
                         ForEach(store.levels) { info in
                             NavigationLink {
                                 CourseDetailView(code: info.code)
@@ -81,7 +85,6 @@ struct CourseRow: View {
         let current = store.progress.currentLevel == info.code
         let counts = store.levelLessonCounts(info.code)
         let topics = store.topics(level: info.code).count
-        let grammar = store.grammarLessons(level: info.code).count
         let fraction = counts.total == 0 ? 0 : Double(counts.done) / Double(counts.total)
 
         return HStack(spacing: 14) {
@@ -94,7 +97,7 @@ struct CourseRow: View {
                 Text(info.name)
                     .font(.app(16.5, weight: .heavy))
                     .foregroundColor(unlocked ? Theme.ink : Theme.faint)
-                Text("\(topics) chủ đề · \(grammar) bài ngữ pháp")
+                Text("\(topics) chủ đề")
                     .font(.app(12.5))
                     .foregroundColor(Theme.muted)
                 BarView(value: fraction, color: Theme.blue500, height: 6)
@@ -124,6 +127,65 @@ struct CourseRow: View {
     }
 }
 
+// MARK: - Grammar programme
+
+/// Grammar as its own programme: pick a level, then that level's lessons and the 12-tense table.
+struct GrammarProgramSection: View {
+    @EnvironmentObject var store: AppStore
+    @State private var level: String?
+    @State private var filter = 0
+
+    private let filters = ["Tất cả", "Đang học", "Hoàn thành", "Mới"]
+
+    var body: some View {
+        let selected = level ?? store.progress.currentLevel
+        VStack(alignment: .leading, spacing: 12) {
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(store.levels) { info in
+                        let on = info.code == selected
+                        let count = store.grammarLessons(level: info.code).count
+                        Button {
+                            level = info.code
+                        } label: {
+                            VStack(spacing: 2) {
+                                Text(info.code)
+                                    .font(.app(16, weight: .black))
+                                Text("\(count) bài")
+                                    .font(.app(11, weight: .semibold))
+                            }
+                            .foregroundColor(on ? .white : Theme.blue700)
+                            .frame(width: 62, height: 52)
+                            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(on ? Theme.blue700 : Theme.blue50))
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityIdentifier("grammar-level-\(info.code)")
+                    }
+                }
+            }
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(filters.indices, id: \.self) { i in
+                        Button {
+                            filter = i
+                        } label: {
+                            Text(filters[i])
+                                .font(.app(14, weight: .bold))
+                                .foregroundColor(filter == i ? .white : Theme.ink)
+                                .padding(.horizontal, 14)
+                                .padding(.vertical, 8)
+                                .background(Capsule().fill(filter == i ? Theme.blue700 : Color.white))
+                                .overlay(Capsule().stroke(filter == i ? Color.clear : Theme.line, lineWidth: 1))
+                        }
+                        .buttonStyle(.plain)
+                    }
+                }
+            }
+            GrammarPathSection(level: selected, filter: filter, query: "")
+        }
+    }
+}
+
 // MARK: - One course
 
 /// A CEFR course: vocabulary topics, grammar lessons and the level test, side by side.
@@ -131,7 +193,7 @@ struct CourseDetailView: View {
     @EnvironmentObject var store: AppStore
     let code: String
 
-    /// 0 = vocabulary, 1 = grammar, 2 = reading and writing, 3 = level test.
+    /// 0 = vocabulary, 2 = reading and writing, 3 = level test. Grammar has its own programme in the Courses tab.
     @State private var section = 0
     @State private var filter = 0
     @State private var query = ""
@@ -160,16 +222,14 @@ struct CourseDetailView: View {
                 header
                 Picker("Nội dung", selection: $section) {
                     Text("Từ vựng").tag(0)
-                    Text("Ngữ pháp").tag(1)
                     Text("Đọc & Viết").tag(2)
                     Text("Kiểm tra").tag(3)
                 }
                 .pickerStyle(.segmented)
                 .accessibilityIdentifier("course-section")
-                if section < 2 { chips }
+                if section == 0 { chips }
                 switch section {
                 case 0: vocabulary
-                case 1: GrammarPathSection(level: code, filter: filter, query: query)
                 case 2: SkillsSection(level: code)
                 default: testSection
                 }
@@ -180,7 +240,7 @@ struct CourseDetailView: View {
         .background(Theme.bg.ignoresSafeArea())
         .navigationTitle("Khóa \(code)")
         .navigationBarTitleDisplayMode(.inline)
-        .searchable(text: $query, prompt: section == 1 ? "Tìm bài ngữ pháp" : "Tìm chủ đề")
+        .searchable(text: $query, prompt: "Tìm chủ đề")
         .onAppear { store.setCurrentLevel(code) }
         .fullScreenCover(item: $testLevel) { info in
             LevelTestView(level: info).environmentObject(store)
