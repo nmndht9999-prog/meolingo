@@ -47,6 +47,25 @@ Giọng đọc (chỉ cần khi thêm từ mới): Kokoro + ffmpeg, xem file tr�
 - **Khóa TOEIC** đã có ý tưởng (BANGIAO mục 6 "Đang dở"), **chưa duyệt**: làm mockup trước, chủ dự án duyệt rồi mới build.
 - Chưa chạy thử trên iPhone thật (nhất là chấm phát âm).
 
+## Quy trình bàn giao lại cho chủ dự án
+Cả hai dùng chung repo `nmndht9999-prog/meolingo`, nên bàn giao chủ yếu là **đẩy hết lên repo**, không gửi cả thư mục qua lại.
+
+**Người đang làm (collaborator) trước khi bàn giao:**
+1. Đẩy hết code: `git status` không còn gì chưa commit, rồi `git push origin main`.
+2. Chờ bản build cuối thành công (tab Actions, dấu tích xanh).
+3. Cập nhật `BANGIAO.md` (mục Hiện trạng, Việc dở dang, Quyết định đã chốt nếu có đổi), commit và đẩy lên.
+4. Gửi riêng cho chủ dự án những gì không có trên GitHub, nếu có thay đổi:
+   - 3 file danh sách từ trong `data/` (`oxford-words.json`, `evp-words.json`, `evp-c2-words.json`);
+   - bộ nhớ Claude (`~/.claude/projects/<thư-mục-dự-án>/memory/`), hoặc chép vào `ban-giao-claude/memory/` rồi đẩy lên;
+   - không gửi mật khẩu, token qua repo.
+5. Nhắn chủ dự án một dòng: "Đã đẩy xong, build #… chạy tốt, xem BANGIAO mục Hiện trạng."
+
+**Chủ dự án nhận bàn giao:** `git pull` trong thư mục dự án (hoặc bảo Claude "lấy bản mới", Claude kéo về, đọc `BANGIAO.md`, kiểm tra build). Muốn thôi cho người khác sửa: gỡ quyền ở Settings → Collaborators.
+
+**Thống nhất khi làm chung:**
+- Không cùng lúc sửa trên `main`. Ai đang làm thì báo người kia, hoặc làm ở nhánh riêng rồi gộp.
+- Không đẩy 3 file danh sách từ và PDF Oxford lên repo (đã chặn bằng `.gitignore`), vì repo public.
+
 ## Quy tắc quan trọng nhất (chi tiết trong CLAUDE.md)
 - Trả lời chủ dự án bằng tiếng Việt.
 - Nội dung phải có nguồn chính thống (Oxford, Cambridge EVP/EGP, ETS…); chỉ lấy danh sách từ/cấp độ, tự viết nghĩa và ví dụ.
