@@ -7,7 +7,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-15  # máy Mac arm64 (16/12/2026 đổi từ Intel vì máy Intel hết chỗ nhiều lần)
+    runs-on: macos-15-intel  # 18/12/2026 về lại Intel: máy arm64 của GitHub quá tải, 3 lần liền không được cấp máy
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4

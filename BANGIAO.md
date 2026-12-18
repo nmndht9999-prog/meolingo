@@ -85,7 +85,7 @@ từ | /IPA Mỹ/ | từ loại | nghĩa tiếng Việt | câu ví dụ | dịch
 | Thành phần | Phiên bản |
 |---|---|
 | Swift / SwiftUI | Swift 5 (`SWIFT_VERSION 5.0`), iOS deployment target 16.0 |
-| Máy build | GitHub Actions `macos-15` (arm64), Xcode mặc định của máy đó, XcodeGen (brew) |
+| Máy build | GitHub Actions `macos-15-intel`, Xcode mặc định của máy đó, XcodeGen (brew) |
 | Python (máy Windows) | 3.12.10 |
 | Kokoro TTS | `kokoro-onnx` 0.6.1, `onnxruntime` 1.32.0, `soundfile` 0.14.0, `numpy` 2.5.5, trong venv `C:/Users/Soobi/.venvs/kokoro`; mô hình `kokoro-v1.0.onnx` + `voices-v1.0.bin` trong `C:/Users/Soobi/.venvs/kokoro/models`; giọng `af_heart`, `en-us` |
 | ffmpeg | 9.0.2 (winget `Gyan.FFmpeg`) |
@@ -199,7 +199,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 | Quyết định | Lý do |
 |---|---|
 | Build không ký trên GitHub Actions, cài bằng Sideloadly | Không có Mac, không mua Apple Developer ($99). Đã nghe giải thích về TestFlight và chọn ở lại Sideloadly, **đừng gợi ý TestFlight trừ khi họ hỏi** |
-| Máy build `macos-15` (arm64) | 16/12/2026 chủ dự án cho đổi từ `macos-15-intel` sang arm64 vì máy Intel hết chỗ 6 lần liên tiếp |
+| Máy build `macos-15-intel` | 16/12/2026 đổi sang arm64 (`macos-15`) vì Intel hết chỗ 6 lần, thật ra do repo private hết phút build. 18/12/2026 chủ dự án cho về lại Intel vì arm64 quá tải 3 lần liền |
 | Không dùng tính năng cần tài khoản trả phí (push notification, iCloud…) | Build không ký với Apple ID miễn phí |
 | Từ vựng từ Oxford 3000/5000, nội dung tự viết | Muốn bộ từ có chuẩn CEFR. Không chép định nghĩa, ví dụ, audio của Oxford (bản quyền OUP). Nếu lên App Store phải xin phép OUP hoặc đổi sang danh sách mở như NGSL |
 | Chính tả Anh (colour, mum, at the weekend) trong nội dung, phiên âm Mỹ, giọng đọc Mỹ | Khớp danh sách Oxford. Chủ dự án chỉ giữ giọng Mỹ (commit 714b565) |
@@ -217,7 +217,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 ## 8. Cách đã thử mà không được (đừng lặp lại)
 
 - **Push và bấm Run workflow cùng lúc:** hai lần chạy hủy lẫn nhau. Chỉ push.
-- **Máy macOS của GitHub hay hết chỗ** ("job was not acquired"): trước dùng `macos-15-intel`, từ 16/12/2026 dùng `macos-15` (arm64). Hết chỗ thì chạy lại.
+- **Máy macOS của GitHub hay hết chỗ** ("job was not acquired"): đang dùng `macos-15-intel` (18/12/2026). Hết chỗ thì chạy lại; vẫn không được thì hỏi chủ dự án trước khi đổi sang `macos-15` (arm64).
 - **In tiếng Việt từ Python trên Windows:** lỗi `cp1252`. Phải dùng `sys.stdout.reconfigure(encoding='utf-8')` hoặc chỉ in mã ASCII.
 - **`python -I`** bỏ thư mục script khỏi đường dẫn import. Các script đã tự thêm, script mới cũng phải làm vậy.
 - **Edge headless `--screenshot`:** có lúc treo sau khi đã ghi xong PNG. Dừng tiến trình đó (theo id của chính mình), file vẫn dùng được.
