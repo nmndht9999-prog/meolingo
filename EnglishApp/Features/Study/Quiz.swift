@@ -77,6 +77,18 @@ enum MeaningOverlap {
         ["fall down", "fall over"], ["hang out", "hang around"], ["blow away", "blow down"],
         ["send back", "take back", "bring back", "give back"], ["put away", "put back"],
         ["give out", "give away", "hand out"], ["come along", "join in"], ["go away", "go out", "set off"],
+        ["look out", "watch out", "look out for"], ["rely on", "count on", "depend on"], ["head for", "make for"],
+        ["lead to", "result in"], ["note down", "take down", "write down"], ["stick to", "keep to", "stick with"],
+        ["close down", "shut down"], ["think over", "think through"], ["date back", "date from"],
+        ["keep away", "keep back", "stand back", "keep off", "keep out"], ["go down with", "come down with"],
+        ["look through", "read over", "go over", "look at"], ["care for", "look after"], ["run away", "get away"],
+        ["turn back", "go back", "come back", "get back"], ["live together", "live with"], ["work on", "work at"],
+        ["burst into", "burst out"], ["come across", "run into"], ["pull down", "knock down"],
+        ["sort out", "see to", "deal with"], ["figure out", "find out", "work out"], ["tidy up", "clear up"],
+        ["stand by", "stand up for", "back up"], ["get on with", "carry on", "go on", "keep on"],
+        ["get through", "go through"], ["take around", "show around"], ["get into", "get in"],
+        ["hear of", "know of"], ["let down", "get down"], ["die out", "fade away"], ["go down", "come down"],
+        ["show up", "turn up", "come along"], ["hand over", "hand in", "give in"],
     ]
 
     private static let groupsByWord: [String: Set<Int>] = {

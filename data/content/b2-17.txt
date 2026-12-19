@@ -1,0 +1,238 @@
+# MeoLingo – Phrasal verbs B2
+# Danh sách cụm + cấp độ theo Cambridge English Vocabulary Profile (englishprofile.org). Nghĩa, ví dụ, emoji do MeoLingo tự soạn.
+# Một cụm có nhiều nghĩa được gộp vào một thẻ.
+# từ | IPA (Mỹ) | từ loại | nghĩa tiếng Việt | câu ví dụ | dịch câu ví dụ | emoji
+@level B2
+
+@topic b2-phrasal-feelings | Phrasal Verbs: Feelings & Character | Cụm động từ: cảm xúc & tính cách | 💗 | 6C4AB6
+@lesson Keeping calm | Giữ bình tĩnh
+calm down | /kɑːm ˈdaʊn/ | phr. v. | bình tĩnh lại; trấn an (ai) | Calm down and tell me what happened. | Bình tĩnh lại rồi kể tôi nghe chuyện gì đã xảy ra. | 😌
+cheer up | /tʃɪr ˈʌp/ | phr. v. | vui lên; làm (ai) vui lên | Cheer up! Things will get better. | Vui lên nào! Mọi chuyện sẽ tốt hơn thôi. | 😊
+chill out | /tʃɪl ˈaʊt/ | phr. v. | thư giãn, xả hơi | On Sundays I just chill out at home. | Chủ nhật tôi chỉ ở nhà thư giãn. | 😎
+cool down | /kuːl ˈdaʊn/ | phr. v. | nguội đi, mát lại; nguôi giận | Let the soup cool down before you eat it. | Để súp nguội bớt rồi hãy ăn. | 🍜
+settle down | /ˈsetl daʊn/ | phr. v. | quen dần, ổn định (ở nơi mới) | It took her a month to settle down at her new school. | Cô ấy mất một tháng mới quen với trường mới. | 🏡
+burst into | /bɝːst ˈɪntuː/ | phr. v. | bật (khóc, cười); xông vào | Why did you suddenly burst into tears? | Sao tự nhiên bạn lại oà khóc? | 😭
+burst out | /bɝːst ˈaʊt/ | phr. v. | phá lên (cười), bật lên (khóc) | We all burst out laughing at his joke. | Tất cả chúng tôi phá lên cười vì câu đùa của anh ấy. | 🤣
+get carried away | /ɡet ˌkærid əˈweɪ/ | phr. v. | quá phấn khích, quá đà | It's easy to get carried away in the sales. | Rất dễ mua sắm quá đà khi có giảm giá. | 🛍️
+@lesson Hard times | Lúc khó khăn
+get down | /ɡet ˈdaʊn/ | phr. v. | làm (ai) buồn, chán nản | Don't let one bad mark get you down. | Đừng để một điểm kém làm bạn buồn. | 😞
+let down | /let ˈdaʊn/ | phr. v. | làm (ai) thất vọng | I promise I won't let you down. | Tôi hứa sẽ không làm bạn thất vọng. | 💔
+put up with | /pʊt ˈʌp wɪð/ | phr. v. | chịu đựng | I can't put up with this noise any longer. | Tôi không thể chịu nổi tiếng ồn này nữa. | 😤
+face up to | /feɪs ˈʌp tuː/ | phr. v. | dám đối mặt, chấp nhận | You have to face up to your problems. | Bạn phải dám đối mặt với vấn đề của mình. | 🦁
+get over | /ɡet ˈoʊvɚ/ | phr. v. | khỏi (bệnh), nguôi ngoai (chuyện buồn) | It took him weeks to get over the flu. | Anh ấy mất mấy tuần mới khỏi cúm. | 🤧
+get through | /ɡet ˈθruː/ | phr. v. | vượt qua (kỳ thi, giai đoạn khó) | I need to get through my exams first. | Trước hết tôi cần vượt qua kỳ thi đã. | 🎓
+go through | /ɡoʊ ˈθruː/ | phr. v. | trải qua; xem xét kỹ | She had to go through a difficult time last year. | Năm ngoái cô ấy phải trải qua một thời gian khó khăn. | 🌧️
+fall apart | /fɔːl əˈpɑːrt/ | phr. v. | vỡ ra, long ra; tan vỡ, sụp đổ | My old shoes are starting to fall apart. | Đôi giày cũ của tôi bắt đầu long ra rồi. | 👞
+@lesson Friends | Bạn bè
+hit it off | /ˌhɪt ɪt ˈɔːf/ | phr. v. | hợp nhau ngay từ đầu | I knew you two would hit it off. | Tôi biết ngay hai bạn sẽ hợp nhau mà. | 🤝
+fall out | /fɔːl ˈaʊt/ | phr. v. | cãi nhau, giận nhau | Best friends sometimes fall out over small things. | Bạn thân đôi khi giận nhau vì chuyện nhỏ. | 😠
+count on | /ˈkaʊnt ɑːn/ | phr. v. | trông cậy vào | You can always count on me. | Bạn luôn có thể trông cậy vào tôi. | 🫶
+rely on | /rɪˈlaɪ ɑːn/ | phr. v. | dựa vào, tin cậy vào | Many villages rely on rain for water. | Nhiều ngôi làng dựa vào nước mưa. | 💧
+stand by | /ˈstænd baɪ/ | phr. v. | sát cánh, ủng hộ (ai lúc khó khăn) | Real friends stand by you in bad times. | Bạn thật sự sẽ sát cánh bên bạn lúc khó khăn. | 🛡️
+stick together | /stɪk təˈɡeðɚ/ | phr. v. | đoàn kết, ở bên nhau | We must stick together and help each other. | Chúng ta phải đoàn kết và giúp đỡ nhau. | 🧲
+help out | /help ˈaʊt/ | phr. v. | giúp một tay | My cousins help out at the family shop. | Anh em họ tôi phụ giúp ở cửa hàng của gia đình. | 🙌
+turn to | /ˈtɝːn tuː/ | phr. v. | tìm đến (ai) nhờ giúp đỡ | I can always turn to my sister for advice. | Tôi luôn có thể tìm đến chị gái để xin lời khuyên. | 🤗
+@lesson Love and family | Tình yêu và gia đình
+fall for | /ˈfɔːl fɔːr/ | phr. v. | phải lòng, mê (ai) | Did he fall for her at first sight? | Anh ấy phải lòng cô ấy ngay từ cái nhìn đầu tiên à? | 😍
+chat up | /tʃæt ˈʌp/ | phr. v. | tán tỉnh, bắt chuyện làm quen | He tried to chat up a girl at the party. | Anh ta cố tán tỉnh một cô gái ở bữa tiệc. | 😏
+cheat on | /ˈtʃiːt ɑːn/ | phr. v. | ngoại tình, phản bội (vợ, chồng, người yêu) | I would never cheat on my wife. | Tôi sẽ không bao giờ phản bội vợ mình. | 💔
+finish with | /ˈfɪnɪʃ wɪð/ | phr. v. | chia tay với (ai) | Why did you finish with Tom? | Sao bạn lại chia tay với Tom? | 👋
+stand up | /stænd ˈʌp/ | phr. v. | cho (ai) leo cây, không đến hẹn | If you stand me up again, I won't forgive you. | Nếu bạn còn cho tôi leo cây nữa, tôi sẽ không tha thứ. | ⌚
+live together | /lɪv təˈɡeðɚ/ | phr. v. | sống chung | They decided to live together before the wedding. | Họ quyết định sống chung trước khi cưới. | 🏠
+live with | /ˈlɪv wɪð/ | phr. v. | sống cùng (ai) | I still live with my parents. | Tôi vẫn sống cùng bố mẹ. | 👪
+take after | /teɪk ˈæftɚ/ | phr. v. | giống (bố, mẹ, người thân) | Everyone says I take after my mother. | Ai cũng bảo tôi giống mẹ. | 👩‍👧
+@lesson How people behave | Cách cư xử
+show off | /ʃoʊ ˈɔːf/ | phr. v. | khoe khoang | He only bought that car to show off. | Anh ta mua chiếc xe đó chỉ để khoe. | 🏎️
+look up to | /lʊk ˈʌp tuː/ | phr. v. | ngưỡng mộ, kính trọng | Children often look up to their teachers. | Trẻ em thường ngưỡng mộ thầy cô. | 🌟
+look down on | /lʊk ˈdaʊn ɑːn/ | phr. v. | coi thường | You shouldn't look down on people with less money. | Bạn không nên coi thường người ít tiền hơn. | 🙄
+pick on | /ˈpɪk ɑːn/ | phr. v. | bắt nạt, kiếm chuyện với (ai) | Why do the older boys always pick on him? | Sao mấy đứa lớn cứ bắt nạt cậu ấy thế? | 😢
+stand up for | /stænd ˈʌp fɔːr/ | phr. v. | bảo vệ, bênh vực | You have to stand up for what you believe. | Bạn phải bảo vệ điều mình tin. | ✊
+get away with | /ɡet əˈweɪ wɪð/ | phr. v. | thoát tội, không bị phạt | He thinks he can get away with lying. | Cậu ta nghĩ nói dối mà không bị phạt. | 🤥
+beat up | /biːt ˈʌp/ | phr. v. | đánh đập | Two men tried to beat up a student. | Hai gã đàn ông định đánh một sinh viên. | 👊
+throw out | /θroʊ ˈaʊt/ | phr. v. | đuổi (ai) ra ngoài | The manager had to throw out two noisy guests. | Quản lý phải đuổi hai vị khách ồn ào ra ngoài. | 🚪
+
+@topic b2-phrasal-talking | Phrasal Verbs: Talking & Thinking | Cụm động từ: nói & suy nghĩ | 🧠 | 6C4AB6
+@lesson Speaking | Nói năng
+speak up | /spiːk ˈʌp/ | phr. v. | nói to lên | Could you speak up? I can't hear you. | Bạn nói to lên được không? Tôi không nghe thấy. | 📢
+shut up | /ʃʌt ˈʌp/ | phr. v. | im đi (thô lỗ) | It's very rude to tell someone to shut up. | Bảo người khác im đi là rất thô lỗ. | 🤐
+tell off | /tel ˈɔːf/ | phr. v. | mắng, la rầy | The teacher will tell you off if you are late. | Cô giáo sẽ mắng nếu bạn đến muộn. | 😡
+talk over | /tɔːk ˈoʊvɚ/ | phr. v. | bàn bạc kỹ | Let's talk over the plan tonight. | Tối nay mình bàn kỹ kế hoạch nhé. | 🗣️
+talk into | /tɔːk ˈɪntuː/ | phr. v. | thuyết phục (ai) làm gì | Can you talk him into coming with us? | Bạn thuyết phục anh ấy đi cùng chúng ta được không? | 🤝
+point out | /pɔɪnt ˈaʊt/ | phr. v. | chỉ ra, nêu ra | I'd like to point out a small mistake. | Tôi muốn chỉ ra một lỗi nhỏ. | 👉
+read out | /riːd ˈaʊt/ | phr. v. | đọc to lên | Please read out your answers. | Hãy đọc to câu trả lời của bạn. | 📖
+get across | /ɡet əˈkrɔːs/ | phr. v. | truyền đạt, làm cho hiểu | A good picture helps you get across your ideas. | Một bức ảnh tốt giúp bạn truyền đạt ý tưởng. | 💡
+@lesson Thinking | Suy nghĩ
+think over | /θɪŋk ˈoʊvɚ/ | phr. v. | suy nghĩ, cân nhắc kỹ | I need a few days to think over your offer. | Tôi cần vài ngày để cân nhắc lời đề nghị của bạn. | 🤔
+think through | /θɪŋk ˈθruː/ | phr. v. | suy nghĩ thấu đáo | Think through the risks before you start. | Hãy nghĩ thấu đáo các rủi ro trước khi bắt đầu. | ♟️
+figure out | /ˈfɪɡjɚ aʊt/ | phr. v. | tìm ra, hiểu ra | I can't figure out how this phone works. | Tôi không hiểu nổi cái điện thoại này dùng thế nào. | 🧩
+come up with | /kʌm ˈʌp wɪð/ | phr. v. | nghĩ ra (ý tưởng) | We need to come up with a better name. | Chúng ta cần nghĩ ra một cái tên hay hơn. | ✨
+make up | /meɪk ˈʌp/ | phr. v. | bịa ra, sáng tác | My grandfather could make up funny stories. | Ông tôi có tài bịa chuyện cười. | 🧚
+mix up | /mɪks ˈʌp/ | phr. v. | nhầm lẫn | People always mix up the twins. | Mọi người luôn nhầm lẫn hai đứa sinh đôi. | 👯
+look back | /lʊk ˈbæk/ | phr. v. | nhìn lại, nhớ lại (quá khứ) | When I look back, I was very lucky. | Khi nhìn lại, tôi thấy mình rất may mắn. | 🕰️
+identify with | /aɪˈdentɪfaɪ wɪð/ | phr. v. | đồng cảm, thấy mình giống (ai) | Many teenagers identify with the main character. | Nhiều bạn trẻ thấy mình giống nhân vật chính. | 🎭
+@lesson Opinions and trust | Ý kiến và niềm tin
+agree with | /əˈɡriː wɪð/ | phr. v. | tán thành, cho là đúng | I don't agree with hunting animals for sport. | Tôi không tán thành việc săn thú để giải trí. | 👍
+back up | /bæk ˈʌp/ | phr. v. | ủng hộ, nói đỡ cho (ai); sao lưu (dữ liệu) | Back up your files every week. | Hãy sao lưu dữ liệu mỗi tuần. | 💾
+be taken in | /bi ˌteɪkən ˈɪn/ | phr. v. | bị lừa | Don't be taken in by his smile. | Đừng để bị lừa bởi nụ cười của anh ta. | 🎣
+see through | /siː ˈθruː/ | phr. v. | nhìn thấu, không bị lừa | I can see through your excuses. | Tôi nhìn thấu mấy lời viện cớ của bạn. | 🔍
+hear of | /ˈhɪr əv/ | phr. v. | nghe nói đến, biết đến | Did you ever hear of this band? | Bạn đã bao giờ nghe nói đến ban nhạc này chưa? | 👂
+know of | /ˈnoʊ əv/ | phr. v. | biết có (ai, cái gì) | Do you know of a good dentist near here? | Bạn có biết nha sĩ nào giỏi gần đây không? | 🦷
+refer to | /rɪˈfɝː tuː/ | phr. v. | nhắc đến, nói đến | What does the word "it" refer to? | Từ "it" nói đến cái gì? | 🔖
+stand for | /ˈstænd fɔːr/ | phr. v. | là viết tắt của; ủng hộ (tư tưởng) | What does "UN" stand for? | "UN" là viết tắt của từ gì? | 🔤
+@lesson Looking and checking | Nhìn và kiểm tra
+look at | /ˈlʊk æt/ | phr. v. | xem xét, kiểm tra; đọc qua | The doctor wants to look at your knee. | Bác sĩ muốn kiểm tra đầu gối của bạn. | 🦵
+look into | /lʊk ˈɪntuː/ | phr. v. | điều tra, tìm hiểu | The police will look into the case. | Cảnh sát sẽ điều tra vụ việc. | 🕵️
+look through | /lʊk ˈθruː/ | phr. v. | xem qua, đọc lướt | I'll look through my notes before the test. | Tôi sẽ xem qua ghi chép trước bài kiểm tra. | 📒
+look out for | /lʊk ˈaʊt fɔːr/ | phr. v. | để ý tìm, coi chừng | Look out for snakes in the long grass. | Coi chừng rắn trong đám cỏ cao. | 🐍
+watch out | /wɑːtʃ ˈaʊt/ | phr. v. | cẩn thận, coi chừng | Watch out! The floor is wet. | Cẩn thận! Sàn ướt đấy. | ⚠️
+make out | /meɪk ˈaʊt/ | phr. v. | nhìn ra, nghe ra (một cách khó khăn) | I can't make out the name on this card. | Tôi không đọc ra cái tên trên thẻ này. | 🌫️
+read over | /riːd ˈoʊvɚ/ | phr. v. | đọc lại (để soát lỗi) | Read over your essay before you hand it in. | Đọc lại bài luận trước khi nộp. | 📝
+go over | /ɡoʊ ˈoʊvɚ/ | phr. v. | xem lại, kiểm tra kỹ | Let's go over the answers together. | Mình cùng xem lại đáp án nhé. | ✅
+
+@topic b2-phrasal-work | Phrasal Verbs: Work & Study | Cụm động từ: công việc & học tập | 💼 | 6C4AB6
+@lesson Getting things done | Hoàn thành công việc
+get down to | /ɡet ˈdaʊn tuː/ | phr. v. | bắt đầu làm (nghiêm túc) | It's time to get down to business. | Đến lúc bắt tay vào việc rồi. | 👔
+get on with | /ɡet ˈɑːn wɪð/ | phr. v. | làm tiếp (việc gì) | Stop talking and get on with your work. | Thôi nói chuyện và làm việc tiếp đi. | 💻
+get round to | /ɡet ˈraʊnd tuː/ | phr. v. | thu xếp được thời gian (làm gì) | I never get round to cleaning the garage. | Tôi chẳng bao giờ thu xếp được thời gian dọn nhà để xe. | 🧽
+go ahead | /ɡoʊ əˈhed/ | phr. v. | cứ làm đi; tiến hành | Go ahead and start without me. | Cứ bắt đầu đi, không cần chờ tôi. | 🟢
+work on | /ˈwɝːk ɑːn/ | phr. v. | dành thời gian làm, cải thiện | I need to work on my pronunciation. | Tôi cần cải thiện phát âm. | 🛠️
+work at | /ˈwɝːk æt/ | phr. v. | nỗ lực, rèn luyện | If you work at it, you will improve. | Nếu nỗ lực, bạn sẽ tiến bộ. | 💪
+focus on | /ˈfoʊkəs ɑːn/ | phr. v. | tập trung vào | Please focus on the main question. | Vui lòng tập trung vào câu hỏi chính. | 🎯
+see to | /ˈsiː tuː/ | phr. v. | lo liệu, xử lý | Don't worry, I'll see to the tickets. | Đừng lo, tôi sẽ lo vụ vé. | 🎫
+@lesson Organising | Sắp xếp
+sort out | /sɔːrt ˈaʊt/ | phr. v. | giải quyết ổn thoả; sắp xếp gọn | We need to sort out this problem today. | Hôm nay chúng ta cần giải quyết xong vấn đề này. | 🗂️
+put together | /pʊt təˈɡeðɚ/ | phr. v. | lắp ráp, ghép lại | It took two hours to put together the bed. | Mất hai tiếng để lắp cái giường. | 🔩
+line up | /laɪn ˈʌp/ | phr. v. | xếp hàng | The children line up outside the classroom. | Bọn trẻ xếp hàng ngoài lớp học. | 🧍
+pile up | /paɪl ˈʌp/ | phr. v. | chất đống, dồn lại | Don't let your homework pile up. | Đừng để bài tập dồn lại. | 📚
+note down | /noʊt ˈdaʊn/ | phr. v. | ghi lại | Note down the main points. | Ghi lại các ý chính. | 🖊️
+take down | /teɪk ˈdaʊn/ | phr. v. | ghi lại (lời ai nói) | Let me take down your phone number. | Để tôi ghi lại số điện thoại của bạn. | ☎️
+rub out | /rʌb ˈaʊt/ | phr. v. | tẩy, xoá đi | Use a pencil so you can rub out mistakes. | Dùng bút chì để có thể tẩy lỗi sai. | ✏️
+leave out | /liːv ˈaʊt/ | phr. v. | bỏ sót, không cho vào | Check the list so you don't leave out anyone. | Kiểm tra danh sách để không bỏ sót ai. | 📃
+@lesson Business | Kinh doanh
+take on | /teɪk ˈɑːn/ | phr. v. | tuyển, nhận (người làm) | The hotel will take on ten new workers this summer. | Hè này khách sạn sẽ tuyển mười nhân viên mới. | 🧑‍💼
+take over | /teɪk ˈoʊvɚ/ | phr. v. | tiếp quản, thay (ai) làm | His daughter will take over the business. | Con gái ông ấy sẽ tiếp quản công việc kinh doanh. | 👑
+hand over | /hænd ˈoʊvɚ/ | phr. v. | giao nộp, trao lại | You must hand over your keys when you leave. | Bạn phải giao lại chìa khoá khi rời đi. | 🔑
+close down | /kloʊz ˈdaʊn/ | phr. v. | đóng cửa hẳn, ngừng kinh doanh | Many small shops had to close down. | Nhiều cửa hàng nhỏ phải đóng cửa hẳn. | 🏚️
+open up | /ˈoʊpən ʌp/ | phr. v. | mở cửa, khai trương | A new café will open up next to the bank. | Một quán cà phê mới sẽ khai trương cạnh ngân hàng. | 🎉
+sell out | /sel ˈaʊt/ | phr. v. | bán hết sạch | The tickets will sell out in minutes. | Vé sẽ bán hết trong vài phút. | 🎟️
+pay off | /peɪ ˈɔːf/ | phr. v. | trả hết (nợ); được đền đáp | All your hard work will pay off. | Mọi nỗ lực của bạn sẽ được đền đáp. | 🏆
+put aside | /pʊt əˈsaɪd/ | phr. v. | để dành (tiền) | I try to put aside some money every month. | Tháng nào tôi cũng cố để dành một ít tiền. | 🐷
+@lesson Technology | Công nghệ
+log in | /lɔːɡ ˈɪn/ | phr. v. | đăng nhập | You need a password to log in. | Bạn cần mật khẩu để đăng nhập. | 🔐
+log off | /lɔːɡ ˈɔːf/ | phr. v. | đăng xuất | Don't forget to log off when you finish. | Đừng quên đăng xuất khi dùng xong. | 🖥️
+key in | /kiː ˈɪn/ | phr. v. | gõ vào, nhập vào (máy) | Key in your name and date of birth. | Nhập tên và ngày sinh của bạn. | ⌨️
+plug in | /plʌɡ ˈɪn/ | phr. v. | cắm điện | Did you plug in the computer? | Bạn đã cắm điện máy tính chưa? | 🔌
+try out | /traɪ ˈaʊt/ | phr. v. | dùng thử, thử nghiệm | I can't wait to try out my new camera. | Tôi nóng lòng dùng thử chiếc máy ảnh mới. | 📷
+mess up | /mes ˈʌp/ | phr. v. | làm hỏng; làm bừa bộn | One mistake can mess up the whole plan. | Một sai lầm có thể làm hỏng cả kế hoạch. | 🤦
+use up | /juːz ˈʌp/ | phr. v. | dùng hết | Games quickly use up the battery. | Trò chơi làm hết pin rất nhanh. | 🪫
+do without | /duː wɪˈðaʊt/ | phr. v. | xoay xở khi không có | I can't do without my phone. | Tôi không thể thiếu điện thoại. | 📱
+@lesson Success and effort | Thành công và nỗ lực
+live up to | /lɪv ˈʌp tuː/ | phr. v. | xứng với, đáp ứng (kỳ vọng) | It's hard to live up to my parents' hopes. | Thật khó đáp ứng kỳ vọng của bố mẹ tôi. | 🎖️
+stand out | /stænd ˈaʊt/ | phr. v. | nổi bật | Her red coat makes her stand out in a crowd. | Chiếc áo khoác đỏ khiến cô ấy nổi bật giữa đám đông. | 🌹
+stick to | /ˈstɪk tuː/ | phr. v. | bám theo, giữ đúng (kế hoạch) | Make a study plan and stick to it. | Lập kế hoạch học rồi bám theo nó. | 📌
+stick with | /ˈstɪk wɪð/ | phr. v. | kiên trì với, không bỏ | Stick with the course and you'll get better. | Kiên trì với khoá học rồi bạn sẽ giỏi lên. | 🧗
+keep to | /ˈkiːp tuː/ | phr. v. | theo đúng (lối đi, quy định) | Please keep to the path. | Vui lòng đi đúng lối. | 🥾
+make up for | /meɪk ˈʌp fɔːr/ | phr. v. | bù lại, đền bù | I'll work late to make up for lost time. | Tôi sẽ làm muộn để bù lại thời gian đã mất. | ⏱️
+miss out | /mɪs ˈaʊt/ | phr. v. | bỏ lỡ (cơ hội, niềm vui) | Come with us or you'll miss out! | Đi với chúng tôi đi không là bỏ lỡ đấy! | 🎡
+devote to | /dɪˈvoʊt tuː/ | phr. v. | dành (thời gian, công sức) cho | I devote two hours a day to English. | Tôi dành hai tiếng mỗi ngày cho tiếng Anh. | 📘
+
+@topic b2-phrasal-movement | Phrasal Verbs: Moving & Doing | Cụm động từ: di chuyển & hành động | 🏃 | 6C4AB6
+@lesson On the road | Trên đường
+pull over | /pʊl ˈoʊvɚ/ | phr. v. | tấp vào lề đường | The police told him to pull over. | Cảnh sát bảo anh ấy tấp vào lề. | 🚓
+pull up | /pʊl ˈʌp/ | phr. v. | (xe) dừng lại | I saw a taxi pull up outside our house. | Tôi thấy một chiếc taxi dừng trước nhà. | 🚕
+pull in | /pʊl ˈɪn/ | phr. v. | (tàu) vào ga; (xe) ghé vào | We watched the train pull in. | Chúng tôi nhìn đoàn tàu vào ga. | 🚉
+pull out | /pʊl ˈaʊt/ | phr. v. | (xe) lăn bánh ra đường | Look both ways before you pull out. | Nhìn cả hai phía trước khi cho xe ra đường. | 🚙
+slow down | /sloʊ ˈdaʊn/ | phr. v. | chậm lại, giảm tốc | Slow down, there's a school here. | Chậm lại, ở đây có trường học. | 🐢
+run over | /rʌn ˈoʊvɚ/ | phr. v. | (xe) cán, đâm phải | Be careful not to run over the cat. | Cẩn thận đừng cán phải con mèo. | 🐈
+turn back | /tɝːn ˈbæk/ | phr. v. | quay trở lại | It was getting dark, so we had to turn back. | Trời tối dần nên chúng tôi phải quay lại. | ↩️
+cut across | /kʌt əˈkrɔːs/ | phr. v. | đi tắt qua | We can cut across the park to save time. | Mình có thể đi tắt qua công viên cho nhanh. | 🌳
+@lesson Coming and going | Đến và đi
+head for | /ˈhed fɔːr/ | phr. v. | đi về phía, hướng tới | Let's head for the beach before it gets hot. | Mình ra biển trước khi trời nóng đi. | 🏖️
+make for | /ˈmeɪk fɔːr/ | phr. v. | tiến về phía | It's raining. Let's make for that café. | Mưa rồi. Mình chạy về phía quán cà phê kia đi. | ☔
+get to | /ˈɡet tuː/ | phr. v. | đến (nơi nào) | How do I get to the station? | Tôi đến ga bằng cách nào? | 🧭
+get away | /ɡet əˈweɪ/ | phr. v. | trốn thoát; đi nghỉ xa | The thief managed to get away. | Tên trộm đã trốn thoát. | 🥷
+run away | /rʌn əˈweɪ/ | phr. v. | bỏ chạy, bỏ trốn | Don't run away from your problems. | Đừng chạy trốn vấn đề của mình. | 🏃
+see off | /siː ˈɔːf/ | phr. v. | tiễn (ai) | We went to the airport to see off our friends. | Chúng tôi ra sân bay tiễn bạn. | 🛫
+stop over | /stɑːp ˈoʊvɚ/ | phr. v. | dừng chân (giữa chuyến đi dài) | We will stop over in Singapore for a night. | Chúng tôi sẽ dừng chân ở Singapore một đêm. | 🌃
+take around | /teɪk əˈraʊnd/ | phr. v. | dẫn (ai) đi quanh, tham quan | A guide will take you around the palace. | Hướng dẫn viên sẽ dẫn bạn đi quanh cung điện. | 🏯
+@lesson Staying and keeping away | Ở lại và tránh xa
+stay out | /steɪ ˈaʊt/ | phr. v. | đi chơi khuya, không về nhà | My parents don't let me stay out late. | Bố mẹ không cho tôi đi chơi khuya. | 🌙
+stay over | /steɪ ˈoʊvɚ/ | phr. v. | ngủ lại (nhà ai) | There's no bus now. You can stay over. | Giờ hết xe buýt rồi. Bạn ngủ lại đây đi. | 🛌
+stay up | /steɪ ˈʌp/ | phr. v. | thức khuya | I stay up late to watch football. | Tôi thức khuya để xem bóng đá. | 🦉
+stand back | /stænd ˈbæk/ | phr. v. | đứng lùi lại | Stand back! The train is coming. | Đứng lùi lại! Tàu đang đến. | ✋
+keep away | /kiːp əˈweɪ/ | phr. v. | tránh xa | Keep away from the fire! | Tránh xa ngọn lửa ra! | 🔥
+keep back | /kiːp ˈbæk/ | phr. v. | không lại gần, giữ khoảng cách | Please keep back from the edge. | Vui lòng đứng cách xa mép. | 🚧
+lock in | /lɑːk ˈɪn/ | phr. v. | khoá (ai) ở trong | Don't lock me in! I'm still here. | Đừng khoá tôi ở trong! Tôi vẫn còn đây. | 🔒
+lock out | /lɑːk ˈaʊt/ | phr. v. | khoá cửa khiến (ai) không vào được | Take your key so you don't lock yourself out. | Mang chìa khoá theo để khỏi bị nhốt bên ngoài. | 🗝️
+@lesson With your hands | Bằng tay
+tie up | /taɪ ˈʌp/ | phr. v. | buộc lại, trói lại | Tie up the boat before you leave. | Buộc thuyền lại trước khi rời đi. | 🪢
+do up | /duː ˈʌp/ | phr. v. | cài, kéo khoá (quần áo) | Do up your jacket, it's windy. | Kéo khoá áo khoác vào, trời gió đấy. | 🧥
+knock out | /nɑːk ˈaʊt/ | phr. v. | đánh bất tỉnh; loại khỏi giải | One hit can knock out a boxer. | Một cú đánh có thể hạ gục võ sĩ. | 🥊
+knock over | /nɑːk ˈoʊvɚ/ | phr. v. | làm đổ | Don't knock over the vase! | Đừng làm đổ lọ hoa! | 🏺
+pull down | /pʊl ˈdaʊn/ | phr. v. | phá dỡ (toà nhà) | They plan to pull down the old cinema. | Họ định phá rạp chiếu phim cũ. | 🏗️
+pass around | /pæs əˈraʊnd/ | phr. v. | chuyền tay nhau | Pass around the photos so everyone can see. | Chuyền ảnh cho nhau để ai cũng xem được. | 🖼️
+squeeze in | /skwiːz ˈɪn/ | phr. v. | chen vào, nhét vào | There's room for one more. Squeeze in! | Còn chỗ cho một người nữa. Chen vào đi! | 🤏
+let out | /let ˈaʊt/ | phr. v. | thả ra, cho ra | Can you let out the dog? | Bạn thả con chó ra được không? | 🐶
+@lesson Packing and arranging | Đóng gói và sắp đặt
+clear up | /klɪr ˈʌp/ | phr. v. | dọn sạch; (trời) quang; (bệnh) khỏi | We stayed to clear up after the party. | Chúng tôi ở lại dọn dẹp sau bữa tiệc. | 🧹
+pack up | /pæk ˈʌp/ | phr. v. | thu xếp hành lý, đồ đạc | It's time to pack up and go home. | Đến giờ thu xếp đồ đạc về nhà rồi. | 🎒
+send off | /send ˈɔːf/ | phr. v. | gửi đi (thư, hàng) | I need to send off this letter today. | Hôm nay tôi cần gửi lá thư này đi. | 📮
+bring out | /brɪŋ ˈaʊt/ | phr. v. | tung ra (sản phẩm mới) | They bring out a new phone every year. | Năm nào họ cũng tung ra điện thoại mới. | 📲
+make into | /meɪk ˈɪntuː/ | phr. v. | biến (cái này) thành (cái khác) | We want to make this room into an office. | Chúng tôi muốn biến phòng này thành văn phòng. | 🪄
+spread out | /spred ˈaʊt/ | phr. v. | tản ra, dàn ra | Spread out and look for the keys. | Tản ra tìm chìa khoá đi. | 👐
+stick out | /stɪk ˈaʊt/ | phr. v. | nhô ra, thò ra | His ears stick out a little. | Tai cậu ấy hơi vểnh ra. | 👂
+fit in with | /fɪt ˈɪn wɪð/ | phr. v. | phù hợp, ăn khớp với | Does Friday fit in with your plans? | Thứ Sáu có hợp với kế hoạch của bạn không? | 📆
+
+@topic b2-phrasal-events | Phrasal Verbs: Events & Changes | Cụm động từ: sự việc & thay đổi | 🌪️ | 6C4AB6
+@lesson Plans and problems | Kế hoạch và trục trặc
+break out | /breɪk ˈaʊt/ | phr. v. | bùng nổ, bùng phát | A fire can break out at any time. | Hoả hoạn có thể bùng phát bất cứ lúc nào. | 🚒
+break off | /breɪk ˈɔːf/ | phr. v. | bẻ ra, gãy rời ra | Break off a piece of chocolate for me. | Bẻ cho tôi một miếng sô-cô-la. | 🍫
+break through | /breɪk ˈθruː/ | phr. v. | phá vỡ để đi qua, xuyên qua | The crowd tried to break through the fence. | Đám đông cố phá hàng rào để đi qua. | 🚧
+call off | /kɔːl ˈɔːf/ | phr. v. | huỷ bỏ | They had to call off the match because of the rain. | Họ phải huỷ trận đấu vì trời mưa. | ❌
+fall through | /fɔːl ˈθruː/ | phr. v. | đổ bể, không thành | Our holiday plans may fall through. | Kế hoạch đi nghỉ của chúng tôi có thể đổ bể. | 🕳️
+get out of | /ɡet ˈaʊt əv/ | phr. v. | né tránh, trốn (việc phải làm) | He always tries to get out of washing the dishes. | Cậu ấy lúc nào cũng tìm cách trốn rửa bát. | 🙈
+turn out | /tɝːn ˈaʊt/ | phr. v. | hoá ra; có kết quả là | Don't worry, everything will turn out fine. | Đừng lo, rồi mọi chuyện sẽ ổn. | 🌈
+sum up | /sʌm ˈʌp/ | phr. v. | tóm tắt, tóm lại | To sum up, we need more time. | Tóm lại, chúng ta cần thêm thời gian. | 🧾
+@lesson Time and change | Thời gian và thay đổi
+go by | /ɡoʊ ˈbaɪ/ | phr. v. | (thời gian) trôi qua | The summer seems to go by so fast. | Mùa hè dường như trôi qua quá nhanh. | ⏳
+date back | /deɪt ˈbæk/ | phr. v. | có từ (bao lâu trước) | These walls date back 500 years. | Những bức tường này có từ 500 năm trước. | 🏰
+date from | /ˈdeɪt frʌm/ | phr. v. | có từ, được làm từ (thời nào) | The paintings date from the 18th century. | Những bức tranh này có từ thế kỷ 18. | 🖼️
+die out | /daɪ ˈaʊt/ | phr. v. | tuyệt chủng, biến mất dần | Many animals could die out this century. | Nhiều loài vật có thể tuyệt chủng trong thế kỷ này. | 🦤
+fade away | /feɪd əˈweɪ/ | phr. v. | phai mờ, nhạt dần | Some memories never fade away. | Có những ký ức không bao giờ phai mờ. | 🌅
+wear off | /wer ˈɔːf/ | phr. v. | hết tác dụng | The medicine will wear off in four hours. | Bốn tiếng nữa thuốc sẽ hết tác dụng. | 💊
+lead to | /ˈliːd tuː/ | phr. v. | dẫn đến | Too much stress can lead to health problems. | Căng thẳng quá mức có thể dẫn đến vấn đề sức khoẻ. | ➡️
+result in | /rɪˈzʌlt ɪn/ | phr. v. | gây ra, dẫn đến kết quả là | Small mistakes can result in big problems. | Lỗi nhỏ có thể gây ra vấn đề lớn. | 💥
+@lesson Fire, food and water | Lửa, đồ ăn và nước
+burn down | /bɝːn ˈdaʊn/ | phr. v. | cháy rụi, thiêu rụi | A single candle can burn down a house. | Chỉ một cây nến cũng có thể thiêu rụi cả ngôi nhà. | 🏚️
+burn out | /bɝːn ˈaʊt/ | phr. v. | (lửa) cháy hết rồi tắt | Let the fire burn out on its own. | Cứ để lửa tự cháy hết rồi tắt. | 🕯️
+burn up | /bɝːn ˈʌp/ | phr. v. | đốt, tiêu hao (năng lượng) | Running helps you burn up energy. | Chạy bộ giúp bạn tiêu hao năng lượng. | 🏃‍♀️
+heat up | /hiːt ˈʌp/ | phr. v. | hâm nóng, làm nóng lên | I'll heat up some soup for lunch. | Tôi sẽ hâm ít súp cho bữa trưa. | 🍲
+soak up | /soʊk ˈʌp/ | phr. v. | thấm, hút (nước) | Use a cloth to soak up the water. | Dùng khăn để thấm nước. | 🧽
+pour out | /pɔːr ˈaʊt/ | phr. v. | rót ra | Could you pour out the tea? | Bạn rót trà giúp tôi được không? | 🫖
+eat up | /iːt ˈʌp/ | phr. v. | ăn hết | Eat up your vegetables! | Ăn hết rau đi nào! | 🥦
+live on | /ˈlɪv ɑːn/ | phr. v. | sống nhờ vào (tiền, thức ăn) | Pandas live on bamboo. | Gấu trúc sống nhờ ăn tre. | 🐼
+@lesson Health | Sức khoẻ
+care for | /ˈker fɔːr/ | phr. v. | chăm sóc | Nurses care for sick people. | Y tá chăm sóc người bệnh. | 👩‍⚕️
+come down with | /kʌm ˈdaʊn wɪð/ | phr. v. | bị, mắc (bệnh nhẹ) | I think I'm going to come down with a cold. | Chắc tôi sắp bị cảm rồi. | 🤒
+go down with | /ɡoʊ ˈdaʊn wɪð/ | phr. v. | mắc bệnh, đổ bệnh | Many children go down with flu in winter. | Nhiều trẻ em mắc cúm vào mùa đông. | 😷
+throw up | /θroʊ ˈʌp/ | phr. v. | nôn, ói | I feel sick. I'm going to throw up. | Tôi thấy buồn nôn. Tôi sắp ói rồi. | 🤮
+pass out | /pæs ˈaʊt/ | phr. v. | ngất xỉu | Some people pass out when they see blood. | Một số người ngất xỉu khi thấy máu. | 😵
+pass away | /pæs əˈweɪ/ | phr. v. | qua đời | It is always sad when someone we love passes away. | Khi người ta yêu thương qua đời, lúc nào cũng thật buồn. | 🕊️
+cut down | /kʌt ˈdaʊn/ | phr. v. | cắt giảm; chặt (cây) | You should cut down on sugar. | Bạn nên cắt giảm đường. | 🍬
+call in | /kɔːl ˈɪn/ | phr. v. | gọi điện đến (nơi làm việc) | I feel terrible, so I'll call in sick. | Tôi mệt quá, nên sẽ gọi điện xin nghỉ ốm. | 📞
+@lesson Up, down and off | Lên, xuống và cắt
+come up | /kʌm ˈʌp/ | phr. v. | tiến lại gần; được nhắc đến; (mặt trời) mọc | We got up early to watch the sun come up. | Chúng tôi dậy sớm ngắm mặt trời mọc. | 🌄
+come down | /kʌm ˈdaʊn/ | phr. v. | (giá, mức) giảm xuống; rơi xuống | House prices may come down next year. | Giá nhà có thể giảm vào năm sau. | 🏘️
+come to | /ˈkʌm tuː/ | phr. v. | tổng cộng là; đi đến (kết cục) | The bill should come to about fifty dollars. | Hoá đơn chắc tổng cộng khoảng năm mươi đô. | 💵
+keep down | /kiːp ˈdaʊn/ | phr. v. | giữ ở mức thấp | We must keep down our costs. | Chúng ta phải giữ chi phí ở mức thấp. | 📉
+cut off | /kʌt ˈɔːf/ | phr. v. | cắt (điện, nước); cô lập | They will cut off the power if you don't pay. | Họ sẽ cắt điện nếu bạn không trả tiền. | ✂️
+add to | /ˈæd tuː/ | phr. v. | làm tăng thêm | Music will add to the fun. | Âm nhạc sẽ làm tăng thêm niềm vui. | 🎶
+get at | /ˈɡet æt/ | phr. v. | với tới, lấy được | Put the medicine where children can't get at it. | Để thuốc ở chỗ trẻ em không với tới được. | 🧒
+act as | /ˈækt æz/ | phr. v. | đóng vai trò là, làm (nhiệm vụ) | This box can act as a table. | Cái hộp này có thể dùng làm bàn. | 📦
+@lesson People and chances | Con người và cơ hội
+come across | /kʌm əˈkrɔːs/ | phr. v. | tình cờ thấy, bắt gặp (đồ vật) | You may come across some new words in this text. | Bạn có thể bắt gặp vài từ mới trong bài này. | 🍀
+run into | /rʌn ˈɪntuː/ | phr. v. | tình cờ gặp (ai); đâm vào | I often run into old friends at the market. | Tôi hay tình cờ gặp bạn cũ ở chợ. | 🛒
+get into | /ɡet ˈɪntuː/ | phr. v. | được nhận vào (trường, đội) | She worked hard to get into university. | Cô ấy học chăm để vào được đại học. | 🏛️
+live for | /ˈlɪv fɔːr/ | phr. v. | sống vì | Some people live for football. | Có những người sống vì bóng đá. | ⚽
+let off | /let ˈɔːf/ | phr. v. | tha, bỏ qua cho (ai) | I'll let you off this time. | Lần này tôi sẽ tha cho bạn. | 🙏
+follow up | /ˈfɑːloʊ ʌp/ | phr. v. | theo dõi tiếp, tìm hiểu thêm | The police will follow up every report. | Cảnh sát sẽ tìm hiểu thêm mọi tin báo. | 📋

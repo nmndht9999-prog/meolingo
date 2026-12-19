@@ -13,7 +13,7 @@ go in | /ɡoʊ ˈɪn/ | phr. v. | đi vào trong | It's cold, let's go in. | L�
 get back | /ɡet ˈbæk/ | phr. v. | về đến nơi, trở về; lấy lại | What time did you get back last night? | Tối qua mấy giờ bạn về đến nhà? | 🕙
 get on | /ɡet ˈɑːn/ | phr. v. | lên (xe buýt, tàu, máy bay); hoà thuận; xoay xở | We get on the bus outside the school. | Chúng tôi lên xe buýt trước cổng trường. | 🚌
 get off | /ɡet ˈɔːf/ | phr. v. | xuống (xe buýt, tàu) | Get off the train at the next station. | Hãy xuống tàu ở ga tới. | 🚉
-take off | /teɪk ˈɔːf/ | phr. v. | cởi (quần áo, giày); (máy bay) cất cánh | Please take off your shoes. | Vui lòng cởi giày ra. | ✈️
+take off | /teɪk ˈɔːf/ | phr. v. | cởi (quần áo, giày); (máy bay) cất cánh; thành công nhanh; nghỉ làm | Please take off your shoes. | Vui lòng cởi giày ra. | ✈️
 @lesson At home | Ở nhà
 turn on | /tɝːn ˈɑːn/ | phr. v. | bật (đèn, máy) | Can you turn on the light? | Bạn bật đèn lên được không? | 💡
 turn off | /tɝːn ˈɔːf/ | phr. v. | tắt (đèn, máy) | Turn off the TV and go to bed. | Tắt TV rồi đi ngủ đi. | 📴
@@ -21,7 +21,7 @@ put on | /pʊt ˈɑːn/ | phr. v. | mặc, đội, đeo; trang điểm; bật (n
 try on | /traɪ ˈɑːn/ | phr. v. | mặc thử | Can I try on these jeans? | Tôi mặc thử chiếc quần bò này được không? | 👖
 wash up | /wɑːʃ ˈʌp/ | phr. v. | rửa bát đĩa | I always wash up after dinner. | Tôi luôn rửa bát sau bữa tối. | 🍽️
 lie down | /laɪ ˈdaʊn/ | phr. v. | nằm xuống | I'm tired, I need to lie down. | Tôi mệt, tôi cần nằm xuống một chút. | 🛏️
-pick up | /pɪk ˈʌp/ | phr. v. | nhặt lên, nhấc lên; đón (ai) | Can you pick up the children from school? | Bạn đón bọn trẻ ở trường được không? | 🤲
+pick up | /pɪk ˈʌp/ | phr. v. | nhặt lên, nhấc lên; đón (ai); học lỏm, tự học được | Can you pick up the children from school? | Bạn đón bọn trẻ ở trường được không? | 🤲
 look after | /lʊk ˈæftɚ/ | phr. v. | chăm sóc, trông nom | My grandmother helps to look after my baby sister. | Bà giúp chăm em gái nhỏ của tôi. | 🍼
 @lesson People and things | Người và đồ vật
 belong to | /bɪˈlɔːŋ tuː/ | phr. v. | thuộc về, là của (ai); là thành viên của | Does this bag belong to you? | Cái túi này là của bạn phải không? | 👜
