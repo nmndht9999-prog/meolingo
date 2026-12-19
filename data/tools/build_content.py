@@ -30,7 +30,7 @@ AWL = ROOT / "data" / "awl-words.json"
 EVP_C2 = ROOT / "data" / "evp-c2-words.json"
 # Cambridge EVP words for A1–C1 that the Oxford lists do not have (word + lowest EVP level).
 EVP = ROOT / "data" / "evp-words.json"
-# Cambridge EVP phrasal verbs (A1–C1), phrase + lowest EVP level. Kept on the local machine only, like the other lists.
+# Cambridge EVP phrasal verbs (A1–C2), phrase + lowest EVP level. Kept on the local machine only, like the other lists.
 EVP_PHRASAL = ROOT / "data" / "evp-phrasal-verbs.json"
 
 
@@ -49,6 +49,8 @@ def main():
     if EVP_PHRASAL.exists():
         for e in json.loads(EVP_PHRASAL.read_text(encoding="utf-8"))["words"]:
             oxford.setdefault(e["word"].lower(), []).append(e["level"])
+            if e["level"] == "C2":
+                evp_c2.add(e["word"].lower())
 
     topics, errors, seen = [], [], set()
     for path in sorted(SRC.glob("*.txt")):

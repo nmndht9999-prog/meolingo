@@ -34,7 +34,7 @@
   {
    "code": "C2",
    "name": "Thành thạo",
-   "oxfordWords": 753,
+   "oxfordWords": 885,
    "color": "C2185B"
   }
  ],
@@ -20885,7 +20885,7 @@
        "en": "come in",
        "ipa": "/kʌm ˈɪn/",
        "pos": "phr. v.",
-       "vi": "đi vào; mời vào",
+       "vi": "đi vào; mời vào; góp phần, có vai trò",
        "example": "Come in and sit down.",
        "exampleVi": "Mời vào và ngồi xuống.",
        "emoji": "🚪"
@@ -20895,7 +20895,7 @@
        "en": "come round",
        "ipa": "/kʌm ˈraʊnd/",
        "pos": "phr. v.",
-       "vi": "ghé chơi (nhà ai); tỉnh lại",
+       "vi": "ghé chơi (nhà ai); tỉnh lại; đổi ý, chịu đồng ý",
        "example": "Can you come round for dinner tonight?",
        "exampleVi": "Tối nay bạn ghé nhà mình ăn tối được không?",
        "emoji": "🏠"
@@ -32160,7 +32160,7 @@
        "en": "set off",
        "ipa": "/set ˈɔːf/",
        "pos": "phr. v.",
-       "vi": "khởi hành, lên đường",
+       "vi": "khởi hành, lên đường; làm (chuông) kêu, kích nổ",
        "example": "We set off early to miss the traffic.",
        "exampleVi": "Chúng tôi lên đường sớm để tránh kẹt xe.",
        "emoji": "🚗"
@@ -32170,7 +32170,7 @@
        "en": "set out",
        "ipa": "/set ˈaʊt/",
        "pos": "phr. v.",
-       "vi": "bắt đầu chuyến đi, lên đường; trình bày (ý kiến)",
+       "vi": "bắt đầu chuyến đi, lên đường; trình bày (ý kiến); đặt mục tiêu",
        "example": "They set out on a long journey to the north.",
        "exampleVi": "Họ bắt đầu một chuyến đi dài lên phía bắc.",
        "emoji": "🧭"
@@ -32722,7 +32722,7 @@
        "en": "call for",
        "ipa": "/ˈkɔːl fɔːr/",
        "pos": "phr. v.",
-       "vi": "đến đón (ai)",
+       "vi": "đến đón (ai); kêu gọi, đòi hỏi",
        "example": "I'll call for you at seven o'clock.",
        "exampleVi": "Bảy giờ tôi sẽ đến đón bạn.",
        "emoji": "🔔"
@@ -33030,7 +33030,7 @@
        "en": "go on",
        "ipa": "/ɡoʊ ˈɑːn/",
        "pos": "phr. v.",
-       "vi": "tiếp tục; xảy ra, diễn ra",
+       "vi": "tiếp tục; xảy ra, diễn ra; nói dai",
        "example": "We can't go on like this.",
        "exampleVi": "Chúng ta không thể tiếp tục thế này.",
        "emoji": "🔄"
@@ -33070,7 +33070,7 @@
        "en": "work out",
        "ipa": "/wɝːk ˈaʊt/",
        "pos": "phr. v.",
-       "vi": "tập thể dục, tập gym; tính ra, tìm ra; diễn ra tốt đẹp",
+       "vi": "tập thể dục, tập gym; tính ra, tìm ra; diễn ra tốt đẹp; hiểu ra",
        "example": "I work out at the gym twice a week.",
        "exampleVi": "Tôi tập gym hai lần một tuần.",
        "emoji": "🏋️"
@@ -33194,7 +33194,7 @@
        "en": "go up",
        "ipa": "/ɡoʊ ˈʌp/",
        "pos": "phr. v.",
-       "vi": "tăng lên",
+       "vi": "tăng lên; nổ tung, bốc cháy",
        "example": "Food prices go up every year.",
        "exampleVi": "Giá thực phẩm tăng mỗi năm.",
        "emoji": "📈"
@@ -33204,7 +33204,7 @@
        "en": "go down",
        "ipa": "/ɡoʊ ˈdaʊn/",
        "pos": "phr. v.",
-       "vi": "giảm xuống; (mặt trời) lặn",
+       "vi": "giảm xuống; (mặt trời) lặn; được đón nhận (tốt, không tốt)",
        "example": "We watched the sun go down over the sea.",
        "exampleVi": "Chúng tôi ngắm mặt trời lặn trên biển.",
        "emoji": "🌇"
@@ -33214,7 +33214,7 @@
        "en": "come out",
        "ipa": "/kʌm ˈaʊt/",
        "pos": "phr. v.",
-       "vi": "ra mắt, phát hành; (mặt trời) ló ra; (sự thật) lộ ra",
+       "vi": "ra mắt, phát hành; (mặt trời) ló ra; (sự thật) lộ ra; (vết bẩn) sạch đi; (lời nói) thốt ra",
        "example": "When does her new book come out?",
        "exampleVi": "Khi nào cuốn sách mới của cô ấy ra mắt?",
        "emoji": "🌤️"
@@ -53346,7 +53346,7 @@
        "en": "settle down",
        "ipa": "/ˈsetl daʊn/",
        "pos": "phr. v.",
-       "vi": "quen dần, ổn định (ở nơi mới); an cư, lập gia đình",
+       "vi": "quen dần, ổn định (ở nơi mới); an cư, lập gia đình; ngồi yên, trật tự lại",
        "example": "It took her a month to settle down at her new school.",
        "exampleVi": "Cô ấy mất một tháng mới quen với trường mới.",
        "emoji": "🏡"
@@ -53366,7 +53366,7 @@
        "en": "burst out",
        "ipa": "/bɝːst ˈaʊt/",
        "pos": "phr. v.",
-       "vi": "phá lên (cười), bật lên (khóc)",
+       "vi": "phá lên (cười), bật lên (khóc); buột miệng nói to",
        "example": "We all burst out laughing at his joke.",
        "exampleVi": "Tất cả chúng tôi phá lên cười vì câu đùa của anh ấy.",
        "emoji": "🤣"
@@ -53443,7 +53443,7 @@
        "en": "get through",
        "ipa": "/ɡet ˈθruː/",
        "pos": "phr. v.",
-       "vi": "vượt qua (kỳ thi, giai đoạn khó); giúp (ai) vượt qua",
+       "vi": "vượt qua (kỳ thi, giai đoạn khó); giúp (ai) vượt qua; làm xong; dùng hết",
        "example": "I need to get through my exams first.",
        "exampleVi": "Trước hết tôi cần vượt qua kỳ thi đã.",
        "emoji": "🎓"
@@ -53935,7 +53935,7 @@
        "en": "back up",
        "ipa": "/bæk ˈʌp/",
        "pos": "phr. v.",
-       "vi": "ủng hộ, nói đỡ cho (ai); sao lưu (dữ liệu)",
+       "vi": "ủng hộ, nói đỡ cho (ai); sao lưu (dữ liệu); chứng minh, làm bằng chứng cho",
        "example": "Back up your files every week.",
        "exampleVi": "Hãy sao lưu dữ liệu mỗi tuần.",
        "emoji": "💾"
@@ -53985,7 +53985,7 @@
        "en": "refer to",
        "ipa": "/rɪˈfɝː tuː/",
        "pos": "phr. v.",
-       "vi": "nhắc đến, nói đến; liên quan đến",
+       "vi": "nhắc đến, nói đến; liên quan đến; tra, xem (tài liệu); chuyển, giới thiệu (ai) đến",
        "example": "What does the word \"it\" refer to?",
        "exampleVi": "Từ \"it\" nói đến cái gì?",
        "emoji": "🔖"
@@ -54293,7 +54293,7 @@
        "en": "take over",
        "ipa": "/teɪk ˈoʊvɚ/",
        "pos": "phr. v.",
-       "vi": "tiếp quản, thay (ai) làm",
+       "vi": "tiếp quản, thay (ai) làm; lấn át, chi phối",
        "example": "His daughter will take over the business.",
        "exampleVi": "Con gái ông ấy sẽ tiếp quản công việc kinh doanh.",
        "emoji": "👑"
@@ -54323,7 +54323,7 @@
        "en": "open up",
        "ipa": "/ˈoʊpən ʌp/",
        "pos": "phr. v.",
-       "vi": "mở cửa, khai trương",
+       "vi": "mở cửa, khai trương; cởi mở, mở lòng",
        "example": "A new café will open up next to the bank.",
        "exampleVi": "Một quán cà phê mới sẽ khai trương cạnh ngân hàng.",
        "emoji": "🎉"
@@ -54353,7 +54353,7 @@
        "en": "put aside",
        "ipa": "/pʊt əˈsaɪd/",
        "pos": "phr. v.",
-       "vi": "để dành (tiền)",
+       "vi": "để dành (tiền); gác lại (bất đồng)",
        "example": "I try to put aside some money every month.",
        "exampleVi": "Tháng nào tôi cũng cố để dành một ít tiền.",
        "emoji": "🐷"
@@ -54661,7 +54661,7 @@
        "en": "get to",
        "ipa": "/ˈɡet tuː/",
        "pos": "phr. v.",
-       "vi": "đến (nơi nào)",
+       "vi": "đến (nơi nào); làm (ai) bực bội",
        "example": "How do I get to the station?",
        "exampleVi": "Tôi đến ga bằng cách nào?",
        "emoji": "🧭"
@@ -54778,7 +54778,7 @@
        "en": "keep back",
        "ipa": "/kiːp ˈbæk/",
        "pos": "phr. v.",
-       "vi": "không lại gần, giữ khoảng cách",
+       "vi": "không lại gần, giữ khoảng cách; giữ lại, giấu bớt",
        "example": "Please keep back from the edge.",
        "exampleVi": "Vui lòng đứng cách xa mép.",
        "emoji": "🚧"
@@ -54875,7 +54875,7 @@
        "en": "squeeze in",
        "ipa": "/skwiːz ˈɪn/",
        "pos": "phr. v.",
-       "vi": "chen vào, nhét vào",
+       "vi": "chen vào, nhét vào; thu xếp được (lịch bận)",
        "example": "There's room for one more. Squeeze in!",
        "exampleVi": "Còn chỗ cho một người nữa. Chen vào đi!",
        "emoji": "🤏"
@@ -55086,7 +55086,7 @@
        "en": "go by",
        "ipa": "/ɡoʊ ˈbaɪ/",
        "pos": "phr. v.",
-       "vi": "(thời gian) trôi qua",
+       "vi": "(thời gian) trôi qua; đi ngang qua",
        "example": "The summer seems to go by so fast.",
        "exampleVi": "Mùa hè dường như trôi qua quá nhanh.",
        "emoji": "⏳"
@@ -55434,7 +55434,7 @@
        "en": "come across",
        "ipa": "/kʌm əˈkrɔːs/",
        "pos": "phr. v.",
-       "vi": "tình cờ thấy, bắt gặp (đồ vật); tạo ấn tượng là, tỏ ra",
+       "vi": "tình cờ thấy, bắt gặp (đồ vật); tạo ấn tượng là, tỏ ra; (ý) được truyền đạt rõ",
        "example": "You may come across some new words in this text.",
        "exampleVi": "Bạn có thể bắt gặp vài từ mới trong bài này.",
        "emoji": "🍀"
@@ -74365,7 +74365,7 @@
        "en": "catch on",
        "ipa": "/kætʃ ˈɑːn/",
        "pos": "phr. v.",
-       "vi": "trở nên phổ biến, được ưa chuộng",
+       "vi": "trở nên phổ biến, được ưa chuộng; hiểu ra",
        "example": "I don't think this fashion will catch on.",
        "exampleVi": "Tôi không nghĩ kiểu thời trang này sẽ phổ biến.",
        "emoji": "🔥"
@@ -74472,7 +74472,7 @@
        "en": "hold back",
        "ipa": "/hoʊld ˈbæk/",
        "pos": "phr. v.",
-       "vi": "giấu, không nói ra; giữ lại, ngăn lại",
+       "vi": "giấu, không nói ra; giữ lại, ngăn lại; kìm nén (cảm xúc); cản trở (tiến bộ)",
        "example": "Tell me everything and don't hold back any details.",
        "exampleVi": "Hãy kể tôi nghe tất cả, đừng giấu chi tiết nào.",
        "emoji": "🤐"
@@ -74539,7 +74539,7 @@
        "en": "go into",
        "ipa": "/ɡoʊ ˈɪntuː/",
        "pos": "phr. v.",
-       "vi": "vào (nghề, ngành); (công sức) được bỏ vào",
+       "vi": "vào (nghề, ngành); (công sức) được bỏ vào; nói chi tiết về",
        "example": "She hopes to go into medicine after university.",
        "exampleVi": "Cô ấy mong được vào ngành y sau đại học.",
        "emoji": "🩺"
@@ -74636,7 +74636,7 @@
        "en": "shake up",
        "ipa": "/ʃeɪk ˈʌp/",
        "pos": "phr. v.",
-       "vi": "cải tổ mạnh mẽ",
+       "vi": "cải tổ mạnh mẽ; làm (ai) bàng hoàng",
        "example": "The new boss wants to shake up the company.",
        "exampleVi": "Sếp mới muốn cải tổ mạnh công ty.",
        "emoji": "🌪️"
@@ -74723,7 +74723,7 @@
        "en": "come over",
        "ipa": "/kʌm ˈoʊvɚ/",
        "pos": "phr. v.",
-       "vi": "lại gần, đi tới; (cảm giác) ập đến",
+       "vi": "lại gần, đi tới; (cảm giác) ập đến; tỏ ra",
        "example": "Come over here and look at this.",
        "exampleVi": "Lại đây mà xem cái này này.",
        "emoji": "👋"
@@ -74944,7 +74944,7 @@
        "en": "bounce back",
        "ipa": "/baʊns ˈbæk/",
        "pos": "phr. v.",
-       "vi": "hồi phục, vực dậy (sau thất bại)",
+       "vi": "hồi phục, vực dậy (sau thất bại); (email) bị trả lại",
        "example": "The team will bounce back after this defeat.",
        "exampleVi": "Đội sẽ vực dậy sau thất bại này.",
        "emoji": "🏀"
@@ -74974,7 +74974,7 @@
        "en": "cover up",
        "ipa": "/ˈkʌvɚ ʌp/",
        "pos": "phr. v.",
-       "vi": "che giấu, ém nhẹm (sự thật)",
+       "vi": "che giấu, ém nhẹm (sự thật); che phủ, mặc kín",
        "example": "They tried to cover up the scandal.",
        "exampleVi": "Họ đã cố ém nhẹm vụ bê bối.",
        "emoji": "🙊"
@@ -74984,7 +74984,7 @@
        "en": "keep from",
        "ipa": "/ˈkiːp frʌm/",
        "pos": "phr. v.",
-       "vi": "ngăn không cho; cố nhịn không",
+       "vi": "ngăn không cho; cố nhịn không; giấu (ai) điều gì",
        "example": "I bit my lip to keep from laughing.",
        "exampleVi": "Tôi cắn môi để nhịn cười.",
        "emoji": "😬"
@@ -83386,6 +83386,1485 @@
        "example": "Cricket is popular in England and India.",
        "exampleVi": "Cricket phổ biến ở Anh và Ấn Độ.",
        "emoji": "🏏"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-phrasal-people",
+   "level": "C2",
+   "title": "Phrasal Verbs: People & Relationships",
+   "titleVi": "Cụm động từ: con người & quan hệ",
+   "emoji": "🤝",
+   "color": "C2417A",
+   "lessons": [
+    {
+     "id": "c2-phrasal-people-1",
+     "title": "Standing by each other",
+     "titleVi": "Sát cánh bên nhau",
+     "words": [
+      {
+       "id": "stick by",
+       "en": "stick by",
+       "ipa": "/stɪk ˈbaɪ/",
+       "pos": "phr. v.",
+       "vi": "luôn ở bên, không bỏ rơi (ai)",
+       "example": "Real friends stick by you in hard times.",
+       "exampleVi": "Bạn thật sự luôn ở bên bạn lúc khó khăn.",
+       "emoji": "🫂"
+      },
+      {
+       "id": "stick up for",
+       "en": "stick up for",
+       "ipa": "/stɪk ˈʌp fɔːr/",
+       "pos": "phr. v.",
+       "vi": "bênh vực",
+       "example": "My sister would always stick up for me at school.",
+       "exampleVi": "Ở trường chị tôi lúc nào cũng bênh vực tôi.",
+       "emoji": "🛡️"
+      },
+      {
+       "id": "lean on",
+       "en": "lean on",
+       "ipa": "/ˈliːn ɑːn/",
+       "pos": "phr. v.",
+       "vi": "nương tựa vào (ai)",
+       "example": "Everyone needs a friend to lean on.",
+       "exampleVi": "Ai cũng cần một người bạn để nương tựa.",
+       "emoji": "🧱"
+      },
+      {
+       "id": "cheer on",
+       "en": "cheer on",
+       "ipa": "/tʃɪr ˈɑːn/",
+       "pos": "phr. v.",
+       "vi": "cổ vũ, reo hò cho",
+       "example": "Hundreds of fans came to cheer on their team.",
+       "exampleVi": "Hàng trăm người hâm mộ đến cổ vũ đội nhà.",
+       "emoji": "📣"
+      },
+      {
+       "id": "urge on",
+       "en": "urge on",
+       "ipa": "/ɝːdʒ ˈɑːn/",
+       "pos": "phr. v.",
+       "vi": "thúc giục, khích lệ (ai) cố lên",
+       "example": "The crowd began to urge on the last runner.",
+       "exampleVi": "Đám đông bắt đầu thúc người chạy cuối cố lên.",
+       "emoji": "🏃"
+      },
+      {
+       "id": "fall back on",
+       "en": "fall back on",
+       "ipa": "/fɔːl ˈbæk ɑːn/",
+       "pos": "phr. v.",
+       "vi": "trông vào (khi hết cách khác)",
+       "example": "She has some savings to fall back on.",
+       "exampleVi": "Cô ấy có chút tiền tiết kiệm để phòng khi cần.",
+       "emoji": "🛟"
+      },
+      {
+       "id": "count in",
+       "en": "count in",
+       "ipa": "/kaʊnt ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "tính cả (ai) vào",
+       "example": "How many people should I count in for the trip?",
+       "exampleVi": "Chuyến đi này tôi nên tính bao nhiêu người?",
+       "emoji": "🙋"
+      },
+      {
+       "id": "patch up",
+       "en": "patch up",
+       "ipa": "/pætʃ ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "hàn gắn, làm lành; vá tạm",
+       "example": "The two brothers are trying to patch up their friendship.",
+       "exampleVi": "Hai anh em đang cố hàn gắn tình cảm.",
+       "emoji": "🩹"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-people-2",
+     "title": "Trouble between people",
+     "titleVi": "Rắc rối giữa người với người",
+     "words": [
+      {
+       "id": "come between",
+       "en": "come between",
+       "ipa": "/kʌm bɪˈtwiːn/",
+       "pos": "phr. v.",
+       "vi": "chia rẽ, xen vào giữa",
+       "example": "Don't let money come between you.",
+       "exampleVi": "Đừng để tiền bạc chia rẽ các bạn.",
+       "emoji": "💔"
+      },
+      {
+       "id": "drift apart",
+       "en": "drift apart",
+       "ipa": "/drɪft əˈpɑːrt/",
+       "pos": "phr. v.",
+       "vi": "xa cách dần",
+       "example": "Old school friends often drift apart.",
+       "exampleVi": "Bạn học cũ thường xa cách dần.",
+       "emoji": "🍂"
+      },
+      {
+       "id": "hold against",
+       "en": "hold against",
+       "ipa": "/ˈhoʊld əˌɡenst/",
+       "pos": "phr. v.",
+       "vi": "để bụng, vẫn còn trách",
+       "example": "It's a mistake that nobody will hold against you.",
+       "exampleVi": "Đó là lỗi mà sẽ không ai để bụng với bạn.",
+       "emoji": "😒"
+      },
+      {
+       "id": "get up to",
+       "en": "get up to",
+       "ipa": "/ɡet ˈʌp tuː/",
+       "pos": "phr. v.",
+       "vi": "bày trò, làm (việc nghịch ngợm)",
+       "example": "What did the boys get up to while we were out?",
+       "exampleVi": "Lúc mình đi vắng bọn trẻ đã bày trò gì?",
+       "emoji": "😈"
+      },
+      {
+       "id": "spy on",
+       "en": "spy on",
+       "ipa": "/ˈspaɪ ɑːn/",
+       "pos": "phr. v.",
+       "vi": "theo dõi lén, do thám",
+       "example": "He used a drone to spy on his neighbours.",
+       "exampleVi": "Anh ta dùng máy bay không người lái để theo dõi lén hàng xóm.",
+       "emoji": "🕵️"
+      },
+      {
+       "id": "react against",
+       "en": "react against",
+       "ipa": "/riˈækt əˌɡenst/",
+       "pos": "phr. v.",
+       "vi": "phản ứng chống lại (bằng cách làm ngược)",
+       "example": "Teenagers often react against their parents' rules.",
+       "exampleVi": "Tuổi teen thường chống lại luật lệ của bố mẹ.",
+       "emoji": "🙅"
+      },
+      {
+       "id": "associate with",
+       "en": "associate with",
+       "ipa": "/əˈsoʊʃieɪt wɪð/",
+       "pos": "phr. v.",
+       "vi": "giao du với",
+       "example": "My parents don't want me to associate with that gang.",
+       "exampleVi": "Bố mẹ không muốn tôi giao du với nhóm đó.",
+       "emoji": "👥"
+      },
+      {
+       "id": "butt in",
+       "en": "butt in",
+       "ipa": "/bʌt ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "ngắt lời, xen ngang",
+       "example": "Sorry to butt in, but your taxi is here.",
+       "exampleVi": "Xin lỗi vì ngắt lời, nhưng taxi của bạn tới rồi.",
+       "emoji": "✋"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-people-3",
+     "title": "Jobs and duties",
+     "titleVi": "Công việc và trách nhiệm",
+     "words": [
+      {
+       "id": "stand in",
+       "en": "stand in",
+       "ipa": "/stænd ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "làm thay, thế chỗ (tạm thời)",
+       "example": "Can you stand in for me on Friday?",
+       "exampleVi": "Thứ Sáu bạn làm thay tôi được không?",
+       "emoji": "🔄"
+      },
+      {
+       "id": "step down",
+       "en": "step down",
+       "ipa": "/step ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "từ chức, rút lui",
+       "example": "The chairman will step down in May.",
+       "exampleVi": "Chủ tịch sẽ từ chức vào tháng Năm.",
+       "emoji": "🪜"
+      },
+      {
+       "id": "chip in",
+       "en": "chip in",
+       "ipa": "/tʃɪp ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "góp tiền; góp lời",
+       "example": "If we all chip in, we can buy her a nice present.",
+       "exampleVi": "Nếu cùng góp tiền, ta có thể mua cho cô ấy món quà đẹp.",
+       "emoji": "🎁"
+      },
+      {
+       "id": "send for",
+       "en": "send for",
+       "ipa": "/ˈsend fɔːr/",
+       "pos": "phr. v.",
+       "vi": "cho gọi, mời (ai) đến",
+       "example": "Send for a doctor at once!",
+       "exampleVi": "Gọi bác sĩ đến ngay!",
+       "emoji": "🚑"
+      },
+      {
+       "id": "hold down",
+       "en": "hold down",
+       "ipa": "/hoʊld ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "giữ được (việc làm)",
+       "example": "It's hard to hold down a job and study too.",
+       "exampleVi": "Vừa giữ được việc làm vừa đi học thật khó.",
+       "emoji": "💼"
+      },
+      {
+       "id": "be relieved of",
+       "en": "be relieved of",
+       "ipa": "/bi rɪˈliːvd əv/",
+       "pos": "phr. v.",
+       "vi": "được miễn (trách nhiệm); bị cách (chức)",
+       "example": "The captain asked to be relieved of his duties.",
+       "exampleVi": "Vị đội trưởng xin được miễn nhiệm vụ.",
+       "emoji": "🎖️"
+      },
+      {
+       "id": "assign to",
+       "en": "assign to",
+       "ipa": "/əˈsaɪn tuː/",
+       "pos": "phr. v.",
+       "vi": "phân công, giao cho",
+       "example": "Which engineer will you assign to this project?",
+       "exampleVi": "Bạn sẽ phân công kỹ sư nào vào dự án này?",
+       "emoji": "📋"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-people-4",
+     "title": "Coming closer, moving away",
+     "titleVi": "Lại gần, lùi xa",
+     "words": [
+      {
+       "id": "slip away",
+       "en": "slip away",
+       "ipa": "/slɪp əˈweɪ/",
+       "pos": "phr. v.",
+       "vi": "lẻn đi; trôi qua, mất dần",
+       "example": "Let's slip away before the speeches start.",
+       "exampleVi": "Mình lẻn đi trước khi họ phát biểu nhé.",
+       "emoji": "🤫"
+      },
+      {
+       "id": "run around",
+       "en": "run around",
+       "ipa": "/rʌn əˈraʊnd/",
+       "pos": "phr. v.",
+       "vi": "chạy ngược chạy xuôi, tất bật",
+       "example": "I had to run around all day looking for a cake.",
+       "exampleVi": "Tôi phải chạy ngược chạy xuôi cả ngày để tìm bánh.",
+       "emoji": "🎂"
+      },
+      {
+       "id": "spin around",
+       "en": "spin around",
+       "ipa": "/spɪn əˈraʊnd/",
+       "pos": "phr. v.",
+       "vi": "quay ngoắt lại; quay tròn",
+       "example": "A loud bang made me spin around.",
+       "exampleVi": "Một tiếng nổ lớn làm tôi quay ngoắt lại.",
+       "emoji": "💫"
+      },
+      {
+       "id": "back off",
+       "en": "back off",
+       "ipa": "/bæk ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "lùi lại; thôi can thiệp",
+       "example": "Back off and give him some space!",
+       "exampleVi": "Lùi lại cho anh ấy chút không gian đi!",
+       "emoji": "🫷"
+      },
+      {
+       "id": "stay out of",
+       "en": "stay out of",
+       "ipa": "/steɪ ˈaʊt əv/",
+       "pos": "phr. v.",
+       "vi": "không dính vào, đứng ngoài",
+       "example": "It's their argument, so stay out of it.",
+       "exampleVi": "Đó là chuyện cãi nhau của họ, đừng dính vào.",
+       "emoji": "🚷"
+      },
+      {
+       "id": "head off",
+       "en": "head off",
+       "ipa": "/hed ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "lên đường, rời đi; chặn trước",
+       "example": "We should head off before it gets dark.",
+       "exampleVi": "Mình nên lên đường trước khi trời tối.",
+       "emoji": "🌆"
+      },
+      {
+       "id": "close in",
+       "en": "close in",
+       "ipa": "/kloʊz ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "tiến sát, vây lại",
+       "example": "The wolves began to close in.",
+       "exampleVi": "Bầy sói bắt đầu vây lại.",
+       "emoji": "🐺"
+      },
+      {
+       "id": "drive out",
+       "en": "drive out",
+       "ipa": "/draɪv ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "đánh bật, buộc phải rời đi",
+       "example": "High rents may drive out small shops.",
+       "exampleVi": "Giá thuê cao có thể buộc các cửa hàng nhỏ phải rời đi.",
+       "emoji": "🏪"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-phrasal-feelings",
+   "level": "C2",
+   "title": "Phrasal Verbs: Feelings & Willpower",
+   "titleVi": "Cụm động từ: cảm xúc & ý chí",
+   "emoji": "🔥",
+   "color": "E2683C",
+   "lessons": [
+    {
+     "id": "c2-phrasal-feelings-1",
+     "title": "Strong feelings",
+     "titleVi": "Cảm xúc mạnh",
+     "words": [
+      {
+       "id": "crack up",
+       "en": "crack up",
+       "ipa": "/kræk ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "cười phá lên; suy sụp tinh thần",
+       "example": "That video makes me crack up every time.",
+       "exampleVi": "Lần nào xem video đó tôi cũng cười phá lên.",
+       "emoji": "🤣"
+      },
+      {
+       "id": "cry out",
+       "en": "cry out",
+       "ipa": "/kraɪ ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "kêu lên, hét lên",
+       "example": "The pain made him cry out.",
+       "exampleVi": "Cơn đau làm anh ấy kêu lên.",
+       "emoji": "😫"
+      },
+      {
+       "id": "get caught up in",
+       "en": "get caught up in",
+       "ipa": "/ɡet kɔːt ˈʌp ɪn/",
+       "pos": "phr. v.",
+       "vi": "bị cuốn vào, mắc vào",
+       "example": "It's easy to get caught up in the excitement.",
+       "exampleVi": "Rất dễ bị cuốn vào không khí náo nhiệt.",
+       "emoji": "🌪️"
+      },
+      {
+       "id": "be glued to",
+       "en": "be glued to",
+       "ipa": "/bi ˈɡluːd tuː/",
+       "pos": "phr. v.",
+       "vi": "dán mắt vào",
+       "example": "You can't be glued to your phone all day.",
+       "exampleVi": "Bạn không thể dán mắt vào điện thoại cả ngày.",
+       "emoji": "📱"
+      },
+      {
+       "id": "be reduced to",
+       "en": "be reduced to",
+       "ipa": "/bi rɪˈduːst tuː/",
+       "pos": "phr. v.",
+       "vi": "bị đẩy đến mức; chỉ còn là",
+       "example": "The old castle may soon be reduced to ruins.",
+       "exampleVi": "Lâu đài cổ có thể sớm chỉ còn là đống đổ nát.",
+       "emoji": "🏚️"
+      },
+      {
+       "id": "come out of",
+       "en": "come out of",
+       "ipa": "/kʌm ˈaʊt əv/",
+       "pos": "phr. v.",
+       "vi": "thu được từ, là kết quả của",
+       "example": "Some good may come out of this crisis.",
+       "exampleVi": "Có thể sẽ có điều tốt đến từ cuộc khủng hoảng này.",
+       "emoji": "🌈"
+      },
+      {
+       "id": "loosen up",
+       "en": "loosen up",
+       "ipa": "/ˈluːsən ʌp/",
+       "pos": "phr. v.",
+       "vi": "thả lỏng, bớt căng thẳng; khởi động",
+       "example": "Loosen up a little and enjoy the party!",
+       "exampleVi": "Thả lỏng chút đi và tận hưởng bữa tiệc nào!",
+       "emoji": "🕺"
+      },
+      {
+       "id": "dive into",
+       "en": "dive into",
+       "ipa": "/ˈdaɪv ˌɪntuː/",
+       "pos": "phr. v.",
+       "vi": "hăm hở bắt tay vào",
+       "example": "She couldn't wait to dive into her new book.",
+       "exampleVi": "Cô ấy nóng lòng muốn đọc ngay cuốn sách mới.",
+       "emoji": "🤿"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-feelings-2",
+     "title": "Getting through hard times",
+     "titleVi": "Vượt qua gian khó",
+     "words": [
+      {
+       "id": "live through",
+       "en": "live through",
+       "ipa": "/lɪv ˈθruː/",
+       "pos": "phr. v.",
+       "vi": "sống qua, từng trải qua",
+       "example": "My grandparents had to live through a war.",
+       "exampleVi": "Ông bà tôi đã phải sống qua một cuộc chiến.",
+       "emoji": "🕯️"
+      },
+      {
+       "id": "come through",
+       "en": "come through",
+       "ipa": "/kʌm ˈθruː/",
+       "pos": "phr. v.",
+       "vi": "vượt qua, sống sót; (tin, kết quả) tới",
+       "example": "The surgery was risky, but she will come through.",
+       "exampleVi": "Ca mổ nguy hiểm, nhưng cô ấy sẽ vượt qua.",
+       "emoji": "🏥"
+      },
+      {
+       "id": "fend for yourself",
+       "en": "fend for yourself",
+       "ipa": "/ˈfend fɚ jɚˌself/",
+       "pos": "phr. v.",
+       "vi": "tự lo cho mình",
+       "example": "At eighteen you learn to fend for yourself.",
+       "exampleVi": "Mười tám tuổi bạn học cách tự lo cho mình.",
+       "emoji": "🍳"
+      },
+      {
+       "id": "go without",
+       "en": "go without",
+       "ipa": "/ɡoʊ wɪˈðaʊt/",
+       "pos": "phr. v.",
+       "vi": "chịu thiếu, nhịn",
+       "example": "Nobody can go without water for long.",
+       "exampleVi": "Không ai nhịn nước được lâu.",
+       "emoji": "🚱"
+      },
+      {
+       "id": "press on",
+       "en": "press on",
+       "ipa": "/pres ˈɑːn/",
+       "pos": "phr. v.",
+       "vi": "tiếp tục tiến tới, không bỏ cuộc",
+       "example": "It was snowing, but we decided to press on.",
+       "exampleVi": "Trời đổ tuyết nhưng chúng tôi vẫn đi tiếp.",
+       "emoji": "🥾"
+      },
+      {
+       "id": "keep at",
+       "en": "keep at",
+       "ipa": "/ˈkiːp æt/",
+       "pos": "phr. v.",
+       "vi": "kiên trì làm",
+       "example": "Learning piano is hard, but keep at it.",
+       "exampleVi": "Học piano khó, nhưng hãy kiên trì.",
+       "emoji": "🎹"
+      },
+      {
+       "id": "be subjected to",
+       "en": "be subjected to",
+       "ipa": "/bi səbˈdʒektɪd tuː/",
+       "pos": "phr. v.",
+       "vi": "phải chịu, bị bắt chịu (điều tệ)",
+       "example": "No animal should be subjected to such pain.",
+       "exampleVi": "Không con vật nào đáng phải chịu đau đớn như vậy.",
+       "emoji": "🐾"
+      },
+      {
+       "id": "shake off",
+       "en": "shake off",
+       "ipa": "/ʃeɪk ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "dứt được, thoát khỏi (bệnh, nỗi lo)",
+       "example": "I can't shake off this cold.",
+       "exampleVi": "Tôi mãi không dứt được trận cảm này.",
+       "emoji": "🤧"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-feelings-3",
+     "title": "Accepting and giving in",
+     "titleVi": "Chấp nhận và nhượng bộ",
+     "words": [
+      {
+       "id": "resign yourself to",
+       "en": "resign yourself to",
+       "ipa": "/rɪˈzaɪn jɚˌself tuː/",
+       "pos": "phr. v.",
+       "vi": "đành chịu, cam chịu",
+       "example": "You must resign yourself to a long wait.",
+       "exampleVi": "Bạn đành phải chịu chờ lâu thôi.",
+       "emoji": "😔"
+      },
+      {
+       "id": "reconcile yourself to",
+       "en": "reconcile yourself to",
+       "ipa": "/ˈrekənsaɪl jɚˌself tuː/",
+       "pos": "phr. v.",
+       "vi": "dần chấp nhận (điều không vui)",
+       "example": "It takes time to reconcile yourself to such a loss.",
+       "exampleVi": "Cần thời gian để dần chấp nhận một mất mát như vậy.",
+       "emoji": "🕊️"
+      },
+      {
+       "id": "tire of",
+       "en": "tire of",
+       "ipa": "/ˈtaɪr əv/",
+       "pos": "phr. v.",
+       "vi": "chán, thấy ngán",
+       "example": "I never tire of this song.",
+       "exampleVi": "Tôi nghe bài này không bao giờ chán.",
+       "emoji": "🎵"
+      },
+      {
+       "id": "frown on",
+       "en": "frown on",
+       "ipa": "/ˈfraʊn ɑːn/",
+       "pos": "phr. v.",
+       "vi": "không tán thành, chê trách",
+       "example": "Some restaurants frown on casual clothes.",
+       "exampleVi": "Một số nhà hàng không tán thành việc ăn mặc xuề xoà.",
+       "emoji": "🧐"
+      },
+      {
+       "id": "resort to",
+       "en": "resort to",
+       "ipa": "/rɪˈzɔːrt tuː/",
+       "pos": "phr. v.",
+       "vi": "đành phải dùng đến",
+       "example": "They had to resort to selling their car.",
+       "exampleVi": "Họ đành phải tính đến cách bán xe.",
+       "emoji": "🚙"
+      },
+      {
+       "id": "revert to",
+       "en": "revert to",
+       "ipa": "/rɪˈvɝːt tuː/",
+       "pos": "phr. v.",
+       "vi": "quay về (thói quen, tình trạng cũ)",
+       "example": "People often revert to their old habits.",
+       "exampleVi": "Người ta thường quay về thói quen cũ.",
+       "emoji": "↩️"
+      },
+      {
+       "id": "go through with",
+       "en": "go through with",
+       "ipa": "/ɡoʊ ˈθruː wɪð/",
+       "pos": "phr. v.",
+       "vi": "làm tới cùng (việc khó, đã hứa)",
+       "example": "Are you sure you want to go through with the wedding?",
+       "exampleVi": "Bạn có chắc muốn tiến hành đám cưới tới cùng không?",
+       "emoji": "💍"
+      },
+      {
+       "id": "back out",
+       "en": "back out",
+       "ipa": "/bæk ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "rút lui, nuốt lời",
+       "example": "You promised, so you can't back out now.",
+       "exampleVi": "Bạn hứa rồi, giờ không rút lui được đâu.",
+       "emoji": "🏳️"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-feelings-4",
+     "title": "Grabbing a chance",
+     "titleVi": "Nắm lấy cơ hội",
+     "words": [
+      {
+       "id": "jump at",
+       "en": "jump at",
+       "ipa": "/ˈdʒʌmp æt/",
+       "pos": "phr. v.",
+       "vi": "chộp ngay (cơ hội)",
+       "example": "I'd jump at the chance to work abroad.",
+       "exampleVi": "Có cơ hội làm việc ở nước ngoài là tôi chộp ngay.",
+       "emoji": "✈️"
+      },
+      {
+       "id": "leap at",
+       "en": "leap at",
+       "ipa": "/ˈliːp æt/",
+       "pos": "phr. v.",
+       "vi": "vồ lấy (lời mời, dịp may)",
+       "example": "Any young actor would leap at such an offer.",
+       "exampleVi": "Diễn viên trẻ nào cũng sẽ vồ lấy lời mời như thế.",
+       "emoji": "🎬"
+      },
+      {
+       "id": "grasp at",
+       "en": "grasp at",
+       "ipa": "/ˈɡræsp æt/",
+       "pos": "phr. v.",
+       "vi": "cố với, cố bám lấy (hy vọng mong manh)",
+       "example": "Desperate people will grasp at any hope.",
+       "exampleVi": "Người tuyệt vọng sẽ cố bám lấy mọi hy vọng.",
+       "emoji": "🌾"
+      },
+      {
+       "id": "hold out",
+       "en": "hold out",
+       "ipa": "/hoʊld ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "nuôi (hy vọng); cầm cự",
+       "example": "The doctors don't hold out much hope.",
+       "exampleVi": "Các bác sĩ không nuôi nhiều hy vọng.",
+       "emoji": "🩺"
+      },
+      {
+       "id": "hold onto",
+       "en": "hold onto",
+       "ipa": "/ˈhoʊld ˌɑːntuː/",
+       "pos": "phr. v.",
+       "vi": "giữ chặt; giữ lại, không để mất",
+       "example": "Hold onto your ticket until the end of the trip.",
+       "exampleVi": "Hãy giữ lại vé tới hết chuyến đi.",
+       "emoji": "🎫"
+      },
+      {
+       "id": "cling to",
+       "en": "cling to",
+       "ipa": "/ˈklɪŋ tuː/",
+       "pos": "phr. v.",
+       "vi": "bám chặt; cố níu giữ (niềm tin)",
+       "example": "Baby monkeys cling to their mothers.",
+       "exampleVi": "Khỉ con bám chặt lấy mẹ.",
+       "emoji": "🐒"
+      },
+      {
+       "id": "feast on",
+       "en": "feast on",
+       "ipa": "/ˈfiːst ɑːn/",
+       "pos": "phr. v.",
+       "vi": "ăn thoả thích",
+       "example": "In summer we feast on fresh mangoes.",
+       "exampleVi": "Mùa hè chúng tôi ăn xoài tươi thoả thích.",
+       "emoji": "🥭"
+      },
+      {
+       "id": "splash out",
+       "en": "splash out",
+       "ipa": "/splæʃ ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "vung tiền mua sắm",
+       "example": "Let's splash out on a nice hotel for once.",
+       "exampleVi": "Mình vung tiền ở khách sạn xịn một lần đi.",
+       "emoji": "💸"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-phrasal-ideas",
+   "level": "C2",
+   "title": "Phrasal Verbs: Thinking & Information",
+   "titleVi": "Cụm động từ: suy nghĩ & thông tin",
+   "emoji": "🧠",
+   "color": "2B59C3",
+   "lessons": [
+    {
+     "id": "c2-phrasal-ideas-1",
+     "title": "Thinking it through",
+     "titleVi": "Suy nghĩ thấu đáo",
+     "words": [
+      {
+       "id": "think ahead",
+       "en": "think ahead",
+       "ipa": "/θɪŋk əˈhed/",
+       "pos": "phr. v.",
+       "vi": "tính trước, lo xa",
+       "example": "Good chess players always think ahead.",
+       "exampleVi": "Người chơi cờ giỏi luôn tính trước.",
+       "emoji": "♟️"
+      },
+      {
+       "id": "think back",
+       "en": "think back",
+       "ipa": "/θɪŋk ˈbæk/",
+       "pos": "phr. v.",
+       "vi": "hồi tưởng, nhớ lại",
+       "example": "When I think back, I was very lucky.",
+       "exampleVi": "Khi nhớ lại, tôi thấy mình rất may mắn.",
+       "emoji": "📷"
+      },
+      {
+       "id": "look ahead",
+       "en": "look ahead",
+       "ipa": "/lʊk əˈhed/",
+       "pos": "phr. v.",
+       "vi": "hướng tới tương lai",
+       "example": "Forget the past and look ahead.",
+       "exampleVi": "Hãy quên quá khứ và hướng tới tương lai.",
+       "emoji": "🌅"
+      },
+      {
+       "id": "reckon on",
+       "en": "reckon on",
+       "ipa": "/ˈrekən ɑːn/",
+       "pos": "phr. v.",
+       "vi": "tính là sẽ, trông mong",
+       "example": "You can reckon on at least two hours of traffic.",
+       "exampleVi": "Bạn cứ tính là sẽ kẹt xe ít nhất hai tiếng.",
+       "emoji": "🚗"
+      },
+      {
+       "id": "reckon with",
+       "en": "reckon with",
+       "ipa": "/ˈrekən wɪð/",
+       "pos": "phr. v.",
+       "vi": "phải đối phó với, phải tính đến",
+       "example": "Farmers here have to reckon with floods every year.",
+       "exampleVi": "Nông dân ở đây năm nào cũng phải đối phó với lũ.",
+       "emoji": "🌊"
+      },
+      {
+       "id": "dawn on",
+       "en": "dawn on",
+       "ipa": "/ˈdɔːn ɑːn/",
+       "pos": "phr. v.",
+       "vi": "chợt vỡ lẽ, loé lên trong đầu (ai)",
+       "example": "It began to dawn on me that I was wrong.",
+       "exampleVi": "Tôi bắt đầu vỡ lẽ ra là mình sai.",
+       "emoji": "💡"
+      },
+      {
+       "id": "make of",
+       "en": "make of",
+       "ipa": "/ˈmeɪk əv/",
+       "pos": "phr. v.",
+       "vi": "nghĩ sao về",
+       "example": "What do you make of her new song?",
+       "exampleVi": "Bạn nghĩ sao về bài hát mới của cô ấy?",
+       "emoji": "🎤"
+      },
+      {
+       "id": "drift off",
+       "en": "drift off",
+       "ipa": "/drɪft ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "thiếp đi, ngủ lúc nào không hay",
+       "example": "The rain helped me drift off to sleep.",
+       "exampleVi": "Tiếng mưa giúp tôi thiếp đi.",
+       "emoji": "😴"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-ideas-2",
+     "title": "Explaining and deciding",
+     "titleVi": "Giải thích và quyết định",
+     "words": [
+      {
+       "id": "account for",
+       "en": "account for",
+       "ipa": "/əˈkaʊnt fɔːr/",
+       "pos": "phr. v.",
+       "vi": "giải thích được; chiếm (tỉ lệ)",
+       "example": "How do you account for this mistake?",
+       "exampleVi": "Bạn giải thích lỗi này thế nào?",
+       "emoji": "🧾"
+      },
+      {
+       "id": "attribute to",
+       "en": "attribute to",
+       "ipa": "/əˈtrɪbjuːt tuː/",
+       "pos": "phr. v.",
+       "vi": "cho là do, quy cho",
+       "example": "How much of your success do you attribute to luck?",
+       "exampleVi": "Bạn cho rằng bao nhiêu phần thành công của mình là do may mắn?",
+       "emoji": "🍀"
+      },
+      {
+       "id": "come down to",
+       "en": "come down to",
+       "ipa": "/kʌm ˈdaʊn tuː/",
+       "pos": "phr. v.",
+       "vi": "rốt cuộc là do, chung quy là",
+       "example": "In the end, it will come down to money.",
+       "exampleVi": "Cuối cùng, chung quy vẫn là chuyện tiền.",
+       "emoji": "💰"
+      },
+      {
+       "id": "narrow down",
+       "en": "narrow down",
+       "ipa": "/ˈneroʊ daʊn/",
+       "pos": "phr. v.",
+       "vi": "thu hẹp, rút gọn (lựa chọn)",
+       "example": "We need to narrow down the list to three names.",
+       "exampleVi": "Ta cần rút gọn danh sách còn ba cái tên.",
+       "emoji": "🔍"
+      },
+      {
+       "id": "rule out",
+       "en": "rule out",
+       "ipa": "/ruːl ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "loại trừ (khả năng)",
+       "example": "The police can't rule out murder.",
+       "exampleVi": "Cảnh sát không thể loại trừ khả năng giết người.",
+       "emoji": "🚓"
+      },
+      {
+       "id": "talk through",
+       "en": "talk through",
+       "ipa": "/tɔːk ˈθruː/",
+       "pos": "phr. v.",
+       "vi": "bàn kỹ từng điểm",
+       "example": "Let's talk through the plan again.",
+       "exampleVi": "Ta cùng bàn kỹ lại kế hoạch nào.",
+       "emoji": "💬"
+      },
+      {
+       "id": "run through",
+       "en": "run through",
+       "ipa": "/rʌn ˈθruː/",
+       "pos": "phr. v.",
+       "vi": "lướt nhanh qua; tập lại một lượt",
+       "example": "Let me run through the main points.",
+       "exampleVi": "Để tôi lướt nhanh qua các ý chính.",
+       "emoji": "📑"
+      },
+      {
+       "id": "sketch out",
+       "en": "sketch out",
+       "ipa": "/sketʃ ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "phác thảo, phác ra",
+       "example": "Let's sketch out some ideas on paper.",
+       "exampleVi": "Ta thử phác vài ý ra giấy nhé.",
+       "emoji": "✏️"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-ideas-3",
+     "title": "Finding things out",
+     "titleVi": "Tìm ra, phát hiện",
+     "words": [
+      {
+       "id": "flick through",
+       "en": "flick through",
+       "ipa": "/flɪk ˈθruː/",
+       "pos": "phr. v.",
+       "vi": "lật xem nhanh (sách báo)",
+       "example": "I like to flick through magazines at the hairdresser's.",
+       "exampleVi": "Tôi thích lật xem tạp chí ở tiệm làm tóc.",
+       "emoji": "💇"
+      },
+      {
+       "id": "look over",
+       "en": "look over",
+       "ipa": "/lʊk ˈoʊvɚ/",
+       "pos": "phr. v.",
+       "vi": "xem xét qua, ngó qua",
+       "example": "Could you look over my letter before I send it?",
+       "exampleVi": "Bạn xem qua thư giúp tôi trước khi gửi nhé?",
+       "emoji": "📄"
+      },
+      {
+       "id": "stumble across",
+       "en": "stumble across",
+       "ipa": "/ˈstʌmbəl əˌkrɔːs/",
+       "pos": "phr. v.",
+       "vi": "vô tình phát hiện",
+       "example": "You can stumble across treasures in old bookshops.",
+       "exampleVi": "Bạn có thể vô tình phát hiện báu vật ở hiệu sách cũ.",
+       "emoji": "💎"
+      },
+      {
+       "id": "track down",
+       "en": "track down",
+       "ipa": "/træk ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "lần ra, truy tìm được",
+       "example": "The police are trying to track down the thief.",
+       "exampleVi": "Cảnh sát đang cố lần ra tên trộm.",
+       "emoji": "🐾"
+      },
+      {
+       "id": "come by",
+       "en": "come by",
+       "ipa": "/kʌm ˈbaɪ/",
+       "pos": "phr. v.",
+       "vi": "kiếm được, có được (thứ khó tìm)",
+       "example": "Good jobs are hard to come by these days.",
+       "exampleVi": "Dạo này việc tốt khó kiếm lắm.",
+       "emoji": "🎣"
+      },
+      {
+       "id": "listen in",
+       "en": "listen in",
+       "ipa": "/ˈlɪsən ɪn/",
+       "pos": "phr. v.",
+       "vi": "nghe lén",
+       "example": "Speak quietly; someone may listen in.",
+       "exampleVi": "Nói nhỏ thôi, có thể ai đó nghe lén.",
+       "emoji": "👂"
+      },
+      {
+       "id": "muddle up",
+       "en": "muddle up",
+       "ipa": "/ˈmʌdəl ʌp/",
+       "pos": "phr. v.",
+       "vi": "lẫn lộn; làm xáo trộn",
+       "example": "I always muddle up the twins' names.",
+       "exampleVi": "Tôi luôn lẫn lộn tên hai đứa sinh đôi.",
+       "emoji": "👯"
+      },
+      {
+       "id": "count up",
+       "en": "count up",
+       "ipa": "/kaʊnt ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "đếm hết, cộng lại",
+       "example": "Let's count up the votes.",
+       "exampleVi": "Ta đếm hết số phiếu nào.",
+       "emoji": "🗳️"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-ideas-4",
+     "title": "Secrets and stories",
+     "titleVi": "Bí mật và lời nói",
+     "words": [
+      {
+       "id": "own up",
+       "en": "own up",
+       "ipa": "/oʊn ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "nhận lỗi, thú nhận",
+       "example": "Nobody would own up to breaking the window.",
+       "exampleVi": "Không ai chịu nhận lỗi làm vỡ cửa sổ.",
+       "emoji": "🪟"
+      },
+      {
+       "id": "slip out",
+       "en": "slip out",
+       "ipa": "/slɪp ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "lỡ miệng, buột ra",
+       "example": "A secret can slip out when you're tired.",
+       "exampleVi": "Khi mệt, ta có thể lỡ miệng nói ra bí mật.",
+       "emoji": "🙊"
+      },
+      {
+       "id": "slip up",
+       "en": "slip up",
+       "ipa": "/slɪp ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "sơ suất, phạm lỗi nhỏ",
+       "example": "Check everything twice so you don't slip up.",
+       "exampleVi": "Kiểm tra hai lần để khỏi sơ suất.",
+       "emoji": "🍌"
+      },
+      {
+       "id": "tip off",
+       "en": "tip off",
+       "ipa": "/tɪp ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "mật báo",
+       "example": "A neighbour called to tip off the police.",
+       "exampleVi": "Một người hàng xóm gọi điện mật báo cho cảnh sát.",
+       "emoji": "📞"
+      },
+      {
+       "id": "keep to yourself",
+       "en": "keep to yourself",
+       "ipa": "/ˈkiːp tə jɚˌself/",
+       "pos": "phr. v.",
+       "vi": "giữ kín trong lòng, không kể ai",
+       "example": "This is a secret you must keep to yourself.",
+       "exampleVi": "Đây là bí mật bạn phải giữ kín.",
+       "emoji": "🤐"
+      },
+      {
+       "id": "talk out of",
+       "en": "talk out of",
+       "ipa": "/tɔːk ˈaʊt əv/",
+       "pos": "phr. v.",
+       "vi": "thuyết phục (ai) thôi, can ngăn",
+       "example": "We tried to talk him out of quitting school.",
+       "exampleVi": "Chúng tôi cố can anh ấy đừng bỏ học.",
+       "emoji": "🙏"
+      },
+      {
+       "id": "hail as",
+       "en": "hail as",
+       "ipa": "/ˈheɪl æz/",
+       "pos": "phr. v.",
+       "vi": "ca ngợi là, tôn vinh là",
+       "example": "This is the film that critics hail as a masterpiece.",
+       "exampleVi": "Đây là bộ phim được giới phê bình ca ngợi là kiệt tác.",
+       "emoji": "🏆"
+      },
+      {
+       "id": "pose as",
+       "en": "pose as",
+       "ipa": "/ˈpoʊz æz/",
+       "pos": "phr. v.",
+       "vi": "giả danh, đóng giả",
+       "example": "Thieves sometimes pose as police officers.",
+       "exampleVi": "Kẻ trộm đôi khi giả danh cảnh sát.",
+       "emoji": "🎭"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2-phrasal-world",
+   "level": "C2",
+   "title": "Phrasal Verbs: Money, Change & Action",
+   "titleVi": "Cụm động từ: tiền bạc, thay đổi & hành động",
+   "emoji": "🌍",
+   "color": "1C8C6E",
+   "lessons": [
+    {
+     "id": "c2-phrasal-world-1",
+     "title": "Money matters",
+     "titleVi": "Chuyện tiền nong",
+     "words": [
+      {
+       "id": "rip off",
+       "en": "rip off",
+       "ipa": "/rɪp ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "chặt chém, lừa lấy tiền",
+       "example": "Some taxi drivers rip off tourists.",
+       "exampleVi": "Một số tài xế taxi chặt chém khách du lịch.",
+       "emoji": "🚕"
+      },
+      {
+       "id": "write off",
+       "en": "write off",
+       "ipa": "/raɪt ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "xoá (nợ); coi là thất bại, bỏ đi",
+       "example": "The bank agreed to write off the debt.",
+       "exampleVi": "Ngân hàng đồng ý xoá khoản nợ.",
+       "emoji": "🏦"
+      },
+      {
+       "id": "be saddled with",
+       "en": "be saddled with",
+       "ipa": "/bi ˈsædəld wɪð/",
+       "pos": "phr. v.",
+       "vi": "phải gánh (nợ, việc khó)",
+       "example": "I don't want to be saddled with debt.",
+       "exampleVi": "Tôi không muốn phải gánh nợ.",
+       "emoji": "🐴"
+      },
+      {
+       "id": "cut back",
+       "en": "cut back",
+       "ipa": "/kʌt ˈbæk/",
+       "pos": "phr. v.",
+       "vi": "cắt giảm (chi tiêu)",
+       "example": "We need to cut back on eating out.",
+       "exampleVi": "Ta cần cắt giảm việc ăn ngoài.",
+       "emoji": "✂️"
+      },
+      {
+       "id": "mount up",
+       "en": "mount up",
+       "ipa": "/maʊnt ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "chồng chất, tăng dần lên",
+       "example": "Small costs soon mount up.",
+       "exampleVi": "Những khoản nhỏ chẳng mấy chốc mà chồng chất.",
+       "emoji": "📈"
+      },
+      {
+       "id": "come into",
+       "en": "come into",
+       "ipa": "/kʌm ˈɪntuː/",
+       "pos": "phr. v.",
+       "vi": "được thừa hưởng (tiền, tài sản)",
+       "example": "He will come into some money when he turns 21.",
+       "exampleVi": "Anh ấy sẽ được thừa hưởng một khoản tiền khi tròn 21 tuổi.",
+       "emoji": "💰"
+      },
+      {
+       "id": "provide for",
+       "en": "provide for",
+       "ipa": "/prəˈvaɪd fɔːr/",
+       "pos": "phr. v.",
+       "vi": "chu cấp, nuôi; lo liệu trước cho",
+       "example": "They work hard to provide for their children.",
+       "exampleVi": "Họ làm việc vất vả để nuôi con.",
+       "emoji": "👨‍👩‍👧"
+      },
+      {
+       "id": "dole out",
+       "en": "dole out",
+       "ipa": "/doʊl ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "phát, chia từng phần (tiền, đồ ăn)",
+       "example": "Volunteers dole out hot soup every evening.",
+       "exampleVi": "Tối nào tình nguyện viên cũng phát súp nóng.",
+       "emoji": "🍲"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-world-2",
+     "title": "How things begin",
+     "titleVi": "Mọi chuyện bắt đầu thế nào",
+     "words": [
+      {
+       "id": "come about",
+       "en": "come about",
+       "ipa": "/kʌm əˈbaʊt/",
+       "pos": "phr. v.",
+       "vi": "xảy ra (như thế nào)",
+       "example": "How did this situation come about?",
+       "exampleVi": "Tình huống này xảy ra như thế nào?",
+       "emoji": "❓"
+      },
+      {
+       "id": "spring from",
+       "en": "spring from",
+       "ipa": "/ˈsprɪŋ frʌm/",
+       "pos": "phr. v.",
+       "vi": "nảy sinh từ, do (nguyên nhân)",
+       "example": "Many fears spring from bad experiences.",
+       "exampleVi": "Nhiều nỗi sợ nảy sinh từ trải nghiệm xấu.",
+       "emoji": "🕷️"
+      },
+      {
+       "id": "spring up",
+       "en": "spring up",
+       "ipa": "/sprɪŋ ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "mọc lên nhanh chóng",
+       "example": "New cafés spring up here every month.",
+       "exampleVi": "Tháng nào ở đây cũng mọc lên quán cà phê mới.",
+       "emoji": "🍄"
+      },
+      {
+       "id": "lead up to",
+       "en": "lead up to",
+       "ipa": "/liːd ˈʌp tuː/",
+       "pos": "phr. v.",
+       "vi": "dẫn tới, diễn ra ngay trước",
+       "example": "The weeks that lead up to Christmas are always busy.",
+       "exampleVi": "Những tuần ngay trước Giáng sinh lúc nào cũng bận rộn.",
+       "emoji": "🎄"
+      },
+      {
+       "id": "stir up",
+       "en": "stir up",
+       "ipa": "/stɝː ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "khuấy động, gây (rắc rối)",
+       "example": "He always tries to stir up trouble.",
+       "exampleVi": "Anh ta lúc nào cũng tìm cách gây rắc rối.",
+       "emoji": "🥄"
+      },
+      {
+       "id": "descend from",
+       "en": "descend from",
+       "ipa": "/dɪˈsend frʌm/",
+       "pos": "phr. v.",
+       "vi": "là con cháu, hậu duệ của",
+       "example": "Many families here descend from fishermen.",
+       "exampleVi": "Nhiều gia đình ở đây là con cháu dân chài.",
+       "emoji": "🌳"
+      },
+      {
+       "id": "hand down",
+       "en": "hand down",
+       "ipa": "/hænd ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "truyền lại (cho đời sau)",
+       "example": "Families hand down these recipes for generations.",
+       "exampleVi": "Các gia đình truyền lại công thức này qua nhiều thế hệ.",
+       "emoji": "👵"
+      },
+      {
+       "id": "catch up with",
+       "en": "catch up with",
+       "ipa": "/kætʃ ˈʌp wɪð/",
+       "pos": "phr. v.",
+       "vi": "(hậu quả) ập tới, bắt (ai) phải trả giá",
+       "example": "All those late nights will catch up with you.",
+       "exampleVi": "Những đêm thức khuya rồi sẽ bắt bạn phải trả giá.",
+       "emoji": "⏰"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-world-3",
+     "title": "How things end",
+     "titleVi": "Mọi chuyện kết thúc thế nào",
+     "words": [
+      {
+       "id": "die down",
+       "en": "die down",
+       "ipa": "/daɪ ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "lắng xuống, dịu đi",
+       "example": "Wait for the wind to die down.",
+       "exampleVi": "Hãy đợi gió dịu đi.",
+       "emoji": "🍃"
+      },
+      {
+       "id": "dry up",
+       "en": "dry up",
+       "ipa": "/draɪ ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "khô cạn; cạn kiệt",
+       "example": "In summer the river can dry up completely.",
+       "exampleVi": "Mùa hè con sông có thể khô cạn hoàn toàn.",
+       "emoji": "🏜️"
+      },
+      {
+       "id": "wipe out",
+       "en": "wipe out",
+       "ipa": "/waɪp ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "xoá sổ, tiêu diệt sạch",
+       "example": "The disease could wipe out the whole herd.",
+       "exampleVi": "Căn bệnh có thể xoá sổ cả đàn.",
+       "emoji": "🦠"
+      },
+      {
+       "id": "tear apart",
+       "en": "tear apart",
+       "ipa": "/ter əˈpɑːrt/",
+       "pos": "phr. v.",
+       "vi": "xé toạc, tàn phá; chỉ trích thậm tệ",
+       "example": "A civil war can tear apart a country.",
+       "exampleVi": "Nội chiến có thể tàn phá cả một đất nước.",
+       "emoji": "💥"
+      },
+      {
+       "id": "tear down",
+       "en": "tear down",
+       "ipa": "/ter ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "dỡ bỏ, đập đi (toà nhà)",
+       "example": "They plan to tear down the old cinema.",
+       "exampleVi": "Họ định đập bỏ rạp chiếu phim cũ.",
+       "emoji": "🏗️"
+      },
+      {
+       "id": "chop down",
+       "en": "chop down",
+       "ipa": "/tʃɑːp ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "đốn, chặt (cây)",
+       "example": "Please don't chop down that tree.",
+       "exampleVi": "Xin đừng đốn cái cây đó.",
+       "emoji": "🪓"
+      },
+      {
+       "id": "crack down",
+       "en": "crack down",
+       "ipa": "/kræk ˈdaʊn/",
+       "pos": "phr. v.",
+       "vi": "trấn áp, mạnh tay xử lý",
+       "example": "The city will crack down on illegal parking.",
+       "exampleVi": "Thành phố sẽ mạnh tay xử lý đỗ xe trái phép.",
+       "emoji": "🚨"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-world-4",
+     "title": "Taking action",
+     "titleVi": "Bắt tay hành động",
+     "words": [
+      {
+       "id": "engage in",
+       "en": "engage in",
+       "ipa": "/ɪnˈɡeɪdʒ ɪn/",
+       "pos": "phr. v.",
+       "vi": "tham gia vào (hoạt động)",
+       "example": "Students can engage in many sports here.",
+       "exampleVi": "Học sinh có thể tham gia nhiều môn thể thao ở đây.",
+       "emoji": "🏐"
+      },
+      {
+       "id": "plunge into",
+       "en": "plunge into",
+       "ipa": "/ˈplʌndʒ ˌɪntuː/",
+       "pos": "phr. v.",
+       "vi": "lao đầu vào; rơi vào (cảnh tệ)",
+       "example": "Don't plunge into marriage too quickly.",
+       "exampleVi": "Đừng lao đầu vào hôn nhân quá vội.",
+       "emoji": "🌊"
+      },
+      {
+       "id": "seal off",
+       "en": "seal off",
+       "ipa": "/siːl ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "phong toả",
+       "example": "Soldiers were sent to seal off the area.",
+       "exampleVi": "Binh lính được cử đến phong toả khu vực.",
+       "emoji": "🚧"
+      },
+      {
+       "id": "hold off",
+       "en": "hold off",
+       "ipa": "/hoʊld ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "hoãn lại, chưa làm vội",
+       "example": "Let's hold off until we know more.",
+       "exampleVi": "Hãy hoãn lại tới khi ta biết rõ hơn.",
+       "emoji": "⏸️"
+      },
+      {
+       "id": "run up against",
+       "en": "run up against",
+       "ipa": "/rʌn ˈʌp əˌɡenst/",
+       "pos": "phr. v.",
+       "vi": "gặp phải (trở ngại)",
+       "example": "You may run up against strong opposition.",
+       "exampleVi": "Bạn có thể gặp phải sự phản đối mạnh.",
+       "emoji": "🧱"
+      },
+      {
+       "id": "come in for",
+       "en": "come in for",
+       "ipa": "/kʌm ˈɪn fɔːr/",
+       "pos": "phr. v.",
+       "vi": "hứng chịu (chỉ trích); nhận (lời khen)",
+       "example": "The new law is sure to come in for criticism.",
+       "exampleVi": "Luật mới chắc chắn sẽ hứng chỉ trích.",
+       "emoji": "📰"
+      },
+      {
+       "id": "send out",
+       "en": "send out",
+       "ipa": "/send ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "gửi đi hàng loạt; phát ra (tín hiệu)",
+       "example": "We need to send out the invitations this week.",
+       "exampleVi": "Tuần này ta cần gửi thiệp mời đi.",
+       "emoji": "✉️"
+      }
+     ]
+    },
+    {
+     "id": "c2-phrasal-world-5",
+     "title": "More and more",
+     "titleVi": "Nhiều thêm nữa",
+     "words": [
+      {
+       "id": "cry out for",
+       "en": "cry out for",
+       "ipa": "/kraɪ ˈaʊt fɔːr/",
+       "pos": "phr. v.",
+       "vi": "rất cần, đang thiếu",
+       "example": "These old walls cry out for a coat of paint.",
+       "exampleVi": "Những bức tường cũ này rất cần một lớp sơn.",
+       "emoji": "🎨"
+      },
+      {
+       "id": "be flooded with",
+       "en": "be flooded with",
+       "ipa": "/bi ˈflʌdɪd wɪð/",
+       "pos": "phr. v.",
+       "vi": "tràn ngập, nhận tới tấp",
+       "example": "Our office will be flooded with calls tomorrow.",
+       "exampleVi": "Ngày mai văn phòng sẽ nhận điện thoại tới tấp.",
+       "emoji": "☎️"
+      },
+      {
+       "id": "call up",
+       "en": "call up",
+       "ipa": "/kɔːl ˈʌp/",
+       "pos": "phr. v.",
+       "vi": "gọi nhập ngũ; mở ra xem (trên máy tính)",
+       "example": "The army may call up young men again.",
+       "exampleVi": "Quân đội có thể lại gọi thanh niên nhập ngũ.",
+       "emoji": "🪖"
+      },
+      {
+       "id": "clean out",
+       "en": "clean out",
+       "ipa": "/kliːn ˈaʊt/",
+       "pos": "phr. v.",
+       "vi": "dọn sạch bên trong",
+       "example": "It's time to clean out the fridge.",
+       "exampleVi": "Đến lúc dọn sạch tủ lạnh rồi.",
+       "emoji": "🧊"
+      },
+      {
+       "id": "count towards",
+       "en": "count towards",
+       "ipa": "/ˈkaʊnt təˌwɔːrdz/",
+       "pos": "phr. v.",
+       "vi": "được tính vào (điểm, kết quả)",
+       "example": "These tests count towards your final grade.",
+       "exampleVi": "Các bài kiểm tra này được tính vào điểm cuối kỳ.",
+       "emoji": "💯"
+      },
+      {
+       "id": "take in",
+       "en": "take in",
+       "ipa": "/teɪk ˈɪn/",
+       "pos": "phr. v.",
+       "vi": "tiếp thu, hiểu hết",
+       "example": "There was too much information to take in.",
+       "exampleVi": "Có quá nhiều thông tin để tiếp thu.",
+       "emoji": "🧽"
+      },
+      {
+       "id": "top off",
+       "en": "top off",
+       "ipa": "/tɑːp ˈɔːf/",
+       "pos": "phr. v.",
+       "vi": "kết lại trọn vẹn",
+       "example": "Let's top off the evening with a walk by the sea.",
+       "exampleVi": "Ta kết lại buổi tối bằng một cuộc dạo biển nhé.",
+       "emoji": "🌙"
       }
      ]
     }

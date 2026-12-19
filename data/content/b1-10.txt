@@ -9,8 +9,8 @@
 check in | /tʃek ˈɪn/ | phr. v. | làm thủ tục nhận phòng; làm thủ tục bay | We need to check in two hours before the flight. | Chúng ta cần làm thủ tục trước giờ bay hai tiếng. | 🛄
 check out | /tʃek ˈaʊt/ | phr. v. | trả phòng (khách sạn); tìm hiểu, xem thử | Guests must check out before noon. | Khách phải trả phòng trước buổi trưa. | 🏨
 book in | /bʊk ˈɪn/ | phr. v. | đăng ký nhận phòng; đặt phòng cho (ai) | You can book in at the hotel from two o'clock. | Bạn có thể đăng ký nhận phòng ở khách sạn từ hai giờ. | 🛎️
-set off | /set ˈɔːf/ | phr. v. | khởi hành, lên đường | We set off early to miss the traffic. | Chúng tôi lên đường sớm để tránh kẹt xe. | 🚗
-set out | /set ˈaʊt/ | phr. v. | bắt đầu chuyến đi, lên đường; trình bày (ý kiến) | They set out on a long journey to the north. | Họ bắt đầu một chuyến đi dài lên phía bắc. | 🧭
+set off | /set ˈɔːf/ | phr. v. | khởi hành, lên đường; làm (chuông) kêu, kích nổ | We set off early to miss the traffic. | Chúng tôi lên đường sớm để tránh kẹt xe. | 🚗
+set out | /set ˈaʊt/ | phr. v. | bắt đầu chuyến đi, lên đường; trình bày (ý kiến); đặt mục tiêu | They set out on a long journey to the north. | Họ bắt đầu một chuyến đi dài lên phía bắc. | 🧭
 go away | /ɡoʊ əˈweɪ/ | phr. v. | rời đi; đi nghỉ xa nhà | We usually go away for a week in July. | Chúng tôi thường đi nghỉ xa một tuần vào tháng Bảy. | 🏖️
 go back | /ɡoʊ ˈbæk/ | phr. v. | quay lại (nơi cũ) | I'd love to go back to Hoi An one day. | Tôi rất muốn một ngày nào đó quay lại Hội An. | ↩️
 show around | /ʃoʊ əˈraʊnd/ | phr. v. | dẫn (ai) đi tham quan | Let me show you around the school. | Để tôi dẫn bạn đi tham quan trường. | 🗺️
@@ -68,7 +68,7 @@ split up | /splɪt ˈʌp/ | phr. v. | chia tay, tan rã | The band decided to sp
 catch up | /kætʃ ˈʌp/ | phr. v. | gặp nhau hỏi thăm, trò chuyện; đuổi kịp | Let's meet for coffee and catch up. | Mình gặp nhau uống cà phê và trò chuyện đi. | ☕
 hang out | /hæŋ ˈaʊt/ | phr. v. | đi chơi, dành thời gian (với bạn bè) | I like to hang out with my friends at the weekend. | Tôi thích đi chơi với bạn bè vào cuối tuần. | 🧑‍🤝‍🧑
 hang around | /hæŋ əˈraʊnd/ | phr. v. | la cà, quanh quẩn | Teenagers often hang around the shopping centre. | Thanh thiếu niên hay la cà ở trung tâm mua sắm. | 🏬
-call for | /ˈkɔːl fɔːr/ | phr. v. | đến đón (ai) | I'll call for you at seven o'clock. | Bảy giờ tôi sẽ đến đón bạn. | 🔔
+call for | /ˈkɔːl fɔːr/ | phr. v. | đến đón (ai); kêu gọi, đòi hỏi | I'll call for you at seven o'clock. | Bảy giờ tôi sẽ đến đón bạn. | 🔔
 show up | /ʃoʊ ˈʌp/ | phr. v. | đến, xuất hiện | We waited an hour, but he didn't show up. | Chúng tôi đợi một tiếng mà anh ấy không đến. | 🙋
 @lesson Feelings and opinions | Cảm xúc và ý kiến
 believe in | /bɪˈliːv ɪn/ | phr. v. | tin vào, tin là có; cho là đúng | Do you believe in ghosts? | Bạn có tin là có ma không? | 👻
@@ -101,11 +101,11 @@ shut down | /ʃʌt ˈdaʊn/ | phr. v. | đóng cửa hẳn; tắt máy | They pl
 end up | /end ˈʌp/ | phr. v. | cuối cùng thì, rốt cuộc | If you don't study, you will end up failing. | Nếu không học, rốt cuộc bạn sẽ trượt. | 🔚
 @lesson Keeping going | Tiếp tục
 carry on | /ˈkæri ɑːn/ | phr. v. | tiếp tục | Sorry, please carry on with your story. | Xin lỗi, bạn cứ kể tiếp đi. | ▶️
-go on | /ɡoʊ ˈɑːn/ | phr. v. | tiếp tục; xảy ra, diễn ra | We can't go on like this. | Chúng ta không thể tiếp tục thế này. | 🔄
+go on | /ɡoʊ ˈɑːn/ | phr. v. | tiếp tục; xảy ra, diễn ra; nói dai | We can't go on like this. | Chúng ta không thể tiếp tục thế này. | 🔄
 keep on | /kiːp ˈɑːn/ | phr. v. | cứ tiếp tục (làm gì) | Keep on trying and you will succeed. | Cứ tiếp tục cố gắng rồi bạn sẽ thành công. | 🏃
 keep up | /kiːp ˈʌp/ | phr. v. | duy trì, giữ vững; theo kịp | Keep up the good work! | Cứ giữ vững phong độ tốt như vậy nhé! | 👍
 hurry up | /ˈhɝːi ʌp/ | phr. v. | nhanh lên | Hurry up or we'll miss the bus! | Nhanh lên không là lỡ xe buýt đấy! | 💨
-work out | /wɝːk ˈaʊt/ | phr. v. | tập thể dục, tập gym; tính ra, tìm ra; diễn ra tốt đẹp | I work out at the gym twice a week. | Tôi tập gym hai lần một tuần. | 🏋️
+work out | /wɝːk ˈaʊt/ | phr. v. | tập thể dục, tập gym; tính ra, tìm ra; diễn ra tốt đẹp; hiểu ra | I work out at the gym twice a week. | Tôi tập gym hai lần một tuần. | 🏋️
 hold up | /hoʊld ˈʌp/ | phr. v. | làm chậm trễ | Heavy snow can hold up the trains. | Tuyết dày có thể làm tàu bị chậm trễ. | 🚧
 keep off | /kiːp ˈɔːf/ | phr. v. | tránh xa, không giẫm lên | Please keep off the grass. | Vui lòng không giẫm lên cỏ. | 🌿
 @lesson Study and work | Học tập và công việc
@@ -118,9 +118,9 @@ turn into | /ˈtɝːn ˌɪntuː/ | phr. v. | biến thành, trở thành | The r
 put up | /pʊt ˈʌp/ | phr. v. | dựng lên, treo lên; tăng (giá); cho (ai) ngủ nhờ; xây | Help me put up this picture. | Giúp tôi treo bức tranh này lên. | 🖼️
 put down | /pʊt ˈdaʊn/ | phr. v. | đặt xuống; ghi (tên) vào; chê bai (ai) | Put down your pens, please. | Vui lòng đặt bút xuống. | ⬇️
 @lesson Up, down and out | Lên, xuống và tắt
-go up | /ɡoʊ ˈʌp/ | phr. v. | tăng lên | Food prices go up every year. | Giá thực phẩm tăng mỗi năm. | 📈
-go down | /ɡoʊ ˈdaʊn/ | phr. v. | giảm xuống; (mặt trời) lặn | We watched the sun go down over the sea. | Chúng tôi ngắm mặt trời lặn trên biển. | 🌇
-come out | /kʌm ˈaʊt/ | phr. v. | ra mắt, phát hành; (mặt trời) ló ra; (sự thật) lộ ra | When does her new book come out? | Khi nào cuốn sách mới của cô ấy ra mắt? | 🌤️
+go up | /ɡoʊ ˈʌp/ | phr. v. | tăng lên; nổ tung, bốc cháy | Food prices go up every year. | Giá thực phẩm tăng mỗi năm. | 📈
+go down | /ɡoʊ ˈdaʊn/ | phr. v. | giảm xuống; (mặt trời) lặn; được đón nhận (tốt, không tốt) | We watched the sun go down over the sea. | Chúng tôi ngắm mặt trời lặn trên biển. | 🌇
+come out | /kʌm ˈaʊt/ | phr. v. | ra mắt, phát hành; (mặt trời) ló ra; (sự thật) lộ ra; (vết bẩn) sạch đi; (lời nói) thốt ra | When does her new book come out? | Khi nào cuốn sách mới của cô ấy ra mắt? | 🌤️
 go off | /ɡoʊ ˈɔːf/ | phr. v. | bỏ đi; (đèn, máy) ngừng chạy; (chuông) kêu; (đồ ăn) ôi thiu; hết thích; phát nổ | The lights go off at midnight. | Đèn tắt lúc nửa đêm. | 🌑
 put out | /pʊt ˈaʊt/ | phr. v. | dập tắt (lửa, thuốc lá) | It took hours to put out the fire. | Mất hàng giờ mới dập tắt được đám cháy. | 🧯
 blow out | /bloʊ ˈaʊt/ | phr. v. | thổi tắt | Make a wish and blow out the candles. | Hãy ước đi rồi thổi nến. | 🎂
