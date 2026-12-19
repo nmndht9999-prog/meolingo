@@ -340,7 +340,7 @@ LESSONS = [
              "I hope not."),
            C("These shoes are too small. Do you have bigger ___?", "Đôi này chật quá. Bạn có đôi to hơn không?",
              ["ones", "one", "them", "it"], "ones", "Thay cho danh từ số nhiều: ones."),
-           C("Would you like to join us? – I'd love ___.", "Bạn có muốn đi cùng không? – Rất muốn.", ["to", "it", "so", "that"], "to",
+           C("Would you like to join us? – I'd love ___.", "Bạn có muốn đi cùng không? – Rất muốn.", ["to", "it", "so", "join"], "to",
              "Lược bỏ động từ nhưng giữ to."),
            F("I can't speak French, but my brother ___.", "can", "Tôi không nói được tiếng Pháp nhưng anh tôi thì được.", ["can"],
              "Lược bỏ sau trợ động từ."),

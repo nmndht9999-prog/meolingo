@@ -190,7 +190,7 @@ LESSONS = [
              "Strange", "Tính từ + as + S + may + V."),
            C("___ as I admire her, I don't trust her.", "Dù rất ngưỡng mộ cô ấy, tôi không tin cô ấy.", ["Much", "Many", "Very", "Even"],
              "Much", "Much as + S + V."),
-           C("Try as she ___, she couldn't lift the box.", "Cố mấy cô ấy cũng không nhấc nổi cái hộp.", ["might", "did", "can", "could have"],
+           C("Try as she ___, she couldn't lift the box.", "Cố mấy cô ấy cũng không nhấc nổi cái hộp.", ["might", "does", "can", "could have"],
              "might", "Try as + S + might."),
            C("Tired as he ___, he finished the race.", "Dù mệt, anh ấy vẫn về đích.", ["was", "is being", "had", "did"], "was",
              "Tính từ + as + S + be."),

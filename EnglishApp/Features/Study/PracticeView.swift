@@ -48,6 +48,49 @@ struct QuestionPrompt: View {
     }
 }
 
+/// The question and its options. After a wrong answer they scroll, to leave room for the explanation.
+struct QuizBoard: View {
+    let question: QuizQuestion
+    @Binding var picked: String?
+    let checked: Bool
+
+    var body: some View {
+        if checked && picked != question.answer {
+            ScrollView {
+                VStack(spacing: 18) {
+                    QuestionPrompt(question: question)
+                    options
+                }
+                .padding(.bottom, 10)
+            }
+        } else {
+            QuestionPrompt(question: question)
+            Spacer(minLength: 0)
+            options
+            Spacer(minLength: 0)
+        }
+    }
+
+    private var options: some View {
+        LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
+            ForEach(question.options, id: \.self) { option in
+                OptionButton(text: option, state: state(of: option), fontSize: question.kind == .meaning ? 17 : 20,
+                             isAnswer: option == question.answer) {
+                    if !checked { picked = option }
+                }
+            }
+        }
+        .padding(.horizontal, 20)
+    }
+
+    private func state(of option: String) -> OptionState {
+        if !checked { return option == picked ? .selected : .normal }
+        if option == question.answer { return .correct }
+        if option == picked { return .wrong }
+        return .dimmed
+    }
+}
+
 struct PracticeView: View {
     @EnvironmentObject var store: AppStore
     @Environment(\.dismiss) private var dismiss
@@ -106,20 +149,11 @@ struct PracticeView: View {
                 .font(.app(12.5, weight: .heavy))
                 .tracking(1)
                 .foregroundColor(Theme.orange700)
-            QuestionPrompt(question: q)
-            Spacer(minLength: 0)
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
-                ForEach(q.options, id: \.self) { option in
-                    OptionButton(text: option, state: state(of: option, in: q), fontSize: q.kind == .meaning ? 17 : 20, isAnswer: option == q.answer) {
-                        if !checked { picked = option }
-                    }
-                }
-            }
-            .padding(.horizontal, 20)
-            Spacer(minLength: 0)
+            QuizBoard(question: q, picked: $picked, checked: checked)
             if checked {
                 FeedbackPanel(correct: picked == q.answer,
-                              detail: picked == q.answer ? "\(q.word.en) = \(q.word.vi)" : "Đáp án: \(q.answer)",
+                              detail: "\(q.word.en) = \(q.word.vi)",
+                              notes: q.notes(picked: picked),
                               onNext: next)
             } else {
                 Button("Kiểm tra") { check(q) }
@@ -131,13 +165,6 @@ struct PracticeView: View {
         }
         .onAppear { if q.kind == .listen { store.speak(q.word.en) } }
         .id(q.id)
-    }
-
-    private func state(of option: String, in q: QuizQuestion) -> OptionState {
-        if !checked { return option == picked ? .selected : .normal }
-        if option == q.answer { return .correct }
-        if option == picked { return .wrong }
-        return .dimmed
     }
 
     private func build() {

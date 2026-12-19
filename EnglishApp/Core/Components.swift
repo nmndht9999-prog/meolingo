@@ -181,7 +181,10 @@ struct OptionButton: View {
 struct FeedbackPanel: View {
     let correct: Bool
     var detail: String = ""
+    /// Explanation of a wrong answer, shown instead of `detail`.
+    var notes: [FeedbackNote] = []
     let onNext: () -> Void
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -191,7 +194,14 @@ struct FeedbackPanel: View {
             }
             .font(.app(21, weight: .heavy))
             .foregroundColor(correct ? Theme.green700 : Theme.red500)
-            if !detail.isEmpty {
+            if !notes.isEmpty {
+                if typeSize > .xLarge {
+                    // Large text: the notes scroll, so the button stays on screen.
+                    ScrollView { noteList }.frame(maxHeight: 300)
+                } else {
+                    noteList
+                }
+            } else if !detail.isEmpty {
                 Text(detail)
                     .font(.app(15, weight: .semibold))
                     .foregroundColor(Theme.ink)
@@ -204,6 +214,12 @@ struct FeedbackPanel: View {
         .padding(.bottom, 10)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background((correct ? Theme.green50 : Theme.red50).ignoresSafeArea(edges: .bottom))
+    }
+
+    private var noteList: some View {
+        VStack(spacing: 8) {
+            ForEach(notes) { FeedbackNoteCard(note: $0) }
+        }
     }
 }
 
@@ -333,21 +349,27 @@ struct MistakeCard: View {
             Text("\(mistake.sourceTitle) · \(mistake.question)")
                 .font(.app(12, weight: .semibold))
                 .foregroundColor(Theme.muted)
-            if !mistake.prompt.isEmpty {
-                Text(mistake.prompt)
-                    .font(.app(16, weight: .heavy))
-                    .foregroundColor(Theme.ink)
-                    .fixedSize(horizontal: false, vertical: true)
+            HStack(alignment: .top, spacing: 8) {
+                if !mistake.prompt.isEmpty {
+                    Text(mistake.prompt)
+                        .font(.app(16, weight: .heavy))
+                        .foregroundColor(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+                if let spoken = mistake.spokenText {
+                    SpeakButton(text: spoken, size: 32)
+                }
             }
             HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text("Bạn trả lời:").foregroundColor(Theme.muted)
+                Text(mistake.isSpeaking ? "Bạn đạt:" : "Bạn trả lời:").foregroundColor(Theme.muted)
                 Text(mistake.yourAnswer.isEmpty ? "(bỏ trống)" : mistake.yourAnswer)
                     .foregroundColor(Theme.red500)
-                    .strikethrough()
+                    .strikethrough(!mistake.isSpeaking)
             }
             .font(.app(14, weight: .semibold))
             HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text("Đáp án:").foregroundColor(Theme.muted)
+                Text(mistake.isSpeaking ? "Cần đạt:" : "Đáp án:").foregroundColor(Theme.muted)
                 Text(mistake.rightAnswer)
                     .foregroundColor(Theme.green700)
                     .fixedSize(horizontal: false, vertical: true)

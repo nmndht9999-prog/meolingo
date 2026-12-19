@@ -16,6 +16,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "EnglishApp" / "Resources" / "grammar.json"
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import explain_notes  # noqa: E402
 from grammar_lib import BLANK, C, E, F, L, M, O, S  # noqa: E402
 
 A1 = [
@@ -805,8 +806,15 @@ def check():
     return problems
 
 
+def attach_notes():
+    """Why each wrong option of a choice exercise is wrong (data/explain/grammar-*.txt)."""
+    notes, problems = explain_notes.load("grammar-*.txt")
+    choices = [e for l in LESSONS for e in l["exercises"] if e["type"] == "choice"]
+    return problems + explain_notes.attach(notes, [(e["id"], e, e["options"].index(e["answers"][0])) for e in choices])
+
+
 def main():
-    problems = check()
+    problems = check() or attach_notes()
     if problems:
         print("\n".join(problems))
         return 1

@@ -393,7 +393,7 @@ extension UserProgress {
 
 /// One wrong answer: what was asked, what the learner gave and the right answer.
 struct Mistake: Codable, Identifiable, Hashable {
-    enum Source: String, Codable { case practice, dictation, grammar, reading, writing }
+    enum Source: String, Codable { case practice, dictation, grammar, reading, writing, test }
 
     /// "practice-<word id>", "dictation-<word id>" or "grammar-<exercise id>", so one item is kept once.
     let id: String
@@ -416,6 +416,24 @@ struct Mistake: Codable, Identifiable, Hashable {
         case .grammar: return "Ngữ pháp"
         case .reading: return "Đọc hiểu"
         case .writing: return "Viết câu"
+        case .test: return "Kiểm tra"
+        }
+    }
+
+    /// A speaking question of the level test: the answer is a score, not a text.
+    var isSpeaking: Bool { quizKind == "speak" }
+
+    /// The English word or sentence to hear again, if any.
+    var spokenText: String? {
+        switch source {
+        case .reading, .writing: return nil
+        case .grammar, .dictation: return rightAnswer
+        case .practice, .test:
+            switch quizKind {
+            case "meaning", "speak": return prompt
+            case "word", "fill", "listen": return rightAnswer
+            default: return nil
+            }
         }
     }
 }

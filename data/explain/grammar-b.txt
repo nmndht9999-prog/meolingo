@@ -1,0 +1,152 @@
+# Lý do từng đáp án sai của câu trắc nghiệm ngữ pháp B1–B2 (MeoLingo tự soạn).
+# mã bài tập | đáp án sai = lý do | đáp án sai = lý do | đáp án sai = lý do
+
+b1-g01-01 | is studying = is studying không đi với for three hours để nói việc kéo dài từ trước đến giờ. | studies = studies nói thói quen, không nói việc kéo dài đến lúc này. | have been studying = have đi với I, you, we, they. She dùng has.
+b1-g01-02 | has = has đi với he, she, it, không đi với you. | are = Đã có been thì trợ động từ phải là have. | did = did đi với động từ nguyên mẫu, không đi với been living.
+b1-g01-03 | been knowing = know là động từ trạng thái, không dùng dạng tiếp diễn. | knew = Sau have là V3: known, không phải knew. | know = Sau have là V3: known, không phải nguyên mẫu.
+b1-g01-04 | have been drinking = Đã đếm được kết quả (three cups) thì không dùng tiếp diễn. | am drinking = am drinking là đang uống lúc này, không nói số cốc đã uống. | has drunk = has đi với he, she, it, không đi với I.
+
+b1-g02-01 | has left = has left tính đến hiện tại, còn mốc ở đây là lúc got trong quá khứ. | leaves = leaves là hiện tại, còn câu kể chuyện quá khứ. | was leave = was không đi với động từ nguyên mẫu.
+b1-g02-02 | has = has tính đến hiện tại, còn câu này tính đến chuyến đi trong quá khứ. | was = flown ở đây là V3 của thì hoàn thành nên cần had, không phải was. | did = did đi với động từ nguyên mẫu, không đi với flown.
+b1-g02-03 | has eaten = Vế sau là quá khứ (watched) nên không dùng has. | eats = eats là hiện tại, không hợp với watched. | had ate = Sau had là V3: eaten, không phải ate.
+b1-g02-04 | closes = closes là hiện tại, còn arrived là quá khứ. | has closed = has closed tính đến hiện tại, còn mốc ở đây là lúc arrived. | is closing = is closing là hiện tại, còn câu kể chuyện quá khứ.
+
+b1-g03-01 | will have been = Thiếu V-ing, và thì hoàn thành không nói việc đang diễn ra lúc 7 giờ. | am have = am không đi với động từ nguyên mẫu have. | had = had là quá khứ, còn câu nói về tương lai.
+b1-g03-02 | travelled = travelled là quá khứ, còn this time next week là tương lai. | have travelled = have travelled là việc đã xảy ra, không phải tương lai. | were travelling = were travelling là quá khứ tiếp diễn.
+b1-g03-03 | Are = Sau chỗ trống có be using nên cần will, không dùng are … be. | Do = do không đi với be using. | Have = Sau have là V3 (been), không phải be.
+b1-g03-04 | will sleeping = Thiếu be giữa will và V-ing. | sleeping = V-ing đứng một mình không làm động từ chính được. | are sleep = are không đi với động từ nguyên mẫu.
+
+b1-g04-01 | am used to = am used to là “quen với” ở hiện tại và đi với V-ing. | use to = Câu khẳng định phải có -d: used to. | was used to = was used to là “đã quen với” và đi với V-ing.
+b1-g04-02 | drive = to ở đây là giới từ nên theo sau là V-ing. | drove = Sau giới từ to là V-ing, không dùng dạng quá khứ. | be driving = Sau giới từ to chỉ cần V-ing, thừa be.
+b1-g04-03 | used to = did đã mang thì quá khứ nên bỏ -d: use to. | using to = Sau did là nguyên mẫu, không phải V-ing. | uses to = Sau did là nguyên mẫu, không thêm -s.
+b1-g04-04 | with = get used luôn đi với to, không đi với with. | for = get used luôn đi với to, không đi với for. | of = get used luôn đi với to, không đi với of.
+
+b1-g05-01 | have = Vế kia là would learn (loại 2) nên vế if dùng quá khứ đơn. | would have = Không dùng would trong vế if. would chỉ nằm ở vế kết quả. | will have = Không dùng will trong vế if.
+b1-g05-02 | will pass = will đi với loại 1. Vế if là quá khứ đơn (studied) nên dùng would. | passed = Vế kết quả của loại 2 cần would trước động từ. | passes = Vế kết quả của loại 2 là would + V, không dùng hiện tại.
+b1-g05-03 | am = Điều không có thật ở hiện tại nên lùi về were. | be = be phải chia. Trong câu giả định này dùng were. | will be = Không dùng will trong vế if.
+b1-g05-04 | can = Sau wish phải lùi một thì: can → could. | will = Sau wish không dùng will, phải lùi thì. | would can = Không dùng hai động từ khuyết thiếu cạnh nhau.
+
+b1-g06-01 | built = Cây cầu không tự xây. Câu bị động cần was trước built. | is built = in 1995 là quá khứ nên dùng was, không dùng is. | has built = has built là chủ động, và mốc 1995 không đi với hiện tại hoàn thành.
+b1-g06-02 | speaks = Tiếng Anh không tự nói. Cần bị động. | is speaking = is speaking vẫn là chủ động, tiếng Anh không tự nói. | spoke = spoke là chủ động và là quá khứ.
+b1-g06-03 | has stolen = Chiếc xe bị lấy trộm, không phải đi lấy trộm. Thiếu been. | is stealing = is stealing là chủ động: chiếc xe đang đi ăn trộm. | stole = stole là chủ động: chiếc xe đã ăn trộm.
+b1-g06-04 | hand in = Bài tập không tự nộp. Cần bị động be + V3. | handed in = Thiếu be giữa must và V3. | being handed in = Sau must là nguyên mẫu be, không phải being.
+
+b1-g07-01 | said = say không đi thẳng với người: phải nói said to me. | asked = ask dùng để hỏi, không đi với that để thuật lại câu kể. | spoke = speak không đi với người + that.
+b1-g07-02 | is = said ở quá khứ nên am phải lùi thành was. | has been = am lùi một thì thành was, không thành has been. | be = be phải chia theo chủ ngữ và thì.
+b1-g07-03 | did live = Câu hỏi tường thuật trở lại trật tự câu kể, không cần did. | do I live = Câu hỏi tường thuật không đảo ngữ và phải lùi thì. | did I live = Câu hỏi tường thuật không đảo ngữ: where I lived.
+b1-g07-04 | what = what hỏi cái gì, còn đây là câu hỏi Có/Không. | that = that thuật lại câu kể, không thuật lại câu hỏi. | do = Câu hỏi tường thuật bỏ do và thay bằng if.
+
+b1-g08-01 | who = who làm chủ ngữ hoặc tân ngữ, không chỉ “con trai của ai”. | which = which chỉ vật, còn the woman là người. | where = where chỉ nơi chốn, còn the woman là người.
+b1-g08-02 | which = which cần thêm giới từ: which we stayed in. | when = when chỉ thời gian, còn the hotel là nơi chốn. | whose = whose là “của ai”, phải có danh từ theo sau.
+b1-g08-03 | that = that không dùng sau dấu phẩy. | which = which chỉ vật, còn my sister là người. | whose = whose là “của ai”, phải có danh từ theo sau.
+b1-g08-04 | where = where chỉ nơi chốn, còn the year là thời gian. | whose = whose là “của ai”, không chỉ thời gian. | who = who chỉ người, còn the year là thời gian.
+
+b1-g09-01 | can't = can't là “chắc chắn không”. Có Ferrari thì ngược lại. | mustn't = mustn't là cấm làm gì, không dùng để suy đoán. | doesn't = doesn't không đi với be.
+b1-g09-02 | must = must là “chắc là”, trái với ý túi của Mai màu đỏ. | might = might là “có thể là”, còn ở đây đã có bằng chứng chắc chắn là không. | should = should nói lời khuyên hoặc điều mong đợi, không hợp với bằng chứng ngược lại.
+b1-g09-03 | must = must là gần như chắc chắn, còn người nói bảo “I'm not sure”. | can't = can't là chắc chắn không, còn người nói bảo “I'm not sure”. | has to = has to là “phải”, gần như chắc chắn, trái với “I'm not sure”.
+b1-g09-04 | can't = can't là “chắc chắn không”, trong khi tiếng đàn đang nghe rõ. | mustn't = mustn't là cấm làm gì, không dùng để suy đoán. | needn't = needn't là “không cần”, không dùng để suy đoán.
+
+b1-g10-01 | to eat = stop to eat là “dừng lại để ăn”, trái với ý đã no. | eat = Sau stop, động từ phải thêm -ing. | ate = Sau stop là V-ing, không dùng dạng quá khứ.
+b1-g10-02 | turning off = remember turning off là “nhớ là đã tắt”, còn đây là việc cần làm. | turn off = Thiếu to sau remember. | turned off = Sau remember là to V, không dùng dạng quá khứ.
+b1-g10-03 | to watch = remember to watch là “nhớ phải xem”, còn đây là ký ức hồi nhỏ. | watch = Sau remember động từ phải là V-ing. | watched = Sau remember là V-ing, không dùng dạng quá khứ.
+b1-g10-04 | lifting = try lifting là “thử cách nhấc xem sao”. Ở đây là cố mà không nhấc nổi. | lift = Thiếu to sau tried. | lifted = Sau try là to V, không dùng dạng quá khứ.
+
+b1-g11-01 | don't you = Câu trước dùng are nên đuôi cũng dùng are, không dùng do. | are you = Câu trước khẳng định thì đuôi phải phủ định. | isn't it = Đuôi phải theo chủ ngữ you, không dùng it cho mọi câu.
+b1-g11-02 | isn't she = speaks là động từ thường nên đuôi dùng doesn't, không dùng isn't. | does she = Câu trước khẳng định thì đuôi phải phủ định. | don't she = she đi với doesn't, không đi với don't.
+b1-g11-03 | haven't they = Câu trước đã phủ định thì đuôi phải khẳng định. | did they = Câu trước dùng haven't nên đuôi dùng have, không dùng did. | are they = Câu trước dùng haven't nên đuôi dùng have, không dùng are.
+b1-g11-04 | am = Câu trước dùng động từ thường love, không dùng be. | does = does đi với he, she, it, không đi với I. | love = So phải đi với trợ động từ, không lặp lại động từ chính.
+
+b1-g12-01 | turn on = turn on là “bật”, trái với ý muốn ngủ. | put off = put off là “hoãn lại”. | take off = take off là “cởi ra” hoặc “cất cánh”.
+b1-g12-02 | looking after = look after là “chăm sóc”. | looking up = look up là “tra cứu”. | looking at = look at là “nhìn vào”. Nhìn thấy kính rồi thì không cần hỏi.
+b1-g12-03 | took up = take up là “bắt đầu một sở thích”. | put on = put on là “mặc vào”. | set up = set up là “thành lập, lắp đặt”.
+b1-g12-04 | gave in = give in là “nhượng bộ, chịu thua”, không đi với V-ing. | got up = get up là “thức dậy”. | made up = make up là “bịa ra” hoặc “làm hoà”.
+
+b1-g13-01 | However = however đứng đầu câu mới và có dấu phẩy, không nối hai mệnh đề. | Because = because là “vì”. Ốm không phải lý do để đi làm. | So = so chỉ kết quả, không mở đầu vế “mặc dù”.
+b1-g13-02 | for = for đi với danh từ: for a new phone, không đi với động từ buy. | so that = so that phải có cả mệnh đề: so that I can buy… | because = because phải có cả mệnh đề và nêu lý do.
+b1-g13-03 | Although = although nối hai mệnh đề trong một câu, không đứng riêng với dấu phẩy. | But = but không có dấu phẩy ngay sau khi đứng đầu câu. | Because = because nêu lý do, còn hai câu này trái ngược nhau.
+b1-g13-04 | in order to = in order to đi với động từ nguyên mẫu, còn sau đó là mệnh đề everyone could… | to = to đi với động từ nguyên mẫu, không đi với mệnh đề. | because of = because of nêu lý do và đi với danh từ.
+
+b1-g14-01 | All = all đi với danh từ số nhiều: all rooms. | Both = both chỉ hai cái và đi với danh từ số nhiều. | Many = many đi với danh từ số nhiều.
+b1-g14-02 | Either = either đi với or, không đi với and. | Neither = neither đi với nor, không đi với and. | Each = each đi với một danh từ số ít, không nối hai người bằng and.
+b1-g14-03 | both = both đi với and, không đi với or. | neither = neither đi với nor và nghĩa là “không cái nào”. | each = each không dùng để nêu hai lựa chọn với or.
+b1-g14-04 | Either = either là “một trong hai”, không có nghĩa phủ định. Họ về sớm vì cả hai đều dở. | Both = both đi với were (số nhiều) và nghĩa là cả hai đều hay. | Each = each là “mỗi cái đều hay”, trái với việc về sớm.
+
+b1-g15-01 | a white beautiful silk dress = Ý kiến (beautiful) phải đứng trước màu (white). | a silk white beautiful dress = Chất liệu (silk) phải đứng sát danh từ, ý kiến đứng đầu. | a beautiful silk white dress = Màu (white) đứng trước chất liệu (silk).
+b1-g15-02 | an old big house = Kích thước (big) đứng trước tuổi (old). | a house big old = Tính từ phải đứng trước danh từ house. | an big old house = big bắt đầu bằng âm phụ âm nên dùng a, không dùng an.
+b1-g15-03 | a leather Italian bag = Nguồn gốc (Italian) đứng trước chất liệu (leather). | an leather Italian bag = leather đi với a, và nguồn gốc phải đứng trước chất liệu. | a bag Italian leather = Các từ mô tả phải đứng trước danh từ bag.
+b1-g15-04 | shoes shop = Danh từ đứng trước để chỉ loại thường ở số ít: shoe. | shop shoe = Danh từ chính (shop) phải đứng cuối. | shop of shoes = Tiếng Anh dùng danh từ ghép shoe shop, không nói shop of shoes.
+
+b1-g16-01 | your photos me = Vật đứng trước thì phải có to: your photos to me. | to me your photos = Người đứng ngay sau show thì không cần to. | me to your photos = Giữa người và vật không có to.
+b1-g16-02 | sleepily = sleepily là trạng từ. Sau make + tân ngữ cần tính từ. | sleepier than = than cần vế so sánh theo sau, câu này không so sánh. | sleeps = Sau make + tân ngữ là nguyên mẫu hoặc tính từ, không chia -s.
+b1-g16-03 | greatly = Sau sound dùng tính từ, không dùng trạng từ. | greatness = greatness là danh từ, sau sound cần tính từ. | greats = Tính từ không thêm -s.
+b1-g16-04 | me this lesson = explain không đi thẳng với người như show hay give. | to me this lesson = Vật (this lesson) đứng ngay sau explain, rồi mới to me. | this lesson me = Trước người phải có to.
+
+b1-g17-01 | construct = construct là động từ, không đứng sau the. | constructive = constructive là tính từ “mang tính xây dựng”, không đứng một mình sau the. | constructively = constructively là trạng từ, không đứng sau the.
+b1-g17-02 | careful = careful là tính từ, không bổ nghĩa cho động từ read. | care = care là danh từ hoặc động từ, không nói cách đọc. | carefulness = carefulness là danh từ, không bổ nghĩa cho động từ.
+b1-g17-03 | use = use là danh từ hoặc động từ, không đi sau very để tả book. | usefully = usefully là trạng từ, không đứng trước danh từ book. | usefulness = usefulness là danh từ, không tả được book.
+b1-g17-04 | expansion = expansion là danh từ, sau decided to cần động từ. | expansive = expansive là tính từ, sau decided to cần động từ. | expansively = expansively là trạng từ, sau decided to cần động từ.
+
+b2-g01-01 | has been crying = has been tính đến hiện tại, còn were cho biết mốc là quá khứ. | was cried = “Khóc” ở đây là chủ động, không dùng bị động. | had cry = Sau had là V3 (cried) hoặc been + V-ing, không phải nguyên mẫu.
+b2-g01-02 | have been driving = have been tính đến hiện tại, còn mốc ở đây là found (quá khứ). | were driven = were driven là bị động “được chở đi”. Câu này nói họ tự lái. | drive = drive là hiện tại, còn câu kể chuyện quá khứ.
+b2-g01-03 | have = have been tính đến hiện tại, còn left là mốc quá khứ. | were = Đã có been thì trợ động từ phải là had. | did = did đi với nguyên mẫu, không đi với been working.
+b2-g01-04 | has been living = has been tính đến hiện tại, còn mốc ở đây là năm 2010. | is living = is living là hiện tại, không kéo dài đến năm 2010. | lives = lives là hiện tại, không nói việc kéo dài đến một mốc quá khứ.
+
+b2-g02-01 | will read = will read không nói rõ việc đã xong trước mốc by the end of this year. | have read = have read tính đến bây giờ, còn mốc ở đây là cuối năm. | will be reading = will be reading là đang đọc dở, không nói kết quả 50 cuốn.
+b2-g02-02 | will be = will be không nói khoảng thời gian kéo dài hai mươi năm đến năm 2030. | have been = have been tính đến bây giờ, còn mốc là năm 2030. | are = are là hiện tại, còn mốc là năm 2030.
+b2-g02-03 | will go = will go là lúc đó mới đi ngủ. by then cần việc đã xong trước chín giờ. | go = go là thói quen, không nói việc xong trước một mốc. | went = went là quá khứ, còn câu nói về tương lai.
+b2-g02-04 | will work = will work không nói khoảng thời gian một năm tính đến tháng Sáu. | is working = is working là hiện tại, còn mốc là tháng Sáu tới. | has worked = has worked tính đến bây giờ, còn mốc là tháng Sáu tới.
+
+b2-g03-01 | studied = studied là loại 2. Vế kia là would have passed nên cần loại 3. | would study = Không dùng would trong vế if. | has studied = Loại 3 cần had + V3, không dùng has.
+b2-g03-02 | would visit = would visit là loại 2, nói về hiện tại. Vế if là had known nên việc đã ở quá khứ. | will visit = will đi với loại 1, không đi với had known. | visited = Vế kết quả của loại 3 cần would have trước V3.
+b2-g03-03 | would have had = would have had là kết quả ở quá khứ, còn câu này có now. | will have = will đi với loại 1, không đi với had saved. | had = Vế kết quả phải có would.
+b2-g03-04 | unless = unless là “trừ khi”, ghép với don't make noise thì ngược nghĩa. | even if = even if là “cho dù”, không nêu điều kiện phải giữ. | in case = in case là “phòng khi”, không nêu điều kiện.
+
+b2-g04-01 | went = wish + quá khứ đơn là tiếc hiện tại, còn last night là quá khứ. | would go = wish + would là phàn nàn về người khác, không dùng cho chính mình. | go = Sau wish phải lùi thì.
+b2-g04-02 | don't make = Sau wish phải lùi thì, không dùng hiện tại. | won't make = Sau wish, will phải lùi thành would. | haven't made = Sau wish không dùng hiện tại hoàn thành.
+b2-g04-03 | to stay = would rather đi với nguyên mẫu không to. | staying = would rather đi với nguyên mẫu, không đi với V-ing. | stayed = Dạng quá khứ chỉ dùng khi có người khác: I'd rather you stayed.
+b2-g04-04 | don't use = would rather + người khác thì động từ lùi về quá khứ đơn. | won't use = would rather + người khác đi với quá khứ đơn, không đi với will. | not use = not use dùng khi cùng chủ ngữ: I'd rather not use. Ở đây chủ ngữ là you.
+
+b2-g05-01 | must have studied = must have là “chắc là đã”, trái với việc trượt. | should study = should study là lời khuyên cho hiện tại, còn bài thi đã qua. | can't have studied = can't have là “chắc chắn đã không”, không phải lời tiếc nuối về mình.
+b2-g05-02 | should have = should have là “đáng lẽ nên”. Không ai khuyên nên quên. | can't have = can't have là “chắc chắn không quên”, trái với việc Lan vắng mặt. | needn't have = needn't have là “đã làm mà không cần”, không dùng để đoán.
+b2-g05-03 | must have = must have là “chắc chắn đã”, trái với bằng chứng là ở cùng tôi cả ngày. | should have = should have là “đáng lẽ nên ăn trộm”, sai nghĩa. | might have = might have là “có thể đã”, còn ở đây có bằng chứng chắc chắn là không.
+b2-g05-04 | must have = must have là “chắc là đã bị tai nạn”, nhưng tai nạn không xảy ra. | should have = should have là “đáng lẽ nên bị tai nạn”, sai nghĩa. | can't have = can't have là “chắc chắn đã không”, không phải lời trách về điều suýt xảy ra.
+
+b2-g06-01 | says = Chủ ngữ giả It cần bị động: It is said. | is saying = is saying là chủ động, còn ở đây là “người ta nói”. | said by = Thiếu is, và by phải có người theo sau.
+b2-g06-02 | make = make đi với người + nguyên mẫu: make him wash. | do = do không có cấu trúc do + vật + V3. | let = let là “cho phép” và đi với người + nguyên mẫu.
+b2-g06-03 | to leave = to leave là cùng lúc hoặc sắp tới, còn last year là đã xảy ra. | leaving = Sau is believed là to V, không phải V-ing. | that she left = that chỉ dùng khi mở đầu bằng It: It is believed that she left.
+b2-g06-04 | repair = Mái nhà được sửa nên cần V3: repaired. | repairing = Mái nhà được sửa nên cần V3 mang nghĩa bị động. | to repair = get + người + to V. Ở đây tân ngữ là vật nên dùng V3.
+
+b2-g07-01 | to take = admit đi với V-ing, không đi với to V. | take = Sau admit động từ phải thêm -ing. | that take = Sau that phải có chủ ngữ: that he took.
+b2-g07-02 | helping = offer đi với to V, không đi với V-ing. | help = Thiếu to sau offered. | for helping = offer + to V, không dùng for.
+b2-g07-03 | not being = warn + người đi với not to V, không đi với V-ing. | don't be = Trong câu tường thuật, mệnh lệnh đổi thành not to be. | to not being = Sau to ở đây là nguyên mẫu, và not đứng trước to.
+b2-g07-04 | to take = suggest đi với V-ing, không đi với to V. | us to take = suggest không đi với người + to V. | take = Sau suggest động từ phải thêm -ing.
+
+b2-g08-01 | talked = talked mang nghĩa bị động, còn ông ấy đang tự nói. | talks = Câu đã có động từ chính is. Phần này phải rút gọn, không chia thì. | to talk = to V dùng sau the first, the last…, hoặc chỉ mục đích.
+b2-g08-02 | sending = Lá thư được gửi, không tự gửi. Cần V3. | sends = Câu đã có động từ chính has arrived, phần này không chia thì. | to send = to send là “để gửi”, còn lá thư đã gửi hôm qua.
+b2-g08-03 | leaving = Sau the first, the last dùng to V, không dùng V-ing. | left = Sau the last person phải có who mới chia được: who left. | leaves = Câu đã có động từ chính was, phần này không chia thì.
+b2-g08-04 | wanted = wanted mang nghĩa bị động “được muốn, bị truy nã”. | wants = Câu đã có động từ chính should tell, phần này phải rút gọn. | to want = to V không rút gọn cho “ai muốn đến”. Cần V-ing.
+
+b2-g09-01 | Opened = Opened là bị động. Cô ấy tự mở cửa nên dùng V-ing. | Having opened by = by thừa và biến thành nghĩa bị động, sai cấu trúc. | To open = To open là “để mở”, không nói việc xảy ra cùng lúc.
+b2-g09-02 | Finished = Finished một mình là bị động, còn cậu ấy tự làm xong. | Being finished = Being finished là “đang được làm xong”, sai nghĩa. | To finish = To finish là “để làm xong”. Đi ngủ không phải để làm xong bài.
+b2-g09-03 | Building = Building là chủ động. Cây cầu được xây. | Having built = Having built là chủ động. Dạng bị động là Having been built. | To build = To build là “để xây”, không tả cây cầu.
+b2-g09-04 | Felt = Felt mang nghĩa bị động “được cảm nhận”, không hợp với we. | Having felt by = by thừa, sai cấu trúc. | To feel = To feel là “để cảm thấy”. Không ai dừng lại để đói.
+
+b2-g10-01 | Although = although đi với cả mệnh đề, còn the heavy traffic là cụm danh từ. | However = however đứng đầu câu với dấu phẩy, không đi với danh từ. | Because = because nêu lý do và cần cả mệnh đề.
+b2-g10-02 | despite = despite đi với danh từ, còn sau đó là mệnh đề I am… | therefore = therefore chỉ kết quả, không so sánh trái ngược. | moreover = moreover là “hơn nữa”, thêm ý cùng chiều.
+b2-g10-03 | Nevertheless = nevertheless là “tuy nhiên”. Không học rồi trượt là cùng chiều. | Whereas = whereas nối hai vế trong một câu, không đứng đầu câu với dấu phẩy. | Despite = despite phải có danh từ theo ngay sau.
+b2-g10-04 | because = because cần cả mệnh đề. Trước danh từ phải là because of. | although = although cần cả mệnh đề và mang nghĩa trái ngược. | so = so chỉ kết quả và cần cả mệnh đề.
+
+b2-g11-01 | little = Cấu trúc the … the cần so sánh hơn. little → less. | least = least là so sánh nhất, còn ở đây cần so sánh hơn. | fewer = fewer đi với danh từ đếm được, còn đây bổ nghĩa cho động từ sleep.
+b2-g11-02 | very = very đi với tính từ gốc: very easy, không đi với easier. | more = easier đã là so sánh hơn, không thêm more. | too = too đi với tính từ gốc: too easy.
+b2-g11-03 | more and higher = high là tính từ ngắn, lặp lại chính higher ở cả hai vế. | high and high = “Ngày càng” phải dùng so sánh hơn: higher. | the higher = the higher cần vế thứ hai: the higher…, the…
+b2-g11-04 | two times big = Thiếu as trước big để khớp với as yours. | twice bigger = Câu có as yours nên cần as big, không dùng bigger. | double big = double đi với danh từ: double the size, không đi với big.
+
+b2-g13-01 | is = the car đứng gần nhưng chủ ngữ thật là the keys (số nhiều). | be = be phải chia theo chủ ngữ. | being = being đứng một mình không làm động từ chính được.
+b2-g13-02 | cool something to drink = Với something, tính từ đứng sau, không đứng trước. | something to drink cool = Tính từ cool phải đứng ngay sau something. | something drink cool = Thiếu to trước drink, và cool đứng sai chỗ.
+b2-g13-03 | lives = Câu đã có động từ chính is, phần này phải rút gọn hoặc thêm who. | live = Câu đã có động từ chính is, phần này không để nguyên mẫu. | to living = Thừa to trước V-ing.
+b2-g13-04 | the blue shirt in = Giới từ in phải đứng trước the blue shirt. | in blue the shirt = the phải đứng đầu cụm danh từ, trước blue. | blue shirt in the = Trật tự đúng là in + the + blue + shirt.
+
+b2-g12-01 | which = which chỉ vật, còn Nam là người. | what = what không dùng trong câu chẻ It was … | where = where chỉ nơi chốn, còn Nam là người.
+b2-g12-02 | That = That I need now nghĩa là “việc tôi cần”, không phải “thứ tôi cần”. | It = It không nối được với mệnh đề I need now. | Which = Which dùng để hỏi hoặc theo sau danh từ, không mở đầu kiểu câu này.
+b2-g12-03 | when = Câu chẻ chuẩn mở bằng It was in 2015 thì nối bằng that. | which = which chỉ vật, không nối sau cụm thời gian in 2015. | who = who chỉ người, còn in 2015 là thời gian.
+b2-g12-04 | did = Câu What she did cần be để nối với phần được nhấn mạnh. | it was = What she did đã là chủ ngữ, thừa it. | that = Câu vẫn thiếu động từ chính was.

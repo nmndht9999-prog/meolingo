@@ -1,0 +1,92 @@
+# Lý do từng đáp án sai của câu hỏi đọc hiểu (MeoLingo tự soạn).
+# mã bài đọc-số câu (từ 1) | đáp án sai = lý do | đáp án sai = lý do
+
+r-a1-1-1 | Eight = Tám tuổi là Minh, em trai của Lan. | Twenty = Bài không nhắc đến số 20. twelve là 12, đừng nhầm với twenty.
+r-a1-1-2 | He is a teacher. = Giáo viên là mẹ của Lan. | He is a driver. = Bài không nói ai làm tài xế.
+r-a1-1-3 | Music and dogs = Bài không nói đến âm nhạc hay chó. | Books and fish = Bài không nói đến sách hay cá.
+r-a1-1-4 | At school = Bài không nói cả nhà ăn trưa ở trường. | At a restaurant = Bài không nhắc đến nhà hàng.
+
+r-a1-2-1 | By bike = Bài không nhắc đến xe đạp. | On foot = Tom đi bộ lúc về nhà (walks home), không phải lúc đến trường.
+r-a1-2-2 | It is easy. = Bài không nói môn tiếng Anh dễ. | His sister teaches it. = Chị em của Tom chỉ đi bộ về cùng, không dạy học.
+r-a1-2-3 | A sandwich = Bài không nhắc đến bánh mì kẹp. | A banana = Bài không nhắc đến chuối.
+r-a1-2-4 | At twelve = Mười hai giờ là giờ ăn trưa. | At eight = Tám giờ là giờ vào học (starts), không phải tan học.
+
+r-a1-3-1 | On Sunday evening = Bài không nhắc đến Chủ nhật hay buổi tối. | Every day = every ở đây là “every Saturday”, không phải mọi ngày.
+r-a1-3-2 | They have no car. = Bài không nói họ có xe hay không. | They like walking. = Bài không nói họ thích đi bộ, chỉ nói chợ ở gần.
+r-a1-3-3 | Apples and oranges = Bài không nhắc đến táo và cam. | Grapes = Bài không nhắc đến nho.
+r-a1-3-4 | For her teacher = Bài không nhắc đến cô giáo. | For her grandmother = Bài không nhắc đến bà.
+
+r-a2-1-1 | By plane = Bài không nhắc đến máy bay. | By train = Bài không nhắc đến tàu hoả.
+r-a2-1-2 | Hot and dry = Nóng là thành phố (the hot city), còn Đà Lạt thì khác hẳn. | Rainy and windy = Bài không nói đến mưa hay gió.
+r-a2-1-3 | They visited a garden. = Thăm vườn hoa là ngày đầu tiên (first day). | They went shopping. = Họ đến chợ đêm để uống sữa nóng, bài không nói đi mua sắm.
+r-a2-1-4 | It is cheaper. = Bài không nói đến giá cả. | Her friends are free then. = Bài không nói lúc nào bạn của Hoa rảnh.
+
+r-a2-2-1 | Last week = Bài nói last month (tháng trước), không phải tuần trước. | Last year = Bài nói last month (tháng trước), không phải năm ngoái.
+r-a2-2-2 | They were noisy. = Bài không nói họ ồn ào. | They had a big dog. = Bài không nhắc đến chó.
+r-a2-2-3 | They were busy. = Bài không nói họ bận. | They were shy children. = Bài không nói ai nhút nhát, chỉ nói họ chưa biết nhiều tiếng Anh.
+r-a2-2-4 | They go to the market. = Mẹ tác giả chỉ cho cô Park các khu chợ ngon, không nói là vào thứ Sáu. | They learn Korean. = Cô Park dạy làm kimchi, không dạy tiếng Hàn.
+
+r-a2-3-1 | At home = Bài không nói Nam để quên điện thoại ở nhà. | In the office = Văn phòng là nơi Nam phát hiện ra, không phải nơi bỏ quên.
+r-a2-3-2 | When he got home = Nam nhận ra từ lúc đến văn phòng, trước khi về nhà. | On Tuesday = Chuyện xảy ra vào thứ Hai (On Monday).
+r-a2-3-3 | The police found it. = Bài không nhắc đến cảnh sát. Một người phụ nữ nhặt được. | His boss had it. = Nam định gọi cho sếp, sếp không giữ điện thoại.
+r-a2-3-4 | He doesn't take the bus. = Nam vẫn đi xe buýt, chỉ kiểm tra túi trước khi xuống. | He keeps his phone at home. = Bài không nói Nam để điện thoại ở nhà.
+
+r-b1-1-1 | Fried rice = Cơm rang là món học sau này, khi bắt đầu tự học nấu. | Vegetable soup = Súp rau là món học sau này, khi bắt đầu tự học nấu.
+r-b1-1-2 | A friend asked him to. = Bài không nói bạn nào rủ, tác giả tự quyết định. | He wanted to be a chef. = Bài không nói tác giả muốn làm đầu bếp.
+r-b1-1-3 | He lost it. = throw it away là vứt đi, không phải làm mất. | He gave it to a friend. = Cái chảo bị cháy và bị vứt đi, không cho ai.
+r-b1-1-4 | They didn't like it. = Ai cũng xin công thức, nghĩa là họ thích. | They left early. = Bài không nói ai về sớm.
+
+r-b1-2-1 | Every day = Linh chỉ làm ở nhà ba ngày, không phải mọi ngày. | Once a month = Mỗi tháng một lần là lịch gặp nhóm ở quán cà phê.
+r-b1-2-2 | She earns more money. = Bài không nói đến tiền lương. | She can sleep longer. = Linh dùng thời gian đó để tập thể dục và ăn sáng với con, không phải để ngủ.
+r-b1-2-3 | Her computer is slow. = Bài không nhắc đến máy tính. | Her boss calls too often. = Bài không nhắc đến sếp.
+r-b1-2-4 | Lonely = Linh nhớ việc trò chuyện với đồng nghiệp, nhưng nhìn chung (Overall) thì vui hơn. | More tired = Bài nói more relaxed (thoải mái hơn), ngược với mệt hơn.
+
+r-b1-3-1 | Stamps = Tem là thứ nhiều người khác sưu tầm (most people). | Coins = Đồng xu là thứ nhiều người khác sưu tầm (most people).
+r-b1-3-2 | In a museum = Bảo tàng là nơi sẽ trưng bày bộ sưu tập vào năm sau. | Online = Bài không nói đến mua trên mạng.
+r-b1-3-3 | They are funny. = Bài nói chúng thú vị (interesting), không nói buồn cười. | They are worth more money. = Bài không nói đến giá trị tiền bạc.
+r-b1-3-4 | The colours look better in the dark. = Bài không nói đến màu sắc. | The boxes are too small. = Bài chỉ nói hộp đặc biệt (special), không nói hộp nhỏ.
+
+r-b2-1-1 | They are achieved by February. = abandoned là bị bỏ dở, ngược với đạt được. | They become habits. = Đó là điều nhà nghiên cứu mong đạt được bằng cách khác, không phải điều thường xảy ra.
+r-b2-1-2 | A lack of willpower = Bài nói rõ vấn đề không phải là thiếu ý chí (not a lack of willpower). | Not having enough time = Bài không nói đến thiếu thời gian.
+r-b2-1-3 | Changing everything at once = Họ khuyên ngược lại: instead of making huge changes overnight. | Exercising every morning = Tập thể dục chỉ là ví dụ về kế hoạch đầu năm, không phải lời khuyên.
+r-b2-1-4 | It is more fun. = Bài không nói bước nhỏ thì vui hơn. | Other people notice it. = Bài không nói đến người khác để ý.
+
+r-b2-2-1 | People moving from cities to villages = Đó là xu hướng mới gần đây (Recently, however), không phải xu hướng cũ. | Families moving abroad = Bài không nói đến việc ra nước ngoài.
+r-b2-2-2 | Higher salaries in villages = Bài nói chi phí sống thấp hơn, không nói lương cao hơn. | Government money = Bài không nói đến tiền hỗ trợ của nhà nước.
+r-b2-2-3 | Cleaner air = cleaner air có được nêu là lợi ích, mà câu hỏi tìm điều KHÔNG được nêu. | Lower living costs = lower living costs có được nêu là lợi ích, mà câu hỏi tìm điều KHÔNG được nêu.
+r-b2-2-4 | They want them to marry. = Bài không nói đến chuyện kết hôn. | They want money. = Bài không nói người lớn đòi tiền.
+
+r-b2-3-1 | Plastic bottles = Chai nhựa là rác lớn (large items), không phải vi nhựa. | Fishing nets = Lưới đánh cá là rác lớn (large items), không phải vi nhựa.
+r-b2-3-2 | Factories make them. = Bài nói chúng sinh ra khi nhựa lớn vỡ ra, không nhắc đến nhà máy. | Fish produce them. = Vi nhựa có trong cá, nhưng cá không tạo ra nó.
+r-b2-3-3 | It is cheaper to clean the sea. = Bài nói dọn sạch gần như không thể, không nói rẻ hơn. | Microplastics are harmless. = Các nhà khoa học ngày càng lo ngại (worried), nên không phải vô hại.
+r-b2-3-4 | Banning fishing = Bài chỉ nhắc lưới đánh cá là rác, không đề nghị cấm đánh cá. | Building new beaches = Bài không nói đến xây bãi biển.
+
+r-c1-1-1 | As an active process = passive là thụ động, ngược với active. | As a waste of time = Bài nói ngày xưa người ta nghĩ não chỉ “tắt đi” khi ngủ, không nói ngủ là phí thời gian.
+r-c1-1-2 | It stops working. = “Não tắt đi” là quan niệm cũ đã bị bác bỏ. | It creates new cells. = Bài nói não củng cố trí nhớ và dọn chất thải, không nói tạo tế bào mới.
+r-c1-1-3 | Better concentration = Thiếu ngủ gây hại, bài không nêu lợi ích nào như vậy. | Weight loss = Bài không nhắc đến cân nặng.
+r-c1-1-4 | Smoking causes poor sleep. = Bài không nói hút thuốc làm mất ngủ, chỉ so sánh sự thay đổi thái độ. | Smokers sleep less. = Bài không nói người hút thuốc ngủ ít hơn.
+
+r-c1-2-1 | As laziness = “Lười biếng” là cách nghĩ thông thường (often dismissed as laziness) mà tác giả phản bác. | As a medical illness = Bài không gọi trì hoãn là bệnh.
+r-c1-2-2 | Better results = Bài nói hậu quả về sau còn tệ hơn (worse later). | More free time later = Bài nói về sau sẽ tệ hơn, không nói rảnh hơn.
+r-c1-2-3 | People don't listen. = Bài không nói người ta không chịu nghe. | It takes too long. = Bài không nói cách đó mất thời gian.
+r-c1-2-4 | Make people work faster = Bài nói ngược lại: làm người ta trì hoãn thêm. | Improve self-esteem = Bài không nói tự trách giúp tự tin hơn.
+
+r-c1-3-1 | Free devices = Bài không nói đến thiết bị miễn phí. | Shorter lessons = Bài nói được xem lại bài ghi hình, không nói bài học ngắn hơn.
+r-c1-3-2 | Teachers with good computers = Giáo viên có trải nghiệm lẫn lộn (mixed), không phải nhóm chịu thiệt nhất. | University students = Bài không nhắc riêng sinh viên đại học.
+r-c1-3-3 | Finding digital tools = Giáo viên đã tìm ra công cụ hữu ích (discovering useful digital tools), đó là mặt tốt. | Getting paid = Bài không nói đến tiền lương.
+r-c1-3-4 | Purely online teaching = Bài nói phần lớn không muốn quay lại dạy hoàn toàn trực tuyến. | No technology at all = Bài nói họ cũng không muốn bỏ hẳn công nghệ.
+
+r-c2-1-1 | That choice is unimportant = Giả định phổ biến là ngược lại: càng nhiều lựa chọn càng tốt. | That shopping is stressful = Bài không nêu giả định nào về mua sắm.
+r-c2-1-2 | More confident = Bài nói họ bị ám ảnh rằng lựa chọn khác có thể tốt hơn, tức là kém tự tin. | Relieved = Bài nói họ ít hài lòng hơn, không nói nhẹ nhõm.
+r-c2-1-3 | People who want the best option = Người muốn lựa chọn tốt nhất là “maximisers”. | People who never decide = satisficers vẫn quyết định: họ chọn cái đủ tốt (settle for).
+r-c2-1-4 | Choice should be eliminated. = Bài nói rõ không phải lựa chọn là điều xấu (not that choice is undesirable). | Maximisers are happier. = Bài nói hiện tượng kém hài lòng rõ nhất ở maximisers.
+
+r-c2-2-1 | only a tool for information = Bài nói ngôn ngữ còn hơn thế nhiều (far more than a neutral instrument). | the same for everyone = Bài nói ngôn ngữ gắn với cách mỗi người nhìn nhận bản thân.
+r-c2-2-2 | Forgetting one language = Bài không nói người song ngữ quên tiếng nào. | Speaking faster = Bài không nói đến tốc độ nói.
+r-c2-2-3 | Because teachers require it = Bài không nhắc đến giáo viên. | To speak more quickly = Bài nói đến hoà nhập hoặc khẳng định khác biệt, không nói đến tốc độ.
+r-c2-2-4 | Only vocabulary = Bài nói rõ không chỉ mất một tập hợp từ (not merely a set of words). | Nothing important = Bài gọi thứ mất đi là không thể thay thế (irreplaceable).
+
+r-c2-3-1 | Replace all writers = Người ủng hộ nói phần mềm hỗ trợ và giảm việc soạn thảo thường ngày, không nói thay hết người viết. | Check facts perfectly = Bài nói phần mềm có thể bịa ra thông tin sai.
+r-c2-3-2 | The software is too slow. = Bài không nói phần mềm chậm. | It is too expensive. = Bài không nói đến giá tiền.
+r-c2-3-3 | How fast it can write = Bài không hỏi về tốc độ viết. | Which language it uses = Bài không hỏi phần mềm dùng ngôn ngữ nào.
+r-c2-3-4 | Human judgement will become unnecessary. = Bài nói công nghệ sẽ không thay thế óc phán đoán của con người. | The technology should be banned. = Bài không đề nghị cấm công nghệ này.

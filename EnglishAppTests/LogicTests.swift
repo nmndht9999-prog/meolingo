@@ -1,3 +1,4 @@
+import SwiftUI
 import XCTest
 @testable import EnglishApp
 
@@ -123,6 +124,91 @@ final class LogicTests: XCTestCase {
         for passage in store.skills.reading {
             for q in passage.questions {
                 XCTAssertTrue(q.options.indices.contains(q.answer), "\(passage.id): \(q.question)")
+            }
+        }
+    }
+
+    // MARK: - Explanations of wrong answers
+
+    func testEveryWrongOptionHasAReason() {
+        let store = AppStore()
+        for ex in store.grammar.lessons.flatMap(\.exercises) where ex.type == .choice {
+            for option in ex.options where option != ex.answers.first {
+                XCTAssertNotNil(ex.reason(for: option), "\(ex.id): \(option)")
+            }
+            XCTAssertNil(ex.reason(for: ex.answers[0]))
+        }
+        for q in store.skills.reading.flatMap(\.questions) {
+            for i in q.options.indices { XCTAssertEqual(q.reason(for: i) == nil, i == q.answer, q.question) }
+        }
+    }
+
+    func testQuizExplainsThePickedWord() {
+        let words = [word("cat", "con mèo"), word("dog", "con chó"), word("bird", "con chim"), word("fish", "con cá")]
+        let q = QuizBuilder.question(for: words[0], kind: .meaning, pool: words)
+        XCTAssertEqual(q.mistake(picked: "con chó").explain, "dog = con chó\ncat = con mèo")
+        XCTAssertEqual(q.notes(picked: "con chó").map(\.title), ["BẠN CHỌN", "ĐÁP ÁN", "VÍ DỤ"])
+        XCTAssertTrue(q.notes(picked: q.answer).isEmpty)
+    }
+
+    func testSpellingSummary() {
+        XCTAssertEqual(SpellingDiff(typed: "neccesary", right: "necessary").summary, "Thừa chữ c, thiếu chữ s")
+        XCTAssertEqual(SpellingDiff(typed: "dog", right: "necessary").summary, "")
+    }
+
+    func testOrderNotesNameExtraAndMissingWords() {
+        XCTAssertEqual(AnswerDiff.surplus(["i", "am", "not"], over: ["i", "not"]), ["am"])
+        let moved = AnswerDiff.unmatched(["a", "x", "b", "c"], ["a", "b", "c", "x"])
+        XCTAssertEqual(moved.a, [1])
+        XCTAssertEqual(moved.b, [3])
+    }
+
+    /// Draws the explanation on a normal and a small iPhone. The pictures go to /tmp/meolingo-shots on the Mac.
+    @MainActor
+    func testExplanationScreens() throws {
+        let store = AppStore()
+        let folder = URL(fileURLWithPath: "/tmp/meolingo-shots")
+        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let lesson = try XCTUnwrap(store.topics(level: "B2").first { $0.id == "b2-phrasal-feelings" }?.lessons.first)
+        let pool = store.distractorPool(for: lesson)
+        var screens: [(String, AnyView)] = []
+        let kinds: [(String, QuizQuestion.Kind)] = [("meaning", .meaning), ("fill", .fill), ("listen", .listen)]
+        for (name, kind) in kinds {
+            let q = QuizBuilder.question(for: lesson.words[1], kind: kind, pool: pool)
+            let picked = q.options.first { $0 != q.answer }
+            screens.append((name, AnyView(VStack(spacing: 18) {
+                SessionTopBar(progress: 0.4, label: "4/8") {}
+                QuizBoard(question: q, picked: .constant(picked), checked: true)
+                FeedbackPanel(correct: false, notes: q.notes(picked: picked)) {}
+            })))
+        }
+        let exercises = store.grammar.lessons.flatMap(\.exercises)
+        let choice = try XCTUnwrap(exercises.first { $0.id == "b1-g05-01" })
+        let order = try XCTUnwrap(exercises.first { $0.type == .order })
+        let mixed = order.sentence.split(separator: " ").map(String.init)
+        let mixedText = ([mixed[0], mixed[mixed.count - 1]] + mixed[1..<(mixed.count - 1)]).joined(separator: " ")
+        let grammarCases: [(String, GrammarExercise, String)] = [("grammar-choice", choice, "would have"), ("grammar-order", order, mixedText)]
+        for (name, ex, given) in grammarCases {
+            screens.append((name, AnyView(VStack {
+                Spacer()
+                FeedbackPanel(correct: false, notes: ex.notes(given: given)) {}
+            })))
+        }
+        for (name, view) in screens {
+            for size in [CGSize(width: 393, height: 852), CGSize(width: 375, height: 667)] {
+                let host = UIHostingController(rootView: ZStack { Theme.bg.ignoresSafeArea(); view }.environmentObject(store))
+                let window = UIWindow(frame: CGRect(origin: .zero, size: size))
+                window.windowScene = UIApplication.shared.connectedScenes.first as? UIWindowScene
+                window.frame = CGRect(origin: .zero, size: size)
+                window.rootViewController = host
+                window.makeKeyAndVisible()
+                host.view.layoutIfNeeded()
+                RunLoop.main.run(until: Date().addingTimeInterval(0.4))
+                let image = UIGraphicsImageRenderer(size: size).image { _ in
+                    _ = host.view.drawHierarchy(in: CGRect(origin: .zero, size: size), afterScreenUpdates: true)
+                }
+                try image.pngData()?.write(to: folder.appendingPathComponent("\(name)-\(Int(size.height)).png"))
+                window.isHidden = true
             }
         }
     }

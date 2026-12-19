@@ -171,6 +171,7 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 - **Cỡ chữ** theo cài đặt iPhone (Dynamic Type, `Font.app` trong `Theme.swift`, giới hạn xxxLarge); nhãn VoiceOver cho nút biểu tượng.
 - **Lưu ý video demo (17/12/2026):** trên máy macos-15 của GitHub, `simctl io recordVideo` có lúc chỉ quay được màn hình chính dù app vẫn chạy bình thường (đã kiểm chứng bằng ảnh chụp `XCUIScreen`). Kiểm tra hiển thị bằng `gh workflow run diag.yml` (bài `DiagnosticTests`, có ảnh chụp thật) thay vì xem video.
 - **Kiểm thử tự động** `EnglishAppTests/LogicTests.swift` (chấm câu viết, ngữ pháp, đáp án trắc nghiệm duy nhất trên toàn bộ nội dung…). Chạy tay: `gh workflow run unit-tests.yml` (tốn phút macOS).
+- **Giải thích câu trả lời sai** (19/12/2026): `Core/Feedback.swift` + `FeedbackPanel(notes:)`. Từ vựng và nghe chép tự ghép từ thẻ từ; lý do của từng đáp án sai phần ngữ pháp (912) và đọc hiểu (144) viết tay ở `data/explain/*.txt`, gắn vào JSON qua `data/tools/explain_notes.py` (build dừng nếu thiếu lý do). Thêm hoặc sửa đáp án thì phải sửa file này.
 - Tổng: 180 chủ đề, 885 bài, 7.090 thẻ từ (A1 910, A2 950, B1 986, B2 1.793, C1 1.698, C2 753). A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
 
 ### Đang dở

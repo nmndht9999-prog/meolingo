@@ -29,6 +29,8 @@ struct LevelTestView: View {
     @State private var picked: String?
     @State private var correct = 0
     @State private var wrongWords: [Word] = []
+    /// Every wrong answer with its explanation, shown only on the result screen.
+    @State private var wrongAnswers: [Mistake] = []
     /// Skill name -> right/wrong of each answered question.
     @State private var skillResults: [String: [Bool]] = [:]
     @State private var pickedIndex: Int?
@@ -146,6 +148,7 @@ struct LevelTestView: View {
         index = 0
         correct = 0
         wrongWords = []
+        wrongAnswers = []
         skillResults = [:]
         picked = nil
         pickedIndex = nil
@@ -200,7 +203,8 @@ struct LevelTestView: View {
             .padding(.horizontal, 20)
             Spacer(minLength: 0)
             Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
-                record(picked == q.answer, word: q.word, skill: q.kind == .listen ? "Nghe" : "Từ vựng")
+                record(picked == q.answer, word: q.word, skill: q.kind == .listen ? "Nghe" : "Từ vựng",
+                       mistake: q.mistake(picked: picked ?? "", source: .test))
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(picked != nil))
             .disabled(picked == nil)
@@ -260,7 +264,7 @@ struct LevelTestView: View {
                 .foregroundColor(Theme.muted)
             Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
                 checker.cancel()
-                record((spokenScore ?? 0) >= SpeakingView.passMark, word: word, skill: "Nói")
+                record((spokenScore ?? 0) >= SpeakingView.passMark, word: word, skill: "Nói", mistake: speakingMistake(word))
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(spokenScore != nil && !listening))
             .disabled(spokenScore == nil || listening)
@@ -300,7 +304,7 @@ struct LevelTestView: View {
                 .padding(.horizontal, 20)
             }
             Button(index + 1 == items.count ? "Nộp bài" : "Câu tiếp") {
-                record(pickedIndex == q.answer, word: nil, skill: "Đọc")
+                record(pickedIndex == q.answer, word: nil, skill: "Đọc", mistake: readingMistake(passage, question: i))
             }
             .buttonStyle(ChunkyButtonStyle.blue.enabled(pickedIndex != nil))
             .disabled(pickedIndex == nil)
@@ -310,12 +314,27 @@ struct LevelTestView: View {
         }
     }
 
-    private func record(_ ok: Bool, word: Word?, skill: String) {
+    private func speakingMistake(_ word: Word) -> Mistake {
+        Mistake(id: "test-speak-\(word.id)", source: .test, refID: word.id, quizKind: "speak",
+                question: "Đọc to từ này", prompt: word.en, yourAnswer: "\(spokenScore ?? 0)%",
+                rightAnswer: "\(SpeakingView.passMark)%", explain: word.noteLine, date: Date())
+    }
+
+    private func readingMistake(_ passage: ReadingPassage, question i: Int) -> Mistake {
+        let q = passage.questions[i]
+        let given = pickedIndex.flatMap { q.options.indices.contains($0) ? q.options[$0] : nil } ?? ""
+        return Mistake(id: "test-\(passage.id)-\(i)", source: .test, refID: passage.id, quizKind: "read",
+                       question: "Đọc hiểu", prompt: q.question, yourAnswer: given, rightAnswer: q.rightOption,
+                       explain: [q.reason(for: pickedIndex), q.explain].compactMap { $0 }.joined(separator: "\n"), date: Date())
+    }
+
+    private func record(_ ok: Bool, word: Word?, skill: String, mistake: Mistake) {
         skillResults[skill, default: []].append(ok)
         if ok {
             correct += 1
-        } else if let word = word {
-            wrongWords.append(word)
+        } else {
+            wrongAnswers.append(mistake)
+            if let word = word { wrongWords.append(word) }
         }
         picked = nil
         pickedIndex = nil
@@ -421,9 +440,9 @@ struct LevelTestView: View {
                         .multilineTextAlignment(.center)
                 }
                 skillBreakdown
-                if !wrongWords.isEmpty {
-                    SectionHeader(title: "Từ cần ôn", note: "\(wrongWords.count) từ")
-                    ForEach(wrongWords) { w in WordRow(word: w) }
+                if !wrongAnswers.isEmpty {
+                    SectionHeader(title: "Xem lại câu sai", note: "\(wrongAnswers.count) câu")
+                    ForEach(wrongAnswers) { MistakeCard(mistake: $0) }
                 }
                 Button(passed ? "Tuyệt vời!" : "Về ôn tập") { dismiss() }
                     .buttonStyle(passed ? ChunkyButtonStyle.green : ChunkyButtonStyle.blue)

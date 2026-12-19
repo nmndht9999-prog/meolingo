@@ -16,7 +16,12 @@
       "Twenty"
      ],
      "answer": 1,
-     "explain": "Câu đầu: \"I am twelve years old\"."
+     "explain": "Câu đầu: \"I am twelve years old\".",
+     "optionNotes": [
+      "Tám tuổi là Minh, em trai của Lan.",
+      "",
+      "Bài không nhắc đến số 20. twelve là 12, đừng nhầm với twenty."
+     ]
     },
     {
      "question": "What does her father do?",
@@ -26,7 +31,12 @@
       "He is a driver."
      ],
      "answer": 1,
-     "explain": "\"My father is a doctor.\""
+     "explain": "\"My father is a doctor.\"",
+     "optionNotes": [
+      "Giáo viên là mẹ của Lan.",
+      "",
+      "Bài không nói ai làm tài xế."
+     ]
     },
     {
      "question": "What does Minh like?",
@@ -36,7 +46,12 @@
       "Books and fish"
      ],
      "answer": 0,
-     "explain": "\"He likes football and cats.\""
+     "explain": "\"He likes football and cats.\"",
+     "optionNotes": [
+      "",
+      "Bài không nói đến âm nhạc hay chó.",
+      "Bài không nói đến sách hay cá."
+     ]
     },
     {
      "question": "Where do they eat lunch on Sundays?",
@@ -46,7 +61,12 @@
       "At their grandmother's house"
      ],
      "answer": 2,
-     "explain": "\"On Sundays, we eat lunch at my grandmother's house.\""
+     "explain": "\"On Sundays, we eat lunch at my grandmother's house.\"",
+     "optionNotes": [
+      "Bài không nói cả nhà ăn trưa ở trường.",
+      "Bài không nhắc đến nhà hàng.",
+      ""
+     ]
     }
    ]
   },
@@ -65,7 +85,12 @@
       "On foot"
      ],
      "answer": 1,
-     "explain": "\"Tom goes to school by bus.\""
+     "explain": "\"Tom goes to school by bus.\"",
+     "optionNotes": [
+      "Bài không nhắc đến xe đạp.",
+      "",
+      "Tom đi bộ lúc về nhà (walks home), không phải lúc đến trường."
+     ]
     },
     {
      "question": "Why does Tom love English?",
@@ -75,7 +100,12 @@
       "His sister teaches it."
      ],
      "answer": 1,
-     "explain": "\"He loves English because the teacher is funny.\""
+     "explain": "\"He loves English because the teacher is funny.\"",
+     "optionNotes": [
+      "Bài không nói môn tiếng Anh dễ.",
+      "",
+      "Chị em của Tom chỉ đi bộ về cùng, không dạy học."
+     ]
     },
     {
      "question": "What does Tom eat at the break?",
@@ -85,7 +115,12 @@
       "An apple"
      ],
      "answer": 2,
-     "explain": "\"Tom eats an apple\"."
+     "explain": "\"Tom eats an apple\".",
+     "optionNotes": [
+      "Bài không nhắc đến bánh mì kẹp.",
+      "Bài không nhắc đến chuối.",
+      ""
+     ]
     },
     {
      "question": "What time does school finish?",
@@ -95,7 +130,12 @@
       "At eight"
      ],
      "answer": 1,
-     "explain": "\"School finishes at four.\""
+     "explain": "\"School finishes at four.\"",
+     "optionNotes": [
+      "Mười hai giờ là giờ ăn trưa.",
+      "",
+      "Tám giờ là giờ vào học (starts), không phải tan học."
+     ]
     }
    ]
   },
@@ -114,7 +154,12 @@
       "Every day"
      ],
      "answer": 0,
-     "explain": "\"Every Saturday morning\"."
+     "explain": "\"Every Saturday morning\".",
+     "optionNotes": [
+      "",
+      "Bài không nhắc đến Chủ nhật hay buổi tối.",
+      "every ở đây là “every Saturday”, không phải mọi ngày."
+     ]
     },
     {
      "question": "Why do they walk to the market?",
@@ -124,7 +169,12 @@
       "They like walking."
      ],
      "answer": 1,
-     "explain": "\"The market is near their house, so they walk there.\""
+     "explain": "\"The market is near their house, so they walk there.\"",
+     "optionNotes": [
+      "Bài không nói họ có xe hay không.",
+      "",
+      "Bài không nói họ thích đi bộ, chỉ nói chợ ở gần."
+     ]
     },
     {
      "question": "What fruit does Mai want today?",
@@ -134,7 +184,12 @@
       "Grapes"
      ],
      "answer": 1,
-     "explain": "\"Today she wants mangoes and bananas.\""
+     "explain": "\"Today she wants mangoes and bananas.\"",
+     "optionNotes": [
+      "Bài không nhắc đến táo và cam.",
+      "",
+      "Bài không nhắc đến nho."
+     ]
     },
     {
      "question": "What are the flowers for?",
@@ -144,7 +199,12 @@
       "For her grandmother"
      ],
      "answer": 1,
-     "explain": "\"some flowers for the kitchen table\"."
+     "explain": "\"some flowers for the kitchen table\".",
+     "optionNotes": [
+      "Bài không nhắc đến cô giáo.",
+      "",
+      "Bài không nhắc đến bà."
+     ]
     }
    ]
   },
@@ -163,7 +223,12 @@
       "By train"
      ],
      "answer": 1,
-     "explain": "\"They took a night bus\"."
+     "explain": "\"They took a night bus\".",
+     "optionNotes": [
+      "Bài không nhắc đến máy bay.",
+      "",
+      "Bài không nhắc đến tàu hoả."
+     ]
     },
     {
      "question": "What was the weather like?",
@@ -173,7 +238,12 @@
       "Rainy and windy"
      ],
      "answer": 1,
-     "explain": "\"The weather was cool and fresh\"."
+     "explain": "\"The weather was cool and fresh\".",
+     "optionNotes": [
+      "Nóng là thành phố (the hot city), còn Đà Lạt thì khác hẳn.",
+      "",
+      "Bài không nói đến mưa hay gió."
+     ]
     },
     {
      "question": "What did they do on the second day?",
@@ -183,7 +253,12 @@
       "They went shopping."
      ],
      "answer": 1,
-     "explain": "\"they rented bikes and rode around Xuan Huong Lake\"."
+     "explain": "\"they rented bikes and rode around Xuan Huong Lake\".",
+     "optionNotes": [
+      "Thăm vườn hoa là ngày đầu tiên (first day).",
+      "",
+      "Họ đến chợ đêm để uống sữa nóng, bài không nói đi mua sắm."
+     ]
     },
     {
      "question": "Why does Hoa want to go back in winter?",
@@ -193,7 +268,12 @@
       "Her friends are free then."
      ],
      "answer": 1,
-     "explain": "\"because she has heard it is even more beautiful\"."
+     "explain": "\"because she has heard it is even more beautiful\".",
+     "optionNotes": [
+      "Bài không nói đến giá cả.",
+      "",
+      "Bài không nói lúc nào bạn của Hoa rảnh."
+     ]
     }
    ]
   },
@@ -212,7 +292,12 @@
       "Last year"
      ],
      "answer": 1,
-     "explain": "\"moved into the flat next to ours last month\"."
+     "explain": "\"moved into the flat next to ours last month\".",
+     "optionNotes": [
+      "Bài nói last month (tháng trước), không phải tuần trước.",
+      "",
+      "Bài nói last month (tháng trước), không phải năm ngoái."
+     ]
     },
     {
      "question": "Why did the writer think they were unfriendly?",
@@ -222,7 +307,12 @@
       "They had a big dog."
      ],
      "answer": 1,
-     "explain": "\"because they never said hello\"."
+     "explain": "\"because they never said hello\".",
+     "optionNotes": [
+      "Bài không nói họ ồn ào.",
+      "",
+      "Bài không nhắc đến chó."
+     ]
     },
     {
      "question": "Why didn't they say hello at first?",
@@ -232,7 +322,12 @@
       "They were shy children."
      ],
      "answer": 1,
-     "explain": "\"did not speak much English yet\"."
+     "explain": "\"did not speak much English yet\".",
+     "optionNotes": [
+      "Bài không nói họ bận.",
+      "",
+      "Bài không nói ai nhút nhát, chỉ nói họ chưa biết nhiều tiếng Anh."
+     ]
     },
     {
      "question": "What happens every Friday now?",
@@ -242,7 +337,12 @@
       "They learn Korean."
      ],
      "answer": 1,
-     "explain": "\"Now our families have dinner together every Friday.\""
+     "explain": "\"Now our families have dinner together every Friday.\"",
+     "optionNotes": [
+      "Mẹ tác giả chỉ cho cô Park các khu chợ ngon, không nói là vào thứ Sáu.",
+      "",
+      "Cô Park dạy làm kimchi, không dạy tiếng Hàn."
+     ]
     }
    ]
   },
@@ -261,7 +361,12 @@
       "On the bus"
      ],
      "answer": 2,
-     "explain": "\"Nam left his phone on the bus\"."
+     "explain": "\"Nam left his phone on the bus\".",
+     "optionNotes": [
+      "Bài không nói Nam để quên điện thoại ở nhà.",
+      "Văn phòng là nơi Nam phát hiện ra, không phải nơi bỏ quên.",
+      ""
+     ]
     },
     {
      "question": "When did he notice?",
@@ -271,7 +376,12 @@
       "On Tuesday"
      ],
      "answer": 0,
-     "explain": "\"He only noticed when he got to the office\"."
+     "explain": "\"He only noticed when he got to the office\".",
+     "optionNotes": [
+      "",
+      "Nam nhận ra từ lúc đến văn phòng, trước khi về nhà.",
+      "Chuyện xảy ra vào thứ Hai (On Monday)."
+     ]
     },
     {
      "question": "How did he find the phone?",
@@ -281,7 +391,12 @@
       "His boss had it."
      ],
      "answer": 0,
-     "explain": "\"He used his colleague's phone to call his own number.\""
+     "explain": "\"He used his colleague's phone to call his own number.\"",
+     "optionNotes": [
+      "",
+      "Bài không nhắc đến cảnh sát. Một người phụ nữ nhặt được.",
+      "Nam định gọi cho sếp, sếp không giữ điện thoại."
+     ]
     },
     {
      "question": "What does Nam do now?",
@@ -291,7 +406,12 @@
       "He keeps his phone at home."
      ],
      "answer": 1,
-     "explain": "\"he always checks his pockets before he gets off the bus\"."
+     "explain": "\"he always checks his pockets before he gets off the bus\".",
+     "optionNotes": [
+      "Nam vẫn đi xe buýt, chỉ kiểm tra túi trước khi xuống.",
+      "",
+      "Bài không nói Nam để điện thoại ở nhà."
+     ]
     }
    ]
   },
@@ -310,7 +430,12 @@
       "Vegetable soup"
      ],
      "answer": 1,
-     "explain": "\"I couldn't cook anything except instant noodles\"."
+     "explain": "\"I couldn't cook anything except instant noodles\".",
+     "optionNotes": [
+      "Cơm rang là món học sau này, khi bắt đầu tự học nấu.",
+      "",
+      "Súp rau là món học sau này, khi bắt đầu tự học nấu."
+     ]
     },
     {
      "question": "Why did the writer decide to learn?",
@@ -320,7 +445,12 @@
       "He wanted to be a chef."
      ],
      "answer": 0,
-     "explain": "Tiền tiêu vào đồ mang về, lại \"didn't feel very healthy\"."
+     "explain": "Tiền tiêu vào đồ mang về, lại \"didn't feel very healthy\".",
+     "optionNotes": [
+      "",
+      "Bài không nói bạn nào rủ, tác giả tự quyết định.",
+      "Bài không nói tác giả muốn làm đầu bếp."
+     ]
     },
     {
      "question": "What happened to one pan?",
@@ -330,7 +460,12 @@
       "He gave it to a friend."
      ],
      "answer": 1,
-     "explain": "\"I once burnt a pan so badly that I had to throw it away\"."
+     "explain": "\"I once burnt a pan so badly that I had to throw it away\".",
+     "optionNotes": [
+      "throw it away là vứt đi, không phải làm mất.",
+      "",
+      "Cái chảo bị cháy và bị vứt đi, không cho ai."
+     ]
     },
     {
      "question": "How did the friends react to the dinner?",
@@ -340,7 +475,12 @@
       "They left early."
      ],
      "answer": 1,
-     "explain": "\"everyone asked for the recipe\"."
+     "explain": "\"everyone asked for the recipe\".",
+     "optionNotes": [
+      "Ai cũng xin công thức, nghĩa là họ thích.",
+      "",
+      "Bài không nói ai về sớm."
+     ]
     }
    ]
   },
@@ -359,7 +499,12 @@
       "Once a month"
      ],
      "answer": 1,
-     "explain": "\"three days a week\"."
+     "explain": "\"three days a week\".",
+     "optionNotes": [
+      "Linh chỉ làm ở nhà ba ngày, không phải mọi ngày.",
+      "",
+      "Mỗi tháng một lần là lịch gặp nhóm ở quán cà phê."
+     ]
     },
     {
      "question": "What is the biggest advantage for her?",
@@ -369,7 +514,12 @@
       "She can sleep longer."
      ],
      "answer": 1,
-     "explain": "\"she doesn't waste two hours a day travelling\"."
+     "explain": "\"she doesn't waste two hours a day travelling\".",
+     "optionNotes": [
+      "Bài không nói đến tiền lương.",
+      "",
+      "Linh dùng thời gian đó để tập thể dục và ăn sáng với con, không phải để ngủ."
+     ]
     },
     {
      "question": "What is one problem she has?",
@@ -379,7 +529,12 @@
       "Her boss calls too often."
      ],
      "answer": 1,
-     "explain": "\"her neighbours are noisy\"."
+     "explain": "\"her neighbours are noisy\".",
+     "optionNotes": [
+      "Bài không nhắc đến máy tính.",
+      "",
+      "Bài không nhắc đến sếp."
+     ]
     },
     {
      "question": "How does she feel overall?",
@@ -389,7 +544,12 @@
       "More tired"
      ],
      "answer": 1,
-     "explain": "\"she feels happier and more relaxed than before\"."
+     "explain": "\"she feels happier and more relaxed than before\".",
+     "optionNotes": [
+      "Linh nhớ việc trò chuyện với đồng nghiệp, nhưng nhìn chung (Overall) thì vui hơn.",
+      "",
+      "Bài nói more relaxed (thoải mái hơn), ngược với mệt hơn."
+     ]
     }
    ]
   },
@@ -408,7 +568,12 @@
       "Old maps"
      ],
      "answer": 2,
-     "explain": "\"my uncle collects old maps\"."
+     "explain": "\"my uncle collects old maps\".",
+     "optionNotes": [
+      "Tem là thứ nhiều người khác sưu tầm (most people).",
+      "Đồng xu là thứ nhiều người khác sưu tầm (most people).",
+      ""
+     ]
     },
     {
      "question": "Where did he buy the first one?",
@@ -418,7 +583,12 @@
       "Online"
      ],
      "answer": 1,
-     "explain": "\"at a market in Hoi An\"."
+     "explain": "\"at a market in Hoi An\".",
+     "optionNotes": [
+      "Bảo tàng là nơi sẽ trưng bày bộ sưu tập vào năm sau.",
+      "",
+      "Bài không nói đến mua trên mạng."
+     ]
     },
     {
      "question": "Why does he like the mistakes most?",
@@ -428,7 +598,12 @@
       "They are worth more money."
      ],
      "answer": 1,
-     "explain": "\"they show what people believed at the time\"."
+     "explain": "\"they show what people believed at the time\".",
+     "optionNotes": [
+      "Bài nói chúng thú vị (interesting), không nói buồn cười.",
+      "",
+      "Bài không nói đến giá trị tiền bạc."
+     ]
     },
     {
      "question": "Why are the maps kept away from sunlight?",
@@ -438,7 +613,12 @@
       "The boxes are too small."
      ],
      "answer": 0,
-     "explain": "\"sunlight, which can damage the paper\"."
+     "explain": "\"sunlight, which can damage the paper\".",
+     "optionNotes": [
+      "",
+      "Bài không nói đến màu sắc.",
+      "Bài chỉ nói hộp đặc biệt (special), không nói hộp nhỏ."
+     ]
     }
    ]
   },
@@ -457,7 +637,12 @@
       "They become habits."
      ],
      "answer": 1,
-     "explain": "\"By February, most of these resolutions have been abandoned.\""
+     "explain": "\"By February, most of these resolutions have been abandoned.\"",
+     "optionNotes": [
+      "abandoned là bị bỏ dở, ngược với đạt được.",
+      "",
+      "Đó là điều nhà nghiên cứu mong đạt được bằng cách khác, không phải điều thường xảy ra."
+     ]
     },
     {
      "question": "According to researchers, what is the real problem?",
@@ -467,7 +652,12 @@
       "Not having enough time"
      ],
      "answer": 1,
-     "explain": "\"the problem is not a lack of willpower but the way we try to change\"."
+     "explain": "\"the problem is not a lack of willpower but the way we try to change\".",
+     "optionNotes": [
+      "Bài nói rõ vấn đề không phải là thiếu ý chí (not a lack of willpower).",
+      "",
+      "Bài không nói đến thiếu thời gian."
+     ]
     },
     {
      "question": "What do researchers recommend?",
@@ -477,7 +667,12 @@
       "Exercising every morning"
      ],
      "answer": 1,
-     "explain": "\"attaching a tiny new habit to something we already do\"."
+     "explain": "\"attaching a tiny new habit to something we already do\".",
+     "optionNotes": [
+      "Họ khuyên ngược lại: instead of making huge changes overnight.",
+      "",
+      "Tập thể dục chỉ là ví dụ về kế hoạch đầu năm, không phải lời khuyên."
+     ]
     },
     {
      "question": "Why does a very small step work?",
@@ -487,7 +682,12 @@
       "Other people notice it."
      ],
      "answer": 0,
-     "explain": "\"it hardly requires any motivation\"."
+     "explain": "\"it hardly requires any motivation\".",
+     "optionNotes": [
+      "",
+      "Bài không nói bước nhỏ thì vui hơn.",
+      "Bài không nói đến người khác để ý."
+     ]
     }
    ]
   },
@@ -506,7 +706,12 @@
       "Families moving abroad"
      ],
      "answer": 1,
-     "explain": "\"young Vietnamese people have moved from villages to big cities\"."
+     "explain": "\"young Vietnamese people have moved from villages to big cities\".",
+     "optionNotes": [
+      "Đó là xu hướng mới gần đây (Recently, however), không phải xu hướng cũ.",
+      "",
+      "Bài không nói đến việc ra nước ngoài."
+     ]
     },
     {
      "question": "What has encouraged some people to return?",
@@ -516,7 +721,12 @@
       "Government money"
      ],
      "answer": 0,
-     "explain": "\"Encouraged by fast internet and the chance to work remotely\"."
+     "explain": "\"Encouraged by fast internet and the chance to work remotely\".",
+     "optionNotes": [
+      "",
+      "Bài nói chi phí sống thấp hơn, không nói lương cao hơn.",
+      "Bài không nói đến tiền hỗ trợ của nhà nước."
+     ]
     },
     {
      "question": "Which is NOT mentioned as an advantage?",
@@ -526,7 +736,12 @@
       "Better hospitals"
      ],
      "answer": 2,
-     "explain": "Bài nói dịch vụ công còn hạn chế, không nói bệnh viện tốt hơn."
+     "explain": "Bài nói dịch vụ công còn hạn chế, không nói bệnh viện tốt hơn.",
+     "optionNotes": [
+      "cleaner air có được nêu là lợi ích, mà câu hỏi tìm điều KHÔNG được nêu.",
+      "lower living costs có được nêu là lợi ích, mà câu hỏi tìm điều KHÔNG được nêu.",
+      ""
+     ]
     },
     {
      "question": "What problem do some returners face with older relatives?",
@@ -536,7 +751,12 @@
       "They want money."
      ],
      "answer": 1,
-     "explain": "Khó thuyết phục người lớn rằng công việc \"thật\" không nhất thiết ở văn phòng thành phố."
+     "explain": "Khó thuyết phục người lớn rằng công việc \"thật\" không nhất thiết ở văn phòng thành phố.",
+     "optionNotes": [
+      "Bài không nói đến chuyện kết hôn.",
+      "",
+      "Bài không nói người lớn đòi tiền."
+     ]
     }
    ]
   },
@@ -555,7 +775,12 @@
       "Fishing nets"
      ],
      "answer": 1,
-     "explain": "\"tiny pieces less than five millimetres long\"."
+     "explain": "\"tiny pieces less than five millimetres long\".",
+     "optionNotes": [
+      "Chai nhựa là rác lớn (large items), không phải vi nhựa.",
+      "",
+      "Lưới đánh cá là rác lớn (large items), không phải vi nhựa."
+     ]
     },
     {
      "question": "How are microplastics produced?",
@@ -565,7 +790,12 @@
       "Fish produce them."
      ],
      "answer": 1,
-     "explain": "\"produced when larger plastic breaks down\"."
+     "explain": "\"produced when larger plastic breaks down\".",
+     "optionNotes": [
+      "Bài nói chúng sinh ra khi nhựa lớn vỡ ra, không nhắc đến nhà máy.",
+      "",
+      "Vi nhựa có trong cá, nhưng cá không tạo ra nó."
+     ]
     },
     {
      "question": "Why do experts focus on prevention?",
@@ -575,7 +805,12 @@
       "Microplastics are harmless."
      ],
      "answer": 0,
-     "explain": "\"Cleaning them up is almost impossible\"."
+     "explain": "\"Cleaning them up is almost impossible\".",
+     "optionNotes": [
+      "",
+      "Bài nói dọn sạch gần như không thể, không nói rẻ hơn.",
+      "Các nhà khoa học ngày càng lo ngại (worried), nên không phải vô hại."
+     ]
     },
     {
      "question": "Which solution is mentioned?",
@@ -585,7 +820,12 @@
       "Building new beaches"
      ],
      "answer": 0,
-     "explain": "\"better waste collection, especially in fast-growing coastal cities\"."
+     "explain": "\"better waste collection, especially in fast-growing coastal cities\".",
+     "optionNotes": [
+      "",
+      "Bài chỉ nhắc lưới đánh cá là rác, không đề nghị cấm đánh cá.",
+      "Bài không nói đến xây bãi biển."
+     ]
     }
    ]
   },
@@ -604,7 +844,12 @@
       "As a waste of time"
      ],
      "answer": 1,
-     "explain": "\"regarded as a passive state in which the brain simply switched off\"."
+     "explain": "\"regarded as a passive state in which the brain simply switched off\".",
+     "optionNotes": [
+      "passive là thụ động, ngược với active.",
+      "",
+      "Bài nói ngày xưa người ta nghĩ não chỉ “tắt đi” khi ngủ, không nói ngủ là phí thời gian."
+     ]
     },
     {
      "question": "What does the brain do during deep sleep, according to the text?",
@@ -614,7 +859,12 @@
       "It creates new cells."
      ],
      "answer": 1,
-     "explain": "\"the brain appears to consolidate memories\"."
+     "explain": "\"the brain appears to consolidate memories\".",
+     "optionNotes": [
+      "“Não tắt đi” là quan niệm cũ đã bị bác bỏ.",
+      "",
+      "Bài nói não củng cố trí nhớ và dọn chất thải, không nói tạo tế bào mới."
+     ]
     },
     {
      "question": "Which effect of chronic sleep deprivation is mentioned?",
@@ -624,7 +874,12 @@
       "Weight loss"
      ],
      "answer": 1,
-     "explain": "\"weakened immunity\" được nêu trong danh sách tác hại."
+     "explain": "\"weakened immunity\" được nêu trong danh sách tác hại.",
+     "optionNotes": [
+      "Thiếu ngủ gây hại, bài không nêu lợi ích nào như vậy.",
+      "",
+      "Bài không nhắc đến cân nặng."
+     ]
     },
     {
      "question": "Why do researchers mention smoking?",
@@ -634,7 +889,12 @@
       "Smokers sleep less."
      ],
      "answer": 1,
-     "explain": "Cần thay đổi văn hóa \"comparable to the change in attitudes towards smoking\"."
+     "explain": "Cần thay đổi văn hóa \"comparable to the change in attitudes towards smoking\".",
+     "optionNotes": [
+      "Bài không nói hút thuốc làm mất ngủ, chỉ so sánh sự thay đổi thái độ.",
+      "",
+      "Bài không nói người hút thuốc ngủ ít hơn."
+     ]
     }
    ]
   },
@@ -653,7 +913,12 @@
       "As a medical illness"
      ],
      "answer": 1,
-     "explain": "\"psychologists increasingly see it as an emotional problem\"."
+     "explain": "\"psychologists increasingly see it as an emotional problem\".",
+     "optionNotes": [
+      "“Lười biếng” là cách nghĩ thông thường (often dismissed as laziness) mà tác giả phản bác.",
+      "",
+      "Bài không gọi trì hoãn là bệnh."
+     ]
     },
     {
      "question": "What does delaying a task offer?",
@@ -663,7 +928,12 @@
       "More free time later"
      ],
      "answer": 0,
-     "explain": "\"delaying it offers immediate relief\"."
+     "explain": "\"delaying it offers immediate relief\".",
+     "optionNotes": [
+      "",
+      "Bài nói hậu quả về sau còn tệ hơn (worse later).",
+      "Bài nói về sau sẽ tệ hơn, không nói rảnh hơn."
+     ]
     },
     {
      "question": "Why does \"be more organised\" rarely help?",
@@ -673,7 +943,12 @@
       "It takes too long."
      ],
      "answer": 1,
-     "explain": "Vì trì hoãn là né cảm xúc khó chịu, không phải chuyện sắp xếp."
+     "explain": "Vì trì hoãn là né cảm xúc khó chịu, không phải chuyện sắp xếp.",
+     "optionNotes": [
+      "Bài không nói người ta không chịu nghe.",
+      "",
+      "Bài không nói cách đó mất thời gian."
+     ]
     },
     {
      "question": "What can harsh self-criticism do?",
@@ -683,7 +958,12 @@
       "Improve self-esteem"
      ],
      "answer": 1,
-     "explain": "\"which can paradoxically make people delay even more\"."
+     "explain": "\"which can paradoxically make people delay even more\".",
+     "optionNotes": [
+      "Bài nói ngược lại: làm người ta trì hoãn thêm.",
+      "",
+      "Bài không nói tự trách giúp tự tin hơn."
+     ]
     }
    ]
   },
@@ -702,7 +982,12 @@
       "Shorter lessons"
      ],
      "answer": 1,
-     "explain": "\"they could learn at their own pace\"."
+     "explain": "\"they could learn at their own pace\".",
+     "optionNotes": [
+      "Bài không nói đến thiết bị miễn phí.",
+      "",
+      "Bài nói được xem lại bài ghi hình, không nói bài học ngắn hơn."
+     ]
     },
     {
      "question": "Who suffered most from online learning?",
@@ -712,7 +997,12 @@
       "University students"
      ],
      "answer": 0,
-     "explain": "Học sinh không có phòng yên tĩnh hay mạng ổn định chịu thiệt nhất."
+     "explain": "Học sinh không có phòng yên tĩnh hay mạng ổn định chịu thiệt nhất.",
+     "optionNotes": [
+      "",
+      "Giáo viên có trải nghiệm lẫn lộn (mixed), không phải nhóm chịu thiệt nhất.",
+      "Bài không nhắc riêng sinh viên đại học."
+     ]
     },
     {
      "question": "What did teachers struggle with?",
@@ -722,7 +1012,12 @@
       "Getting paid"
      ],
      "answer": 1,
-     "explain": "\"struggling to keep students engaged through a screen\"."
+     "explain": "\"struggling to keep students engaged through a screen\".",
+     "optionNotes": [
+      "Giáo viên đã tìm ra công cụ hữu ích (discovering useful digital tools), đó là mặt tốt.",
+      "",
+      "Bài không nói đến tiền lương."
+     ]
     },
     {
      "question": "What approach do most educators now favour?",
@@ -732,7 +1027,12 @@
       "A blended approach"
      ],
      "answer": 2,
-     "explain": "\"the emerging consensus favours a blended approach\"."
+     "explain": "\"the emerging consensus favours a blended approach\".",
+     "optionNotes": [
+      "Bài nói phần lớn không muốn quay lại dạy hoàn toàn trực tuyến.",
+      "Bài nói họ cũng không muốn bỏ hẳn công nghệ.",
+      ""
+     ]
     }
    ]
   },
@@ -751,7 +1051,12 @@
       "That shopping is stressful"
      ],
      "answer": 1,
-     "explain": "Giả định \"more choice is better\" bị đặt câu hỏi."
+     "explain": "Giả định \"more choice is better\" bị đặt câu hỏi.",
+     "optionNotes": [
+      "Giả định phổ biến là ngược lại: càng nhiều lựa chọn càng tốt.",
+      "",
+      "Bài không nêu giả định nào về mua sắm."
+     ]
     },
     {
      "question": "How do people often feel after choosing from many options?",
@@ -761,7 +1066,12 @@
       "Relieved"
      ],
      "answer": 1,
-     "explain": "\"frequently less satisfied with their choice\"."
+     "explain": "\"frequently less satisfied with their choice\".",
+     "optionNotes": [
+      "Bài nói họ bị ám ảnh rằng lựa chọn khác có thể tốt hơn, tức là kém tự tin.",
+      "",
+      "Bài nói họ ít hài lòng hơn, không nói nhẹ nhõm."
+     ]
     },
     {
      "question": "Who are \"satisficers\"?",
@@ -771,7 +1081,12 @@
       "People who never decide"
      ],
      "answer": 1,
-     "explain": "\"who settle for one that is good enough\"."
+     "explain": "\"who settle for one that is good enough\".",
+     "optionNotes": [
+      "Người muốn lựa chọn tốt nhất là “maximisers”.",
+      "",
+      "satisficers vẫn quyết định: họ chọn cái đủ tốt (settle for)."
+     ]
     },
     {
      "question": "What is the writer's conclusion?",
@@ -781,7 +1096,12 @@
       "Maximisers are happier."
      ],
      "answer": 1,
-     "explain": "\"beyond a certain point its benefits are outweighed by its psychological costs\"."
+     "explain": "\"beyond a certain point its benefits are outweighed by its psychological costs\".",
+     "optionNotes": [
+      "Bài nói rõ không phải lựa chọn là điều xấu (not that choice is undesirable).",
+      "",
+      "Bài nói hiện tượng kém hài lòng rõ nhất ở maximisers."
+     ]
     }
    ]
   },
@@ -800,7 +1120,12 @@
       "the same for everyone"
      ],
      "answer": 1,
-     "explain": "Ngôn ngữ \"bound up with how we perceive ourselves\"."
+     "explain": "Ngôn ngữ \"bound up with how we perceive ourselves\".",
+     "optionNotes": [
+      "Bài nói ngôn ngữ còn hơn thế nhiều (far more than a neutral instrument).",
+      "",
+      "Bài nói ngôn ngữ gắn với cách mỗi người nhìn nhận bản thân."
+     ]
     },
     {
      "question": "What do bilingual speakers often report?",
@@ -810,7 +1135,12 @@
       "Speaking faster"
      ],
      "answer": 1,
-     "explain": "\"feeling like subtly different people in each of their languages\"."
+     "explain": "\"feeling like subtly different people in each of their languages\".",
+     "optionNotes": [
+      "Bài không nói người song ngữ quên tiếng nào.",
+      "",
+      "Bài không nói đến tốc độ nói."
+     ]
     },
     {
      "question": "Why might speakers change their accent?",
@@ -820,7 +1150,12 @@
       "To speak more quickly"
      ],
      "answer": 0,
-     "explain": "\"to fit in, to signal belonging or… to assert their difference\"."
+     "explain": "\"to fit in, to signal belonging or… to assert their difference\".",
+     "optionNotes": [
+      "",
+      "Bài không nhắc đến giáo viên.",
+      "Bài nói đến hoà nhập hoặc khẳng định khác biệt, không nói đến tốc độ."
+     ]
     },
     {
      "question": "What is lost when a language dies, according to the writer?",
@@ -830,7 +1165,12 @@
       "Nothing important"
      ],
      "answer": 1,
-     "explain": "\"an irreplaceable way of understanding the world\"."
+     "explain": "\"an irreplaceable way of understanding the world\".",
+     "optionNotes": [
+      "Bài nói rõ không chỉ mất một tập hợp từ (not merely a set of words).",
+      "",
+      "Bài gọi thứ mất đi là không thể thay thế (irreplaceable)."
+     ]
     }
    ]
   },
@@ -849,7 +1189,12 @@
       "Check facts perfectly"
      ],
      "answer": 1,
-     "explain": "\"assisting those who struggle to express themselves\"."
+     "explain": "\"assisting those who struggle to express themselves\".",
+     "optionNotes": [
+      "Người ủng hộ nói phần mềm hỗ trợ và giảm việc soạn thảo thường ngày, không nói thay hết người viết.",
+      "",
+      "Bài nói phần mềm có thể bịa ra thông tin sai."
+     ]
     },
     {
      "question": "What is the sceptics' main concern?",
@@ -859,7 +1204,12 @@
       "It is too expensive."
      ],
      "answer": 1,
-     "explain": "\"fluency is not the same as understanding\"."
+     "explain": "\"fluency is not the same as understanding\".",
+     "optionNotes": [
+      "Bài không nói phần mềm chậm.",
+      "",
+      "Bài không nói đến giá tiền."
+     ]
     },
     {
      "question": "Which question is described as unresolved?",
@@ -869,7 +1219,12 @@
       "Which language it uses"
      ],
      "answer": 0,
-     "explain": "\"who bears responsibility?\""
+     "explain": "\"who bears responsibility?\"",
+     "optionNotes": [
+      "",
+      "Bài không hỏi về tốc độ viết.",
+      "Bài không hỏi phần mềm dùng ngôn ngữ nào."
+     ]
     },
     {
      "question": "What does the writer conclude?",
@@ -879,7 +1234,12 @@
       "The technology should be banned."
      ],
      "answer": 1,
-     "explain": "\"makes the ability to evaluate sources… more indispensable than ever\"."
+     "explain": "\"makes the ability to evaluate sources… more indispensable than ever\".",
+     "optionNotes": [
+      "Bài nói công nghệ sẽ không thay thế óc phán đoán của con người.",
+      "",
+      "Bài không đề nghị cấm công nghệ này."
+     ]
     }
    ]
   }

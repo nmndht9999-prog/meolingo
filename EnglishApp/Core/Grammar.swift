@@ -61,6 +61,8 @@ struct GrammarExercise: Codable, Identifiable, Hashable {
     let explain: String
     /// The complete correct sentence, read aloud after answering.
     let sentence: String
+    /// Why each wrong option is wrong, in the order of `options` ("" for the right one). Choice only.
+    var optionNotes: [String]?
 
     var instruction: String {
         switch type {

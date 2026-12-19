@@ -204,20 +204,11 @@ struct MistakeQuizView: View {
                 .font(.app(12.5, weight: .heavy))
                 .tracking(1)
                 .foregroundColor(Theme.blue700)
-            QuestionPrompt(question: q)
-            Spacer(minLength: 0)
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible())], spacing: 14) {
-                ForEach(q.options, id: \.self) { option in
-                    OptionButton(text: option, state: state(of: option, in: q), fontSize: q.kind == .meaning ? 17 : 20, isAnswer: option == q.answer) {
-                        if !checked { picked = option }
-                    }
-                }
-            }
-            .padding(.horizontal, 20)
-            Spacer(minLength: 0)
+            QuizBoard(question: q, picked: $picked, checked: checked)
             if checked {
                 FeedbackPanel(correct: picked == q.answer,
-                              detail: picked == q.answer ? "\(q.word.en) = \(q.word.vi)" : "Đáp án: \(q.answer)",
+                              detail: "\(q.word.en) = \(q.word.vi)",
+                              notes: q.notes(picked: picked),
                               onNext: next)
             } else {
                 Button("Kiểm tra") { check(q) }
@@ -229,13 +220,6 @@ struct MistakeQuizView: View {
         }
         .onAppear { if q.kind == .listen { store.speak(q.word.en) } }
         .id(q.id)
-    }
-
-    private func state(of option: String, in q: QuizQuestion) -> OptionState {
-        if !checked { return option == picked ? .selected : .normal }
-        if option == q.answer { return .correct }
-        if option == picked { return .wrong }
-        return .dimmed
     }
 
     private func build() {

@@ -451,7 +451,8 @@ struct GrammarPracticeView: View {
             }
             if checked {
                 FeedbackPanel(correct: isRight,
-                              detail: isRight ? ex.explain : "Đáp án: \(ex.sentence)\n\(ex.explain)",
+                              detail: ex.explain,
+                              notes: isRight ? [] : ex.notes(given: given(item)),
                               onNext: next)
             } else {
                 Button("Kiểm tra") { check(item) }
@@ -572,6 +573,15 @@ struct GrammarPracticeView: View {
         }
     }
 
+    /// The learner's answer as text.
+    private func given(_ item: Item) -> String {
+        switch item.exercise.type {
+        case .choice: return picked ?? ""
+        case .fill: return typed.trimmingCharacters(in: .whitespacesAndNewlines)
+        case .order: return built.map { item.tiles[$0] }.joined(separator: " ")
+        }
+    }
+
     private func check(_ item: Item) {
         let ex = item.exercise
         switch ex.type {
@@ -587,16 +597,12 @@ struct GrammarPracticeView: View {
                 store.resolveMistake("grammar-\(ex.id)")
             } else {
                 items.append(Item(exercise: ex, isReview: true, options: item.options.shuffled(), tiles: item.tiles.shuffled()))
-                let given: String
-                switch ex.type {
-                case .choice: given = picked ?? ""
-                case .fill: given = typed.trimmingCharacters(in: .whitespacesAndNewlines)
-                case .order: given = built.map { item.tiles[$0] }.joined(separator: " ")
-                }
+                let answer = given(item)
                 let m = Mistake(id: "grammar-\(ex.id)", source: .grammar, refID: ex.id, quizKind: "",
                                 question: ex.instruction,
                                 prompt: ex.type == .order ? ex.vi : ex.prompt + (ex.cue.isEmpty ? "" : "  (\(ex.cue))"),
-                                yourAnswer: given, rightAnswer: ex.sentence, explain: ex.explain, date: Date())
+                                yourAnswer: answer, rightAnswer: ex.sentence,
+                                explain: ex.mistakeExplain(given: answer), date: Date())
                 wrong.append(m)
                 store.recordMistake(m)
             }

@@ -62,33 +62,15 @@ struct DictationView: View {
     private func content(_ word: Word) -> some View {
         VStack(spacing: 18) {
             SessionTopBar(progress: Double(index) / Double(words.count), label: "\(index + 1)/\(words.count)") { dismiss() }
-            Text("NGHE CHÉP · TỪ \(index + 1)/\(words.count)")
-                .font(.app(12.5, weight: .heavy))
-                .tracking(1)
-                .foregroundColor(Theme.purple500)
-            Text("Nghe và gõ lại từ")
-                .font(.app(22, weight: .heavy))
-                .foregroundColor(Theme.ink)
-            BigSpeakerButton(text: word.en)
-                .padding(.vertical, 6)
-
-            TextField("Gõ từ bạn nghe được", text: $typed)
-                .font(.app(26, weight: .bold))
-                .multilineTextAlignment(.center)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .submitLabel(.done)
-                .focused($focused)
-                .disabled(checked)
-                .onSubmit { if !checked { check(word) } }
-                .accessibilityIdentifier(Demo.isOn ? "dictation|\(word.en)" : "dictation")
-                .padding(.vertical, 16)
-                .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
-                .overlay(
-                    RoundedRectangle(cornerRadius: 18, style: .continuous)
-                        .stroke(checked ? (isRight ? Theme.green500 : Theme.red500) : Theme.line, lineWidth: 2)
-                )
-                .padding(.horizontal, 20)
+            if checked && !isRight {
+                // Room for the explanation on small screens.
+                ScrollView {
+                    VStack(spacing: 14) { prompt(word) }
+                        .padding(.bottom, 8)
+                }
+            } else {
+                prompt(word)
+            }
 
             if store.hasHomophone(word) && !showHint && !checked {
                 // "week" and "weak" sound the same: the meaning tells which one to write.
@@ -110,10 +92,11 @@ struct DictationView: View {
                     .foregroundColor(Theme.purple500)
             }
 
-            Spacer(minLength: 0)
+            if !checked || isRight { Spacer(minLength: 0) }
 
             if checked {
-                FeedbackPanel(correct: isRight, detail: "\(word.en)  \(word.ipa) · \(word.vi)", onNext: next)
+                FeedbackPanel(correct: isRight, detail: "\(word.en)  \(word.ipa) · \(word.vi)",
+                              notes: isRight ? [] : notes(word), onNext: next)
             } else {
                 Button("Kiểm tra") { check(word) }
                     .buttonStyle(ChunkyButtonStyle.purple.enabled(!typed.trimmingCharacters(in: .whitespaces).isEmpty))
@@ -123,6 +106,64 @@ struct DictationView: View {
             }
         }
         .onAppear { focused = true }
+    }
+
+    @ViewBuilder
+    private func prompt(_ word: Word) -> some View {
+        Text("NGHE CHÉP · TỪ \(index + 1)/\(words.count)")
+            .font(.app(12.5, weight: .heavy))
+            .tracking(1)
+            .foregroundColor(Theme.purple500)
+        Text("Nghe và gõ lại từ")
+            .font(.app(22, weight: .heavy))
+            .foregroundColor(Theme.ink)
+        BigSpeakerButton(text: word.en)
+            .padding(.vertical, 6)
+
+        TextField("Gõ từ bạn nghe được", text: $typed)
+            .font(.app(26, weight: .bold))
+            .multilineTextAlignment(.center)
+            .textInputAutocapitalization(.never)
+            .autocorrectionDisabled()
+            .submitLabel(.done)
+            .focused($focused)
+            .disabled(checked)
+            .onSubmit { if !checked { check(word) } }
+            .accessibilityIdentifier(Demo.isOn ? "dictation|\(word.en)" : "dictation")
+            .padding(.vertical, 16)
+            .background(RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color.white))
+            .overlay(
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .stroke(checked ? (isRight ? Theme.green500 : Theme.red500) : Theme.line, lineWidth: 2)
+            )
+            .padding(.horizontal, 20)
+    }
+
+    private var given: String { typed.trimmingCharacters(in: .whitespacesAndNewlines) }
+
+    /// Another word of the app that the learner typed by mistake ("weak" for "week").
+    private func typedWord(_ word: Word) -> Word? {
+        guard let other = store.word(normalized(typed)), other.id != word.id else { return nil }
+        return other
+    }
+
+    private func notes(_ word: Word) -> [FeedbackNote] {
+        let diff = SpellingDiff(typed: given, right: word.en)
+        var mine = diff.typed.fontWeight(.heavy)
+        if !diff.summary.isEmpty { mine = mine + Text("\n\(diff.summary)") }
+        if let other = typedWord(word) { mine = mine + Text("\n“\(other.en)” nghĩa là: \(other.vi)").foregroundColor(Theme.muted) }
+        let sound = word.ipa.isEmpty ? Text("") : Text(" \(word.ipa)").foregroundColor(Theme.muted)
+        var list = [FeedbackNote(tone: .wrong, title: "BẠN GÕ", text: mine),
+                    FeedbackNote(tone: .right, title: "ĐÁP ÁN",
+                                 text: diff.right.fontWeight(.heavy) + Text(" \(word.emoji)") + sound + Text(" = \(word.vi)"),
+                                 speak: word.en)]
+        if let example = word.exampleNote(title: "VÍ DỤ") { list.append(example) }
+        return list
+    }
+
+    private func mistakeExplain(_ word: Word) -> String {
+        let summary = SpellingDiff(typed: given, right: word.en).summary
+        return [summary, typedWord(word)?.noteLine ?? "", word.noteLine].filter { !$0.isEmpty }.joined(separator: "\n")
     }
 
     private func normalized(_ text: String) -> String {
@@ -141,11 +182,13 @@ struct DictationView: View {
             correct += 1
             store.resolveMistake("dictation-\(word.id)")
         } else {
+            // The keyboard makes room for the explanation.
+            focused = false
             store.markForReview(word.id)
             let m = Mistake(id: "dictation-\(word.id)", source: .dictation, refID: word.id, quizKind: "listen",
                             question: "Nghe và gõ lại từ", prompt: "🔊 \(word.vi)",
                             yourAnswer: typed.trimmingCharacters(in: .whitespacesAndNewlines), rightAnswer: word.en,
-                            explain: "\(word.en) \(word.ipa) · \(word.vi)", date: Date())
+                            explain: mistakeExplain(word), date: Date())
             wrong.append(m)
             store.recordMistake(m)
         }
@@ -158,6 +201,7 @@ struct DictationView: View {
         showHint = false
         if index + 1 < words.count {
             index += 1
+            DispatchQueue.main.async { focused = true }
             speakCurrent()
         } else {
             focused = false

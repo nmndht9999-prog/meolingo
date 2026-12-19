@@ -1,0 +1,157 @@
+# Lý do từng đáp án sai của câu trắc nghiệm ngữ pháp A1–A2 (MeoLingo tự soạn).
+# mã bài tập | đáp án sai = lý do | đáp án sai = lý do | đáp án sai = lý do
+
+a1-g16-01 | happy = happy là tính từ, không làm động từ chính của câu được. | quickly = quickly là trạng từ, câu vẫn thiếu động từ. | teacher = teacher là danh từ, câu vẫn thiếu động từ.
+a1-g16-02 | quickly = quickly là trạng từ, không đứng trước danh từ house để tả nó. | run = run là động từ, không tả được danh từ house. | often = often là trạng từ chỉ tần suất, không tả danh từ.
+a1-g16-03 | does = does là trợ động từ, không đi với tính từ hungry. | has = has nghĩa là “có”, đi với danh từ. Nói “đói” dùng be + hungry. | very = very chỉ nhấn mạnh tính từ, câu vẫn thiếu động từ be.
+a1-g16-04 | school yesterday at = at phải đứng ngay trước school, không đứng cuối câu. | at yesterday school = yesterday chen vào giữa at và school nên cụm nơi chốn bị tách rời. | yesterday school at = at phải đứng trước school, và thời gian nên để sau nơi chốn.
+
+a1-g01-01 | am = am chỉ đi với I. | is = is đi với he, she, it. “My parents” là hai người. | be = be là dạng gốc, phải chia theo chủ ngữ.
+a1-g01-02 | is = is đi với he, she, it. | are = are đi với you, we, they. | be = be là dạng gốc, phải chia theo chủ ngữ I.
+a1-g01-03 | Am = am chỉ đi với I. | Are = are đi với you, we, they. “Your sister” chỉ có một người. | Do = do dùng với động từ thường. Câu này nói nghề nghiệp nên cần be.
+a1-g01-04 | isn't = isn't đi với he, she, it. | aren't = aren't đi với you, we, they. | not = Thiếu động từ am trước not.
+
+a1-g02-01 | He = he là chủ ngữ, không đứng trước danh từ name. | Him = him là tân ngữ, đứng sau động từ hoặc giới từ. | Her = her là “của cô ấy”, còn Nam là con trai.
+a1-g02-02 | she = she là chủ ngữ, không đứng sau động từ visit. | hers = hers nghĩa là “cái của bà ấy”, không chỉ chính người đó. | his = his là “của ông ấy, anh ấy”, không phải tân ngữ chỉ bà.
+a1-g02-03 | us = us là tân ngữ, không đứng trước danh từ để chỉ sở hữu. | we = we là chủ ngữ, không chỉ sở hữu. | ours = ours đứng một mình, không có danh từ theo sau.
+a1-g02-04 | my brother = Thiếu 's nên không có nghĩa “của anh tôi”. | my brothers = brothers là “các anh em trai”, không chỉ sở hữu. | brother my = my phải đứng trước brother, và vẫn thiếu 's.
+
+a1-g03-01 | a = a đứng trước âm phụ âm. egg bắt đầu bằng âm /e/. | the = the dùng khi đã biết quả trứng nào. Ở đây là một quả bất kỳ. | some = some đi với danh từ số nhiều hoặc không đếm được, còn egg là số ít.
+a1-g03-02 | a = a đứng trước âm phụ âm. actor bắt đầu bằng âm nguyên âm. | the = Nói nghề nghiệp của một người thì dùng a/an, không dùng the. | these = these đi với danh từ số nhiều, còn actor là số ít.
+a1-g03-03 | a = a là “một cái bất kỳ”, nhưng ta chỉ có một mặt trăng. | an = an đứng trước âm nguyên âm và chỉ một cái bất kỳ. moon không hợp cả hai. | these = these đi với danh từ số nhiều, còn moon là số ít.
+a1-g03-04 | A = a dùng khi nhắc đến lần đầu. Con mèo này đã nói ở câu trước. | An = an đứng trước âm nguyên âm và dùng khi nhắc lần đầu. | Some = “Some cat” không chỉ rõ con mèo vừa nhắc đến.
+
+a1-g04-01 | box = five là số nhiều nên box phải thêm đuôi. | boxs = Từ tận cùng -x thêm -es, không chỉ thêm -s. | boxies = Đuôi -ies dùng cho từ tận cùng phụ âm + y, như baby → babies.
+a1-g04-02 | tooth = tooth là một cái răng, còn four cần số nhiều. | tooths = tooth không thêm -s mà đổi oo thành ee. | teeths = teeth đã là số nhiều, không thêm -s nữa.
+a1-g04-03 | student = Sau how many phải là danh từ số nhiều. | studentes = student chỉ thêm -s. Đuôi -es dùng sau -s, -x, -ch, -sh. | a student = How many hỏi số lượng nhiều, không đi với a.
+a1-g04-04 | woman = woman là một người, còn those và are cần số nhiều. | womans = woman không thêm -s mà đổi thành women. | womens = women đã là số nhiều, không thêm -s nữa.
+
+a1-g17-01 | a house small = Tiếng Anh đặt tính từ trước danh từ, ngược với tiếng Việt. | small a house = a phải đứng đầu cụm, trước tính từ. | house a small = Cụm danh từ bắt đầu bằng a và kết thúc bằng danh từ house.
+a1-g17-02 | interestings = Tính từ tiếng Anh không thêm -s, kể cả khi danh từ là số nhiều. | interest = interest là danh từ “sự quan tâm”, không tả books. | interestingly = interestingly là trạng từ, không đứng trước danh từ để tả nó.
+a1-g17-03 | Our teacher new = Tính từ new phải đứng trước teacher. | New our teacher = our phải đứng đầu cụm, trước tính từ. | Teacher our new = Danh từ teacher phải đứng cuối cụm.
+a1-g17-04 | blues = Tính từ không thêm -s. | a blue = blue là tính từ đứng một mình, không có danh từ nên không dùng a. | blue it = Sau be chỉ cần tính từ, thừa it.
+
+a1-g05-01 | This = this chỉ một người hoặc vật ở gần. | That = that chỉ đúng một người hoặc vật, còn parents là số nhiều. | These = these là số nhiều nhưng chỉ người ở gần, còn over there là ở xa.
+a1-g05-02 | These = these đi với danh từ số nhiều, còn book là số ít. | Those = those đi với danh từ số nhiều ở xa. | That = that chỉ vật ở xa, còn cuốn sách đang trên tay.
+a1-g05-03 | this = this là số ít, không đi với are. | that = that là số ít, không đi với are. | it = it là số ít, không đi với are.
+a1-g05-04 | this = Câu trả lời ngắn không lặp lại this, that mà dùng it. | they = they thay cho số nhiều, còn đây là một chiếc xe. | these = these là số nhiều, không đi với is.
+
+a1-g06-01 | is = is đi với danh từ số ít, còn đây là ba phòng ngủ. | am = am chỉ đi với I. | be = be phải chia theo danh từ đứng sau.
+a1-g06-02 | are = are đi với danh từ số nhiều, còn đây là một cái cây. | have = “Có” theo nghĩa tồn tại là there is/are, không dùng there have. | has = “Có” theo nghĩa tồn tại là there is/are, không dùng there has.
+a1-g06-03 | some = some thường dùng trong câu khẳng định. Câu phủ định dùng any. | a = a đi với danh từ số ít, còn apples là số nhiều. | an = an đi với danh từ số ít, còn apples là số nhiều.
+a1-g06-04 | there are = Câu hỏi dùng Is there nên trả lời bằng there is. | it is = Hỏi “có … không” bằng Is there thì trả lời lại bằng there, không dùng it. | is there = Đây là trật tự câu hỏi. Câu trả lời đặt there trước is.
+
+a1-g07-01 | have = have đi với I, you, we, they. | is = Nói “có” dùng has got. is got là sai. | are = Nói “có” dùng have/has got, không dùng are got.
+a1-g07-02 | Has = has đi với he, she, it. | Do = Đã có got thì đảo have lên đầu, không dùng do. | Are = Nói “có” dùng have got, không dùng are got.
+a1-g07-03 | haven't = haven't đi với I, you, we, they. | isn't = Câu hỏi bằng Has thì trả lời bằng has, không dùng is. | doesn't = Câu hỏi bằng Has … got thì trả lời bằng hasn't, không dùng doesn't.
+a1-g07-04 | hasn't = hasn't đi với he, she, it. | aren't = have got có trợ động từ là have, không phải are. | don't = Đã có got thì phủ định bằng haven't. Nếu dùng don't thì nói “don't have”.
+
+a1-g08-01 | watch = my sister là she nên động từ phải thêm đuôi. | watchs = Từ tận cùng -ch thêm -es, không chỉ thêm -s. | watching = V-ing phải có be đứng trước, và đây là thói quen nên dùng hiện tại đơn.
+a1-g08-02 | lives = Đuôi -s chỉ dùng với he, she, it. | living = V-ing đứng một mình không làm động từ chính được. | is live = Không dùng be cùng động từ nguyên mẫu, và they không đi với is.
+a1-g08-03 | rise = the sun là it nên động từ phải thêm -s. | rising = V-ing đứng một mình không làm động từ chính được. | rised = rise không có dạng rised (quá khứ là rose), và đây là sự thật ở hiện tại.
+a1-g08-04 | have = have đi với I, you, we, they. Tom là he. | haves = have không thêm -s mà đổi thành has. | having = V-ing đứng một mình không làm động từ chính được.
+
+a1-g09-01 | don't = don't đi với I, you, we, they. | isn't = isn't không đi với động từ thường like. | not = Thiếu trợ động từ does trước not.
+a1-g09-02 | Does = does đi với he, she, it. “Your parents” là hai người. | Are = work là động từ thường nên câu hỏi dùng do, không dùng be. | Is = work là động từ thường, và is cũng không đi với số nhiều.
+a1-g09-03 | lives = Đuôi -s đã chuyển sang does, động từ giữ nguyên mẫu. | living = V-ing đi với be, không đi với does. | lived = Sau does là động từ nguyên mẫu, không dùng dạng quá khứ.
+a1-g09-04 | doesn't = doesn't đi với he, she, it, không đi với I. | haven't = Câu hỏi bắt đầu bằng Do nên trả lời bằng do, không dùng have. | am not = Câu hỏi bắt đầu bằng Do nên trả lời bằng do, không dùng be.
+
+a1-g10-01 | never = never là “không bao giờ”, trái với câu sau nói Tom chẳng bao giờ đúng giờ. | sometimes = sometimes là “thỉnh thoảng”, còn câu sau nói lần nào cũng trễ. | usually = usually là “thường thường”, chưa đủ mạnh so với “never on time”.
+a1-g10-02 | always drink = Trái nghĩa với “I don't like it” (tôi không thích). | drink never = never đứng trước động từ thường, không đứng sau. | often drink = Trái nghĩa với “I don't like it” (tôi không thích).
+a1-g10-03 | never = never đúng ngữ pháp nhưng nghĩa là “không bao giờ”, không khớp nghĩa của câu. | are usually = Đã có động từ thường visit thì không thêm are. | usual = usual là tính từ. Trước động từ cần trạng từ usually.
+a1-g10-04 | much = How much hỏi số lượng không đếm được hoặc giá tiền. | many = How many phải có danh từ số nhiều theo sau. | long = How long hỏi kéo dài bao lâu, còn “twice a week” là số lần.
+
+a1-g11-01 | can't = Trái với thực tế: cá biết bơi. | cans = can không bao giờ thêm -s. | can to = Sau can là động từ nguyên mẫu, không có to.
+a1-g11-02 | can = Bé mới hai tuổi và có từ yet (chưa) nên phải là phủ định. | cans = can không bao giờ thêm -s. | doesn't can = can tự thêm not thành can't, không dùng doesn't.
+a1-g11-03 | Do = Do I use…? hỏi thói quen, không phải xin phép. | Am = am không đi với động từ nguyên mẫu use. | Does = does đi với he, she, it, không đi với I.
+a1-g11-04 | do = Câu hỏi bắt đầu bằng Can nên trả lời bằng can. | am = Câu hỏi bắt đầu bằng Can, không phải be. | play = Câu trả lời ngắn lặp lại trợ động từ can, không lặp động từ chính.
+
+a1-g12-01 | sleeps = sleeps nói thói quen, còn câu này nói việc đang diễn ra. | sleeping = Thiếu is trước V-ing. | are sleeping = the baby là số ít nên đi với is.
+a1-g12-02 | knocks = knocks nói thói quen, còn Listen! cho biết việc đang diễn ra. | knocking = Thiếu is trước V-ing. | knock = someone là số ít, và việc đang diễn ra cần is + V-ing.
+a1-g12-03 | am walking = am walking là đang đi lúc này, còn every day là thói quen. | walking = V-ing đứng một mình không làm động từ chính được. | walks = Đuôi -s dùng với he, she, it, không dùng với I.
+a1-g12-04 | Do = Đã có V-ing (watching) thì câu hỏi dùng be, không dùng do. | Is = is đi với he, she, it, không đi với you. | Does = V-ing đi với be, và does cũng không đi với you.
+
+a1-g13-01 | What = What hỏi cái gì. Câu trả lời In May là thời gian. | Where = Where hỏi nơi chốn, còn In May là thời gian. | Who = Who hỏi người, còn In May là thời gian.
+a1-g13-02 | How much = How much dùng cho danh từ không đếm được. | How old = How old hỏi tuổi. | How often = How often hỏi bao lâu một lần.
+a1-g13-03 | What = What hỏi cái gì. By bus là cách đi. | Who = Who hỏi người. By bus là cách đi. | Why = Why hỏi lý do, câu trả lời phải có because.
+a1-g13-04 | does = does đi với he, she, it. “Your parents” là hai người. | are = work là động từ thường nên dùng do, không dùng be. | is = work là động từ thường, và is cũng không đi với số nhiều.
+
+a1-g14-01 | in = in dùng với tháng, năm, mùa, buổi trong ngày. | on = on dùng với thứ và ngày. | to = to chỉ hướng đi hoặc điểm kết thúc, không chỉ giờ mở cửa.
+a1-g14-02 | in = in dùng với tháng, năm, mùa, còn Tuesday là thứ. | at = at dùng với giờ cụ thể. | by = by + thời gian là “trước, chậm nhất là”.
+a1-g14-03 | on = on dùng với thứ hoặc ngày cụ thể, còn July là tháng. | at = at dùng với giờ cụ thể. | of = of không dùng để nói việc xảy ra vào tháng nào.
+a1-g14-04 | on = on là “ở trên”, còn câu nói “ở dưới”. | in = in là “ở trong”, còn câu nói “ở dưới”. | at = at chỉ một địa điểm, không nói vị trí ở dưới.
+
+a1-g15-01 | was = was đi với I, he, she, it. | are = are là hiện tại, còn last night là quá khứ. | be = be là dạng gốc, phải chia thành were.
+a1-g15-02 | buy = yesterday là quá khứ nên phải đổi động từ. | buys = buys là hiện tại, còn yesterday là quá khứ. | buyed = buy là động từ bất quy tắc, không thêm -ed.
+a1-g15-03 | Do = Do là hiện tại, còn yesterday là quá khứ. | Were = go là động từ thường nên câu hỏi dùng did, không dùng were. | Was = go là động từ thường nên dùng did. was cũng không đi với you.
+a1-g15-04 | watched = didn't đã mang thì quá khứ nên động từ không thêm -ed nữa. | watching = V-ing đi với be, không đi với didn't. | watches = Sau didn't là động từ nguyên mẫu, không thêm -es.
+
+a2-g01-01 | were = start là động từ thường nên câu hỏi dùng did. | have = Hiện tại hoàn thành cần V3 (started) và không hỏi với When. | was = start là động từ thường. was cũng không đi với you.
+a2-g01-02 | did make = Who là chủ ngữ nên động từ chia thẳng quá khứ, không cần did. | make = Bánh đã làm xong nên cần quá khứ, và who đi với động từ số ít. | did made = Không dùng did cùng dạng quá khứ made.
+a2-g01-03 | before = before không đứng sau khoảng thời gian để nói “cách đây” tính từ bây giờ. | last = last đứng trước danh từ: last year, last week. | since = since đứng trước một mốc thời gian: since 2019.
+a2-g01-04 | telled = tell là động từ bất quy tắc, không thêm -ed. | tells = tells là hiện tại, còn yesterday là quá khứ. | did tell = did tell chỉ dùng để nhấn mạnh. Câu kể bình thường dùng told.
+
+a2-g02-01 | watched = watched nói việc đã xong, còn câu này là đang làm đúng lúc mười giờ. | were watching = were không đi với I. | am watching = am là hiện tại, còn last night là quá khứ.
+a2-g02-02 | were going = Mất điện là việc ngắn xen vào, không phải việc đang kéo dài. | go = Câu kể chuyện quá khứ nên không dùng hiện tại. | was going = lights là số nhiều, và việc ngắn xen vào dùng quá khứ đơn.
+a2-g02-03 | Was = was đi với I, he, she, it, không đi với you. | Did = Đã có V-ing (sleeping) thì dùng be, không dùng did. | Are = are là hiện tại, còn phoned là quá khứ.
+a2-g02-04 | During = during đi với danh từ: during the lesson. Sau chỗ trống là cả mệnh đề. | Ago = ago đứng sau khoảng thời gian, không nối hai mệnh đề. | Meanwhile = meanwhile là “trong lúc đó”, mở đầu một câu mới, không nối hai mệnh đề.
+
+a2-g03-01 | will to = Sau will là động từ nguyên mẫu, không có to. | going to = Thiếu is trước going to. | is going = Thiếu to trước động từ rain.
+a2-g03-02 | am going = Thiếu to, và đây là quyết định ngay lúc nói nên dùng will. | am = am không đi với động từ nguyên mẫu open. | going to = Thiếu am, và quyết định ngay lúc nói thì dùng will.
+a2-g03-03 | go to = Thừa to (sau đó đã có to the cinema), và lịch tối nay dùng hiện tại tiếp diễn. | will going = Sau will là động từ nguyên mẫu, không phải V-ing. | going = Thiếu are trước going.
+a2-g03-04 | is going = Thiếu to trước win. | are going to = Vietnam ở đây là một đội, số ít, đi với is. Dự đoán với I think thì dùng will. | won't to = Sau won't không có to.
+
+a2-g04-01 | has seen = has đi với he, she, it, không đi với I. | saw ever = Sai trật tự, và ever dùng trong câu hỏi hoặc so sánh nhất. | have saw = Sau have là V3: seen, không phải saw.
+a2-g04-02 | since = since đi với mốc bắt đầu: since 2019. “Five years” là khoảng thời gian. | ago = ago đứng sau khoảng thời gian và đi với quá khứ đơn. | from = from cần một mốc, thường đi với to: from 2019 to 2024.
+a2-g04-03 | still = still là “vẫn còn”, thường đứng giữa câu. | since = since cần một mốc thời gian theo sau. | ago = ago cần khoảng thời gian đứng trước và đi với quá khứ đơn.
+a2-g04-04 | have gone = Đã nêu mốc quá khứ last year thì không dùng hiện tại hoàn thành. | have been = Đã nêu mốc quá khứ last year thì không dùng hiện tại hoàn thành. | has gone = has không đi với we, và last year cần quá khứ đơn.
+
+a2-g05-01 | more fast = fast là tính từ ngắn nên thêm -er, không dùng more. | fastest = fastest là so sánh nhất, còn than cần so sánh hơn. | the faster = So sánh hơn với than không có the đứng trước.
+a2-g05-02 | more boring = So sánh nhất (từ trước đến nay) cần the most, không phải more. | the boringest = boring là tính từ dài nên dùng the most, không thêm -est. | most boring than = So sánh nhất cần the và không đi với than.
+a2-g05-03 | gooder = good là bất quy tắc, không thêm -er. | more good = good là bất quy tắc: better, không dùng more. | best = best là so sánh nhất, còn than cần so sánh hơn.
+a2-g05-04 | than = than đi với so sánh hơn: older than. Ở đây đã có as old. | like = So sánh bằng dùng đủ cặp as … as, không dùng as … like. | that = that không dùng trong cấu trúc so sánh bằng.
+
+a2-g06-01 | much = much đi với danh từ không đếm được, còn eggs đếm được. | little = How little là “ít đến mức nào”, và little đi với danh từ không đếm được. | few of = Hỏi số lượng dùng How many, không dùng how few of.
+a2-g06-02 | many = many đi với danh từ đếm được số nhiều, còn milk không đếm được. | a few = a few đi với danh từ đếm được số nhiều. | few = few đi với danh từ đếm được và đã mang nghĩa phủ định.
+a2-g06-03 | a few = a few đi với danh từ đếm được số nhiều. | many = many đi với danh từ đếm được số nhiều. | few of = few đi với danh từ đếm được, còn ngôn ngữ thì không đếm được.
+a2-g06-04 | informations = information không đếm được nên không có dạng số nhiều. | an information = information không đếm được nên không đi với an. | many information = many đi với danh từ đếm được, và some đứng trước rồi thì không thêm many.
+
+a2-g07-01 | don't have to = don't have to là “không cần”, nghĩa là vẫn được phép. Luật thì cấm. | shouldn't to = Sau shouldn't không có to, và lời khuyên cũng nhẹ hơn luật cấm. | might not = might not là “có thể không”, không phải lệnh cấm.
+a2-g07-02 | mustn't = mustn't là “cấm”. Không ai cấm dậy sớm vào Chủ nhật. | must = must là “phải”, trái với ý ngày mai được nghỉ. | have to = have to là “phải”, trái với ý ngày mai được nghỉ.
+a2-g07-03 | shouldn't = shouldn't là “không nên”, trái với lời khuyên cho người đang mệt. | must to = Sau must không có to. | might to = Sau might không có to.
+a2-g07-04 | must to = Sau must không có to. | should to = Sau should không có to. | has to = has to là “phải, bắt buộc”, không nói khả năng trời mưa.
+
+a2-g08-01 | to listen = enjoy đi với V-ing, không đi với to V. | listen = Sau enjoy động từ phải thêm -ing. | listened = Sau enjoy là V-ing, không dùng dạng quá khứ.
+a2-g08-02 | looking for = decide đi với to V, không đi với V-ing. | look for = Thiếu to sau decided. | looked for = Sau decide là to V, không chia quá khứ lần nữa.
+a2-g08-03 | drinking = would like đi với to V. Chỉ like mới đi được với V-ing. | drink = Thiếu to sau would like. | drank = Sau would like là to V, không dùng dạng quá khứ.
+a2-g08-04 | to play = Sau giới từ at không dùng to V. | play = Sau giới từ at động từ phải thêm -ing. | played = Sau giới từ at là V-ing, không dùng dạng quá khứ.
+
+a2-g09-01 | quiet = quiet là tính từ, không bổ nghĩa cho động từ speak. | quieter = quieter là tính từ so sánh hơn, câu này cần trạng từ. | more quiet = more quiet vẫn là tính từ. So sánh của trạng từ là more quietly.
+a2-g09-02 | well = well là trạng từ, không đứng trước danh từ swimmer. | goodly = Trạng từ của good là well, và ở đây cần tính từ. | better = very không đi với so sánh hơn better.
+a2-g09-03 | too = too đứng trước tính từ: too tall, và nghĩa là “quá cao”. | very = very đứng trước tính từ, không đứng sau. | so = so đứng trước tính từ: so tall, không đứng cuối câu.
+a2-g09-04 | enough = enough đứng sau tính từ: small enough, và nghĩa là “đủ nhỏ”. | very much = very much không đứng trước tính từ. | so much = Trước tính từ dùng so, không dùng so much.
+
+a2-g13-01 | careful = careful là tính từ, không bổ nghĩa cho động từ drives. | care = care là danh từ hoặc động từ, không nói cách lái xe. | cares = cares là động từ, câu đã có động từ drives rồi.
+a2-g13-02 | usual = usual là tính từ. Trước động từ cần trạng từ usually. | are usually = Đã có động từ have thì không thêm are. | usually are = Đã có động từ have thì không thêm are.
+a2-g13-03 | well very = very phải đứng trước well. | very good = good là tính từ. Nói cách chơi đàn cần trạng từ well. | good very = very phải đứng trước, và ở đây cần trạng từ well.
+a2-g13-04 | at this morning the library = this morning chen vào giữa at và the library. | library the at this morning = Trật tự đúng của cụm nơi chốn là at the library. | the library this morning at = at phải đứng trước the library, không đứng cuối câu.
+
+a2-g10-01 | anything = anything thường dùng trong câu hỏi và phủ định. Đây là câu khẳng định. | nothing = nothing là “không gì cả”, trái với ý đang đói. | everything = everything là “mọi thứ”, còn ở đây chỉ muốn “cái gì đó” để ăn.
+a2-g10-02 | nobody = nobody là “không ai”, không dùng để hỏi “có ai không”. | everybody = everybody là “mọi người”, không hợp với Is there. | anything = anything chỉ vật, còn câu này hỏi về người.
+a2-g10-03 | Anybody = anybody không làm chủ ngữ của câu khẳng định với nghĩa “không ai”. | Somebody = somebody là “có ai đó”, trái với “the room was empty”. | Everybody = everybody là “mọi người”, trái với “the room was empty”.
+a2-g10-04 | theirselves = Không có từ này. Dạng đúng ghép từ them: themselves. | them = Khi chủ ngữ và tân ngữ là cùng một nhóm người thì dùng đại từ phản thân. | themself = they là nhiều người nên đuôi phải là -selves.
+
+a2-g11-01 | will be sunny = Trong mệnh đề if không dùng will, dù nói về tương lai. | sunny = Thiếu động từ be trước sunny. | was sunny = was là quá khứ, còn câu nói về ngày mai.
+a2-g11-02 | boiled = Đây là sự thật luôn đúng nên dùng hiện tại, không dùng quá khứ. | boiling = V-ing đứng một mình không làm động từ chính được. | is boil = Không dùng is cùng động từ nguyên mẫu.
+a2-g11-03 | called = Loại 1 nói về tương lai nên cần will, không dùng quá khứ. | calling = V-ing đứng một mình không làm động từ chính được. | would called = Sau would là động từ nguyên mẫu, và loại 1 dùng will.
+a2-g11-04 | if = “Không đỗ nếu học” là vô lý. Cần “trừ khi”: unless. | when = “Không đỗ khi học” là vô lý. Cần “trừ khi”: unless. | so = so chỉ kết quả “nên”, không nêu điều kiện.
+
+a2-g12-01 | which = which chỉ vật, còn the boy là người. | where = where chỉ nơi chốn, còn the boy là người. | what = what không đứng sau danh từ để nối mệnh đề quan hệ.
+a2-g12-02 | who = who chỉ người, còn the bag là vật. | where = where chỉ nơi chốn, còn cái túi là đồ vật được tặng. | what = what không đứng sau danh từ để nối mệnh đề quan hệ.
+a2-g12-03 | which = which chỉ vật, còn the girl là người. | what = what không đứng sau danh từ để nối mệnh đề quan hệ. | whose = whose là “của người đó”, phải có danh từ theo sau.
+a2-g12-04 | who = who chỉ người, còn the house là vật. | what = what không đứng sau danh từ để nối mệnh đề quan hệ. | whom = whom chỉ người, còn the house là vật.
+
+a2-g14-01 | listening = Thiếu is trước V-ing. | is listen = Sau is cần V-ing: listening. | listens is = Không dùng hai động từ chia cạnh nhau.
+a2-g14-02 | just have = just đứng sau have, không đứng trước. | has just = has đi với he, she, it, không đi với I. | just has = has không đi với I, và just phải đứng sau trợ động từ.
+a2-g14-03 | Put on it = Đại từ it không đứng sau on mà phải đứng giữa put và on. | It put on = Câu mệnh lệnh bắt đầu bằng động từ put. | On put it = Câu mệnh lệnh bắt đầu bằng động từ put, không bắt đầu bằng on.
+a2-g14-04 | You can = Đây là trật tự câu kể. Câu hỏi đưa can lên trước you. | Do you can = can tự đảo lên đầu câu, không cần do. | You do = Đây không phải trật tự câu hỏi, và thiếu nghĩa “có thể”.

@@ -9,6 +9,8 @@ struct QuizQuestion: Identifiable {
     let kind: Kind
     let options: [String]
     let answer: String
+    /// The word behind each option, to explain a wrong choice.
+    var optionWords: [String: Word] = [:]
 
     var instruction: String {
         switch kind {
@@ -34,21 +36,29 @@ enum QuizBuilder {
         if kind == .fill && word.blankedExample == nil { kind = .meaning }
         switch kind {
         case .meaning:
-            return QuizQuestion(word: word, kind: kind, options: options(for: word, text: \.vi, pool: pool), answer: word.vi)
+            return question(word, kind, text: \.vi, pool: pool)
         case .word, .fill, .listen:
-            return QuizQuestion(word: word, kind: kind, options: options(for: word, text: \.en, pool: pool), answer: word.en)
+            return question(word, kind, text: \.en, pool: pool)
         }
+    }
+
+    private static func question(_ word: Word, _ kind: QuizQuestion.Kind, text: KeyPath<Word, String>, pool: [Word]) -> QuizQuestion {
+        let words = choices(for: word, text: text, pool: pool)
+        var optionWords: [String: Word] = [:]
+        for choice in words { optionWords[choice[keyPath: text]] = choice }
+        return QuizQuestion(word: word, kind: kind, options: words.map { $0[keyPath: text] },
+                            answer: word[keyPath: text], optionWords: optionWords)
     }
 
     /// The correct answer plus up to 3 wrong ones, shuffled. A wrong option never shares a meaning
     /// with the word (or sounds the same), so exactly one option is right.
-    static func options(for word: Word, text: KeyPath<Word, String>, pool: [Word]) -> [String] {
-        var result = [word[keyPath: text]]
+    private static func choices(for word: Word, text: KeyPath<Word, String>, pool: [Word]) -> [Word] {
+        var result = [word]
         for other in pool.shuffled() where other.id != word.id {
             let option = other[keyPath: text]
-            if result.contains(where: { $0.caseInsensitiveCompare(option) == .orderedSame }) { continue }
+            if result.contains(where: { $0[keyPath: text].caseInsensitiveCompare(option) == .orderedSame }) { continue }
             if MeaningOverlap.overlaps(word, other) { continue }
-            result.append(option)
+            result.append(other)
             if result.count == 4 { break }
         }
         return result.shuffled()
@@ -164,8 +174,9 @@ extension QuizQuestion {
     }
 
     func mistake(picked: String, source: Mistake.Source = .practice) -> Mistake {
-        Mistake(id: "\(source.rawValue)-\(word.id)", source: source, refID: word.id, quizKind: kind.key,
+        let explain = [optionWords[picked], word].compactMap { $0?.noteLine }.joined(separator: "\n")
+        return Mistake(id: "\(source.rawValue)-\(word.id)", source: source, refID: word.id, quizKind: kind.key,
                 question: instruction, prompt: promptText, yourAnswer: picked, rightAnswer: answer,
-                explain: "\(word.en) \(word.ipa) · \(word.vi)", date: Date())
+                explain: explain, date: Date())
     }
 }

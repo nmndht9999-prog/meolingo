@@ -13,6 +13,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "EnglishApp" / "Resources" / "skills.json"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import explain_notes  # noqa: E402
 
 
 def R(pid, level, title, title_vi, text, questions):
@@ -252,6 +254,11 @@ def main():
             for a in pr["answers"]:
                 if not re.search(r"[.?!]$", a):
                     errors.append(f"{w['id']}: answer without final punctuation: {a}")
+    if not errors:
+        # Why each wrong option is wrong (data/explain/reading.txt).
+        notes, errors = explain_notes.load("reading.txt")
+        errors += explain_notes.attach(notes, [(f"{p['id']}-{i}", q, q["answer"])
+                                               for p in READING for i, q in enumerate(p["questions"], 1)])
     if errors:
         print("\n".join(errors))
         sys.exit(1)

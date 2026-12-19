@@ -187,6 +187,10 @@ struct ReadingView: View {
                 .accessibilityIdentifier(j == q.answer ? "answer" : "option")
             }
             if submitted {
+                if chosen.indices.contains(i), let j = chosen[i], let reason = q.reason(for: j) {
+                    FeedbackNoteCard(note: FeedbackNote(tone: .wrong, title: "VÌ SAO “\(q.options[j])” SAI", text: Text(reason)))
+                        .overlay(RoundedRectangle(cornerRadius: 13, style: .continuous).stroke(Theme.red500.opacity(0.35), lineWidth: 1))
+                }
                 Text("💡 \(q.explain)")
                     .font(.app(13))
                     .foregroundColor(Theme.ink)

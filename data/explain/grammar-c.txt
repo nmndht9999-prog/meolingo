@@ -1,0 +1,77 @@
+# Lý do từng đáp án sai của câu trắc nghiệm ngữ pháp C1–C2 (MeoLingo tự soạn).
+# mã bài tập | đáp án sai = lý do | đáp án sai = lý do | đáp án sai = lý do
+
+c1-g01-01 | I have seen = Never đứng đầu câu thì phải đảo have lên trước I. | I saw = Never đứng đầu câu thì phải đảo ngữ, và trải nghiệm đến nay dùng have seen. | seen I have = Chỉ đảo trợ động từ have, không đưa V3 lên trước.
+c1-g01-02 | she passed = Not only đứng đầu câu thì phải đảo ngữ: did she pass. | she did pass = did phải đứng trước she. | passed she = Không đảo động từ thường. Phải mượn did.
+c1-g01-03 | than = than đi với No sooner, còn Hardly đi với when. | then = then là “sau đó”, không đi cặp với Hardly. | that = that không đi cặp với Hardly.
+c1-g01-04 | you should = Cụm phủ định đứng đầu câu thì phải đảo ngữ: should you. | you shouldn't = Cụm này đã mang nghĩa phủ định, và vẫn thiếu đảo ngữ. | shouldn't you = Cụm này đã mang nghĩa phủ định, thêm not thành phủ định hai lần.
+
+c1-g02-01 | Would = Không đảo would để thay cho if. | Had = Had đi với V3 (loại 3), còn require là nguyên mẫu. | Were = Were đi với to V hoặc danh từ, tính từ, không đi với nguyên mẫu require.
+c1-g02-02 | Should = Should đi với nguyên mẫu, còn known là V3. | Were = Were I known là “nếu tôi được biết đến”. Loại 3 cần Had. | Did = did đi với nguyên mẫu và không dùng để thay if.
+c1-g02-03 | Had = Had cần V3 theo sau. | Should = Should cần động từ nguyên mẫu: Should I be… | Was = Đảo ngữ loại 2 luôn dùng were, kể cả với I.
+c1-g02-04 | Unless = unless đi với cả mệnh đề, không đi với danh từ his advice. | Despite = Despite là “bất chấp”. Câu này nói lời khuyên đã cứu tôi. | Instead of = Instead of là “thay vì”, không phải “nếu không có”.
+
+c1-g03-01 | am = am không đi với động từ nguyên mẫu remember. | does = does đi với he, she, it, không đi với I. | have = Sau have là V3: remembered.
+c1-g03-02 | does = Câu hỏi và left đều ở quá khứ nên dùng did. | was = was không đi với động từ nguyên mẫu come. | had = Nhấn mạnh động từ thì dùng did + V, và phản bác didn't cũng dùng did.
+c1-g03-03 | All what = all không đi với what. Nói All I need hoặc What I need. | Everything what = everything không đi với what. Nói Everything I need. | That = That I need là “việc tôi cần”, không phải “tất cả những gì tôi cần”.
+c1-g03-04 | because = Câu thiếu động từ chính is. | is because of = because of đi với danh từ, không đi với that. | was because of = because of đi với danh từ, không đi với that.
+
+c1-g04-01 | completes = Sau insist that (yêu cầu) dùng nguyên mẫu, không thêm -s. | completed = Sau insist that (yêu cầu) dùng nguyên mẫu, không lùi thì. | will complete = Sau insist that (yêu cầu) không dùng will.
+c1-g04-02 | is = Sau It is essential that dùng nguyên mẫu be, không chia is. | was = Sau It is essential that dùng nguyên mẫu be, không lùi thì. | being = Mệnh đề sau that cần động từ, being không làm động từ chính được.
+c1-g04-03 | go = Sau It's high time + chủ ngữ phải dùng quá khứ đơn. | will go = Sau It's high time không dùng will. | going = Sau chủ ngữ you cần động từ chia thì, không phải V-ing.
+c1-g04-04 | visited = Sau recommend that dùng nguyên mẫu, dù recommended ở quá khứ. | will visit = Sau recommend that không dùng will. | visiting = recommend + V-ing chỉ dùng khi không có that + chủ ngữ.
+
+c1-g05-01 | didn't need cook = Thiếu to, và didn't need to thường dùng khi đã không nấu. | mustn't have cooked = mustn't là cấm, không dùng với have + V3 để nói “đáng lẽ không cần”. | needn't cook = needn't cook nói về hiện tại, còn came là quá khứ.
+c1-g05-02 | likely being = likely đi với to V: likely to call. | sure of = sure of đi với danh từ hoặc V-ing, không đi với to call. | must = must không đi sau is và không có to.
+c1-g05-03 | suppose = Cấu trúc là be supposed to, phải có -d. | supposing = Cấu trúc là be supposed to, không dùng V-ing. | supposedly = supposedly là trạng từ “được cho là”, không đi với to V.
+c1-g05-04 | needn't have = needn't have cần V3 (stood) và nghĩa là đã đứng mà không cần. | mustn't = mustn't là “cấm”, không phải “không cần”. | needn't to = needn't đi với nguyên mẫu không to.
+
+c1-g06-01 | am going = am going là dự định hiện tại, còn died cho biết chuyện đã qua. | will going = Sau will là nguyên mẫu, không phải V-ing. | had gone = had gone là “đã đi”, không nói dự định.
+c1-g06-02 | almost = almost không đi với was … to V. | nearly = nearly không đi với was … to V. | near = near là “gần” về vị trí, không nói sắp xảy ra.
+c1-g06-03 | will = didn't know ở quá khứ nên will lùi thành would. | am going to = Nhìn từ quá khứ thì phải lùi thành was going to. | shall = shall không dùng sau một mốc quá khứ.
+c1-g06-04 | break up = Cả câu kể chuyện quá khứ nên dùng broke up. | will break up = will là tương lai, còn chuyện đã xảy ra. | have broken up = Đang kể chuỗi việc trong quá khứ (were going to) nên dùng quá khứ đơn.
+
+c1-g07-01 | construct = construct là động từ, sau the … of cần danh từ. | constructive = constructive là tính từ “mang tính xây dựng”, sau the … of cần danh từ. | constructed = constructed là V3, sau the … of cần danh từ.
+c1-g07-02 | significantly = significantly là trạng từ, không đứng trước danh từ increase. | signify = signify là động từ, không tả được increase. | significance = significance là danh từ, ở đây cần tính từ.
+c1-g07-03 | refuse = refuse là động từ. Sau his cần danh từ. | refusing of = refusal đi thẳng với to V. “refusing of to help” là sai. | refusement = Không có từ này. Danh từ của refuse là refusal.
+c1-g07-04 | succeed = succeed là động từ, sau the … of cần danh từ. | successful = successful là tính từ, sau the … of cần danh từ. | successfully = successfully là trạng từ, sau the … of cần danh từ.
+
+c1-g08-01 | it = Sau think, hope dùng so để thay cả ý vừa nói, không dùng it. | not = I don't think đã phủ định rồi, không thêm not. | that = Câu trả lời ngắn với think dùng so, không dùng that.
+c1-g08-02 | so not = Phủ định sau hope chỉ cần not. | no = Sau hope dùng not, không dùng no. | don't = Sau hope dùng not để thay cả ý phủ định.
+c1-g08-03 | one = one thay cho danh từ số ít, còn shoes là số nhiều. | them = them không đứng sau tính từ bigger. | it = it là số ít và không đứng sau tính từ.
+c1-g08-04 | it = Câu mời dùng to join nên giữ lại to: I'd love to. | so = so đi với think, hope, không đi với I'd love. | join = Sau would love phải có to: to join. Khi lược bỏ động từ thì chỉ giữ lại to.
+
+c1-g09-01 | seem = The new policy là số ít nên động từ thêm -s. | is seeming = seem là động từ trạng thái, hầu như không dùng tiếp diễn. | seemed to = Chỗ trống đã có to theo sau nên thừa to.
+c1-g09-02 | tends = Young people là số nhiều nên động từ không thêm -s. | are tending = tend nói xu hướng chung, dùng hiện tại đơn. | tended to = Chỗ trống đã có to theo sau nên thừa to.
+c1-g09-03 | to leave = to leave chưa cho biết việc đã xong, còn câu có already. | leaving = appear đi với to V, không đi với V-ing. | having left = appear đi với to have + V3, không đi với having.
+c1-g09-04 | likely to = likely to đi với động từ, còn sau đó là that + mệnh đề. | like = like là “giống như” hoặc “thích”, không nói khả năng. | likelihood = likelihood là danh từ. Sau It is cần tính từ likely.
+
+c2-g01-01 | will = will là hiện tại hoặc tương lai, còn when we were kids là quá khứ. | were used = Thiếu to, và be used to là “quen với”. | are used to = are used to là “quen với” ở hiện tại và đi với V-ing.
+c2-g01-02 | would have = would have cần V3 (been) và nói về quá khứ. | shall = shall dùng để đề nghị với I, we, không dùng để đoán. | is = is không đi với be. Nói That is hoặc That will be.
+c2-g01-03 | won't have = won't have cần V3, và câu đang ở quá khứ. | didn't will = will không đi với didn't. Dạng quá khứ là wouldn't. | shouldn't = shouldn't là “không nên”, không nói cửa sổ không chịu mở.
+c2-g01-04 | would = would nói hành động lặp lại. Sống ở đâu là trạng thái nên dùng used to. | will = will là hiện tại hoặc tương lai, còn câu nói về thời trẻ. | was used to = was used to là “đã quen với” và đi với V-ing.
+
+c2-g02-01 | we knew = Little đứng đầu câu với nghĩa phủ định thì phải đảo ngữ. | we did know = did phải đứng trước we. | knew we = Không đảo động từ thường. Phải mượn did.
+c2-g02-02 | the music was = So + tính từ đứng đầu câu thì be phải đảo lên trước. | did the music = Câu này dùng be với tính từ loud, không dùng did. | the music = Câu thiếu động từ was.
+c2-g02-03 | the bus comes it = Thừa it, và với danh từ thì động từ đứng trước chủ ngữ. | does the bus come = Sau Here đảo thẳng động từ, không mượn does. | is coming bus = Thiếu the, và cụm cố định là Here comes the bus.
+c2-g02-04 | So = So phải có tính từ theo sau: So great was the demand. | Very = very không đảo ngữ và không đi với that chỉ kết quả. | Too = too đi với to V, không đi với that.
+
+c2-g03-01 | am = Tôi không phải trẻ con nên sau as if lùi thì, không dùng am. | have been = Điều không có thật ở hiện tại dùng were, không dùng have been. | would be = Sau as if không dùng would để nói điều không có thật ở hiện tại.
+c2-g03-02 | saw = Việc “gặp ma” xảy ra trước lúc looked nên cần had seen. | has seen = looked ở quá khứ nên không dùng has. | sees = sees là hiện tại, còn looked là quá khứ.
+c2-g03-03 | was being = was being to là sai cấu trúc. Dùng were to + V. | would be = Không dùng would trong vế if. | will be = Không dùng will trong vế if.
+c2-g03-04 | Being = Cụm cố định bắt đầu bằng nguyên mẫu Be. | Is = Cụm cố định dùng dạng giả định Be, không chia is. | Was = Cụm cố định dùng dạng giả định Be, không chia quá khứ.
+
+c2-g04-01 | That = That she said là “việc cô ấy nói”, còn said cần tân ngữ “điều gì”. | Which = Which dùng để hỏi hoặc theo sau danh từ, không có nghĩa “điều mà”. | Whatever it = Thừa it. Whatever đã là tân ngữ của said.
+c2-g04-02 | Whatever = whatever chỉ vật. Gọi điện là người. | Wherever = wherever chỉ nơi chốn và cần chủ ngữ theo sau. | However = however là “dù … thế nào”, không chỉ người.
+c2-g04-03 | Whatever = whatever đi với danh từ, không đi với trạng từ hard. | Although = although không đứng trước trạng từ: Although he tries hard. | Even = even một mình không nối mệnh đề. Phải là even if, even though.
+c2-g04-04 | to worry = There's no point đi với in + V-ing, không đi với to V. | worry = Sau There's no point cần (in) + V-ing. | for worry = There's no point đi với in, không đi với for.
+
+c2-g05-01 | Strangely = sound đi với tính từ nên đưa lên đầu câu vẫn là tính từ strange. | Although strange = Đã có as … may mang nghĩa “mặc dù” nên thừa although. | So strange = Cấu trúc là tính từ + as, không có so.
+c2-g05-02 | Many = many đi với danh từ đếm được, còn đây là mức độ ngưỡng mộ. | Very = very không bổ nghĩa cho động từ admire. | Even = even không tạo được cấu trúc … as I admire her.
+c2-g05-03 | does = Vế sau là couldn't (quá khứ) nên không dùng does. | can = Vế sau là couldn't (quá khứ) nên không dùng can. | could have = could have cần V3 theo sau.
+c2-g05-04 | is being = finished là quá khứ, và tired không dùng với tiếp diễn. | had = tired là tính từ nên cần be, không dùng had. | did = tired là tính từ nên cần be, không dùng did.
+
+c2-g06-01 | apologise = apologise đi với for, không đi với to inform. | feel bad = feel bad là cách nói thân mật, không hợp thư trang trọng. | hate = hate quá mạnh và thân mật, không hợp thư trang trọng.
+c2-g06-02 | looked = look phải có into mới nghĩa là điều tra. | checked out on = check out là cách nói thân mật, và không đi với on như vậy. | gone into it = Thừa it. Câu bị động không có tân ngữ theo sau.
+c2-g06-03 | It is sounding = sound là động từ trạng thái, không dùng tiếp diễn ở đây. | This sounds to be = sound đi thẳng với tính từ, thừa to be. | Sounding = V-ing đứng một mình không thành câu trả lời được.
+c2-g06-04 | wait = do not wait to… không phải mẫu câu trang trọng để mời liên hệ. | be shy = be shy là cách nói thân mật, không hợp thư trang trọng. | worry = do not worry to… không đúng. worry đi với about.

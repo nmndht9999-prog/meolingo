@@ -106,7 +106,13 @@
      "tiles": [],
      "explain": "Sau chủ ngữ She cần một động từ.",
      "sentence": "She learns English at school.",
-     "id": "a1-g16-01"
+     "id": "a1-g16-01",
+     "optionNotes": [
+      "",
+      "happy là tính từ, không làm động từ chính của câu được.",
+      "quickly là trạng từ, câu vẫn thiếu động từ.",
+      "teacher là danh từ, câu vẫn thiếu động từ."
+     ]
     },
     {
      "type": "choice",
@@ -125,7 +131,13 @@
      "tiles": [],
      "explain": "Trước danh từ house cần một tính từ.",
      "sentence": "We have a big house.",
-     "id": "a1-g16-02"
+     "id": "a1-g16-02",
+     "optionNotes": [
+      "",
+      "quickly là trạng từ, không đứng trước danh từ house để tả nó.",
+      "run là động từ, không tả được danh từ house.",
+      "often là trạng từ chỉ tần suất, không tả danh từ."
+     ]
     },
     {
      "type": "choice",
@@ -144,7 +156,13 @@
      "tiles": [],
      "explain": "hungry là tính từ, cần động từ be đứng trước.",
      "sentence": "Tom is hungry.",
-     "id": "a1-g16-03"
+     "id": "a1-g16-03",
+     "optionNotes": [
+      "",
+      "does là trợ động từ, không đi với tính từ hungry.",
+      "has nghĩa là “có”, đi với danh từ. Nói “đói” dùng be + hungry.",
+      "very chỉ nhấn mạnh tính từ, câu vẫn thiếu động từ be."
+     ]
     },
     {
      "type": "choice",
@@ -163,7 +181,13 @@
      "tiles": [],
      "explain": "Nơi chốn (at school) trước, thời gian (yesterday) sau.",
      "sentence": "I met Lan at school yesterday.",
-     "id": "a1-g16-04"
+     "id": "a1-g16-04",
+     "optionNotes": [
+      "",
+      "at phải đứng ngay trước school, không đứng cuối câu.",
+      "yesterday chen vào giữa at và school nên cụm nơi chốn bị tách rời.",
+      "at phải đứng trước school, và thời gian nên để sau nơi chốn."
+     ]
     },
     {
      "type": "fill",
@@ -385,7 +409,13 @@
      "tiles": [],
      "explain": "“My parents” là số nhiều (giống they) nên dùng are.",
      "sentence": "My parents are teachers.",
-     "id": "a1-g01-01"
+     "id": "a1-g01-01",
+     "optionNotes": [
+      "am chỉ đi với I.",
+      "is đi với he, she, it. “My parents” là hai người.",
+      "",
+      "be là dạng gốc, phải chia theo chủ ngữ."
+     ]
     },
     {
      "type": "choice",
@@ -404,7 +434,13 @@
      "tiles": [],
      "explain": "Chủ ngữ I luôn đi với am.",
      "sentence": "I am ten years old.",
-     "id": "a1-g01-02"
+     "id": "a1-g01-02",
+     "optionNotes": [
+      "",
+      "is đi với he, she, it.",
+      "are đi với you, we, they.",
+      "be là dạng gốc, phải chia theo chủ ngữ I."
+     ]
     },
     {
      "type": "choice",
@@ -423,7 +459,13 @@
      "tiles": [],
      "explain": "“Your sister” là she. Câu hỏi đưa is lên đầu câu.",
      "sentence": "Is your sister a nurse?",
-     "id": "a1-g01-03"
+     "id": "a1-g01-03",
+     "optionNotes": [
+      "am chỉ đi với I.",
+      "",
+      "are đi với you, we, they. “Your sister” chỉ có một người.",
+      "do dùng với động từ thường. Câu này nói nghề nghiệp nên cần be."
+     ]
     },
     {
      "type": "choice",
@@ -442,7 +484,13 @@
      "tiles": [],
      "explain": "Trả lời ngắn phủ định với I: No, I'm not (I am not).",
      "sentence": "Are you hungry? – No, I am not.",
-     "id": "a1-g01-04"
+     "id": "a1-g01-04",
+     "optionNotes": [
+      "",
+      "isn't đi với he, she, it.",
+      "aren't đi với you, we, they.",
+      "Thiếu động từ am trước not."
+     ]
     },
     {
      "type": "fill",
@@ -643,7 +691,13 @@
      "tiles": [],
      "explain": "Trước danh từ name cần tính từ sở hữu. Nam là con trai nên dùng his.",
      "sentence": "His name is Nam. He is my friend.",
-     "id": "a1-g02-01"
+     "id": "a1-g02-01",
+     "optionNotes": [
+      "he là chủ ngữ, không đứng trước danh từ name.",
+      "",
+      "him là tân ngữ, đứng sau động từ hoặc giới từ.",
+      "her là “của cô ấy”, còn Nam là con trai."
+     ]
     },
     {
      "type": "choice",
@@ -662,7 +716,13 @@
      "tiles": [],
      "explain": "Sau động từ visit cần tân ngữ. Bà là nữ nên dùng her.",
      "sentence": "I love my grandma. I visit her every Sunday.",
-     "id": "a1-g02-02"
+     "id": "a1-g02-02",
+     "optionNotes": [
+      "she là chủ ngữ, không đứng sau động từ visit.",
+      "",
+      "hers nghĩa là “cái của bà ấy”, không chỉ chính người đó.",
+      "his là “của ông ấy, anh ấy”, không phải tân ngữ chỉ bà."
+     ]
     },
     {
      "type": "choice",
@@ -681,7 +741,13 @@
      "tiles": [],
      "explain": "Trước danh từ teacher cần tính từ sở hữu: our.",
      "sentence": "We like our new teacher.",
-     "id": "a1-g02-03"
+     "id": "a1-g02-03",
+     "optionNotes": [
+      "us là tân ngữ, không đứng trước danh từ để chỉ sở hữu.",
+      "",
+      "we là chủ ngữ, không chỉ sở hữu.",
+      "ours đứng một mình, không có danh từ theo sau."
+     ]
     },
     {
      "type": "choice",
@@ -700,7 +766,13 @@
      "tiles": [],
      "explain": "Thêm 's để nói “của anh tôi”.",
      "sentence": "This is my brother's bike.",
-     "id": "a1-g02-04"
+     "id": "a1-g02-04",
+     "optionNotes": [
+      "Thiếu 's nên không có nghĩa “của anh tôi”.",
+      "",
+      "brothers là “các anh em trai”, không chỉ sở hữu.",
+      "my phải đứng trước brother, và vẫn thiếu 's."
+     ]
     },
     {
      "type": "fill",
@@ -915,7 +987,13 @@
      "tiles": [],
      "explain": "egg bắt đầu bằng âm nguyên âm nên dùng an.",
      "sentence": "I eat an egg every morning.",
-     "id": "a1-g03-01"
+     "id": "a1-g03-01",
+     "optionNotes": [
+      "a đứng trước âm phụ âm. egg bắt đầu bằng âm /e/.",
+      "",
+      "the dùng khi đã biết quả trứng nào. Ở đây là một quả bất kỳ.",
+      "some đi với danh từ số nhiều hoặc không đếm được, còn egg là số ít."
+     ]
     },
     {
      "type": "choice",
@@ -934,7 +1012,13 @@
      "tiles": [],
      "explain": "Nghề nghiệp cần a/an. actor bắt đầu bằng âm nguyên âm nên dùng an.",
      "sentence": "My uncle is an actor.",
-     "id": "a1-g03-02"
+     "id": "a1-g03-02",
+     "optionNotes": [
+      "a đứng trước âm phụ âm. actor bắt đầu bằng âm nguyên âm.",
+      "",
+      "Nói nghề nghiệp của một người thì dùng a/an, không dùng the.",
+      "these đi với danh từ số nhiều, còn actor là số ít."
+     ]
     },
     {
      "type": "choice",
@@ -953,7 +1037,13 @@
      "tiles": [],
      "explain": "Chỉ có một mặt trăng nên dùng the.",
      "sentence": "Look at the moon! It's beautiful.",
-     "id": "a1-g03-03"
+     "id": "a1-g03-03",
+     "optionNotes": [
+      "a là “một cái bất kỳ”, nhưng ta chỉ có một mặt trăng.",
+      "an đứng trước âm nguyên âm và chỉ một cái bất kỳ. moon không hợp cả hai.",
+      "",
+      "these đi với danh từ số nhiều, còn moon là số ít."
+     ]
     },
     {
      "type": "choice",
@@ -972,7 +1062,13 @@
      "tiles": [],
      "explain": "Con mèo đã được nhắc đến trước đó nên dùng the.",
      "sentence": "I have a cat and a dog. The cat is white.",
-     "id": "a1-g03-04"
+     "id": "a1-g03-04",
+     "optionNotes": [
+      "a dùng khi nhắc đến lần đầu. Con mèo này đã nói ở câu trước.",
+      "an đứng trước âm nguyên âm và dùng khi nhắc lần đầu.",
+      "",
+      "“Some cat” không chỉ rõ con mèo vừa nhắc đến."
+     ]
     },
     {
      "type": "fill",
@@ -1182,7 +1278,13 @@
      "tiles": [],
      "explain": "box tận cùng bằng -x nên thêm -es.",
      "sentence": "I can see five boxes.",
-     "id": "a1-g04-01"
+     "id": "a1-g04-01",
+     "optionNotes": [
+      "five là số nhiều nên box phải thêm đuôi.",
+      "Từ tận cùng -x thêm -es, không chỉ thêm -s.",
+      "",
+      "Đuôi -ies dùng cho từ tận cùng phụ âm + y, như baby → babies."
+     ]
     },
     {
      "type": "choice",
@@ -1201,7 +1303,13 @@
      "tiles": [],
      "explain": "tooth là danh từ bất quy tắc: tooth → teeth.",
      "sentence": "The baby has four teeth.",
-     "id": "a1-g04-02"
+     "id": "a1-g04-02",
+     "optionNotes": [
+      "tooth là một cái răng, còn four cần số nhiều.",
+      "tooth không thêm -s mà đổi oo thành ee.",
+      "",
+      "teeth đã là số nhiều, không thêm -s nữa."
+     ]
     },
     {
      "type": "choice",
@@ -1220,7 +1328,13 @@
      "tiles": [],
      "explain": "Sau how many là danh từ số nhiều.",
      "sentence": "How many students are in your class?",
-     "id": "a1-g04-03"
+     "id": "a1-g04-03",
+     "optionNotes": [
+      "Sau how many phải là danh từ số nhiều.",
+      "",
+      "student chỉ thêm -s. Đuôi -es dùng sau -s, -x, -ch, -sh.",
+      "How many hỏi số lượng nhiều, không đi với a."
+     ]
     },
     {
      "type": "choice",
@@ -1239,7 +1353,13 @@
      "tiles": [],
      "explain": "woman là danh từ bất quy tắc: woman → women.",
      "sentence": "Those women are my teachers.",
-     "id": "a1-g04-04"
+     "id": "a1-g04-04",
+     "optionNotes": [
+      "woman là một người, còn those và are cần số nhiều.",
+      "woman không thêm -s mà đổi thành women.",
+      "",
+      "women đã là số nhiều, không thêm -s nữa."
+     ]
     },
     {
      "type": "fill",
@@ -1477,7 +1597,13 @@
      "tiles": [],
      "explain": "a + tính từ + danh từ.",
      "sentence": "He lives in a small house.",
-     "id": "a1-g17-01"
+     "id": "a1-g17-01",
+     "optionNotes": [
+      "",
+      "Tiếng Anh đặt tính từ trước danh từ, ngược với tiếng Việt.",
+      "a phải đứng đầu cụm, trước tính từ.",
+      "Cụm danh từ bắt đầu bằng a và kết thúc bằng danh từ house."
+     ]
     },
     {
      "type": "choice",
@@ -1496,7 +1622,13 @@
      "tiles": [],
      "explain": "Trước danh từ cần tính từ, và tính từ không thêm -s.",
      "sentence": "I bought two interesting books.",
-     "id": "a1-g17-02"
+     "id": "a1-g17-02",
+     "optionNotes": [
+      "",
+      "Tính từ tiếng Anh không thêm -s, kể cả khi danh từ là số nhiều.",
+      "interest là danh từ “sự quan tâm”, không tả books.",
+      "interestingly là trạng từ, không đứng trước danh từ để tả nó."
+     ]
     },
     {
      "type": "choice",
@@ -1515,7 +1647,13 @@
      "tiles": [],
      "explain": "Từ hạn định (our) + tính từ (new) + danh từ (teacher).",
      "sentence": "Our new teacher is very kind.",
-     "id": "a1-g17-03"
+     "id": "a1-g17-03",
+     "optionNotes": [
+      "",
+      "Tính từ new phải đứng trước teacher.",
+      "our phải đứng đầu cụm, trước tính từ.",
+      "Danh từ teacher phải đứng cuối cụm."
+     ]
     },
     {
      "type": "choice",
@@ -1534,7 +1672,13 @@
      "tiles": [],
      "explain": "Sau be, tính từ đứng một mình, không thêm a hay -s.",
      "sentence": "My bag is blue.",
-     "id": "a1-g17-04"
+     "id": "a1-g17-04",
+     "optionNotes": [
+      "",
+      "Tính từ không thêm -s.",
+      "blue là tính từ đứng một mình, không có danh từ nên không dùng a.",
+      "Sau be chỉ cần tính từ, thừa it."
+     ]
     },
     {
      "type": "fill",
@@ -1732,7 +1876,13 @@
      "tiles": [],
      "explain": "Ở xa (over there) và số nhiều (parents) nên dùng those.",
      "sentence": "Those are my parents over there.",
-     "id": "a1-g05-01"
+     "id": "a1-g05-01",
+     "optionNotes": [
+      "this chỉ một người hoặc vật ở gần.",
+      "that chỉ đúng một người hoặc vật, còn parents là số nhiều.",
+      "these là số nhiều nhưng chỉ người ở gần, còn over there là ở xa.",
+      ""
+     ]
     },
     {
      "type": "choice",
@@ -1751,7 +1901,13 @@
      "tiles": [],
      "explain": "Ở gần (trên tay) và số ít nên dùng this.",
      "sentence": "This book in my hand is very good.",
-     "id": "a1-g05-02"
+     "id": "a1-g05-02",
+     "optionNotes": [
+      "",
+      "these đi với danh từ số nhiều, còn book là số ít.",
+      "those đi với danh từ số nhiều ở xa.",
+      "that chỉ vật ở xa, còn cuốn sách đang trên tay."
+     ]
     },
     {
      "type": "choice",
@@ -1770,7 +1926,13 @@
      "tiles": [],
      "explain": "Ở gần và số nhiều (are, keys) nên dùng these.",
      "sentence": "What are these? – They're my keys.",
-     "id": "a1-g05-03"
+     "id": "a1-g05-03",
+     "optionNotes": [
+      "this là số ít, không đi với are.",
+      "that là số ít, không đi với are.",
+      "",
+      "it là số ít, không đi với are."
+     ]
     },
     {
      "type": "choice",
@@ -1789,7 +1951,13 @@
      "tiles": [],
      "explain": "Trả lời dùng it cho một vật.",
      "sentence": "Is that your car? – Yes, it is.",
-     "id": "a1-g05-04"
+     "id": "a1-g05-04",
+     "optionNotes": [
+      "Câu trả lời ngắn không lặp lại this, that mà dùng it.",
+      "",
+      "they thay cho số nhiều, còn đây là một chiếc xe.",
+      "these là số nhiều, không đi với is."
+     ]
     },
     {
      "type": "fill",
@@ -1981,7 +2149,13 @@
      "tiles": [],
      "explain": "three bedrooms là số nhiều nên dùng are.",
      "sentence": "There are three bedrooms in our house.",
-     "id": "a1-g06-01"
+     "id": "a1-g06-01",
+     "optionNotes": [
+      "is đi với danh từ số ít, còn đây là ba phòng ngủ.",
+      "",
+      "am chỉ đi với I.",
+      "be phải chia theo danh từ đứng sau."
+     ]
     },
     {
      "type": "choice",
@@ -2000,7 +2174,13 @@
      "tiles": [],
      "explain": "a big tree là số ít nên dùng is.",
      "sentence": "There is a big tree in the garden.",
-     "id": "a1-g06-02"
+     "id": "a1-g06-02",
+     "optionNotes": [
+      "",
+      "are đi với danh từ số nhiều, còn đây là một cái cây.",
+      "“Có” theo nghĩa tồn tại là there is/are, không dùng there have.",
+      "“Có” theo nghĩa tồn tại là there is/are, không dùng there has."
+     ]
     },
     {
      "type": "choice",
@@ -2019,7 +2199,13 @@
      "tiles": [],
      "explain": "Câu phủ định dùng any.",
      "sentence": "There aren't any apples in the bag.",
-     "id": "a1-g06-03"
+     "id": "a1-g06-03",
+     "optionNotes": [
+      "some thường dùng trong câu khẳng định. Câu phủ định dùng any.",
+      "",
+      "a đi với danh từ số ít, còn apples là số nhiều.",
+      "an đi với danh từ số ít, còn apples là số nhiều."
+     ]
     },
     {
      "type": "choice",
@@ -2038,7 +2224,13 @@
      "tiles": [],
      "explain": "Trả lời ngắn: Yes, there is.",
      "sentence": "Is there a hospital near here? – Yes, there is.",
-     "id": "a1-g06-04"
+     "id": "a1-g06-04",
+     "optionNotes": [
+      "",
+      "Câu hỏi dùng Is there nên trả lời bằng there is.",
+      "Hỏi “có … không” bằng Is there thì trả lời lại bằng there, không dùng it.",
+      "Đây là trật tự câu hỏi. Câu trả lời đặt there trước is."
+     ]
     },
     {
      "type": "fill",
@@ -2240,7 +2432,13 @@
      "tiles": [],
      "explain": "my brother là he nên dùng has got.",
      "sentence": "My brother has got blue eyes.",
-     "id": "a1-g07-01"
+     "id": "a1-g07-01",
+     "optionNotes": [
+      "have đi với I, you, we, they.",
+      "",
+      "Nói “có” dùng has got. is got là sai.",
+      "Nói “có” dùng have/has got, không dùng are got."
+     ]
     },
     {
      "type": "choice",
@@ -2259,7 +2457,13 @@
      "tiles": [],
      "explain": "Câu hỏi với you: Have you got…?",
      "sentence": "Have you got a bike?",
-     "id": "a1-g07-02"
+     "id": "a1-g07-02",
+     "optionNotes": [
+      "",
+      "has đi với he, she, it.",
+      "Đã có got thì đảo have lên đầu, không dùng do.",
+      "Nói “có” dùng have got, không dùng are got."
+     ]
     },
     {
      "type": "choice",
@@ -2278,7 +2482,13 @@
      "tiles": [],
      "explain": "Trả lời ngắn với she: No, she hasn't.",
      "sentence": "Has your mum got a car? – No, she hasn't.",
-     "id": "a1-g07-03"
+     "id": "a1-g07-03",
+     "optionNotes": [
+      "",
+      "haven't đi với I, you, we, they.",
+      "Câu hỏi bằng Has thì trả lời bằng has, không dùng is.",
+      "Câu hỏi bằng Has … got thì trả lời bằng hasn't, không dùng doesn't."
+     ]
     },
     {
      "type": "choice",
@@ -2297,7 +2507,13 @@
      "tiles": [],
      "explain": "Phủ định với we: haven't got.",
      "sentence": "We haven't got any homework today.",
-     "id": "a1-g07-04"
+     "id": "a1-g07-04",
+     "optionNotes": [
+      "",
+      "hasn't đi với he, she, it.",
+      "have got có trợ động từ là have, không phải are.",
+      "Đã có got thì phủ định bằng haven't. Nếu dùng don't thì nói “don't have”."
+     ]
     },
     {
      "type": "fill",
@@ -2511,7 +2727,13 @@
      "tiles": [],
      "explain": "watch tận cùng -ch nên thêm -es.",
      "sentence": "My sister watches TV every evening.",
-     "id": "a1-g08-01"
+     "id": "a1-g08-01",
+     "optionNotes": [
+      "my sister là she nên động từ phải thêm đuôi.",
+      "",
+      "Từ tận cùng -ch thêm -es, không chỉ thêm -s.",
+      "V-ing phải có be đứng trước, và đây là thói quen nên dùng hiện tại đơn."
+     ]
     },
     {
      "type": "choice",
@@ -2530,7 +2752,13 @@
      "tiles": [],
      "explain": "they đi với động từ nguyên mẫu.",
      "sentence": "They live in a big city.",
-     "id": "a1-g08-02"
+     "id": "a1-g08-02",
+     "optionNotes": [
+      "",
+      "Đuôi -s chỉ dùng với he, she, it.",
+      "V-ing đứng một mình không làm động từ chính được.",
+      "Không dùng be cùng động từ nguyên mẫu, và they không đi với is."
+     ]
     },
     {
      "type": "choice",
@@ -2549,7 +2777,13 @@
      "tiles": [],
      "explain": "Sự thật luôn đúng. the sun là it nên thêm -s.",
      "sentence": "The sun rises in the east.",
-     "id": "a1-g08-03"
+     "id": "a1-g08-03",
+     "optionNotes": [
+      "the sun là it nên động từ phải thêm -s.",
+      "",
+      "V-ing đứng một mình không làm động từ chính được.",
+      "rise không có dạng rised (quá khứ là rose), và đây là sự thật ở hiện tại."
+     ]
     },
     {
      "type": "choice",
@@ -2568,7 +2802,13 @@
      "tiles": [],
      "explain": "have đi với he/she/it là has.",
      "sentence": "Tom has two dogs.",
-     "id": "a1-g08-04"
+     "id": "a1-g08-04",
+     "optionNotes": [
+      "have đi với I, you, we, they. Tom là he.",
+      "",
+      "have không thêm -s mà đổi thành has.",
+      "V-ing đứng một mình không làm động từ chính được."
+     ]
     },
     {
      "type": "fill",
@@ -2785,7 +3025,13 @@
      "tiles": [],
      "explain": "my brother là he nên dùng doesn't.",
      "sentence": "My brother doesn't like vegetables.",
-     "id": "a1-g09-01"
+     "id": "a1-g09-01",
+     "optionNotes": [
+      "don't đi với I, you, we, they.",
+      "",
+      "isn't không đi với động từ thường like.",
+      "Thiếu trợ động từ does trước not."
+     ]
     },
     {
      "type": "choice",
@@ -2804,7 +3050,13 @@
      "tiles": [],
      "explain": "your parents là they nên dùng Do.",
      "sentence": "Do your parents work on Saturdays?",
-     "id": "a1-g09-02"
+     "id": "a1-g09-02",
+     "optionNotes": [
+      "",
+      "does đi với he, she, it. “Your parents” là hai người.",
+      "work là động từ thường nên câu hỏi dùng do, không dùng be.",
+      "work là động từ thường, và is cũng không đi với số nhiều."
+     ]
     },
     {
      "type": "choice",
@@ -2823,7 +3075,13 @@
      "tiles": [],
      "explain": "Sau does, động từ ở dạng nguyên mẫu.",
      "sentence": "Does she live near here?",
-     "id": "a1-g09-03"
+     "id": "a1-g09-03",
+     "optionNotes": [
+      "",
+      "Đuôi -s đã chuyển sang does, động từ giữ nguyên mẫu.",
+      "V-ing đi với be, không đi với does.",
+      "Sau does là động từ nguyên mẫu, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -2842,7 +3100,13 @@
      "tiles": [],
      "explain": "Hỏi bằng Do thì trả lời bằng do/don't.",
      "sentence": "Do you have a pen? – No, I don't.",
-     "id": "a1-g09-04"
+     "id": "a1-g09-04",
+     "optionNotes": [
+      "",
+      "doesn't đi với he, she, it, không đi với I.",
+      "Câu hỏi bắt đầu bằng Do nên trả lời bằng do, không dùng have.",
+      "Câu hỏi bắt đầu bằng Do nên trả lời bằng do, không dùng be."
+     ]
     },
     {
      "type": "fill",
@@ -3051,7 +3315,13 @@
      "tiles": [],
      "explain": "Chẳng bao giờ đúng giờ nghĩa là lúc nào cũng muộn: always.",
      "sentence": "Tom is always late for class. He is never on time.",
-     "id": "a1-g10-01"
+     "id": "a1-g10-01",
+     "optionNotes": [
+      "",
+      "never là “không bao giờ”, trái với câu sau nói Tom chẳng bao giờ đúng giờ.",
+      "sometimes là “thỉnh thoảng”, còn câu sau nói lần nào cũng trễ.",
+      "usually là “thường thường”, chưa đủ mạnh so với “never on time”."
+     ]
     },
     {
      "type": "choice",
@@ -3070,7 +3340,13 @@
      "tiles": [],
      "explain": "never đứng trước động từ thường.",
      "sentence": "I never drink coffee. I don't like it.",
-     "id": "a1-g10-02"
+     "id": "a1-g10-02",
+     "optionNotes": [
+      "Trái nghĩa với “I don't like it” (tôi không thích).",
+      "",
+      "never đứng trước động từ thường, không đứng sau.",
+      "Trái nghĩa với “I don't like it” (tôi không thích)."
+     ]
     },
     {
      "type": "choice",
@@ -3089,7 +3365,13 @@
      "tiles": [],
      "explain": "usually đứng trước động từ thường visit.",
      "sentence": "My grandparents usually visit us on Sundays.",
-     "id": "a1-g10-03"
+     "id": "a1-g10-03",
+     "optionNotes": [
+      "",
+      "never đúng ngữ pháp nhưng nghĩa là “không bao giờ”, không khớp nghĩa của câu.",
+      "Đã có động từ thường visit thì không thêm are.",
+      "usual là tính từ. Trước động từ cần trạng từ usually."
+     ]
     },
     {
      "type": "choice",
@@ -3108,7 +3390,13 @@
      "tiles": [],
      "explain": "Hỏi tần suất: How often…?",
      "sentence": "How often do you play tennis? – Twice a week.",
-     "id": "a1-g10-04"
+     "id": "a1-g10-04",
+     "optionNotes": [
+      "How much hỏi số lượng không đếm được hoặc giá tiền.",
+      "How many phải có danh từ số nhiều theo sau.",
+      "",
+      "How long hỏi kéo dài bao lâu, còn “twice a week” là số lần."
+     ]
     },
     {
      "type": "fill",
@@ -3307,7 +3595,13 @@
      "tiles": [],
      "explain": "Cá có khả năng bơi: can + động từ nguyên mẫu.",
      "sentence": "Fish can swim, but they can't walk.",
-     "id": "a1-g11-01"
+     "id": "a1-g11-01",
+     "optionNotes": [
+      "",
+      "Trái với thực tế: cá biết bơi.",
+      "can không bao giờ thêm -s.",
+      "Sau can là động từ nguyên mẫu, không có to."
+     ]
     },
     {
      "type": "choice",
@@ -3326,7 +3620,13 @@
      "tiles": [],
      "explain": "Chưa biết làm gì: can't.",
      "sentence": "My little brother is two. He can't read yet.",
-     "id": "a1-g11-02"
+     "id": "a1-g11-02",
+     "optionNotes": [
+      "Bé mới hai tuổi và có từ yet (chưa) nên phải là phủ định.",
+      "",
+      "can không bao giờ thêm -s.",
+      "can tự thêm not thành can't, không dùng doesn't."
+     ]
     },
     {
      "type": "choice",
@@ -3345,7 +3645,13 @@
      "tiles": [],
      "explain": "Xin phép: Can I…?",
      "sentence": "Can I use your phone, please?",
-     "id": "a1-g11-03"
+     "id": "a1-g11-03",
+     "optionNotes": [
+      "",
+      "Do I use…? hỏi thói quen, không phải xin phép.",
+      "am không đi với động từ nguyên mẫu use.",
+      "does đi với he, she, it, không đi với I."
+     ]
     },
     {
      "type": "choice",
@@ -3364,7 +3670,13 @@
      "tiles": [],
      "explain": "Hỏi bằng Can thì trả lời bằng can.",
      "sentence": "Can you play the piano? – Yes, I can.",
-     "id": "a1-g11-04"
+     "id": "a1-g11-04",
+     "optionNotes": [
+      "",
+      "Câu hỏi bắt đầu bằng Can nên trả lời bằng can.",
+      "Câu hỏi bắt đầu bằng Can, không phải be.",
+      "Câu trả lời ngắn lặp lại trợ động từ can, không lặp động từ chính."
+     ]
     },
     {
      "type": "fill",
@@ -3579,7 +3891,13 @@
      "tiles": [],
      "explain": "Việc đang diễn ra: is + V-ing.",
      "sentence": "Be quiet! The baby is sleeping.",
-     "id": "a1-g12-01"
+     "id": "a1-g12-01",
+     "optionNotes": [
+      "sleeps nói thói quen, còn câu này nói việc đang diễn ra.",
+      "",
+      "Thiếu is trước V-ing.",
+      "the baby là số ít nên đi với is."
+     ]
     },
     {
      "type": "choice",
@@ -3598,7 +3916,13 @@
      "tiles": [],
      "explain": "Listen! là dấu hiệu tiếp diễn.",
      "sentence": "Listen! Someone is knocking at the door.",
-     "id": "a1-g12-02"
+     "id": "a1-g12-02",
+     "optionNotes": [
+      "knocks nói thói quen, còn Listen! cho biết việc đang diễn ra.",
+      "",
+      "Thiếu is trước V-ing.",
+      "someone là số ít, và việc đang diễn ra cần is + V-ing."
+     ]
     },
     {
      "type": "choice",
@@ -3617,7 +3941,13 @@
      "tiles": [],
      "explain": "every day là thói quen nên dùng hiện tại đơn.",
      "sentence": "I walk to school every day.",
-     "id": "a1-g12-03"
+     "id": "a1-g12-03",
+     "optionNotes": [
+      "",
+      "am walking là đang đi lúc này, còn every day là thói quen.",
+      "V-ing đứng một mình không làm động từ chính được.",
+      "Đuôi -s dùng với he, she, it, không dùng với I."
+     ]
     },
     {
      "type": "choice",
@@ -3636,7 +3966,13 @@
      "tiles": [],
      "explain": "Câu hỏi tiếp diễn với you: Are you + V-ing?",
      "sentence": "Are you watching TV? – No, I'm not.",
-     "id": "a1-g12-04"
+     "id": "a1-g12-04",
+     "optionNotes": [
+      "Đã có V-ing (watching) thì câu hỏi dùng be, không dùng do.",
+      "",
+      "is đi với he, she, it, không đi với you.",
+      "V-ing đi với be, và does cũng không đi với you."
+     ]
     },
     {
      "type": "fill",
@@ -3840,7 +4176,13 @@
      "tiles": [],
      "explain": "Hỏi thời gian: When.",
      "sentence": "When is your birthday? – In May.",
-     "id": "a1-g13-01"
+     "id": "a1-g13-01",
+     "optionNotes": [
+      "What hỏi cái gì. Câu trả lời In May là thời gian.",
+      "Where hỏi nơi chốn, còn In May là thời gian.",
+      "",
+      "Who hỏi người, còn In May là thời gian."
+     ]
     },
     {
      "type": "choice",
@@ -3859,7 +4201,13 @@
      "tiles": [],
      "explain": "brothers and sisters đếm được, số nhiều: How many.",
      "sentence": "How many brothers and sisters have you got?",
-     "id": "a1-g13-02"
+     "id": "a1-g13-02",
+     "optionNotes": [
+      "How much dùng cho danh từ không đếm được.",
+      "",
+      "How old hỏi tuổi.",
+      "How often hỏi bao lâu một lần."
+     ]
     },
     {
      "type": "choice",
@@ -3878,7 +4226,13 @@
      "tiles": [],
      "explain": "Hỏi cách thức, phương tiện: How.",
      "sentence": "How do you go to school? – By bus.",
-     "id": "a1-g13-03"
+     "id": "a1-g13-03",
+     "optionNotes": [
+      "What hỏi cái gì. By bus là cách đi.",
+      "",
+      "Who hỏi người. By bus là cách đi.",
+      "Why hỏi lý do, câu trả lời phải có because."
+     ]
     },
     {
      "type": "choice",
@@ -3897,7 +4251,13 @@
      "tiles": [],
      "explain": "your parents là they nên dùng do.",
      "sentence": "Where do your parents work?",
-     "id": "a1-g13-04"
+     "id": "a1-g13-04",
+     "optionNotes": [
+      "",
+      "does đi với he, she, it. “Your parents” là hai người.",
+      "work là động từ thường nên dùng do, không dùng be.",
+      "work là động từ thường, và is cũng không đi với số nhiều."
+     ]
     },
     {
      "type": "fill",
@@ -4121,7 +4481,13 @@
      "tiles": [],
      "explain": "Giờ cụ thể dùng at.",
      "sentence": "The shop opens at 9 a.m.",
-     "id": "a1-g14-01"
+     "id": "a1-g14-01",
+     "optionNotes": [
+      "in dùng với tháng, năm, mùa, buổi trong ngày.",
+      "on dùng với thứ và ngày.",
+      "",
+      "to chỉ hướng đi hoặc điểm kết thúc, không chỉ giờ mở cửa."
+     ]
     },
     {
      "type": "choice",
@@ -4140,7 +4506,13 @@
      "tiles": [],
      "explain": "Thứ trong tuần dùng on.",
      "sentence": "We have English on Tuesday.",
-     "id": "a1-g14-02"
+     "id": "a1-g14-02",
+     "optionNotes": [
+      "in dùng với tháng, năm, mùa, còn Tuesday là thứ.",
+      "",
+      "at dùng với giờ cụ thể.",
+      "by + thời gian là “trước, chậm nhất là”."
+     ]
     },
     {
      "type": "choice",
@@ -4159,7 +4531,13 @@
      "tiles": [],
      "explain": "Tháng dùng in.",
      "sentence": "It is very hot here in July.",
-     "id": "a1-g14-03"
+     "id": "a1-g14-03",
+     "optionNotes": [
+      "",
+      "on dùng với thứ hoặc ngày cụ thể, còn July là tháng.",
+      "at dùng với giờ cụ thể.",
+      "of không dùng để nói việc xảy ra vào tháng nào."
+     ]
     },
     {
      "type": "choice",
@@ -4178,7 +4556,13 @@
      "tiles": [],
      "explain": "Ở dưới: under.",
      "sentence": "The ball is under the box.",
-     "id": "a1-g14-04"
+     "id": "a1-g14-04",
+     "optionNotes": [
+      "",
+      "on là “ở trên”, còn câu nói “ở dưới”.",
+      "in là “ở trong”, còn câu nói “ở dưới”.",
+      "at chỉ một địa điểm, không nói vị trí ở dưới."
+     ]
     },
     {
      "type": "fill",
@@ -4424,7 +4808,13 @@
      "tiles": [],
      "explain": "Quá khứ, we đi với were.",
      "sentence": "We were at home last night.",
-     "id": "a1-g15-01"
+     "id": "a1-g15-01",
+     "optionNotes": [
+      "was đi với I, he, she, it.",
+      "",
+      "are là hiện tại, còn last night là quá khứ.",
+      "be là dạng gốc, phải chia thành were."
+     ]
     },
     {
      "type": "choice",
@@ -4443,7 +4833,13 @@
      "tiles": [],
      "explain": "buy là động từ bất quy tắc: buy → bought.",
      "sentence": "She bought a new dress yesterday.",
-     "id": "a1-g15-02"
+     "id": "a1-g15-02",
+     "optionNotes": [
+      "yesterday là quá khứ nên phải đổi động từ.",
+      "buys là hiện tại, còn yesterday là quá khứ.",
+      "",
+      "buy là động từ bất quy tắc, không thêm -ed."
+     ]
     },
     {
      "type": "choice",
@@ -4462,7 +4858,13 @@
      "tiles": [],
      "explain": "Câu hỏi quá khứ với động từ thường: Did.",
      "sentence": "Did you go to school yesterday?",
-     "id": "a1-g15-03"
+     "id": "a1-g15-03",
+     "optionNotes": [
+      "Do là hiện tại, còn yesterday là quá khứ.",
+      "",
+      "go là động từ thường nên câu hỏi dùng did, không dùng were.",
+      "go là động từ thường nên dùng did. was cũng không đi với you."
+     ]
     },
     {
      "type": "choice",
@@ -4481,7 +4883,13 @@
      "tiles": [],
      "explain": "Sau didn't, động từ ở dạng nguyên mẫu.",
      "sentence": "I didn't watch TV last night.",
-     "id": "a1-g15-04"
+     "id": "a1-g15-04",
+     "optionNotes": [
+      "",
+      "didn't đã mang thì quá khứ nên động từ không thêm -ed nữa.",
+      "V-ing đi với be, không đi với didn't.",
+      "Sau didn't là động từ nguyên mẫu, không thêm -es."
+     ]
     },
     {
      "type": "fill",
@@ -4702,7 +5110,13 @@
      "tiles": [],
      "explain": "Câu hỏi quá khứ với động từ thường: When did you + V?",
      "sentence": "When did you start learning English?",
-     "id": "a2-g01-01"
+     "id": "a2-g01-01",
+     "optionNotes": [
+      "",
+      "start là động từ thường nên câu hỏi dùng did.",
+      "Hiện tại hoàn thành cần V3 (started) và không hỏi với When.",
+      "start là động từ thường. was cũng không đi với you."
+     ]
     },
     {
      "type": "choice",
@@ -4721,7 +5135,13 @@
      "tiles": [],
      "explain": "Who là chủ ngữ nên không dùng did: Who made…?",
      "sentence": "Who made this cake? It's delicious!",
-     "id": "a2-g01-02"
+     "id": "a2-g01-02",
+     "optionNotes": [
+      "",
+      "Who là chủ ngữ nên động từ chia thẳng quá khứ, không cần did.",
+      "Bánh đã làm xong nên cần quá khứ, và who đi với động từ số ít.",
+      "Không dùng did cùng dạng quá khứ made."
+     ]
     },
     {
      "type": "choice",
@@ -4740,7 +5160,13 @@
      "tiles": [],
      "explain": "“Cách đây” là ago, đứng sau khoảng thời gian.",
      "sentence": "We moved to Hanoi five years ago.",
-     "id": "a2-g01-03"
+     "id": "a2-g01-03",
+     "optionNotes": [
+      "",
+      "before không đứng sau khoảng thời gian để nói “cách đây” tính từ bây giờ.",
+      "last đứng trước danh từ: last year, last week.",
+      "since đứng trước một mốc thời gian: since 2019."
+     ]
     },
     {
      "type": "choice",
@@ -4759,7 +5185,13 @@
      "tiles": [],
      "explain": "tell là động từ bất quy tắc: tell → told.",
      "sentence": "She told me the news yesterday.",
-     "id": "a2-g01-04"
+     "id": "a2-g01-04",
+     "optionNotes": [
+      "",
+      "tell là động từ bất quy tắc, không thêm -ed.",
+      "tells là hiện tại, còn yesterday là quá khứ.",
+      "did tell chỉ dùng để nhấn mạnh. Câu kể bình thường dùng told."
+     ]
     },
     {
      "type": "fill",
@@ -4952,7 +5384,13 @@
      "tiles": [],
      "explain": "Đang diễn ra tại một thời điểm trong quá khứ: was + V-ing.",
      "sentence": "At ten o'clock last night, I was watching TV.",
-     "id": "a2-g02-01"
+     "id": "a2-g02-01",
+     "optionNotes": [
+      "watched nói việc đã xong, còn câu này là đang làm đúng lúc mười giờ.",
+      "",
+      "were không đi với I.",
+      "am là hiện tại, còn last night là quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -4971,7 +5409,13 @@
      "tiles": [],
      "explain": "Việc ngắn xen vào dùng quá khứ đơn.",
      "sentence": "She was cooking dinner when the lights went out.",
-     "id": "a2-g02-02"
+     "id": "a2-g02-02",
+     "optionNotes": [
+      "",
+      "Mất điện là việc ngắn xen vào, không phải việc đang kéo dài.",
+      "Câu kể chuyện quá khứ nên không dùng hiện tại.",
+      "lights là số nhiều, và việc ngắn xen vào dùng quá khứ đơn."
+     ]
     },
     {
      "type": "choice",
@@ -4990,7 +5434,13 @@
      "tiles": [],
      "explain": "you đi với were.",
      "sentence": "Were you sleeping when I phoned?",
-     "id": "a2-g02-03"
+     "id": "a2-g02-03",
+     "optionNotes": [
+      "was đi với I, he, she, it, không đi với you.",
+      "",
+      "Đã có V-ing (sleeping) thì dùng be, không dùng did.",
+      "are là hiện tại, còn phoned là quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -5009,7 +5459,13 @@
      "tiles": [],
      "explain": "Hai việc dài song song: While + mệnh đề.",
      "sentence": "While I was doing my homework, my brother was playing games.",
-     "id": "a2-g02-04"
+     "id": "a2-g02-04",
+     "optionNotes": [
+      "",
+      "during đi với danh từ: during the lesson. Sau chỗ trống là cả mệnh đề.",
+      "ago đứng sau khoảng thời gian, không nối hai mệnh đề.",
+      "meanwhile là “trong lúc đó”, mở đầu một câu mới, không nối hai mệnh đề."
+     ]
     },
     {
      "type": "fill",
@@ -5223,7 +5679,13 @@
      "tiles": [],
      "explain": "Dự đoán có dấu hiệu trước mắt: be going to.",
      "sentence": "Look at those black clouds! It is going to rain.",
-     "id": "a2-g03-01"
+     "id": "a2-g03-01",
+     "optionNotes": [
+      "",
+      "Sau will là động từ nguyên mẫu, không có to.",
+      "Thiếu is trước going to.",
+      "Thiếu to trước động từ rain."
+     ]
     },
     {
      "type": "choice",
@@ -5242,7 +5704,13 @@
      "tiles": [],
      "explain": "Quyết định ngay lúc nói, đề nghị giúp: will.",
      "sentence": "I can't open this jar. – Give it to me. I will open it for you.",
-     "id": "a2-g03-02"
+     "id": "a2-g03-02",
+     "optionNotes": [
+      "",
+      "Thiếu to, và đây là quyết định ngay lúc nói nên dùng will.",
+      "am không đi với động từ nguyên mẫu open.",
+      "Thiếu am, và quyết định ngay lúc nói thì dùng will."
+     ]
     },
     {
      "type": "choice",
@@ -5261,7 +5729,13 @@
      "tiles": [],
      "explain": "Lịch đã sắp xếp: hiện tại tiếp diễn.",
      "sentence": "We are going to the cinema tonight. We've already got the tickets.",
-     "id": "a2-g03-03"
+     "id": "a2-g03-03",
+     "optionNotes": [
+      "",
+      "Thừa to (sau đó đã có to the cinema), và lịch tối nay dùng hiện tại tiếp diễn.",
+      "Sau will là động từ nguyên mẫu, không phải V-ing.",
+      "Thiếu are trước going."
+     ]
     },
     {
      "type": "choice",
@@ -5280,7 +5754,13 @@
      "tiles": [],
      "explain": "Dự đoán theo ý kiến (I think): will.",
      "sentence": "I think Vietnam will win the match.",
-     "id": "a2-g03-04"
+     "id": "a2-g03-04",
+     "optionNotes": [
+      "",
+      "Thiếu to trước win.",
+      "Vietnam ở đây là một đội, số ít, đi với is. Dự đoán với I think thì dùng will.",
+      "Sau won't không có to."
+     ]
     },
     {
      "type": "fill",
@@ -5519,7 +5999,13 @@
      "tiles": [],
      "explain": "Trải nghiệm tính đến nay: have + V3 (see → seen).",
      "sentence": "I have seen this film three times.",
-     "id": "a2-g04-01"
+     "id": "a2-g04-01",
+     "optionNotes": [
+      "",
+      "has đi với he, she, it, không đi với I.",
+      "Sai trật tự, và ever dùng trong câu hỏi hoặc so sánh nhất.",
+      "Sau have là V3: seen, không phải saw."
+     ]
     },
     {
      "type": "choice",
@@ -5538,7 +6024,13 @@
      "tiles": [],
      "explain": "Khoảng thời gian dùng for.",
      "sentence": "She has worked here for five years.",
-     "id": "a2-g04-02"
+     "id": "a2-g04-02",
+     "optionNotes": [
+      "",
+      "since đi với mốc bắt đầu: since 2019. “Five years” là khoảng thời gian.",
+      "ago đứng sau khoảng thời gian và đi với quá khứ đơn.",
+      "from cần một mốc, thường đi với to: from 2019 to 2024."
+     ]
     },
     {
      "type": "choice",
@@ -5557,7 +6049,13 @@
      "tiles": [],
      "explain": "Câu hỏi “… chưa?” dùng yet ở cuối câu.",
      "sentence": "Have you finished your homework yet?",
-     "id": "a2-g04-03"
+     "id": "a2-g04-03",
+     "optionNotes": [
+      "",
+      "still là “vẫn còn”, thường đứng giữa câu.",
+      "since cần một mốc thời gian theo sau.",
+      "ago cần khoảng thời gian đứng trước và đi với quá khứ đơn."
+     ]
     },
     {
      "type": "choice",
@@ -5576,7 +6074,13 @@
      "tiles": [],
      "explain": "Có last year nên dùng quá khứ đơn.",
      "sentence": "We went to London last year.",
-     "id": "a2-g04-04"
+     "id": "a2-g04-04",
+     "optionNotes": [
+      "",
+      "Đã nêu mốc quá khứ last year thì không dùng hiện tại hoàn thành.",
+      "Đã nêu mốc quá khứ last year thì không dùng hiện tại hoàn thành.",
+      "has không đi với we, và last year cần quá khứ đơn."
+     ]
     },
     {
      "type": "fill",
@@ -5789,7 +6293,13 @@
      "tiles": [],
      "explain": "fast là tính từ ngắn: faster than.",
      "sentence": "A car is faster than a bike.",
-     "id": "a2-g05-01"
+     "id": "a2-g05-01",
+     "optionNotes": [
+      "",
+      "fast là tính từ ngắn nên thêm -er, không dùng more.",
+      "fastest là so sánh nhất, còn than cần so sánh hơn.",
+      "So sánh hơn với than không có the đứng trước."
+     ]
     },
     {
      "type": "choice",
@@ -5808,7 +6318,13 @@
      "tiles": [],
      "explain": "Tính từ dài, so sánh nhất: the most + tính từ.",
      "sentence": "This is the most boring film I have ever seen.",
-     "id": "a2-g05-02"
+     "id": "a2-g05-02",
+     "optionNotes": [
+      "",
+      "So sánh nhất (từ trước đến nay) cần the most, không phải more.",
+      "boring là tính từ dài nên dùng the most, không thêm -est.",
+      "So sánh nhất cần the và không đi với than."
+     ]
     },
     {
      "type": "choice",
@@ -5827,7 +6343,13 @@
      "tiles": [],
      "explain": "good → better.",
      "sentence": "My English is better than last year.",
-     "id": "a2-g05-03"
+     "id": "a2-g05-03",
+     "optionNotes": [
+      "",
+      "good là bất quy tắc, không thêm -er.",
+      "good là bất quy tắc: better, không dùng more.",
+      "best là so sánh nhất, còn than cần so sánh hơn."
+     ]
     },
     {
      "type": "choice",
@@ -5846,7 +6368,13 @@
      "tiles": [],
      "explain": "So sánh bằng: as … as.",
      "sentence": "Tom is as old as Peter.",
-     "id": "a2-g05-04"
+     "id": "a2-g05-04",
+     "optionNotes": [
+      "",
+      "than đi với so sánh hơn: older than. Ở đây đã có as old.",
+      "So sánh bằng dùng đủ cặp as … as, không dùng as … like.",
+      "that không dùng trong cấu trúc so sánh bằng."
+     ]
     },
     {
      "type": "fill",
@@ -6071,7 +6599,13 @@
      "tiles": [],
      "explain": "eggs đếm được, số nhiều: How many.",
      "sentence": "How many eggs do we need?",
-     "id": "a2-g06-01"
+     "id": "a2-g06-01",
+     "optionNotes": [
+      "",
+      "much đi với danh từ không đếm được, còn eggs đếm được.",
+      "How little là “ít đến mức nào”, và little đi với danh từ không đếm được.",
+      "Hỏi số lượng dùng How many, không dùng how few of."
+     ]
     },
     {
      "type": "choice",
@@ -6090,7 +6624,13 @@
      "tiles": [],
      "explain": "milk không đếm được, câu phủ định: much.",
      "sentence": "There isn't much milk left.",
-     "id": "a2-g06-02"
+     "id": "a2-g06-02",
+     "optionNotes": [
+      "many đi với danh từ đếm được số nhiều, còn milk không đếm được.",
+      "",
+      "a few đi với danh từ đếm được số nhiều.",
+      "few đi với danh từ đếm được và đã mang nghĩa phủ định."
+     ]
     },
     {
      "type": "choice",
@@ -6109,7 +6649,13 @@
      "tiles": [],
      "explain": "Ngôn ngữ không đếm được: a little.",
      "sentence": "I can speak a little French.",
-     "id": "a2-g06-03"
+     "id": "a2-g06-03",
+     "optionNotes": [
+      "",
+      "a few đi với danh từ đếm được số nhiều.",
+      "many đi với danh từ đếm được số nhiều.",
+      "few đi với danh từ đếm được, còn ngôn ngữ thì không đếm được."
+     ]
     },
     {
      "type": "choice",
@@ -6128,7 +6674,13 @@
      "tiles": [],
      "explain": "information không đếm được, không thêm -s.",
      "sentence": "She gave me some useful information.",
-     "id": "a2-g06-04"
+     "id": "a2-g06-04",
+     "optionNotes": [
+      "",
+      "information không đếm được nên không có dạng số nhiều.",
+      "information không đếm được nên không đi với an.",
+      "many đi với danh từ đếm được, và some đứng trước rồi thì không thêm many."
+     ]
     },
     {
      "type": "fill",
@@ -6350,7 +6902,13 @@
      "tiles": [],
      "explain": "Luật cấm: mustn't.",
      "sentence": "You mustn't drive faster than 50 km/h here. It's the law.",
-     "id": "a2-g07-01"
+     "id": "a2-g07-01",
+     "optionNotes": [
+      "",
+      "don't have to là “không cần”, nghĩa là vẫn được phép. Luật thì cấm.",
+      "Sau shouldn't không có to, và lời khuyên cũng nhẹ hơn luật cấm.",
+      "might not là “có thể không”, không phải lệnh cấm."
+     ]
     },
     {
      "type": "choice",
@@ -6369,7 +6927,13 @@
      "tiles": [],
      "explain": "Không cần: don't have to.",
      "sentence": "It's Sunday tomorrow. I don't have to get up early.",
-     "id": "a2-g07-02"
+     "id": "a2-g07-02",
+     "optionNotes": [
+      "",
+      "mustn't là “cấm”. Không ai cấm dậy sớm vào Chủ nhật.",
+      "must là “phải”, trái với ý ngày mai được nghỉ.",
+      "have to là “phải”, trái với ý ngày mai được nghỉ."
+     ]
     },
     {
      "type": "choice",
@@ -6388,7 +6952,13 @@
      "tiles": [],
      "explain": "Lời khuyên: should.",
      "sentence": "You look tired. You should go to bed early.",
-     "id": "a2-g07-03"
+     "id": "a2-g07-03",
+     "optionNotes": [
+      "",
+      "shouldn't là “không nên”, trái với lời khuyên cho người đang mệt.",
+      "Sau must không có to.",
+      "Sau might không có to."
+     ]
     },
     {
      "type": "choice",
@@ -6407,7 +6977,13 @@
      "tiles": [],
      "explain": "Khả năng không chắc: might.",
      "sentence": "Take an umbrella. It might rain this afternoon.",
-     "id": "a2-g07-04"
+     "id": "a2-g07-04",
+     "optionNotes": [
+      "",
+      "Sau must không có to.",
+      "Sau should không có to.",
+      "has to là “phải, bắt buộc”, không nói khả năng trời mưa."
+     ]
     },
     {
      "type": "fill",
@@ -6610,7 +7186,13 @@
      "tiles": [],
      "explain": "enjoy + V-ing.",
      "sentence": "I enjoy listening to music.",
-     "id": "a2-g08-01"
+     "id": "a2-g08-01",
+     "optionNotes": [
+      "",
+      "enjoy đi với V-ing, không đi với to V.",
+      "Sau enjoy động từ phải thêm -ing.",
+      "Sau enjoy là V-ing, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -6629,7 +7211,13 @@
      "tiles": [],
      "explain": "decide + to V.",
      "sentence": "She decided to look for a new job.",
-     "id": "a2-g08-02"
+     "id": "a2-g08-02",
+     "optionNotes": [
+      "",
+      "decide đi với to V, không đi với V-ing.",
+      "Thiếu to sau decided.",
+      "Sau decide là to V, không chia quá khứ lần nữa."
+     ]
     },
     {
      "type": "choice",
@@ -6648,7 +7236,13 @@
      "tiles": [],
      "explain": "would like + to V.",
      "sentence": "Would you like to drink some tea?",
-     "id": "a2-g08-03"
+     "id": "a2-g08-03",
+     "optionNotes": [
+      "",
+      "would like đi với to V. Chỉ like mới đi được với V-ing.",
+      "Thiếu to sau would like.",
+      "Sau would like là to V, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -6667,7 +7261,13 @@
      "tiles": [],
      "explain": "Sau giới từ at dùng V-ing.",
      "sentence": "He's good at playing football.",
-     "id": "a2-g08-04"
+     "id": "a2-g08-04",
+     "optionNotes": [
+      "",
+      "Sau giới từ at không dùng to V.",
+      "Sau giới từ at động từ phải thêm -ing.",
+      "Sau giới từ at là V-ing, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "fill",
@@ -6886,7 +7486,13 @@
      "tiles": [],
      "explain": "Bổ nghĩa cho động từ speak: trạng từ quietly.",
      "sentence": "Please speak quietly. The baby is sleeping.",
-     "id": "a2-g09-01"
+     "id": "a2-g09-01",
+     "optionNotes": [
+      "",
+      "quiet là tính từ, không bổ nghĩa cho động từ speak.",
+      "quieter là tính từ so sánh hơn, câu này cần trạng từ.",
+      "more quiet vẫn là tính từ. So sánh của trạng từ là more quietly."
+     ]
     },
     {
      "type": "choice",
@@ -6905,7 +7511,13 @@
      "tiles": [],
      "explain": "Bổ nghĩa cho danh từ swimmer: tính từ good.",
      "sentence": "She is a very good swimmer.",
-     "id": "a2-g09-02"
+     "id": "a2-g09-02",
+     "optionNotes": [
+      "",
+      "well là trạng từ, không đứng trước danh từ swimmer.",
+      "Trạng từ của good là well, và ở đây cần tính từ.",
+      "very không đi với so sánh hơn better."
+     ]
     },
     {
      "type": "choice",
@@ -6924,7 +7536,13 @@
      "tiles": [],
      "explain": "Đủ cao: tall enough.",
      "sentence": "I can't reach the shelf. I'm not tall enough.",
-     "id": "a2-g09-03"
+     "id": "a2-g09-03",
+     "optionNotes": [
+      "",
+      "too đứng trước tính từ: too tall, và nghĩa là “quá cao”.",
+      "very đứng trước tính từ, không đứng sau.",
+      "so đứng trước tính từ: so tall, không đứng cuối câu."
+     ]
     },
     {
      "type": "choice",
@@ -6943,7 +7561,13 @@
      "tiles": [],
      "explain": "Quá: too + tính từ.",
      "sentence": "These shoes are too small for me.",
-     "id": "a2-g09-04"
+     "id": "a2-g09-04",
+     "optionNotes": [
+      "",
+      "enough đứng sau tính từ: small enough, và nghĩa là “đủ nhỏ”.",
+      "very much không đứng trước tính từ.",
+      "Trước tính từ dùng so, không dùng so much."
+     ]
     },
     {
      "type": "fill",
@@ -7180,7 +7804,13 @@
      "tiles": [],
      "explain": "Bổ nghĩa cho động từ drives cần trạng từ, đặt sau động từ.",
      "sentence": "He drives carefully.",
-     "id": "a2-g13-01"
+     "id": "a2-g13-01",
+     "optionNotes": [
+      "",
+      "careful là tính từ, không bổ nghĩa cho động từ drives.",
+      "care là danh từ hoặc động từ, không nói cách lái xe.",
+      "cares là động từ, câu đã có động từ drives rồi."
+     ]
     },
     {
      "type": "choice",
@@ -7199,7 +7829,13 @@
      "tiles": [],
      "explain": "Trạng từ tần suất đứng trước động từ thường have.",
      "sentence": "We usually have breakfast at home.",
-     "id": "a2-g13-02"
+     "id": "a2-g13-02",
+     "optionNotes": [
+      "",
+      "usual là tính từ. Trước động từ cần trạng từ usually.",
+      "Đã có động từ have thì không thêm are.",
+      "Đã có động từ have thì không thêm are."
+     ]
     },
     {
      "type": "choice",
@@ -7218,7 +7854,13 @@
      "tiles": [],
      "explain": "very đứng trước well; cả cụm đứng sau tân ngữ the piano.",
      "sentence": "She plays the piano very well.",
-     "id": "a2-g13-03"
+     "id": "a2-g13-03",
+     "optionNotes": [
+      "",
+      "very phải đứng trước well.",
+      "good là tính từ. Nói cách chơi đàn cần trạng từ well.",
+      "very phải đứng trước, và ở đây cần trạng từ well."
+     ]
     },
     {
      "type": "choice",
@@ -7237,7 +7879,13 @@
      "tiles": [],
      "explain": "Nơi chốn trước, thời gian sau.",
      "sentence": "I met him at the library this morning.",
-     "id": "a2-g13-04"
+     "id": "a2-g13-04",
+     "optionNotes": [
+      "",
+      "this morning chen vào giữa at và the library.",
+      "Trật tự đúng của cụm nơi chốn là at the library.",
+      "at phải đứng trước the library, không đứng cuối câu."
+     ]
     },
     {
      "type": "fill",
@@ -7460,7 +8108,13 @@
      "tiles": [],
      "explain": "Câu khẳng định, “cái gì đó”: something.",
      "sentence": "I'm hungry. I want something to eat.",
-     "id": "a2-g10-01"
+     "id": "a2-g10-01",
+     "optionNotes": [
+      "",
+      "anything thường dùng trong câu hỏi và phủ định. Đây là câu khẳng định.",
+      "nothing là “không gì cả”, trái với ý đang đói.",
+      "everything là “mọi thứ”, còn ở đây chỉ muốn “cái gì đó” để ăn."
+     ]
     },
     {
      "type": "choice",
@@ -7479,7 +8133,13 @@
      "tiles": [],
      "explain": "Câu hỏi về người: anybody.",
      "sentence": "Is there anybody in the room?",
-     "id": "a2-g10-02"
+     "id": "a2-g10-02",
+     "optionNotes": [
+      "",
+      "nobody là “không ai”, không dùng để hỏi “có ai không”.",
+      "everybody là “mọi người”, không hợp với Is there.",
+      "anything chỉ vật, còn câu này hỏi về người."
+     ]
     },
     {
      "type": "choice",
@@ -7498,7 +8158,13 @@
      "tiles": [],
      "explain": "Không ai: nobody.",
      "sentence": "Nobody came to the meeting. The room was empty.",
-     "id": "a2-g10-03"
+     "id": "a2-g10-03",
+     "optionNotes": [
+      "",
+      "anybody không làm chủ ngữ của câu khẳng định với nghĩa “không ai”.",
+      "somebody là “có ai đó”, trái với “the room was empty”.",
+      "everybody là “mọi người”, trái với “the room was empty”."
+     ]
     },
     {
      "type": "choice",
@@ -7517,7 +8183,13 @@
      "tiles": [],
      "explain": "enjoy oneself = vui vẻ. they → themselves.",
      "sentence": "They enjoyed themselves at the party.",
-     "id": "a2-g10-04"
+     "id": "a2-g10-04",
+     "optionNotes": [
+      "",
+      "Không có từ này. Dạng đúng ghép từ them: themselves.",
+      "Khi chủ ngữ và tân ngữ là cùng một nhóm người thì dùng đại từ phản thân.",
+      "they là nhiều người nên đuôi phải là -selves."
+     ]
     },
     {
      "type": "fill",
@@ -7711,7 +8383,13 @@
      "tiles": [],
      "explain": "Sau if dùng hiện tại đơn.",
      "sentence": "If it is sunny tomorrow, we'll go to the beach.",
-     "id": "a2-g11-01"
+     "id": "a2-g11-01",
+     "optionNotes": [
+      "",
+      "Trong mệnh đề if không dùng will, dù nói về tương lai.",
+      "Thiếu động từ be trước sunny.",
+      "was là quá khứ, còn câu nói về ngày mai."
+     ]
     },
     {
      "type": "choice",
@@ -7730,7 +8408,13 @@
      "tiles": [],
      "explain": "Sự thật luôn đúng: loại 0, hai vế đều hiện tại đơn.",
      "sentence": "If you heat water to 100°C, it boils.",
-     "id": "a2-g11-02"
+     "id": "a2-g11-02",
+     "optionNotes": [
+      "",
+      "Đây là sự thật luôn đúng nên dùng hiện tại, không dùng quá khứ.",
+      "V-ing đứng một mình không làm động từ chính được.",
+      "Không dùng is cùng động từ nguyên mẫu."
+     ]
     },
     {
      "type": "choice",
@@ -7749,7 +8433,13 @@
      "tiles": [],
      "explain": "Loại 1: mệnh đề chính dùng will + V.",
      "sentence": "I will call you if I need help.",
-     "id": "a2-g11-03"
+     "id": "a2-g11-03",
+     "optionNotes": [
+      "",
+      "Loại 1 nói về tương lai nên cần will, không dùng quá khứ.",
+      "V-ing đứng một mình không làm động từ chính được.",
+      "Sau would là động từ nguyên mẫu, và loại 1 dùng will."
+     ]
     },
     {
      "type": "choice",
@@ -7768,7 +8458,13 @@
      "tiles": [],
      "explain": "Nếu không: unless.",
      "sentence": "You won't pass unless you study.",
-     "id": "a2-g11-04"
+     "id": "a2-g11-04",
+     "optionNotes": [
+      "",
+      "“Không đỗ nếu học” là vô lý. Cần “trừ khi”: unless.",
+      "“Không đỗ khi học” là vô lý. Cần “trừ khi”: unless.",
+      "so chỉ kết quả “nên”, không nêu điều kiện."
+     ]
     },
     {
      "type": "fill",
@@ -7976,7 +8672,13 @@
      "tiles": [],
      "explain": "Chỉ người: who.",
      "sentence": "The boy who won the race is my cousin.",
-     "id": "a2-g12-01"
+     "id": "a2-g12-01",
+     "optionNotes": [
+      "",
+      "which chỉ vật, còn the boy là người.",
+      "where chỉ nơi chốn, còn the boy là người.",
+      "what không đứng sau danh từ để nối mệnh đề quan hệ."
+     ]
     },
     {
      "type": "choice",
@@ -7995,7 +8697,13 @@
      "tiles": [],
      "explain": "Chỉ vật: which.",
      "sentence": "I lost the bag which my mum gave me.",
-     "id": "a2-g12-02"
+     "id": "a2-g12-02",
+     "optionNotes": [
+      "",
+      "who chỉ người, còn the bag là vật.",
+      "where chỉ nơi chốn, còn cái túi là đồ vật được tặng.",
+      "what không đứng sau danh từ để nối mệnh đề quan hệ."
+     ]
     },
     {
      "type": "choice",
@@ -8014,7 +8722,13 @@
      "tiles": [],
      "explain": "that thay cho who khi chỉ người.",
      "sentence": "Do you know the girl that is talking to Nam?",
-     "id": "a2-g12-03"
+     "id": "a2-g12-03",
+     "optionNotes": [
+      "",
+      "which chỉ vật, còn the girl là người.",
+      "what không đứng sau danh từ để nối mệnh đề quan hệ.",
+      "whose là “của người đó”, phải có danh từ theo sau."
+     ]
     },
     {
      "type": "choice",
@@ -8033,7 +8747,13 @@
      "tiles": [],
      "explain": "Chỉ vật: which.",
      "sentence": "This is the house which I was born in.",
-     "id": "a2-g12-04"
+     "id": "a2-g12-04",
+     "optionNotes": [
+      "",
+      "who chỉ người, còn the house là vật.",
+      "what không đứng sau danh từ để nối mệnh đề quan hệ.",
+      "whom chỉ người, còn the house là vật."
+     ]
     },
     {
      "type": "fill",
@@ -8294,7 +9014,13 @@
      "tiles": [],
      "explain": "Hiện tại tiếp diễn: be + V-ing.",
      "sentence": "He is listening to music now.",
-     "id": "a2-g14-01"
+     "id": "a2-g14-01",
+     "optionNotes": [
+      "",
+      "Thiếu is trước V-ing.",
+      "Sau is cần V-ing: listening.",
+      "Không dùng hai động từ chia cạnh nhau."
+     ]
     },
     {
      "type": "choice",
@@ -8313,7 +9039,13 @@
      "tiles": [],
      "explain": "just đứng sau trợ động từ have, trước động từ chính.",
      "sentence": "I have just finished my project.",
-     "id": "a2-g14-02"
+     "id": "a2-g14-02",
+     "optionNotes": [
+      "",
+      "just đứng sau have, không đứng trước.",
+      "has đi với he, she, it, không đi với I.",
+      "has không đi với I, và just phải đứng sau trợ động từ."
+     ]
     },
     {
      "type": "choice",
@@ -8332,7 +9064,13 @@
      "tiles": [],
      "explain": "Đại từ it đứng giữa put và on.",
      "sentence": "Your coat is on the chair. Put it on!",
-     "id": "a2-g14-03"
+     "id": "a2-g14-03",
+     "optionNotes": [
+      "",
+      "Đại từ it không đứng sau on mà phải đứng giữa put và on.",
+      "Câu mệnh lệnh bắt đầu bằng động từ put.",
+      "Câu mệnh lệnh bắt đầu bằng động từ put, không bắt đầu bằng on."
+     ]
     },
     {
      "type": "choice",
@@ -8351,7 +9089,13 @@
      "tiles": [],
      "explain": "Đưa trợ động từ can lên trước chủ ngữ.",
      "sentence": "Can you speak French?",
-     "id": "a2-g14-04"
+     "id": "a2-g14-04",
+     "optionNotes": [
+      "",
+      "Đây là trật tự câu kể. Câu hỏi đưa can lên trước you.",
+      "can tự đảo lên đầu câu, không cần do.",
+      "Đây không phải trật tự câu hỏi, và thiếu nghĩa “có thể”."
+     ]
     },
     {
      "type": "fill",
@@ -8552,7 +9296,13 @@
      "tiles": [],
      "explain": "Kéo dài từ trước đến giờ: has been + V-ing.",
      "sentence": "She has been studying for three hours. She needs a break.",
-     "id": "b1-g01-01"
+     "id": "b1-g01-01",
+     "optionNotes": [
+      "",
+      "is studying không đi với for three hours để nói việc kéo dài từ trước đến giờ.",
+      "studies nói thói quen, không nói việc kéo dài đến lúc này.",
+      "have đi với I, you, we, they. She dùng has."
+     ]
     },
     {
      "type": "choice",
@@ -8571,7 +9321,13 @@
      "tiles": [],
      "explain": "How long have you been + V-ing?",
      "sentence": "How long have you been living in Da Nang?",
-     "id": "b1-g01-02"
+     "id": "b1-g01-02",
+     "optionNotes": [
+      "",
+      "has đi với he, she, it, không đi với you.",
+      "Đã có been thì trợ động từ phải là have.",
+      "did đi với động từ nguyên mẫu, không đi với been living."
+     ]
     },
     {
      "type": "choice",
@@ -8590,7 +9346,13 @@
      "tiles": [],
      "explain": "know là động từ trạng thái: dùng hiện tại hoàn thành.",
      "sentence": "I've known her since we were children.",
-     "id": "b1-g01-03"
+     "id": "b1-g01-03",
+     "optionNotes": [
+      "",
+      "know là động từ trạng thái, không dùng dạng tiếp diễn.",
+      "Sau have là V3: known, không phải knew.",
+      "Sau have là V3: known, không phải nguyên mẫu."
+     ]
     },
     {
      "type": "choice",
@@ -8609,7 +9371,13 @@
      "tiles": [],
      "explain": "Nói số lượng, kết quả: hiện tại hoàn thành.",
      "sentence": "I have drunk three cups of coffee today.",
-     "id": "b1-g01-04"
+     "id": "b1-g01-04",
+     "optionNotes": [
+      "",
+      "Đã đếm được kết quả (three cups) thì không dùng tiếp diễn.",
+      "am drinking là đang uống lúc này, không nói số cốc đã uống.",
+      "has đi với he, she, it, không đi với I."
+     ]
     },
     {
      "type": "fill",
@@ -8800,7 +9568,13 @@
      "tiles": [],
      "explain": "Tàu chạy trước khi tôi đến: had + V3.",
      "sentence": "When I got to the station, the train had left.",
-     "id": "b1-g02-01"
+     "id": "b1-g02-01",
+     "optionNotes": [
+      "",
+      "has left tính đến hiện tại, còn mốc ở đây là lúc got trong quá khứ.",
+      "leaves là hiện tại, còn câu kể chuyện quá khứ.",
+      "was không đi với động từ nguyên mẫu."
+     ]
     },
     {
      "type": "choice",
@@ -8819,7 +9593,13 @@
      "tiles": [],
      "explain": "Trải nghiệm trước một mốc quá khứ: had + V3.",
      "sentence": "She had never flown before her trip to Japan.",
-     "id": "b1-g02-02"
+     "id": "b1-g02-02",
+     "optionNotes": [
+      "",
+      "has tính đến hiện tại, còn câu này tính đến chuyến đi trong quá khứ.",
+      "flown ở đây là V3 của thì hoàn thành nên cần had, không phải was.",
+      "did đi với động từ nguyên mẫu, không đi với flown."
+     ]
     },
     {
      "type": "choice",
@@ -8838,7 +9618,13 @@
      "tiles": [],
      "explain": "Việc xảy ra trước: had + V3 (eat → eaten).",
      "sentence": "After he had eaten dinner, he watched TV.",
-     "id": "b1-g02-03"
+     "id": "b1-g02-03",
+     "optionNotes": [
+      "",
+      "Vế sau là quá khứ (watched) nên không dùng has.",
+      "eats là hiện tại, không hợp với watched.",
+      "Sau had là V3: eaten, không phải ate."
+     ]
     },
     {
      "type": "choice",
@@ -8857,7 +9643,13 @@
      "tiles": [],
      "explain": "by the time + quá khứ đơn, vế kia: had + V3.",
      "sentence": "By the time we arrived, the shop had closed.",
-     "id": "b1-g02-04"
+     "id": "b1-g02-04",
+     "optionNotes": [
+      "",
+      "closes là hiện tại, còn arrived là quá khứ.",
+      "has closed tính đến hiện tại, còn mốc ở đây là lúc arrived.",
+      "is closing là hiện tại, còn câu kể chuyện quá khứ."
+     ]
     },
     {
      "type": "fill",
@@ -9048,7 +9840,13 @@
      "tiles": [],
      "explain": "Đang diễn ra tại một thời điểm tương lai: will be + V-ing.",
      "sentence": "Don't call me at 7. I will be having dinner then.",
-     "id": "b1-g03-01"
+     "id": "b1-g03-01",
+     "optionNotes": [
+      "",
+      "Thiếu V-ing, và thì hoàn thành không nói việc đang diễn ra lúc 7 giờ.",
+      "am không đi với động từ nguyên mẫu have.",
+      "had là quá khứ, còn câu nói về tương lai."
+     ]
     },
     {
      "type": "choice",
@@ -9067,7 +9865,13 @@
      "tiles": [],
      "explain": "This time next week + will be + V-ing.",
      "sentence": "This time next week, we will be travelling in Paris.",
-     "id": "b1-g03-02"
+     "id": "b1-g03-02",
+     "optionNotes": [
+      "",
+      "travelled là quá khứ, còn this time next week là tương lai.",
+      "have travelled là việc đã xảy ra, không phải tương lai.",
+      "were travelling là quá khứ tiếp diễn."
+     ]
     },
     {
      "type": "choice",
@@ -9086,7 +9890,13 @@
      "tiles": [],
      "explain": "Hỏi kế hoạch: Will you be + V-ing?",
      "sentence": "Will you be using your laptop tonight?",
-     "id": "b1-g03-03"
+     "id": "b1-g03-03",
+     "optionNotes": [
+      "",
+      "Sau chỗ trống có be using nên cần will, không dùng are … be.",
+      "do không đi với be using.",
+      "Sau have là V3 (been), không phải be."
+     ]
     },
     {
      "type": "choice",
@@ -9105,7 +9915,13 @@
      "tiles": [],
      "explain": "will be + V-ing.",
      "sentence": "At midnight, most people will be sleeping.",
-     "id": "b1-g03-04"
+     "id": "b1-g03-04",
+     "optionNotes": [
+      "",
+      "Thiếu be giữa will và V-ing.",
+      "V-ing đứng một mình không làm động từ chính được.",
+      "are không đi với động từ nguyên mẫu."
+     ]
     },
     {
      "type": "fill",
@@ -9305,7 +10121,13 @@
      "tiles": [],
      "explain": "Thói quen trong quá khứ: used to + V.",
      "sentence": "When I was a child, I used to climb trees.",
-     "id": "b1-g04-01"
+     "id": "b1-g04-01",
+     "optionNotes": [
+      "",
+      "am used to là “quen với” ở hiện tại và đi với V-ing.",
+      "Câu khẳng định phải có -d: used to.",
+      "was used to là “đã quen với” và đi với V-ing."
+     ]
     },
     {
      "type": "choice",
@@ -9324,7 +10146,13 @@
      "tiles": [],
      "explain": "be used to + V-ing.",
      "sentence": "I'm used to driving on the left. I lived in the UK.",
-     "id": "b1-g04-02"
+     "id": "b1-g04-02",
+     "optionNotes": [
+      "",
+      "to ở đây là giới từ nên theo sau là V-ing.",
+      "Sau giới từ to là V-ing, không dùng dạng quá khứ.",
+      "Sau giới từ to chỉ cần V-ing, thừa be."
+     ]
     },
     {
      "type": "choice",
@@ -9343,7 +10171,13 @@
      "tiles": [],
      "explain": "Sau did dùng use to.",
      "sentence": "Did you use to have long hair?",
-     "id": "b1-g04-03"
+     "id": "b1-g04-03",
+     "optionNotes": [
+      "",
+      "did đã mang thì quá khứ nên bỏ -d: use to.",
+      "Sau did là nguyên mẫu, không phải V-ing.",
+      "Sau did là nguyên mẫu, không thêm -s."
+     ]
     },
     {
      "type": "choice",
@@ -9362,7 +10196,13 @@
      "tiles": [],
      "explain": "get used to + danh từ.",
      "sentence": "Don't worry. You'll soon get used to the noise.",
-     "id": "b1-g04-04"
+     "id": "b1-g04-04",
+     "optionNotes": [
+      "",
+      "get used luôn đi với to, không đi với with.",
+      "get used luôn đi với to, không đi với for.",
+      "get used luôn đi với to, không đi với of."
+     ]
     },
     {
      "type": "fill",
@@ -9567,7 +10407,13 @@
      "tiles": [],
      "explain": "Loại 2: If + quá khứ đơn.",
      "sentence": "If I had more time, I would learn the guitar.",
-     "id": "b1-g05-01"
+     "id": "b1-g05-01",
+     "optionNotes": [
+      "",
+      "Vế kia là would learn (loại 2) nên vế if dùng quá khứ đơn.",
+      "Không dùng would trong vế if. would chỉ nằm ở vế kết quả.",
+      "Không dùng will trong vế if."
+     ]
     },
     {
      "type": "choice",
@@ -9586,7 +10432,13 @@
      "tiles": [],
      "explain": "Loại 2: would + V.",
      "sentence": "If she studied harder, she would pass the exam.",
-     "id": "b1-g05-02"
+     "id": "b1-g05-02",
+     "optionNotes": [
+      "",
+      "will đi với loại 1. Vế if là quá khứ đơn (studied) nên dùng would.",
+      "Vế kết quả của loại 2 cần would trước động từ.",
+      "Vế kết quả của loại 2 là would + V, không dùng hiện tại."
+     ]
     },
     {
      "type": "choice",
@@ -9605,7 +10457,13 @@
      "tiles": [],
      "explain": "Lời khuyên: If I were you.",
      "sentence": "If I were you, I'd apologise.",
-     "id": "b1-g05-03"
+     "id": "b1-g05-03",
+     "optionNotes": [
+      "",
+      "Điều không có thật ở hiện tại nên lùi về were.",
+      "be phải chia. Trong câu giả định này dùng were.",
+      "Không dùng will trong vế if."
+     ]
     },
     {
      "type": "choice",
@@ -9624,7 +10482,13 @@
      "tiles": [],
      "explain": "wish + could + V.",
      "sentence": "I wish I could fly.",
-     "id": "b1-g05-04"
+     "id": "b1-g05-04",
+     "optionNotes": [
+      "",
+      "Sau wish phải lùi một thì: can → could.",
+      "Sau wish không dùng will, phải lùi thì.",
+      "Không dùng hai động từ khuyết thiếu cạnh nhau."
+     ]
     },
     {
      "type": "fill",
@@ -9828,7 +10692,13 @@
      "tiles": [],
      "explain": "Quá khứ, bị động: was + V3.",
      "sentence": "This bridge was built in 1995.",
-     "id": "b1-g06-01"
+     "id": "b1-g06-01",
+     "optionNotes": [
+      "",
+      "Cây cầu không tự xây. Câu bị động cần was trước built.",
+      "in 1995 là quá khứ nên dùng was, không dùng is.",
+      "has built là chủ động, và mốc 1995 không đi với hiện tại hoàn thành."
+     ]
     },
     {
      "type": "choice",
@@ -9847,7 +10717,13 @@
      "tiles": [],
      "explain": "Sự thật chung, bị động: is + V3.",
      "sentence": "English is spoken all over the world.",
-     "id": "b1-g06-02"
+     "id": "b1-g06-02",
+     "optionNotes": [
+      "",
+      "Tiếng Anh không tự nói. Cần bị động.",
+      "is speaking vẫn là chủ động, tiếng Anh không tự nói.",
+      "spoke là chủ động và là quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -9866,7 +10742,13 @@
      "tiles": [],
      "explain": "Hiện tại hoàn thành, bị động: has been + V3.",
      "sentence": "My car has been stolen. I can't find it anywhere.",
-     "id": "b1-g06-03"
+     "id": "b1-g06-03",
+     "optionNotes": [
+      "",
+      "Chiếc xe bị lấy trộm, không phải đi lấy trộm. Thiếu been.",
+      "is stealing là chủ động: chiếc xe đang đi ăn trộm.",
+      "stole là chủ động: chiếc xe đã ăn trộm."
+     ]
     },
     {
      "type": "choice",
@@ -9885,7 +10767,13 @@
      "tiles": [],
      "explain": "must + be + V3.",
      "sentence": "The homework must be handed in by Friday.",
-     "id": "b1-g06-04"
+     "id": "b1-g06-04",
+     "optionNotes": [
+      "",
+      "Bài tập không tự nộp. Cần bị động be + V3.",
+      "Thiếu be giữa must và V3.",
+      "Sau must là nguyên mẫu be, không phải being."
+     ]
     },
     {
      "type": "fill",
@@ -10106,7 +10994,13 @@
      "tiles": [],
      "explain": "tell + người.",
      "sentence": "She told me that she was leaving.",
-     "id": "b1-g07-01"
+     "id": "b1-g07-01",
+     "optionNotes": [
+      "",
+      "say không đi thẳng với người: phải nói said to me.",
+      "ask dùng để hỏi, không đi với that để thuật lại câu kể.",
+      "speak không đi với người + that."
+     ]
     },
     {
      "type": "choice",
@@ -10125,7 +11019,13 @@
      "tiles": [],
      "explain": "Lùi thì: am → was.",
      "sentence": "“I am tired.” → He said he was tired.",
-     "id": "b1-g07-02"
+     "id": "b1-g07-02",
+     "optionNotes": [
+      "",
+      "said ở quá khứ nên am phải lùi thành was.",
+      "am lùi một thì thành was, không thành has been.",
+      "be phải chia theo chủ ngữ và thì."
+     ]
     },
     {
      "type": "choice",
@@ -10144,7 +11044,13 @@
      "tiles": [],
      "explain": "Câu hỏi tường thuật không đảo ngữ, lùi thì.",
      "sentence": "She asked me where I lived.",
-     "id": "b1-g07-03"
+     "id": "b1-g07-03",
+     "optionNotes": [
+      "",
+      "Câu hỏi tường thuật trở lại trật tự câu kể, không cần did.",
+      "Câu hỏi tường thuật không đảo ngữ và phải lùi thì.",
+      "Câu hỏi tường thuật không đảo ngữ: where I lived."
+     ]
     },
     {
      "type": "choice",
@@ -10163,7 +11069,13 @@
      "tiles": [],
      "explain": "Câu hỏi Yes/No: asked if…",
      "sentence": "He asked if I liked spicy food.",
-     "id": "b1-g07-04"
+     "id": "b1-g07-04",
+     "optionNotes": [
+      "",
+      "what hỏi cái gì, còn đây là câu hỏi Có/Không.",
+      "that thuật lại câu kể, không thuật lại câu hỏi.",
+      "Câu hỏi tường thuật bỏ do và thay bằng if."
+     ]
     },
     {
      "type": "fill",
@@ -10362,7 +11274,13 @@
      "tiles": [],
      "explain": "“Con trai của bà ấy”: whose + danh từ.",
      "sentence": "I met a woman whose son plays for the national team.",
-     "id": "b1-g08-01"
+     "id": "b1-g08-01",
+     "optionNotes": [
+      "",
+      "who làm chủ ngữ hoặc tân ngữ, không chỉ “con trai của ai”.",
+      "which chỉ vật, còn the woman là người.",
+      "where chỉ nơi chốn, còn the woman là người."
+     ]
     },
     {
      "type": "choice",
@@ -10381,7 +11299,13 @@
      "tiles": [],
      "explain": "Nơi chốn: where.",
      "sentence": "This is the hotel where we stayed last summer.",
-     "id": "b1-g08-02"
+     "id": "b1-g08-02",
+     "optionNotes": [
+      "",
+      "which cần thêm giới từ: which we stayed in.",
+      "when chỉ thời gian, còn the hotel là nơi chốn.",
+      "whose là “của ai”, phải có danh từ theo sau."
+     ]
     },
     {
      "type": "choice",
@@ -10400,7 +11324,13 @@
      "tiles": [],
      "explain": "Có dấu phẩy, chỉ người: who (không dùng that).",
      "sentence": "My sister, who lives in Canada, is visiting next week.",
-     "id": "b1-g08-03"
+     "id": "b1-g08-03",
+     "optionNotes": [
+      "",
+      "that không dùng sau dấu phẩy.",
+      "which chỉ vật, còn my sister là người.",
+      "whose là “của ai”, phải có danh từ theo sau."
+     ]
     },
     {
      "type": "choice",
@@ -10419,7 +11349,13 @@
      "tiles": [],
      "explain": "Thời gian: when.",
      "sentence": "Do you remember the year when we went to Sa Pa?",
-     "id": "b1-g08-04"
+     "id": "b1-g08-04",
+     "optionNotes": [
+      "",
+      "where chỉ nơi chốn, còn the year là thời gian.",
+      "whose là “của ai”, không chỉ thời gian.",
+      "who chỉ người, còn the year là thời gian."
+     ]
     },
     {
      "type": "fill",
@@ -10619,7 +11555,13 @@
      "tiles": [],
      "explain": "Gần như chắc chắn: must.",
      "sentence": "He's got a Ferrari. He must be very rich.",
-     "id": "b1-g09-01"
+     "id": "b1-g09-01",
+     "optionNotes": [
+      "",
+      "can't là “chắc chắn không”. Có Ferrari thì ngược lại.",
+      "mustn't là cấm làm gì, không dùng để suy đoán.",
+      "doesn't không đi với be."
+     ]
     },
     {
      "type": "choice",
@@ -10638,7 +11580,13 @@
      "tiles": [],
      "explain": "Chắc chắn không phải: can't.",
      "sentence": "That can't be Mai's bag. Hers is red.",
-     "id": "b1-g09-02"
+     "id": "b1-g09-02",
+     "optionNotes": [
+      "",
+      "must là “chắc là”, trái với ý túi của Mai màu đỏ.",
+      "might là “có thể là”, còn ở đây đã có bằng chứng chắc chắn là không.",
+      "should nói lời khuyên hoặc điều mong đợi, không hợp với bằng chứng ngược lại."
+     ]
     },
     {
      "type": "choice",
@@ -10657,7 +11605,13 @@
      "tiles": [],
      "explain": "Không chắc chắn: might.",
      "sentence": "I'm not sure where Nam is. He might be in the library.",
-     "id": "b1-g09-03"
+     "id": "b1-g09-03",
+     "optionNotes": [
+      "",
+      "must là gần như chắc chắn, còn người nói bảo “I'm not sure”.",
+      "can't là chắc chắn không, còn người nói bảo “I'm not sure”.",
+      "has to là “phải”, gần như chắc chắn, trái với “I'm not sure”."
+     ]
     },
     {
      "type": "choice",
@@ -10676,7 +11630,13 @@
      "tiles": [],
      "explain": "Có dấu hiệu rõ: must be + V-ing.",
      "sentence": "Listen! Someone must be playing the piano.",
-     "id": "b1-g09-04"
+     "id": "b1-g09-04",
+     "optionNotes": [
+      "",
+      "can't là “chắc chắn không”, trong khi tiếng đàn đang nghe rõ.",
+      "mustn't là cấm làm gì, không dùng để suy đoán.",
+      "needn't là “không cần”, không dùng để suy đoán."
+     ]
     },
     {
      "type": "fill",
@@ -10876,7 +11836,13 @@
      "tiles": [],
      "explain": "Ngừng việc đang làm: stop + V-ing.",
      "sentence": "I'm full. I'll stop eating now.",
-     "id": "b1-g10-01"
+     "id": "b1-g10-01",
+     "optionNotes": [
+      "",
+      "stop to eat là “dừng lại để ăn”, trái với ý đã no.",
+      "Sau stop, động từ phải thêm -ing.",
+      "Sau stop là V-ing, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -10895,7 +11861,13 @@
      "tiles": [],
      "explain": "Nhớ phải làm: remember + to V.",
      "sentence": "Please remember to turn off the lights before you go.",
-     "id": "b1-g10-02"
+     "id": "b1-g10-02",
+     "optionNotes": [
+      "",
+      "remember turning off là “nhớ là đã tắt”, còn đây là việc cần làm.",
+      "Thiếu to sau remember.",
+      "Sau remember là to V, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -10914,7 +11886,13 @@
      "tiles": [],
      "explain": "Nhớ đã làm: remember + V-ing.",
      "sentence": "I remember watching this film when I was a kid.",
-     "id": "b1-g10-03"
+     "id": "b1-g10-03",
+     "optionNotes": [
+      "",
+      "remember to watch là “nhớ phải xem”, còn đây là ký ức hồi nhỏ.",
+      "Sau remember động từ phải là V-ing.",
+      "Sau remember là V-ing, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -10933,7 +11911,13 @@
      "tiles": [],
      "explain": "Cố gắng (mà không được): try + to V.",
      "sentence": "I tried to lift the box, but it was too heavy.",
-     "id": "b1-g10-04"
+     "id": "b1-g10-04",
+     "optionNotes": [
+      "",
+      "try lifting là “thử cách nhấc xem sao”. Ở đây là cố mà không nhấc nổi.",
+      "Thiếu to sau tried.",
+      "Sau try là to V, không dùng dạng quá khứ."
+     ]
     },
     {
      "type": "fill",
@@ -11124,7 +12108,13 @@
      "tiles": [],
      "explain": "Câu khẳng định với are → đuôi aren't you.",
      "sentence": "You're coming tonight, aren't you?",
-     "id": "b1-g11-01"
+     "id": "b1-g11-01",
+     "optionNotes": [
+      "",
+      "Câu trước dùng are nên đuôi cũng dùng are, không dùng do.",
+      "Câu trước khẳng định thì đuôi phải phủ định.",
+      "Đuôi phải theo chủ ngữ you, không dùng it cho mọi câu."
+     ]
     },
     {
      "type": "choice",
@@ -11143,7 +12133,13 @@
      "tiles": [],
      "explain": "Hiện tại đơn với she → doesn't she.",
      "sentence": "She speaks French, doesn't she?",
-     "id": "b1-g11-02"
+     "id": "b1-g11-02",
+     "optionNotes": [
+      "",
+      "speaks là động từ thường nên đuôi dùng doesn't, không dùng isn't.",
+      "Câu trước khẳng định thì đuôi phải phủ định.",
+      "she đi với doesn't, không đi với don't."
+     ]
     },
     {
      "type": "choice",
@@ -11162,7 +12158,13 @@
      "tiles": [],
      "explain": "Câu phủ định → đuôi khẳng định.",
      "sentence": "They haven't arrived yet, have they?",
-     "id": "b1-g11-03"
+     "id": "b1-g11-03",
+     "optionNotes": [
+      "",
+      "Câu trước đã phủ định thì đuôi phải khẳng định.",
+      "Câu trước dùng haven't nên đuôi dùng have, không dùng did.",
+      "Câu trước dùng haven't nên đuôi dùng have, không dùng are."
+     ]
     },
     {
      "type": "choice",
@@ -11181,7 +12183,13 @@
      "tiles": [],
      "explain": "love là động từ thường → So do I.",
      "sentence": "I love this song. – So do I.",
-     "id": "b1-g11-04"
+     "id": "b1-g11-04",
+     "optionNotes": [
+      "",
+      "Câu trước dùng động từ thường love, không dùng be.",
+      "does đi với he, she, it, không đi với I.",
+      "So phải đi với trợ động từ, không lặp lại động từ chính."
+     ]
     },
     {
      "type": "fill",
@@ -11379,7 +12387,13 @@
      "tiles": [],
      "explain": "Tắt: turn off.",
      "sentence": "Could you turn off the TV? I'm trying to sleep.",
-     "id": "b1-g12-01"
+     "id": "b1-g12-01",
+     "optionNotes": [
+      "",
+      "turn on là “bật”, trái với ý muốn ngủ.",
+      "put off là “hoãn lại”.",
+      "take off là “cởi ra” hoặc “cất cánh”."
+     ]
     },
     {
      "type": "choice",
@@ -11398,7 +12412,13 @@
      "tiles": [],
      "explain": "Tìm: look for.",
      "sentence": "I'm looking for my glasses. Have you seen them?",
-     "id": "b1-g12-02"
+     "id": "b1-g12-02",
+     "optionNotes": [
+      "",
+      "look after là “chăm sóc”.",
+      "look up là “tra cứu”.",
+      "look at là “nhìn vào”. Nhìn thấy kính rồi thì không cần hỏi."
+     ]
     },
     {
      "type": "choice",
@@ -11417,7 +12437,13 @@
      "tiles": [],
      "explain": "Máy bay cất cánh: take off.",
      "sentence": "The plane took off at 6 a.m.",
-     "id": "b1-g12-03"
+     "id": "b1-g12-03",
+     "optionNotes": [
+      "",
+      "take up là “bắt đầu một sở thích”.",
+      "put on là “mặc vào”.",
+      "set up là “thành lập, lắp đặt”."
+     ]
     },
     {
      "type": "choice",
@@ -11436,7 +12462,13 @@
      "tiles": [],
      "explain": "Từ bỏ: give up.",
      "sentence": "He gave up smoking last year.",
-     "id": "b1-g12-04"
+     "id": "b1-g12-04",
+     "optionNotes": [
+      "",
+      "give in là “nhượng bộ, chịu thua”, không đi với V-ing.",
+      "get up là “thức dậy”.",
+      "make up là “bịa ra” hoặc “làm hoà”."
+     ]
     },
     {
      "type": "fill",
@@ -11654,7 +12686,13 @@
      "tiles": [],
      "explain": "Đối lập, nối hai mệnh đề: Although.",
      "sentence": "Although she was ill, she went to work.",
-     "id": "b1-g13-01"
+     "id": "b1-g13-01",
+     "optionNotes": [
+      "",
+      "however đứng đầu câu mới và có dấu phẩy, không nối hai mệnh đề.",
+      "because là “vì”. Ốm không phải lý do để đi làm.",
+      "so chỉ kết quả, không mở đầu vế “mặc dù”."
+     ]
     },
     {
      "type": "choice",
@@ -11673,7 +12711,13 @@
      "tiles": [],
      "explain": "Mục đích: to + V.",
      "sentence": "I'm saving money to buy a new phone.",
-     "id": "b1-g13-02"
+     "id": "b1-g13-02",
+     "optionNotes": [
+      "",
+      "for đi với danh từ: for a new phone, không đi với động từ buy.",
+      "so that phải có cả mệnh đề: so that I can buy…",
+      "because phải có cả mệnh đề và nêu lý do."
+     ]
     },
     {
      "type": "choice",
@@ -11692,7 +12736,13 @@
      "tiles": [],
      "explain": "Đầu câu thứ hai, có dấu phẩy: However.",
      "sentence": "The test was hard. However, most students passed.",
-     "id": "b1-g13-03"
+     "id": "b1-g13-03",
+     "optionNotes": [
+      "",
+      "although nối hai mệnh đề trong một câu, không đứng riêng với dấu phẩy.",
+      "but không có dấu phẩy ngay sau khi đứng đầu câu.",
+      "because nêu lý do, còn hai câu này trái ngược nhau."
+     ]
     },
     {
      "type": "choice",
@@ -11711,7 +12761,13 @@
      "tiles": [],
      "explain": "Mục đích + mệnh đề: so that.",
      "sentence": "She spoke loudly so that everyone could hear her.",
-     "id": "b1-g13-04"
+     "id": "b1-g13-04",
+     "optionNotes": [
+      "",
+      "in order to đi với động từ nguyên mẫu, còn sau đó là mệnh đề everyone could…",
+      "to đi với động từ nguyên mẫu, không đi với mệnh đề.",
+      "because of nêu lý do và đi với danh từ."
+     ]
     },
     {
      "type": "fill",
@@ -11918,7 +12974,13 @@
      "tiles": [],
      "explain": "every + danh từ số ít (room).",
      "sentence": "Every room in the hotel has a balcony.",
-     "id": "b1-g14-01"
+     "id": "b1-g14-01",
+     "optionNotes": [
+      "",
+      "all đi với danh từ số nhiều: all rooms.",
+      "both chỉ hai cái và đi với danh từ số nhiều.",
+      "many đi với danh từ số nhiều."
+     ]
     },
     {
      "type": "choice",
@@ -11937,7 +12999,13 @@
      "tiles": [],
      "explain": "Cả hai: both … and.",
      "sentence": "Both my brother and my sister live abroad.",
-     "id": "b1-g14-02"
+     "id": "b1-g14-02",
+     "optionNotes": [
+      "",
+      "either đi với or, không đi với and.",
+      "neither đi với nor, không đi với and.",
+      "each đi với một danh từ số ít, không nối hai người bằng and."
+     ]
     },
     {
      "type": "choice",
@@ -11956,7 +13024,13 @@
      "tiles": [],
      "explain": "Hoặc… hoặc…: either … or.",
      "sentence": "You can pay either by cash or by card.",
-     "id": "b1-g14-03"
+     "id": "b1-g14-03",
+     "optionNotes": [
+      "",
+      "both đi với and, không đi với or.",
+      "neither đi với nor và nghĩa là “không cái nào”.",
+      "each không dùng để nêu hai lựa chọn với or."
+     ]
     },
     {
      "type": "choice",
@@ -11975,7 +13049,13 @@
      "tiles": [],
      "explain": "Không cái nào trong hai: neither.",
      "sentence": "Neither of the two films was good. We left early.",
-     "id": "b1-g14-04"
+     "id": "b1-g14-04",
+     "optionNotes": [
+      "",
+      "either là “một trong hai”, không có nghĩa phủ định. Họ về sớm vì cả hai đều dở.",
+      "both đi với were (số nhiều) và nghĩa là cả hai đều hay.",
+      "each là “mỗi cái đều hay”, trái với việc về sớm."
+     ]
     },
     {
      "type": "fill",
@@ -12186,7 +13266,13 @@
      "tiles": [],
      "explain": "Ý kiến → màu → chất liệu.",
      "sentence": "She wore a beautiful white silk dress.",
-     "id": "b1-g15-01"
+     "id": "b1-g15-01",
+     "optionNotes": [
+      "",
+      "Ý kiến (beautiful) phải đứng trước màu (white).",
+      "Chất liệu (silk) phải đứng sát danh từ, ý kiến đứng đầu.",
+      "Màu (white) đứng trước chất liệu (silk)."
+     ]
     },
     {
      "type": "choice",
@@ -12205,7 +13291,13 @@
      "tiles": [],
      "explain": "Kích thước trước tuổi.",
      "sentence": "They live in a big old house.",
-     "id": "b1-g15-02"
+     "id": "b1-g15-02",
+     "optionNotes": [
+      "",
+      "Kích thước (big) đứng trước tuổi (old).",
+      "Tính từ phải đứng trước danh từ house.",
+      "big bắt đầu bằng âm phụ âm nên dùng a, không dùng an."
+     ]
     },
     {
      "type": "choice",
@@ -12224,7 +13316,13 @@
      "tiles": [],
      "explain": "Nguồn gốc trước chất liệu.",
      "sentence": "I bought an Italian leather bag.",
-     "id": "b1-g15-03"
+     "id": "b1-g15-03",
+     "optionNotes": [
+      "",
+      "Nguồn gốc (Italian) đứng trước chất liệu (leather).",
+      "leather đi với a, và nguồn gốc phải đứng trước chất liệu.",
+      "Các từ mô tả phải đứng trước danh từ bag."
+     ]
     },
     {
      "type": "choice",
@@ -12243,7 +13341,13 @@
      "tiles": [],
      "explain": "Danh từ chỉ loại (shoe) đứng trước, không thêm -s.",
      "sentence": "Is there a shoe shop near here?",
-     "id": "b1-g15-04"
+     "id": "b1-g15-04",
+     "optionNotes": [
+      "",
+      "Danh từ đứng trước để chỉ loại thường ở số ít: shoe.",
+      "Danh từ chính (shop) phải đứng cuối.",
+      "Tiếng Anh dùng danh từ ghép shoe shop, không nói shop of shoes."
+     ]
     },
     {
      "type": "fill",
@@ -12464,7 +13568,13 @@
      "tiles": [],
      "explain": "show + người + vật.",
      "sentence": "Can you show me your photos?",
-     "id": "b1-g16-01"
+     "id": "b1-g16-01",
+     "optionNotes": [
+      "",
+      "Vật đứng trước thì phải có to: your photos to me.",
+      "Người đứng ngay sau show thì không cần to.",
+      "Giữa người và vật không có to."
+     ]
     },
     {
      "type": "choice",
@@ -12483,7 +13593,13 @@
      "tiles": [],
      "explain": "make + tân ngữ + tính từ.",
      "sentence": "This music makes me sleepy.",
-     "id": "b1-g16-02"
+     "id": "b1-g16-02",
+     "optionNotes": [
+      "",
+      "sleepily là trạng từ. Sau make + tân ngữ cần tính từ.",
+      "than cần vế so sánh theo sau, câu này không so sánh.",
+      "Sau make + tân ngữ là nguyên mẫu hoặc tính từ, không chia -s."
+     ]
     },
     {
      "type": "choice",
@@ -12502,7 +13618,13 @@
      "tiles": [],
      "explain": "Sau sound (nghe có vẻ) là tính từ.",
      "sentence": "Your idea sounds great.",
-     "id": "b1-g16-03"
+     "id": "b1-g16-03",
+     "optionNotes": [
+      "",
+      "Sau sound dùng tính từ, không dùng trạng từ.",
+      "greatness là danh từ, sau sound cần tính từ.",
+      "Tính từ không thêm -s."
+     ]
     },
     {
      "type": "choice",
@@ -12521,7 +13643,13 @@
      "tiles": [],
      "explain": "explain + vật + to + người.",
      "sentence": "Could you explain this lesson to me?",
-     "id": "b1-g16-04"
+     "id": "b1-g16-04",
+     "optionNotes": [
+      "",
+      "explain không đi thẳng với người như show hay give.",
+      "Vật (this lesson) đứng ngay sau explain, rồi mới to me.",
+      "Trước người phải có to."
+     ]
     },
     {
      "type": "fill",
@@ -12745,7 +13873,13 @@
      "tiles": [],
      "explain": "Sau the, trước of cần danh từ (-tion).",
      "sentence": "The construction of the new road took two years.",
-     "id": "b1-g17-01"
+     "id": "b1-g17-01",
+     "optionNotes": [
+      "",
+      "construct là động từ, không đứng sau the.",
+      "constructive là tính từ “mang tính xây dựng”, không đứng một mình sau the.",
+      "constructively là trạng từ, không đứng sau the."
+     ]
     },
     {
      "type": "choice",
@@ -12764,7 +13898,13 @@
      "tiles": [],
      "explain": "Bổ nghĩa cho động từ read cần trạng từ.",
      "sentence": "Please read the instructions carefully.",
-     "id": "b1-g17-02"
+     "id": "b1-g17-02",
+     "optionNotes": [
+      "",
+      "careful là tính từ, không bổ nghĩa cho động từ read.",
+      "care là danh từ hoặc động từ, không nói cách đọc.",
+      "carefulness là danh từ, không bổ nghĩa cho động từ."
+     ]
     },
     {
      "type": "choice",
@@ -12783,7 +13923,13 @@
      "tiles": [],
      "explain": "Trước danh từ book cần tính từ (-ful).",
      "sentence": "This is a very useful book.",
-     "id": "b1-g17-03"
+     "id": "b1-g17-03",
+     "optionNotes": [
+      "",
+      "use là danh từ hoặc động từ, không đi sau very để tả book.",
+      "usefully là trạng từ, không đứng trước danh từ book.",
+      "usefulness là danh từ, không tả được book."
+     ]
     },
     {
      "type": "choice",
@@ -12802,7 +13948,13 @@
      "tiles": [],
      "explain": "Sau to cần động từ nguyên mẫu.",
      "sentence": "The company decided to expand its office.",
-     "id": "b1-g17-04"
+     "id": "b1-g17-04",
+     "optionNotes": [
+      "",
+      "expansion là danh từ, sau decided to cần động từ.",
+      "expansive là tính từ, sau decided to cần động từ.",
+      "expansively là trạng từ, sau decided to cần động từ."
+     ]
     },
     {
      "type": "fill",
@@ -12980,7 +14132,13 @@
      "tiles": [],
      "explain": "Dấu hiệu của quá trình trước đó trong quá khứ: had been + V-ing.",
      "sentence": "His eyes were red because he had been crying.",
-     "id": "b2-g01-01"
+     "id": "b2-g01-01",
+     "optionNotes": [
+      "",
+      "has been tính đến hiện tại, còn were cho biết mốc là quá khứ.",
+      "“Khóc” ở đây là chủ động, không dùng bị động.",
+      "Sau had là V3 (cried) hoặc been + V-ing, không phải nguyên mẫu."
+     ]
     },
     {
      "type": "choice",
@@ -12999,7 +14157,13 @@
      "tiles": [],
      "explain": "Kéo dài trước một việc quá khứ: had been + V-ing.",
      "sentence": "They had been driving for three hours before they found the hotel.",
-     "id": "b2-g01-02"
+     "id": "b2-g01-02",
+     "optionNotes": [
+      "",
+      "have been tính đến hiện tại, còn mốc ở đây là found (quá khứ).",
+      "were driven là bị động “được chở đi”. Câu này nói họ tự lái.",
+      "drive là hiện tại, còn câu kể chuyện quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -13018,7 +14182,13 @@
      "tiles": [],
      "explain": "How long had you been + V-ing?",
      "sentence": "How long had you been working there before you left?",
-     "id": "b2-g01-03"
+     "id": "b2-g01-03",
+     "optionNotes": [
+      "",
+      "have been tính đến hiện tại, còn left là mốc quá khứ.",
+      "Đã có been thì trợ động từ phải là had.",
+      "did đi với nguyên mẫu, không đi với been working."
+     ]
     },
     {
      "type": "choice",
@@ -13037,7 +14207,13 @@
      "tiles": [],
      "explain": "Đến một mốc quá khứ: had been + V-ing.",
      "sentence": "By 2010, she had been living in Hanoi for ten years.",
-     "id": "b2-g01-04"
+     "id": "b2-g01-04",
+     "optionNotes": [
+      "",
+      "has been tính đến hiện tại, còn mốc ở đây là năm 2010.",
+      "is living là hiện tại, không kéo dài đến năm 2010.",
+      "lives là hiện tại, không nói việc kéo dài đến một mốc quá khứ."
+     ]
     },
     {
      "type": "fill",
@@ -13240,7 +14416,13 @@
      "tiles": [],
      "explain": "by + mốc tương lai, kết quả: will have + V3.",
      "sentence": "By the end of this year, I will have read 50 books.",
-     "id": "b2-g02-01"
+     "id": "b2-g02-01",
+     "optionNotes": [
+      "",
+      "will read không nói rõ việc đã xong trước mốc by the end of this year.",
+      "have read tính đến bây giờ, còn mốc ở đây là cuối năm.",
+      "will be reading là đang đọc dở, không nói kết quả 50 cuốn."
+     ]
     },
     {
      "type": "choice",
@@ -13259,7 +14441,13 @@
      "tiles": [],
      "explain": "Kéo dài đến một mốc tương lai: will have been.",
      "sentence": "In 2030, they will have been married for twenty years.",
-     "id": "b2-g02-02"
+     "id": "b2-g02-02",
+     "optionNotes": [
+      "",
+      "will be không nói khoảng thời gian kéo dài hai mươi năm đến năm 2030.",
+      "have been tính đến bây giờ, còn mốc là năm 2030.",
+      "are là hiện tại, còn mốc là năm 2030."
+     ]
     },
     {
      "type": "choice",
@@ -13278,7 +14466,13 @@
      "tiles": [],
      "explain": "by then + will have + V3.",
      "sentence": "Don't call at nine. We will have gone to bed by then.",
-     "id": "b2-g02-03"
+     "id": "b2-g02-03",
+     "optionNotes": [
+      "",
+      "will go là lúc đó mới đi ngủ. by then cần việc đã xong trước chín giờ.",
+      "go là thói quen, không nói việc xong trước một mốc.",
+      "went là quá khứ, còn câu nói về tương lai."
+     ]
     },
     {
      "type": "choice",
@@ -13297,7 +14491,13 @@
      "tiles": [],
      "explain": "Nhấn mạnh quá trình đến mốc tương lai: will have been + V-ing.",
      "sentence": "By June, she will have been working at the company for a year.",
-     "id": "b2-g02-04"
+     "id": "b2-g02-04",
+     "optionNotes": [
+      "",
+      "will work không nói khoảng thời gian một năm tính đến tháng Sáu.",
+      "is working là hiện tại, còn mốc là tháng Sáu tới.",
+      "has worked tính đến bây giờ, còn mốc là tháng Sáu tới."
+     ]
     },
     {
      "type": "fill",
@@ -13511,7 +14711,13 @@
      "tiles": [],
      "explain": "Loại 3: If + had + V3.",
      "sentence": "If she had studied harder, she would have passed.",
-     "id": "b2-g03-01"
+     "id": "b2-g03-01",
+     "optionNotes": [
+      "",
+      "studied là loại 2. Vế kia là would have passed nên cần loại 3.",
+      "Không dùng would trong vế if.",
+      "Loại 3 cần had + V3, không dùng has."
+     ]
     },
     {
      "type": "choice",
@@ -13530,7 +14736,13 @@
      "tiles": [],
      "explain": "Loại 3: would have + V3.",
      "sentence": "If I had known you were ill, I would have visited you.",
-     "id": "b2-g03-02"
+     "id": "b2-g03-02",
+     "optionNotes": [
+      "",
+      "would visit là loại 2, nói về hiện tại. Vế if là had known nên việc đã ở quá khứ.",
+      "will đi với loại 1, không đi với had known.",
+      "Vế kết quả của loại 3 cần would have trước V3."
+     ]
     },
     {
      "type": "choice",
@@ -13549,7 +14761,13 @@
      "tiles": [],
      "explain": "Hỗn hợp: kết quả ở hiện tại dùng would + V.",
      "sentence": "If I had saved more money, I would have a car now.",
-     "id": "b2-g03-03"
+     "id": "b2-g03-03",
+     "optionNotes": [
+      "",
+      "would have had là kết quả ở quá khứ, còn câu này có now.",
+      "will đi với loại 1, không đi với had saved.",
+      "Vế kết quả phải có would."
+     ]
     },
     {
      "type": "choice",
@@ -13568,7 +14786,13 @@
      "tiles": [],
      "explain": "Miễn là: as long as.",
      "sentence": "You can come as long as you don't make any noise.",
-     "id": "b2-g03-04"
+     "id": "b2-g03-04",
+     "optionNotes": [
+      "",
+      "unless là “trừ khi”, ghép với don't make noise thì ngược nghĩa.",
+      "even if là “cho dù”, không nêu điều kiện phải giữ.",
+      "in case là “phòng khi”, không nêu điều kiện."
+     ]
     },
     {
      "type": "fill",
@@ -13787,7 +15011,13 @@
      "tiles": [],
      "explain": "Tiếc quá khứ: wish + had + V3.",
      "sentence": "I wish I had gone to the party last night. Everyone says it was great.",
-     "id": "b2-g04-01"
+     "id": "b2-g04-01",
+     "optionNotes": [
+      "",
+      "wish + quá khứ đơn là tiếc hiện tại, còn last night là quá khứ.",
+      "wish + would là phàn nàn về người khác, không dùng cho chính mình.",
+      "Sau wish phải lùi thì."
+     ]
     },
     {
      "type": "choice",
@@ -13806,7 +15036,13 @@
      "tiles": [],
      "explain": "Phàn nàn: wish + would.",
      "sentence": "I wish my neighbours wouldn't make so much noise.",
-     "id": "b2-g04-02"
+     "id": "b2-g04-02",
+     "optionNotes": [
+      "",
+      "Sau wish phải lùi thì, không dùng hiện tại.",
+      "Sau wish, will phải lùi thành would.",
+      "Sau wish không dùng hiện tại hoàn thành."
+     ]
     },
     {
      "type": "choice",
@@ -13825,7 +15061,13 @@
      "tiles": [],
      "explain": "would rather + V.",
      "sentence": "I'd rather stay at home tonight.",
-     "id": "b2-g04-03"
+     "id": "b2-g04-03",
+     "optionNotes": [
+      "",
+      "would rather đi với nguyên mẫu không to.",
+      "would rather đi với nguyên mẫu, không đi với V-ing.",
+      "Dạng quá khứ chỉ dùng khi có người khác: I'd rather you stayed."
+     ]
     },
     {
      "type": "choice",
@@ -13844,7 +15086,13 @@
      "tiles": [],
      "explain": "would rather + người khác + quá khứ đơn.",
      "sentence": "I'd rather you didn't use my phone without asking.",
-     "id": "b2-g04-04"
+     "id": "b2-g04-04",
+     "optionNotes": [
+      "",
+      "would rather + người khác thì động từ lùi về quá khứ đơn.",
+      "would rather + người khác đi với quá khứ đơn, không đi với will.",
+      "not use dùng khi cùng chủ ngữ: I'd rather not use. Ở đây chủ ngữ là you."
+     ]
     },
     {
      "type": "fill",
@@ -14055,7 +15303,13 @@
      "tiles": [],
      "explain": "Tiếc nuối: should have + V3.",
      "sentence": "I failed the test. I should have studied harder.",
-     "id": "b2-g05-01"
+     "id": "b2-g05-01",
+     "optionNotes": [
+      "",
+      "must have là “chắc là đã”, trái với việc trượt.",
+      "should study là lời khuyên cho hiện tại, còn bài thi đã qua.",
+      "can't have là “chắc chắn đã không”, không phải lời tiếc nuối về mình."
+     ]
     },
     {
      "type": "choice",
@@ -14074,7 +15328,13 @@
      "tiles": [],
      "explain": "Đoán gần như chắc chắn: must have + V3.",
      "sentence": "Lan isn't here. She must have forgotten about the meeting.",
-     "id": "b2-g05-02"
+     "id": "b2-g05-02",
+     "optionNotes": [
+      "",
+      "should have là “đáng lẽ nên”. Không ai khuyên nên quên.",
+      "can't have là “chắc chắn không quên”, trái với việc Lan vắng mặt.",
+      "needn't have là “đã làm mà không cần”, không dùng để đoán."
+     ]
     },
     {
      "type": "choice",
@@ -14093,7 +15353,13 @@
      "tiles": [],
      "explain": "Chắc chắn không: can't have + V3.",
      "sentence": "He can't have stolen the money. He was with me all day.",
-     "id": "b2-g05-03"
+     "id": "b2-g05-03",
+     "optionNotes": [
+      "",
+      "must have là “chắc chắn đã”, trái với bằng chứng là ở cùng tôi cả ngày.",
+      "should have là “đáng lẽ nên ăn trộm”, sai nghĩa.",
+      "might have là “có thể đã”, còn ở đây có bằng chứng chắc chắn là không."
+     ]
     },
     {
      "type": "choice",
@@ -14112,7 +15378,13 @@
      "tiles": [],
      "explain": "Điều đã có thể xảy ra: could have + V3.",
      "sentence": "Why did you drive so fast? You could have had an accident!",
-     "id": "b2-g05-04"
+     "id": "b2-g05-04",
+     "optionNotes": [
+      "",
+      "must have là “chắc là đã bị tai nạn”, nhưng tai nạn không xảy ra.",
+      "should have là “đáng lẽ nên bị tai nạn”, sai nghĩa.",
+      "can't have là “chắc chắn đã không”, không phải lời trách về điều suýt xảy ra."
+     ]
     },
     {
      "type": "fill",
@@ -14305,7 +15577,13 @@
      "tiles": [],
      "explain": "It is said that…",
      "sentence": "It is said that the president will resign.",
-     "id": "b2-g06-01"
+     "id": "b2-g06-01",
+     "optionNotes": [
+      "",
+      "Chủ ngữ giả It cần bị động: It is said.",
+      "is saying là chủ động, còn ở đây là “người ta nói”.",
+      "Thiếu is, và by phải có người theo sau."
+     ]
     },
     {
      "type": "choice",
@@ -14324,7 +15602,13 @@
      "tiles": [],
      "explain": "Nhờ người khác: have + vật + V3.",
      "sentence": "I have my car washed every week.",
-     "id": "b2-g06-02"
+     "id": "b2-g06-02",
+     "optionNotes": [
+      "",
+      "make đi với người + nguyên mẫu: make him wash.",
+      "do không có cấu trúc do + vật + V3.",
+      "let là “cho phép” và đi với người + nguyên mẫu."
+     ]
     },
     {
      "type": "choice",
@@ -14343,7 +15627,13 @@
      "tiles": [],
      "explain": "Việc đã xảy ra: to have + V3.",
      "sentence": "She is believed to have left the country last year.",
-     "id": "b2-g06-03"
+     "id": "b2-g06-03",
+     "optionNotes": [
+      "",
+      "to leave là cùng lúc hoặc sắp tới, còn last year là đã xảy ra.",
+      "Sau is believed là to V, không phải V-ing.",
+      "that chỉ dùng khi mở đầu bằng It: It is believed that she left."
+     ]
     },
     {
      "type": "choice",
@@ -14362,7 +15652,13 @@
      "tiles": [],
      "explain": "get + vật + V3.",
      "sentence": "We need to get the roof repaired.",
-     "id": "b2-g06-04"
+     "id": "b2-g06-04",
+     "optionNotes": [
+      "",
+      "Mái nhà được sửa nên cần V3: repaired.",
+      "Mái nhà được sửa nên cần V3 mang nghĩa bị động.",
+      "get + người + to V. Ở đây tân ngữ là vật nên dùng V3."
+     ]
     },
     {
      "type": "fill",
@@ -14591,7 +15887,13 @@
      "tiles": [],
      "explain": "admit + V-ing.",
      "sentence": "He admitted taking the money.",
-     "id": "b2-g07-01"
+     "id": "b2-g07-01",
+     "optionNotes": [
+      "",
+      "admit đi với V-ing, không đi với to V.",
+      "Sau admit động từ phải thêm -ing.",
+      "Sau that phải có chủ ngữ: that he took."
+     ]
     },
     {
      "type": "choice",
@@ -14610,7 +15912,13 @@
      "tiles": [],
      "explain": "offer + to V.",
      "sentence": "My friend offered to help me with my homework.",
-     "id": "b2-g07-02"
+     "id": "b2-g07-02",
+     "optionNotes": [
+      "",
+      "offer đi với to V, không đi với V-ing.",
+      "Thiếu to sau offered.",
+      "offer + to V, không dùng for."
+     ]
     },
     {
      "type": "choice",
@@ -14629,7 +15937,13 @@
      "tiles": [],
      "explain": "warn + người + not to V.",
      "sentence": "The teacher warned us not to be late again.",
-     "id": "b2-g07-03"
+     "id": "b2-g07-03",
+     "optionNotes": [
+      "",
+      "warn + người đi với not to V, không đi với V-ing.",
+      "Trong câu tường thuật, mệnh lệnh đổi thành not to be.",
+      "Sau to ở đây là nguyên mẫu, và not đứng trước to."
+     ]
     },
     {
      "type": "choice",
@@ -14648,7 +15962,13 @@
      "tiles": [],
      "explain": "suggest + V-ing.",
      "sentence": "She suggested taking a taxi.",
-     "id": "b2-g07-04"
+     "id": "b2-g07-04",
+     "optionNotes": [
+      "",
+      "suggest đi với V-ing, không đi với to V.",
+      "suggest không đi với người + to V.",
+      "Sau suggest động từ phải thêm -ing."
+     ]
     },
     {
      "type": "fill",
@@ -14864,7 +16184,13 @@
      "tiles": [],
      "explain": "Chủ động: V-ing.",
      "sentence": "The man talking to the manager is my father.",
-     "id": "b2-g08-01"
+     "id": "b2-g08-01",
+     "optionNotes": [
+      "",
+      "talked mang nghĩa bị động, còn ông ấy đang tự nói.",
+      "Câu đã có động từ chính is. Phần này phải rút gọn, không chia thì.",
+      "to V dùng sau the first, the last…, hoặc chỉ mục đích."
+     ]
     },
     {
      "type": "choice",
@@ -14883,7 +16209,13 @@
      "tiles": [],
      "explain": "Bị động (được gửi): V3.",
      "sentence": "The letter sent yesterday has arrived.",
-     "id": "b2-g08-02"
+     "id": "b2-g08-02",
+     "optionNotes": [
+      "",
+      "Lá thư được gửi, không tự gửi. Cần V3.",
+      "Câu đã có động từ chính has arrived, phần này không chia thì.",
+      "to send là “để gửi”, còn lá thư đã gửi hôm qua."
+     ]
     },
     {
      "type": "choice",
@@ -14902,7 +16234,13 @@
      "tiles": [],
      "explain": "Sau the last: to V.",
      "sentence": "She was the last person to leave the room.",
-     "id": "b2-g08-03"
+     "id": "b2-g08-03",
+     "optionNotes": [
+      "",
+      "Sau the first, the last dùng to V, không dùng V-ing.",
+      "Sau the last person phải có who mới chia được: who left.",
+      "Câu đã có động từ chính was, phần này không chia thì."
+     ]
     },
     {
      "type": "choice",
@@ -14921,7 +16259,13 @@
      "tiles": [],
      "explain": "Chủ động: V-ing.",
      "sentence": "Anyone wanting to come should tell me by Friday.",
-     "id": "b2-g08-04"
+     "id": "b2-g08-04",
+     "optionNotes": [
+      "",
+      "wanted mang nghĩa bị động “được muốn, bị truy nã”.",
+      "Câu đã có động từ chính should tell, phần này phải rút gọn.",
+      "to V không rút gọn cho “ai muốn đến”. Cần V-ing."
+     ]
     },
     {
      "type": "fill",
@@ -15132,7 +16476,13 @@
      "tiles": [],
      "explain": "Cùng lúc, chủ động: V-ing.",
      "sentence": "Opening the door, she saw a stranger.",
-     "id": "b2-g09-01"
+     "id": "b2-g09-01",
+     "optionNotes": [
+      "",
+      "Opened là bị động. Cô ấy tự mở cửa nên dùng V-ing.",
+      "by thừa và biến thành nghĩa bị động, sai cấu trúc.",
+      "To open là “để mở”, không nói việc xảy ra cùng lúc."
+     ]
     },
     {
      "type": "choice",
@@ -15151,7 +16501,13 @@
      "tiles": [],
      "explain": "Việc xảy ra trước: Having + V3.",
      "sentence": "Having finished his homework, he went to bed.",
-     "id": "b2-g09-02"
+     "id": "b2-g09-02",
+     "optionNotes": [
+      "",
+      "Finished một mình là bị động, còn cậu ấy tự làm xong.",
+      "Being finished là “đang được làm xong”, sai nghĩa.",
+      "To finish là “để làm xong”. Đi ngủ không phải để làm xong bài."
+     ]
     },
     {
      "type": "choice",
@@ -15170,7 +16526,13 @@
      "tiles": [],
      "explain": "Bị động: V3.",
      "sentence": "Built in 1890, the bridge is still in use.",
-     "id": "b2-g09-03"
+     "id": "b2-g09-03",
+     "optionNotes": [
+      "",
+      "Building là chủ động. Cây cầu được xây.",
+      "Having built là chủ động. Dạng bị động là Having been built.",
+      "To build là “để xây”, không tả cây cầu."
+     ]
     },
     {
      "type": "choice",
@@ -15189,7 +16551,13 @@
      "tiles": [],
      "explain": "Lý do: V-ing.",
      "sentence": "Feeling hungry, we stopped at a restaurant.",
-     "id": "b2-g09-04"
+     "id": "b2-g09-04",
+     "optionNotes": [
+      "",
+      "Felt mang nghĩa bị động “được cảm nhận”, không hợp với we.",
+      "by thừa, sai cấu trúc.",
+      "To feel là “để cảm thấy”. Không ai dừng lại để đói."
+     ]
     },
     {
      "type": "fill",
@@ -15402,7 +16770,13 @@
      "tiles": [],
      "explain": "despite + danh từ.",
      "sentence": "Despite the heavy traffic, we arrived on time.",
-     "id": "b2-g10-01"
+     "id": "b2-g10-01",
+     "optionNotes": [
+      "",
+      "although đi với cả mệnh đề, còn the heavy traffic là cụm danh từ.",
+      "however đứng đầu câu với dấu phẩy, không đi với danh từ.",
+      "because nêu lý do và cần cả mệnh đề."
+     ]
     },
     {
      "type": "choice",
@@ -15421,7 +16795,13 @@
      "tiles": [],
      "explain": "So sánh hai vế trái ngược: whereas.",
      "sentence": "My brother is tall, whereas I am quite short.",
-     "id": "b2-g10-02"
+     "id": "b2-g10-02",
+     "optionNotes": [
+      "",
+      "despite đi với danh từ, còn sau đó là mệnh đề I am…",
+      "therefore chỉ kết quả, không so sánh trái ngược.",
+      "moreover là “hơn nữa”, thêm ý cùng chiều."
+     ]
     },
     {
      "type": "choice",
@@ -15440,7 +16820,13 @@
      "tiles": [],
      "explain": "Kết quả: Therefore.",
      "sentence": "He didn't study. Therefore, he failed the exam.",
-     "id": "b2-g10-03"
+     "id": "b2-g10-03",
+     "optionNotes": [
+      "",
+      "nevertheless là “tuy nhiên”. Không học rồi trượt là cùng chiều.",
+      "whereas nối hai vế trong một câu, không đứng đầu câu với dấu phẩy.",
+      "despite phải có danh từ theo ngay sau."
+     ]
     },
     {
      "type": "choice",
@@ -15459,7 +16845,13 @@
      "tiles": [],
      "explain": "due to + danh từ.",
      "sentence": "The match was cancelled due to the storm.",
-     "id": "b2-g10-04"
+     "id": "b2-g10-04",
+     "optionNotes": [
+      "",
+      "because cần cả mệnh đề. Trước danh từ phải là because of.",
+      "although cần cả mệnh đề và mang nghĩa trái ngược.",
+      "so chỉ kết quả và cần cả mệnh đề."
+     ]
     },
     {
      "type": "fill",
@@ -15678,7 +17070,13 @@
      "tiles": [],
      "explain": "The + so sánh hơn: the less.",
      "sentence": "The less you sleep, the more tired you feel.",
-     "id": "b2-g11-01"
+     "id": "b2-g11-01",
+     "optionNotes": [
+      "",
+      "Cấu trúc the … the cần so sánh hơn. little → less.",
+      "least là so sánh nhất, còn ở đây cần so sánh hơn.",
+      "fewer đi với danh từ đếm được, còn đây bổ nghĩa cho động từ sleep."
+     ]
     },
     {
      "type": "choice",
@@ -15697,7 +17095,13 @@
      "tiles": [],
      "explain": "Nhấn mạnh so sánh hơn: much.",
      "sentence": "This test is much easier than the last one.",
-     "id": "b2-g11-02"
+     "id": "b2-g11-02",
+     "optionNotes": [
+      "",
+      "very đi với tính từ gốc: very easy, không đi với easier.",
+      "easier đã là so sánh hơn, không thêm more.",
+      "too đi với tính từ gốc: too easy."
+     ]
     },
     {
      "type": "choice",
@@ -15716,7 +17120,13 @@
      "tiles": [],
      "explain": "Ngày càng: so sánh hơn + and + so sánh hơn.",
      "sentence": "Prices are getting higher and higher.",
-     "id": "b2-g11-03"
+     "id": "b2-g11-03",
+     "optionNotes": [
+      "",
+      "high là tính từ ngắn, lặp lại chính higher ở cả hai vế.",
+      "“Ngày càng” phải dùng so sánh hơn: higher.",
+      "the higher cần vế thứ hai: the higher…, the…"
+     ]
     },
     {
      "type": "choice",
@@ -15735,7 +17145,13 @@
      "tiles": [],
      "explain": "Gấp đôi: twice as … as.",
      "sentence": "My room is twice as big as yours.",
-     "id": "b2-g11-04"
+     "id": "b2-g11-04",
+     "optionNotes": [
+      "",
+      "Thiếu as trước big để khớp với as yours.",
+      "Câu có as yours nên cần as big, không dùng bigger.",
+      "double đi với danh từ: double the size, không đi với big."
+     ]
     },
     {
      "type": "fill",
@@ -15957,7 +17373,13 @@
      "tiles": [],
      "explain": "Danh từ chính là keys (số nhiều).",
      "sentence": "The keys to the car are on the table.",
-     "id": "b2-g13-01"
+     "id": "b2-g13-01",
+     "optionNotes": [
+      "",
+      "the car đứng gần nhưng chủ ngữ thật là the keys (số nhiều).",
+      "be phải chia theo chủ ngữ.",
+      "being đứng một mình không làm động từ chính được."
+     ]
     },
     {
      "type": "choice",
@@ -15976,7 +17398,13 @@
      "tiles": [],
      "explain": "something + tính từ + to V.",
      "sentence": "I'd like something cool to drink.",
-     "id": "b2-g13-02"
+     "id": "b2-g13-02",
+     "optionNotes": [
+      "",
+      "Với something, tính từ đứng sau, không đứng trước.",
+      "Tính từ cool phải đứng ngay sau something.",
+      "Thiếu to trước drink, và cool đứng sai chỗ."
+     ]
     },
     {
      "type": "choice",
@@ -15995,7 +17423,13 @@
      "tiles": [],
      "explain": "Phần đứng sau danh từ dùng V-ing (= who lives).",
      "sentence": "The woman living next door is a nurse.",
-     "id": "b2-g13-03"
+     "id": "b2-g13-03",
+     "optionNotes": [
+      "",
+      "Câu đã có động từ chính is, phần này phải rút gọn hoặc thêm who.",
+      "Câu đã có động từ chính is, phần này không để nguyên mẫu.",
+      "Thừa to trước V-ing."
+     ]
     },
     {
      "type": "choice",
@@ -16014,7 +17448,13 @@
      "tiles": [],
      "explain": "Cụm giới từ đứng sau danh từ.",
      "sentence": "Who is the man in the blue shirt?",
-     "id": "b2-g13-04"
+     "id": "b2-g13-04",
+     "optionNotes": [
+      "",
+      "Giới từ in phải đứng trước the blue shirt.",
+      "the phải đứng đầu cụm danh từ, trước blue.",
+      "Trật tự đúng là in + the + blue + shirt."
+     ]
     },
     {
      "type": "fill",
@@ -16216,7 +17656,13 @@
      "tiles": [],
      "explain": "Never đầu câu: đảo have lên trước I.",
      "sentence": "Never have I seen such a beautiful sunset.",
-     "id": "c1-g01-01"
+     "id": "c1-g01-01",
+     "optionNotes": [
+      "",
+      "Never đứng đầu câu thì phải đảo have lên trước I.",
+      "Never đứng đầu câu thì phải đảo ngữ, và trải nghiệm đến nay dùng have seen.",
+      "Chỉ đảo trợ động từ have, không đưa V3 lên trước."
+     ]
     },
     {
      "type": "choice",
@@ -16235,7 +17681,13 @@
      "tiles": [],
      "explain": "Not only + did + S + V.",
      "sentence": "Not only did she pass the exam, but she also got the highest score.",
-     "id": "c1-g01-02"
+     "id": "c1-g01-02",
+     "optionNotes": [
+      "",
+      "Not only đứng đầu câu thì phải đảo ngữ: did she pass.",
+      "did phải đứng trước she.",
+      "Không đảo động từ thường. Phải mượn did."
+     ]
     },
     {
      "type": "choice",
@@ -16254,7 +17706,13 @@
      "tiles": [],
      "explain": "Hardly … when.",
      "sentence": "Hardly had we started dinner when the lights went out.",
-     "id": "c1-g01-03"
+     "id": "c1-g01-03",
+     "optionNotes": [
+      "",
+      "than đi với No sooner, còn Hardly đi với when.",
+      "then là “sau đó”, không đi cặp với Hardly.",
+      "that không đi cặp với Hardly."
+     ]
     },
     {
      "type": "choice",
@@ -16273,7 +17731,13 @@
      "tiles": [],
      "explain": "Under no circumstances + đảo ngữ (đã mang nghĩa phủ định).",
      "sentence": "Under no circumstances should you leave the building.",
-     "id": "c1-g01-04"
+     "id": "c1-g01-04",
+     "optionNotes": [
+      "",
+      "Cụm phủ định đứng đầu câu thì phải đảo ngữ: should you.",
+      "Cụm này đã mang nghĩa phủ định, và vẫn thiếu đảo ngữ.",
+      "Cụm này đã mang nghĩa phủ định, thêm not thành phủ định hai lần."
+     ]
     },
     {
      "type": "fill",
@@ -16473,7 +17937,13 @@
      "tiles": [],
      "explain": "Loại 1: Should + S + V.",
      "sentence": "Should you require further information, please let us know.",
-     "id": "c1-g02-01"
+     "id": "c1-g02-01",
+     "optionNotes": [
+      "",
+      "Không đảo would để thay cho if.",
+      "Had đi với V3 (loại 3), còn require là nguyên mẫu.",
+      "Were đi với to V hoặc danh từ, tính từ, không đi với nguyên mẫu require."
+     ]
     },
     {
      "type": "choice",
@@ -16492,7 +17962,13 @@
      "tiles": [],
      "explain": "Loại 3: Had + S + V3.",
      "sentence": "Had I known about the problem, I would have helped.",
-     "id": "c1-g02-02"
+     "id": "c1-g02-02",
+     "optionNotes": [
+      "",
+      "Should đi với nguyên mẫu, còn known là V3.",
+      "Were I known là “nếu tôi được biết đến”. Loại 3 cần Had.",
+      "did đi với nguyên mẫu và không dùng để thay if."
+     ]
     },
     {
      "type": "choice",
@@ -16511,7 +17987,13 @@
      "tiles": [],
      "explain": "Loại 2: Were + S.",
      "sentence": "Were I in your position, I would accept the offer.",
-     "id": "c1-g02-03"
+     "id": "c1-g02-03",
+     "optionNotes": [
+      "",
+      "Had cần V3 theo sau.",
+      "Should cần động từ nguyên mẫu: Should I be…",
+      "Đảo ngữ loại 2 luôn dùng were, kể cả với I."
+     ]
     },
     {
      "type": "choice",
@@ -16530,7 +18012,13 @@
      "tiles": [],
      "explain": "But for + danh từ = nếu không có.",
      "sentence": "But for his advice, I would have made a terrible mistake.",
-     "id": "c1-g02-04"
+     "id": "c1-g02-04",
+     "optionNotes": [
+      "",
+      "unless đi với cả mệnh đề, không đi với danh từ his advice.",
+      "Despite là “bất chấp”. Câu này nói lời khuyên đã cứu tôi.",
+      "Instead of là “thay vì”, không phải “nếu không có”."
+     ]
     },
     {
      "type": "fill",
@@ -16741,7 +18229,13 @@
      "tiles": [],
      "explain": "Nhấn mạnh người: who.",
      "sentence": "It was Nam who found my wallet.",
-     "id": "b2-g12-01"
+     "id": "b2-g12-01",
+     "optionNotes": [
+      "",
+      "which chỉ vật, còn Nam là người.",
+      "what không dùng trong câu chẻ It was …",
+      "where chỉ nơi chốn, còn Nam là người."
+     ]
     },
     {
      "type": "choice",
@@ -16760,7 +18254,13 @@
      "tiles": [],
      "explain": "What + mệnh đề + is…",
      "sentence": "What I need now is a cup of coffee.",
-     "id": "b2-g12-02"
+     "id": "b2-g12-02",
+     "optionNotes": [
+      "",
+      "That I need now nghĩa là “việc tôi cần”, không phải “thứ tôi cần”.",
+      "It không nối được với mệnh đề I need now.",
+      "Which dùng để hỏi hoặc theo sau danh từ, không mở đầu kiểu câu này."
+     ]
     },
     {
      "type": "choice",
@@ -16779,7 +18279,13 @@
      "tiles": [],
      "explain": "Câu chẻ: It was … that.",
      "sentence": "It was in 2015 that they got married.",
-     "id": "b2-g12-03"
+     "id": "b2-g12-03",
+     "optionNotes": [
+      "",
+      "Câu chẻ chuẩn mở bằng It was in 2015 thì nối bằng that.",
+      "which chỉ vật, không nối sau cụm thời gian in 2015.",
+      "who chỉ người, còn in 2015 là thời gian."
+     ]
     },
     {
      "type": "choice",
@@ -16798,7 +18304,13 @@
      "tiles": [],
      "explain": "What she did was (to) + V.",
      "sentence": "What she did was call the police.",
-     "id": "b2-g12-04"
+     "id": "b2-g12-04",
+     "optionNotes": [
+      "",
+      "Câu What she did cần be để nối với phần được nhấn mạnh.",
+      "What she did đã là chủ ngữ, thừa it.",
+      "Câu vẫn thiếu động từ chính was."
+     ]
     },
     {
      "type": "fill",
@@ -16999,7 +18511,13 @@
      "tiles": [],
      "explain": "Nhấn mạnh hiện tại: do + V.",
      "sentence": "I do remember locking the door, but it was open.",
-     "id": "c1-g03-01"
+     "id": "c1-g03-01",
+     "optionNotes": [
+      "",
+      "am không đi với động từ nguyên mẫu remember.",
+      "does đi với he, she, it, không đi với I.",
+      "Sau have là V3: remembered."
+     ]
     },
     {
      "type": "choice",
@@ -17018,7 +18536,13 @@
      "tiles": [],
      "explain": "Phản bác, quá khứ: did + V.",
      "sentence": "He didn't come? – He did come, but he left early.",
-     "id": "c1-g03-02"
+     "id": "c1-g03-02",
+     "optionNotes": [
+      "",
+      "Câu hỏi và left đều ở quá khứ nên dùng did.",
+      "was không đi với động từ nguyên mẫu come.",
+      "Nhấn mạnh động từ thì dùng did + V, và phản bác didn't cũng dùng did."
+     ]
     },
     {
      "type": "choice",
@@ -17037,7 +18561,13 @@
      "tiles": [],
      "explain": "All + S + V + is…",
      "sentence": "All I need is a good night's sleep.",
-     "id": "c1-g03-03"
+     "id": "c1-g03-03",
+     "optionNotes": [
+      "",
+      "all không đi với what. Nói All I need hoặc What I need.",
+      "everything không đi với what. Nói Everything I need.",
+      "That I need là “việc tôi cần”, không phải “tất cả những gì tôi cần”."
+     ]
     },
     {
      "type": "choice",
@@ -17056,7 +18586,13 @@
      "tiles": [],
      "explain": "The reason … is that…",
      "sentence": "The reason I'm late is that my car broke down.",
-     "id": "c1-g03-04"
+     "id": "c1-g03-04",
+     "optionNotes": [
+      "",
+      "Câu thiếu động từ chính is.",
+      "because of đi với danh từ, không đi với that.",
+      "because of đi với danh từ, không đi với that."
+     ]
     },
     {
      "type": "fill",
@@ -17265,7 +18801,13 @@
      "tiles": [],
      "explain": "insist that + S + V nguyên mẫu.",
      "sentence": "The teacher insisted that every student complete the form.",
-     "id": "c1-g04-01"
+     "id": "c1-g04-01",
+     "optionNotes": [
+      "",
+      "Sau insist that (yêu cầu) dùng nguyên mẫu, không thêm -s.",
+      "Sau insist that (yêu cầu) dùng nguyên mẫu, không lùi thì.",
+      "Sau insist that (yêu cầu) không dùng will."
+     ]
     },
     {
      "type": "choice",
@@ -17284,7 +18826,13 @@
      "tiles": [],
      "explain": "It is essential that + S + be.",
      "sentence": "It is essential that she be informed.",
-     "id": "c1-g04-02"
+     "id": "c1-g04-02",
+     "optionNotes": [
+      "",
+      "Sau It is essential that dùng nguyên mẫu be, không chia is.",
+      "Sau It is essential that dùng nguyên mẫu be, không lùi thì.",
+      "Mệnh đề sau that cần động từ, being không làm động từ chính được."
+     ]
     },
     {
      "type": "choice",
@@ -17303,7 +18851,13 @@
      "tiles": [],
      "explain": "It's high time + S + quá khứ đơn.",
      "sentence": "It's high time you went to bed.",
-     "id": "c1-g04-03"
+     "id": "c1-g04-03",
+     "optionNotes": [
+      "",
+      "Sau It's high time + chủ ngữ phải dùng quá khứ đơn.",
+      "Sau It's high time không dùng will.",
+      "Sau chủ ngữ you cần động từ chia thì, không phải V-ing."
+     ]
     },
     {
      "type": "choice",
@@ -17322,7 +18876,13 @@
      "tiles": [],
      "explain": "recommend that + S + V nguyên mẫu.",
      "sentence": "They recommended that we visit the museum early.",
-     "id": "c1-g04-04"
+     "id": "c1-g04-04",
+     "optionNotes": [
+      "",
+      "Sau recommend that dùng nguyên mẫu, dù recommended ở quá khứ.",
+      "Sau recommend that không dùng will.",
+      "recommend + V-ing chỉ dùng khi không có that + chủ ngữ."
+     ]
     },
     {
      "type": "fill",
@@ -17537,7 +19097,13 @@
      "tiles": [],
      "explain": "Đã làm nhưng hoá ra không cần: needn't have + V3.",
      "sentence": "I needn't have cooked so much food. Only three people came.",
-     "id": "c1-g05-01"
+     "id": "c1-g05-01",
+     "optionNotes": [
+      "",
+      "Thiếu to, và didn't need to thường dùng khi đã không nấu.",
+      "mustn't là cấm, không dùng với have + V3 để nói “đáng lẽ không cần”.",
+      "needn't cook nói về hiện tại, còn came là quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -17556,7 +19122,13 @@
      "tiles": [],
      "explain": "be bound to + V: chắc chắn sẽ.",
      "sentence": "Don't worry, he's bound to call you back.",
-     "id": "c1-g05-02"
+     "id": "c1-g05-02",
+     "optionNotes": [
+      "",
+      "likely đi với to V: likely to call.",
+      "sure of đi với danh từ hoặc V-ing, không đi với to call.",
+      "must không đi sau is và không có to."
+     ]
     },
     {
      "type": "choice",
@@ -17575,7 +19147,13 @@
      "tiles": [],
      "explain": "be supposed to + V.",
      "sentence": "You're supposed to check out before noon.",
-     "id": "c1-g05-03"
+     "id": "c1-g05-03",
+     "optionNotes": [
+      "",
+      "Cấu trúc là be supposed to, phải có -d.",
+      "Cấu trúc là be supposed to, không dùng V-ing.",
+      "supposedly là trạng từ “được cho là”, không đi với to V."
+     ]
     },
     {
      "type": "choice",
@@ -17594,7 +19172,13 @@
      "tiles": [],
      "explain": "Không cần nên không làm: didn't need to.",
      "sentence": "The bus was empty, so I didn't need to stand.",
-     "id": "c1-g05-04"
+     "id": "c1-g05-04",
+     "optionNotes": [
+      "",
+      "needn't have cần V3 (stood) và nghĩa là đã đứng mà không cần.",
+      "mustn't là “cấm”, không phải “không cần”.",
+      "needn't đi với nguyên mẫu không to."
+     ]
     },
     {
      "type": "fill",
@@ -17783,7 +19367,13 @@
      "tiles": [],
      "explain": "Dự định không thực hiện: was going to.",
      "sentence": "I was going to call you, but my phone died.",
-     "id": "c1-g06-01"
+     "id": "c1-g06-01",
+     "optionNotes": [
+      "",
+      "am going là dự định hiện tại, còn died cho biết chuyện đã qua.",
+      "Sau will là nguyên mẫu, không phải V-ing.",
+      "had gone là “đã đi”, không nói dự định."
+     ]
     },
     {
      "type": "choice",
@@ -17802,7 +19392,13 @@
      "tiles": [],
      "explain": "Sắp xảy ra ngay lúc đó: was about to.",
      "sentence": "The film was about to start when we arrived.",
-     "id": "c1-g06-02"
+     "id": "c1-g06-02",
+     "optionNotes": [
+      "",
+      "almost không đi với was … to V.",
+      "nearly không đi với was … to V.",
+      "near là “gần” về vị trí, không nói sắp xảy ra."
+     ]
     },
     {
      "type": "choice",
@@ -17821,7 +19417,13 @@
      "tiles": [],
      "explain": "Tương lai nhìn từ quá khứ: would.",
      "sentence": "At that time, I didn't know I would live abroad.",
-     "id": "c1-g06-03"
+     "id": "c1-g06-03",
+     "optionNotes": [
+      "",
+      "didn't know ở quá khứ nên will lùi thành would.",
+      "Nhìn từ quá khứ thì phải lùi thành was going to.",
+      "shall không dùng sau một mốc quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -17840,7 +19442,13 @@
      "tiles": [],
      "explain": "Vế sau ở quá khứ đơn.",
      "sentence": "They were going to get married, but they broke up.",
-     "id": "c1-g06-04"
+     "id": "c1-g06-04",
+     "optionNotes": [
+      "",
+      "Cả câu kể chuyện quá khứ nên dùng broke up.",
+      "will là tương lai, còn chuyện đã xảy ra.",
+      "Đang kể chuỗi việc trong quá khứ (were going to) nên dùng quá khứ đơn."
+     ]
     },
     {
      "type": "fill",
@@ -18041,7 +19649,13 @@
      "tiles": [],
      "explain": "construct → construction.",
      "sentence": "The construction of the new airport will take five years.",
-     "id": "c1-g07-01"
+     "id": "c1-g07-01",
+     "optionNotes": [
+      "",
+      "construct là động từ, sau the … of cần danh từ.",
+      "constructive là tính từ “mang tính xây dựng”, sau the … of cần danh từ.",
+      "constructed là V3, sau the … of cần danh từ."
+     ]
     },
     {
      "type": "choice",
@@ -18060,7 +19674,13 @@
      "tiles": [],
      "explain": "Trước danh từ increase dùng tính từ.",
      "sentence": "There has been a significant increase in tourism.",
-     "id": "c1-g07-02"
+     "id": "c1-g07-02",
+     "optionNotes": [
+      "",
+      "significantly là trạng từ, không đứng trước danh từ increase.",
+      "signify là động từ, không tả được increase.",
+      "significance là danh từ, ở đây cần tính từ."
+     ]
     },
     {
      "type": "choice",
@@ -18079,7 +19699,13 @@
      "tiles": [],
      "explain": "refuse → refusal.",
      "sentence": "His refusal to help surprised everyone.",
-     "id": "c1-g07-03"
+     "id": "c1-g07-03",
+     "optionNotes": [
+      "",
+      "refuse là động từ. Sau his cần danh từ.",
+      "refusal đi thẳng với to V. “refusing of to help” là sai.",
+      "Không có từ này. Danh từ của refuse là refusal."
+     ]
     },
     {
      "type": "choice",
@@ -18098,7 +19724,13 @@
      "tiles": [],
      "explain": "succeed → success.",
      "sentence": "The success of the plan depends on funding.",
-     "id": "c1-g07-04"
+     "id": "c1-g07-04",
+     "optionNotes": [
+      "",
+      "succeed là động từ, sau the … of cần danh từ.",
+      "successful là tính từ, sau the … of cần danh từ.",
+      "successfully là trạng từ, sau the … of cần danh từ."
+     ]
     },
     {
      "type": "fill",
@@ -18314,7 +19946,13 @@
      "tiles": [],
      "explain": "I don't think so.",
      "sentence": "Is the shop open on Sunday? – I don't think so.",
-     "id": "c1-g08-01"
+     "id": "c1-g08-01",
+     "optionNotes": [
+      "",
+      "Sau think, hope dùng so để thay cả ý vừa nói, không dùng it.",
+      "I don't think đã phủ định rồi, không thêm not.",
+      "Câu trả lời ngắn với think dùng so, không dùng that."
+     ]
     },
     {
      "type": "choice",
@@ -18333,7 +19971,13 @@
      "tiles": [],
      "explain": "I hope not.",
      "sentence": "Will he be late? – I hope not.",
-     "id": "c1-g08-02"
+     "id": "c1-g08-02",
+     "optionNotes": [
+      "",
+      "Phủ định sau hope chỉ cần not.",
+      "Sau hope dùng not, không dùng no.",
+      "Sau hope dùng not để thay cả ý phủ định."
+     ]
     },
     {
      "type": "choice",
@@ -18352,7 +19996,13 @@
      "tiles": [],
      "explain": "Thay cho danh từ số nhiều: ones.",
      "sentence": "These shoes are too small. Do you have bigger ones?",
-     "id": "c1-g08-03"
+     "id": "c1-g08-03",
+     "optionNotes": [
+      "",
+      "one thay cho danh từ số ít, còn shoes là số nhiều.",
+      "them không đứng sau tính từ bigger.",
+      "it là số ít và không đứng sau tính từ."
+     ]
     },
     {
      "type": "choice",
@@ -18363,7 +20013,7 @@
       "to",
       "it",
       "so",
-      "that"
+      "join"
      ],
      "answers": [
       "to"
@@ -18371,7 +20021,13 @@
      "tiles": [],
      "explain": "Lược bỏ động từ nhưng giữ to.",
      "sentence": "Would you like to join us? – I'd love to.",
-     "id": "c1-g08-04"
+     "id": "c1-g08-04",
+     "optionNotes": [
+      "",
+      "Câu mời dùng to join nên giữ lại to: I'd love to.",
+      "so đi với think, hope, không đi với I'd love.",
+      "Sau would love phải có to: to join. Khi lược bỏ động từ thì chỉ giữ lại to."
+     ]
     },
     {
      "type": "fill",
@@ -18573,7 +20229,13 @@
      "tiles": [],
      "explain": "Chủ ngữ số ít + seems to V.",
      "sentence": "The new policy seems to be working.",
-     "id": "c1-g09-01"
+     "id": "c1-g09-01",
+     "optionNotes": [
+      "",
+      "The new policy là số ít nên động từ thêm -s.",
+      "seem là động từ trạng thái, hầu như không dùng tiếp diễn.",
+      "Chỗ trống đã có to theo sau nên thừa to."
+     ]
     },
     {
      "type": "choice",
@@ -18592,7 +20254,13 @@
      "tiles": [],
      "explain": "tend to + V.",
      "sentence": "Young people tend to use social media more than older people.",
-     "id": "c1-g09-02"
+     "id": "c1-g09-02",
+     "optionNotes": [
+      "",
+      "Young people là số nhiều nên động từ không thêm -s.",
+      "tend nói xu hướng chung, dùng hiện tại đơn.",
+      "Chỗ trống đã có to theo sau nên thừa to."
+     ]
     },
     {
      "type": "choice",
@@ -18611,7 +20279,13 @@
      "tiles": [],
      "explain": "Việc đã xảy ra: appear to have + V3.",
      "sentence": "He appears to have left the building already.",
-     "id": "c1-g09-03"
+     "id": "c1-g09-03",
+     "optionNotes": [
+      "",
+      "to leave chưa cho biết việc đã xong, còn câu có already.",
+      "appear đi với to V, không đi với V-ing.",
+      "appear đi với to have + V3, không đi với having."
+     ]
     },
     {
      "type": "choice",
@@ -18630,7 +20304,13 @@
      "tiles": [],
      "explain": "It is likely that…",
      "sentence": "It is likely that the meeting will be postponed.",
-     "id": "c1-g09-04"
+     "id": "c1-g09-04",
+     "optionNotes": [
+      "",
+      "likely to đi với động từ, còn sau đó là that + mệnh đề.",
+      "like là “giống như” hoặc “thích”, không nói khả năng.",
+      "likelihood là danh từ. Sau It is cần tính từ likely."
+     ]
     },
     {
      "type": "fill",
@@ -18827,7 +20507,13 @@
      "tiles": [],
      "explain": "Hành động lặp lại trong quá khứ: would.",
      "sentence": "When we were kids, we would play in the river every afternoon.",
-     "id": "c2-g01-01"
+     "id": "c2-g01-01",
+     "optionNotes": [
+      "",
+      "will là hiện tại hoặc tương lai, còn when we were kids là quá khứ.",
+      "Thiếu to, và be used to là “quen với”.",
+      "are used to là “quen với” ở hiện tại và đi với V-ing."
+     ]
     },
     {
      "type": "choice",
@@ -18846,7 +20532,13 @@
      "tiles": [],
      "explain": "Đoán chắc ở hiện tại: will.",
      "sentence": "The phone's ringing. That will be my mum. She always calls at this time.",
-     "id": "c2-g01-02"
+     "id": "c2-g01-02",
+     "optionNotes": [
+      "",
+      "would have cần V3 (been) và nói về quá khứ.",
+      "shall dùng để đề nghị với I, we, không dùng để đoán.",
+      "is không đi với be. Nói That is hoặc That will be."
+     ]
     },
     {
      "type": "choice",
@@ -18865,7 +20557,13 @@
      "tiles": [],
      "explain": "Đồ vật không chịu hoạt động: wouldn't.",
      "sentence": "I tried everything, but the window wouldn't open.",
-     "id": "c2-g01-03"
+     "id": "c2-g01-03",
+     "optionNotes": [
+      "",
+      "won't have cần V3, và câu đang ở quá khứ.",
+      "will không đi với didn't. Dạng quá khứ là wouldn't.",
+      "shouldn't là “không nên”, không nói cửa sổ không chịu mở."
+     ]
     },
     {
      "type": "choice",
@@ -18884,7 +20582,13 @@
      "tiles": [],
      "explain": "Trạng thái trong quá khứ: used to (không dùng would).",
      "sentence": "I used to live in a small village when I was young.",
-     "id": "c2-g01-04"
+     "id": "c2-g01-04",
+     "optionNotes": [
+      "",
+      "would nói hành động lặp lại. Sống ở đâu là trạng thái nên dùng used to.",
+      "will là hiện tại hoặc tương lai, còn câu nói về thời trẻ.",
+      "was used to là “đã quen với” và đi với V-ing."
+     ]
     },
     {
      "type": "fill",
@@ -19083,7 +20787,13 @@
      "tiles": [],
      "explain": "Little + did + S + V.",
      "sentence": "Little did we know that we would never see him again.",
-     "id": "c2-g02-01"
+     "id": "c2-g02-01",
+     "optionNotes": [
+      "",
+      "Little đứng đầu câu với nghĩa phủ định thì phải đảo ngữ.",
+      "did phải đứng trước we.",
+      "Không đảo động từ thường. Phải mượn did."
+     ]
     },
     {
      "type": "choice",
@@ -19102,7 +20812,13 @@
      "tiles": [],
      "explain": "So + tính từ + be + S.",
      "sentence": "So loud was the music that we couldn't hear each other.",
-     "id": "c2-g02-02"
+     "id": "c2-g02-02",
+     "optionNotes": [
+      "",
+      "So + tính từ đứng đầu câu thì be phải đảo lên trước.",
+      "Câu này dùng be với tính từ loud, không dùng did.",
+      "Câu thiếu động từ was."
+     ]
     },
     {
      "type": "choice",
@@ -19121,7 +20837,13 @@
      "tiles": [],
      "explain": "Here + động từ + danh từ.",
      "sentence": "Here comes the bus!",
-     "id": "c2-g02-03"
+     "id": "c2-g02-03",
+     "optionNotes": [
+      "",
+      "Thừa it, và với danh từ thì động từ đứng trước chủ ngữ.",
+      "Sau Here đảo thẳng động từ, không mượn does.",
+      "Thiếu the, và cụm cố định là Here comes the bus."
+     ]
     },
     {
      "type": "choice",
@@ -19140,7 +20862,13 @@
      "tiles": [],
      "explain": "Such + be + danh từ + that.",
      "sentence": "Such was the demand that tickets sold out in minutes.",
-     "id": "c2-g02-04"
+     "id": "c2-g02-04",
+     "optionNotes": [
+      "",
+      "So phải có tính từ theo sau: So great was the demand.",
+      "very không đảo ngữ và không đi với that chỉ kết quả.",
+      "too đi với to V, không đi với that."
+     ]
     },
     {
      "type": "fill",
@@ -19343,7 +21071,13 @@
      "tiles": [],
      "explain": "Không có thật ở hiện tại: as if + were.",
      "sentence": "She talks to me as if I were a child.",
-     "id": "c2-g03-01"
+     "id": "c2-g03-01",
+     "optionNotes": [
+      "",
+      "Tôi không phải trẻ con nên sau as if lùi thì, không dùng am.",
+      "Điều không có thật ở hiện tại dùng were, không dùng have been.",
+      "Sau as if không dùng would để nói điều không có thật ở hiện tại."
+     ]
     },
     {
      "type": "choice",
@@ -19362,7 +21096,13 @@
      "tiles": [],
      "explain": "Không có thật trong quá khứ: as though + had + V3.",
      "sentence": "He looked as though he had seen a ghost.",
-     "id": "c2-g03-02"
+     "id": "c2-g03-02",
+     "optionNotes": [
+      "",
+      "Việc “gặp ma” xảy ra trước lúc looked nên cần had seen.",
+      "looked ở quá khứ nên không dùng has.",
+      "sees là hiện tại, còn looked là quá khứ."
+     ]
     },
     {
      "type": "choice",
@@ -19381,7 +21121,13 @@
      "tiles": [],
      "explain": "Giả định khó xảy ra: If + S + were to + V.",
      "sentence": "If the company were to close, hundreds would lose their jobs.",
-     "id": "c2-g03-03"
+     "id": "c2-g03-03",
+     "optionNotes": [
+      "",
+      "was being to là sai cấu trúc. Dùng were to + V.",
+      "Không dùng would trong vế if.",
+      "Không dùng will trong vế if."
+     ]
     },
     {
      "type": "choice",
@@ -19400,7 +21146,13 @@
      "tiles": [],
      "explain": "Cụm cố định: Be that as it may.",
      "sentence": "Be that as it may, we must continue.",
-     "id": "c2-g03-04"
+     "id": "c2-g03-04",
+     "optionNotes": [
+      "",
+      "Cụm cố định bắt đầu bằng nguyên mẫu Be.",
+      "Cụm cố định dùng dạng giả định Be, không chia is.",
+      "Cụm cố định dùng dạng giả định Be, không chia quá khứ."
+     ]
     },
     {
      "type": "fill",
@@ -19631,7 +21383,13 @@
      "tiles": [],
      "explain": "What + mệnh đề làm chủ ngữ.",
      "sentence": "What she said made everyone laugh.",
-     "id": "c2-g04-01"
+     "id": "c2-g04-01",
+     "optionNotes": [
+      "",
+      "That she said là “việc cô ấy nói”, còn said cần tân ngữ “điều gì”.",
+      "Which dùng để hỏi hoặc theo sau danh từ, không có nghĩa “điều mà”.",
+      "Thừa it. Whatever đã là tân ngữ của said."
+     ]
     },
     {
      "type": "choice",
@@ -19650,7 +21408,13 @@
      "tiles": [],
      "explain": "Bất cứ ai: whoever.",
      "sentence": "Whoever calls, tell them I'm busy.",
-     "id": "c2-g04-02"
+     "id": "c2-g04-02",
+     "optionNotes": [
+      "",
+      "whatever chỉ vật. Gọi điện là người.",
+      "wherever chỉ nơi chốn và cần chủ ngữ theo sau.",
+      "however là “dù … thế nào”, không chỉ người."
+     ]
     },
     {
      "type": "choice",
@@ -19669,7 +21433,13 @@
      "tiles": [],
      "explain": "However + tính từ / trạng từ.",
      "sentence": "However hard he tries, he never wins.",
-     "id": "c2-g04-03"
+     "id": "c2-g04-03",
+     "optionNotes": [
+      "",
+      "whatever đi với danh từ, không đi với trạng từ hard.",
+      "although không đứng trước trạng từ: Although he tries hard.",
+      "even một mình không nối mệnh đề. Phải là even if, even though."
+     ]
     },
     {
      "type": "choice",
@@ -19688,7 +21458,13 @@
      "tiles": [],
      "explain": "There's no point in + V-ing.",
      "sentence": "There's no point in worrying about it now.",
-     "id": "c2-g04-04"
+     "id": "c2-g04-04",
+     "optionNotes": [
+      "",
+      "There's no point đi với in + V-ing, không đi với to V.",
+      "Sau There's no point cần (in) + V-ing.",
+      "There's no point đi với in, không đi với for."
+     ]
     },
     {
      "type": "fill",
@@ -19881,7 +21657,13 @@
      "tiles": [],
      "explain": "Tính từ + as + S + may + V.",
      "sentence": "Strange as it may sound, it's true.",
-     "id": "c2-g05-01"
+     "id": "c2-g05-01",
+     "optionNotes": [
+      "",
+      "sound đi với tính từ nên đưa lên đầu câu vẫn là tính từ strange.",
+      "Đã có as … may mang nghĩa “mặc dù” nên thừa although.",
+      "Cấu trúc là tính từ + as, không có so."
+     ]
     },
     {
      "type": "choice",
@@ -19900,7 +21682,13 @@
      "tiles": [],
      "explain": "Much as + S + V.",
      "sentence": "Much as I admire her, I don't trust her.",
-     "id": "c2-g05-02"
+     "id": "c2-g05-02",
+     "optionNotes": [
+      "",
+      "many đi với danh từ đếm được, còn đây là mức độ ngưỡng mộ.",
+      "very không bổ nghĩa cho động từ admire.",
+      "even không tạo được cấu trúc … as I admire her."
+     ]
     },
     {
      "type": "choice",
@@ -19909,7 +21697,7 @@
      "vi": "Cố mấy cô ấy cũng không nhấc nổi cái hộp.",
      "options": [
       "might",
-      "did",
+      "does",
       "can",
       "could have"
      ],
@@ -19919,7 +21707,13 @@
      "tiles": [],
      "explain": "Try as + S + might.",
      "sentence": "Try as she might, she couldn't lift the box.",
-     "id": "c2-g05-03"
+     "id": "c2-g05-03",
+     "optionNotes": [
+      "",
+      "Vế sau là couldn't (quá khứ) nên không dùng does.",
+      "Vế sau là couldn't (quá khứ) nên không dùng can.",
+      "could have cần V3 theo sau."
+     ]
     },
     {
      "type": "choice",
@@ -19938,7 +21732,13 @@
      "tiles": [],
      "explain": "Tính từ + as + S + be.",
      "sentence": "Tired as he was, he finished the race.",
-     "id": "c2-g05-04"
+     "id": "c2-g05-04",
+     "optionNotes": [
+      "",
+      "finished là quá khứ, và tired không dùng với tiếp diễn.",
+      "tired là tính từ nên cần be, không dùng had.",
+      "tired là tính từ nên cần be, không dùng did."
+     ]
     },
     {
      "type": "fill",
@@ -20138,7 +21938,13 @@
      "tiles": [],
      "explain": "Mẫu câu trang trọng: We regret to inform you…",
      "sentence": "(Thư trang trọng) We regret to inform you that the position has been filled.",
-     "id": "c2-g06-01"
+     "id": "c2-g06-01",
+     "optionNotes": [
+      "",
+      "apologise đi với for, không đi với to inform.",
+      "feel bad là cách nói thân mật, không hợp thư trang trọng.",
+      "hate quá mạnh và thân mật, không hợp thư trang trọng."
+     ]
     },
     {
      "type": "choice",
@@ -20157,7 +21963,13 @@
      "tiles": [],
      "explain": "Văn trang trọng dùng động từ một từ.",
      "sentence": "(Thư trang trọng) The matter is being investigated.",
-     "id": "c2-g06-02"
+     "id": "c2-g06-02",
+     "optionNotes": [
+      "",
+      "look phải có into mới nghĩa là điều tra.",
+      "check out là cách nói thân mật, và không đi với on như vậy.",
+      "Thừa it. Câu bị động không có tân ngữ theo sau."
+     ]
     },
     {
      "type": "choice",
@@ -20176,7 +21988,13 @@
      "tiles": [],
      "explain": "Thân mật: lược chủ ngữ: Sounds good!",
      "sentence": "(Tin nhắn cho bạn) Sounds good! See you at 7.",
-     "id": "c2-g06-03"
+     "id": "c2-g06-03",
+     "optionNotes": [
+      "",
+      "sound là động từ trạng thái, không dùng tiếp diễn ở đây.",
+      "sound đi thẳng với tính từ, thừa to be.",
+      "V-ing đứng một mình không thành câu trả lời được."
+     ]
     },
     {
      "type": "choice",
@@ -20195,7 +22013,13 @@
      "tiles": [],
      "explain": "Mẫu câu cố định: do not hesitate to…",
      "sentence": "(Thư trang trọng) Please do not hesitate to contact me.",
-     "id": "c2-g06-04"
+     "id": "c2-g06-04",
+     "optionNotes": [
+      "",
+      "do not wait to… không phải mẫu câu trang trọng để mời liên hệ.",
+      "be shy là cách nói thân mật, không hợp thư trang trọng.",
+      "do not worry to… không đúng. worry đi với about."
+     ]
     },
     {
      "type": "fill",

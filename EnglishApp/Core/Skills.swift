@@ -24,6 +24,8 @@ struct ReadingQuestion: Codable, Hashable {
     /// Index of the right option.
     let answer: Int
     let explain: String
+    /// Why each wrong option is wrong, in the order of `options` ("" for the right one).
+    var optionNotes: [String]?
 
     var rightOption: String { options.indices.contains(answer) ? options[answer] : "" }
 }

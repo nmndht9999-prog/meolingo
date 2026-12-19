@@ -39,3 +39,11 @@ jobs:
             -only-testing:EnglishAppTests \
             CODE_SIGN_IDENTITY="-" \
             | tee test.log | grep -E "error:|Test Case|Executed|TEST (SUCCEEDED|FAILED)"
+
+      - name: Upload pictures of the explanation screens
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: explanation-shots
+          path: /tmp/meolingo-shots
+          if-no-files-found: warn
