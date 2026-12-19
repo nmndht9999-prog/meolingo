@@ -74,6 +74,9 @@ enum MeaningOverlap {
         ["maybe", "probably"], ["also", "too"], ["job", "work"], ["class", "lesson"], ["exam", "test"],
         ["lot", "many", "much"], ["see", "look", "watch"], ["pretty", "beautiful"], ["town", "city"],
         ["baby", "child"], ["get up", "wake up"],
+        ["fall down", "fall over"], ["hang out", "hang around"], ["blow away", "blow down"],
+        ["send back", "take back", "bring back", "give back"], ["put away", "put back"],
+        ["give out", "give away", "hand out"], ["come along", "join in"], ["go away", "go out", "set off"],
     ]
 
     private static let groupsByWord: [String: Set<Int>] = {
