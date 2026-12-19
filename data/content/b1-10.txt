@@ -7,7 +7,7 @@
 @topic b1-phrasal-life | Phrasal Verbs: Daily Life | Cụm động từ: đời sống | 🏡 | F2994A
 @lesson Going places | Đi lại
 check in | /tʃek ˈɪn/ | phr. v. | làm thủ tục nhận phòng; làm thủ tục bay | We need to check in two hours before the flight. | Chúng ta cần làm thủ tục trước giờ bay hai tiếng. | 🛄
-check out | /tʃek ˈaʊt/ | phr. v. | trả phòng (khách sạn) | Guests must check out before noon. | Khách phải trả phòng trước buổi trưa. | 🏨
+check out | /tʃek ˈaʊt/ | phr. v. | trả phòng (khách sạn); tìm hiểu, xem thử | Guests must check out before noon. | Khách phải trả phòng trước buổi trưa. | 🏨
 book in | /bʊk ˈɪn/ | phr. v. | đăng ký nhận phòng; đặt phòng cho (ai) | You can book in at the hotel from two o'clock. | Bạn có thể đăng ký nhận phòng ở khách sạn từ hai giờ. | 🛎️
 set off | /set ˈɔːf/ | phr. v. | khởi hành, lên đường | We set off early to miss the traffic. | Chúng tôi lên đường sớm để tránh kẹt xe. | 🚗
 set out | /set ˈaʊt/ | phr. v. | bắt đầu chuyến đi, lên đường; trình bày (ý kiến) | They set out on a long journey to the north. | Họ bắt đầu một chuyến đi dài lên phía bắc. | 🧭
@@ -16,7 +16,7 @@ go back | /ɡoʊ ˈbæk/ | phr. v. | quay lại (nơi cũ) | I'd love to go back
 show around | /ʃoʊ əˈraʊnd/ | phr. v. | dẫn (ai) đi tham quan | Let me show you around the school. | Để tôi dẫn bạn đi tham quan trường. | 🗺️
 @lesson In and out | Vào và ra
 get in | /ɡet ˈɪn/ | phr. v. | đi vào, lên (ô tô); đến nơi; được nhận (vào trường) | What time does your train get in? | Mấy giờ tàu của bạn đến nơi? | 🚆
-get out | /ɡet ˈaʊt/ | phr. v. | ra khỏi, xuống (ô tô) | Stop the car, I want to get out. | Dừng xe đi, tôi muốn xuống. | 🚕
+get out | /ɡet ˈaʊt/ | phr. v. | ra khỏi, xuống (ô tô); đi đây đi đó | Stop the car, I want to get out. | Dừng xe đi, tôi muốn xuống. | 🚕
 move in | /muːv ˈɪn/ | phr. v. | dọn đến ở | Our new neighbours move in next week. | Tuần sau hàng xóm mới của chúng tôi dọn đến. | 📦
 move out | /muːv ˈaʊt/ | phr. v. | dọn đi, chuyển ra khỏi nhà | My brother wants to move out and live alone. | Anh trai tôi muốn dọn ra ở riêng. | 🚚
 stay in | /steɪ ˈɪn/ | phr. v. | ở nhà, không ra ngoài | Let's stay in and watch a film tonight. | Tối nay mình ở nhà xem phim đi. | 🛋️
@@ -57,7 +57,7 @@ ring up | /rɪŋ ˈʌp/ | phr. v. | gọi điện cho (ai) | I'll ring up the re
 ring back | /rɪŋ ˈbæk/ | phr. v. | gọi điện lại | She's out. Can you ring back later? | Cô ấy ra ngoài rồi. Lát nữa bạn gọi lại được không? | 📲
 put through | /pʊt ˈθruː/ | phr. v. | nối máy cho (ai) | Please wait, I'll put you through to the manager. | Vui lòng chờ, tôi sẽ nối máy cho bạn tới quản lý. | 🔀
 hang up | /hæŋ ˈʌp/ | phr. v. | cúp máy; treo (quần áo) lên | Don't hang up, I haven't finished! | Đừng cúp máy, tôi chưa nói xong! | 📴
-hold on | /hoʊld ˈɑːn/ | phr. v. | chờ một chút; giữ máy | Hold on, I'll get a pen. | Chờ một chút, để tôi lấy bút. | ✋
+hold on | /hoʊld ˈɑːn/ | phr. v. | chờ một chút; giữ máy; khoan đã (khi ngạc nhiên) | Hold on, I'll get a pen. | Chờ một chút, để tôi lấy bút. | ✋
 hang on | /hæŋ ˈɑːn/ | phr. v. | chờ một chút | Hang on a minute, I'm nearly ready. | Chờ một phút, tôi sắp xong rồi. | ⏳
 hear from | /ˈhɪr frʌm/ | phr. v. | nhận được tin của (ai) | I hope to hear from you soon. | Tôi mong sớm nhận được tin của bạn. | 💌
 write down | /raɪt ˈdaʊn/ | phr. v. | viết ra, ghi lại | Write down my number so you don't forget it. | Ghi lại số của tôi để khỏi quên nhé. | ✍️
@@ -111,7 +111,7 @@ keep off | /kiːp ˈɔːf/ | phr. v. | tránh xa, không giẫm lên | Please ke
 @lesson Study and work | Học tập và công việc
 carry out | /ˈkæri aʊt/ | phr. v. | tiến hành, thực hiện | The students will carry out a survey. | Các sinh viên sẽ tiến hành một cuộc khảo sát. | 📊
 deal with | /ˈdiːl wɪð/ | phr. v. | giải quyết, xử lý | Who will deal with this problem? | Ai sẽ giải quyết vấn đề này? | 🧩
-look up | /lʊk ˈʌp/ | phr. v. | tra cứu | Look up the word in a dictionary. | Hãy tra từ đó trong từ điển. | 🔎
+look up | /lʊk ˈʌp/ | phr. v. | tra cứu; (tình hình) khá lên | Look up the word in a dictionary. | Hãy tra từ đó trong từ điển. | 🔎
 based on | /ˈbeɪst ɑːn/ | phr. v. | dựa trên | The film is based on a true story. | Bộ phim dựa trên một câu chuyện có thật. | 🎬
 consist of | /kənˈsɪst əv/ | phr. v. | bao gồm, gồm có | The test will consist of three parts. | Bài kiểm tra sẽ gồm ba phần. | 🧱
 turn into | /ˈtɝːn ˌɪntuː/ | phr. v. | biến thành, trở thành | The rain will turn into snow tonight. | Đêm nay mưa sẽ chuyển thành tuyết. | 🦋
@@ -121,7 +121,7 @@ put down | /pʊt ˈdaʊn/ | phr. v. | đặt xuống; ghi (tên) vào; chê bai 
 go up | /ɡoʊ ˈʌp/ | phr. v. | tăng lên | Food prices go up every year. | Giá thực phẩm tăng mỗi năm. | 📈
 go down | /ɡoʊ ˈdaʊn/ | phr. v. | giảm xuống; (mặt trời) lặn | We watched the sun go down over the sea. | Chúng tôi ngắm mặt trời lặn trên biển. | 🌇
 come out | /kʌm ˈaʊt/ | phr. v. | ra mắt, phát hành; (mặt trời) ló ra; (sự thật) lộ ra | When does her new book come out? | Khi nào cuốn sách mới của cô ấy ra mắt? | 🌤️
-go off | /ɡoʊ ˈɔːf/ | phr. v. | bỏ đi; (đèn, máy) ngừng chạy; (chuông) kêu; (đồ ăn) ôi thiu; hết thích | The lights go off at midnight. | Đèn tắt lúc nửa đêm. | 🌑
+go off | /ɡoʊ ˈɔːf/ | phr. v. | bỏ đi; (đèn, máy) ngừng chạy; (chuông) kêu; (đồ ăn) ôi thiu; hết thích; phát nổ | The lights go off at midnight. | Đèn tắt lúc nửa đêm. | 🌑
 put out | /pʊt ˈaʊt/ | phr. v. | dập tắt (lửa, thuốc lá) | It took hours to put out the fire. | Mất hàng giờ mới dập tắt được đám cháy. | 🧯
 blow out | /bloʊ ˈaʊt/ | phr. v. | thổi tắt | Make a wish and blow out the candles. | Hãy ước đi rồi thổi nến. | 🎂
 fall down | /fɔːl ˈdaʊn/ | phr. v. | ngã xuống; đổ sập | Be careful, don't fall down the stairs. | Cẩn thận, đừng ngã cầu thang. | 🪜

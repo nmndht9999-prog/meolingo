@@ -99,6 +99,14 @@ enum MeaningOverlap {
         ["get through", "go through"], ["take around", "show around"], ["get into", "get in"],
         ["hear of", "know of"], ["let down", "get down"], ["die out", "fade away"], ["go down", "come down"],
         ["show up", "turn up", "come along"], ["hand over", "hand in", "give in"],
+        ["cater for", "cater to"], ["derive from", "stem from", "come from"], ["relate to", "refer to"],
+        ["stay away from", "keep away", "keep off", "keep out"], ["clean up", "clear up", "tidy up", "clear away"],
+        ["clear away", "put away"], ["bump into", "run into", "come across"], ["start out", "kick off", "set off"],
+        ["fit in", "settle in", "settle down", "fit in with"], ["finish off", "eat up", "use up"],
+        ["dispose of", "throw away", "do away with"], ["put forward", "lay out", "bring up"],
+        ["draw up", "put together", "write up"], ["close off", "keep out"], ["cover up", "hold back"],
+        ["come up against", "face up to"], ["come over", "come up"], ["call off", "do away with"],
+        ["brush up on", "read up on"], ["set back", "hold back"], ["kick in", "come on"],
     ]
 
     private static let groupsByWord: [String: Set<Int>] = {

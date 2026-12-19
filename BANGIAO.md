@@ -15,7 +15,7 @@
   - mỗi Apple ID được tối đa 3 app tự ký.
 - Từ vựng theo **Oxford 3000/5000** (chỉ lấy từ + cấp độ CEFR). Toàn bộ nghĩa tiếng Việt, ví dụ, emoji và giải thích ngữ pháp là **do MeoLingo tự viết**.
 - Repo GitHub **public** từ 18/12/2026: `nmndht9999-prog/meolingo`, nhánh `main`. Lý do: repo private hết phút máy Mac miễn phí, repo public build không tốn phút. Bản lưu private đủ lịch sử: `nmndht9999-prog/meolingo-private` (không push vào). Repo `truongbuom02-cyber/meolingo` là của chủ cũ, không dùng nữa. Lịch sử đã viết lại ngày 18/12: bản sao clone trước ngày này phải **clone lại**, không `git pull` được.
-- Danh sách từ Oxford và Cambridge EVP (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`) có bản quyền nên **không có trên repo** (đã gỡ khỏi cả lịch sử, thêm vào `.gitignore`). `build_content.py` và `vocab_coverage.py` cần 3 file này: xin chủ dự án, chép vào thư mục `data/`.
+- Danh sách từ Oxford và Cambridge EVP (`data/oxford-words.json`, `data/evp-words.json`, `data/evp-c2-words.json`, `data/evp-phrasal-verbs.json`) có bản quyền nên **không có trên repo** (đã gỡ khỏi cả lịch sử, thêm vào `.gitignore`). `build_content.py` và `vocab_coverage.py` cần 3 file này: xin chủ dự án, chép vào thư mục `data/`.
 
 ## 2. Các chức năng
 
@@ -172,7 +172,8 @@ C:/Users/Soobi/.venvs/kokoro/Scripts/python.exe data/tools/make_audio.py --model
 - **Lưu ý video demo (17/12/2026):** trên máy macos-15 của GitHub, `simctl io recordVideo` có lúc chỉ quay được màn hình chính dù app vẫn chạy bình thường (đã kiểm chứng bằng ảnh chụp `XCUIScreen`). Kiểm tra hiển thị bằng `gh workflow run diag.yml` (bài `DiagnosticTests`, có ảnh chụp thật) thay vì xem video.
 - **Kiểm thử tự động** `EnglishAppTests/LogicTests.swift` (chấm câu viết, ngữ pháp, đáp án trắc nghiệm duy nhất trên toàn bộ nội dung…). Chạy tay: `gh workflow run unit-tests.yml` (tốn phút macOS).
 - **Giải thích câu trả lời sai** (19/12/2026): `Core/Feedback.swift` + `FeedbackPanel(notes:)`. Từ vựng và nghe chép tự ghép từ thẻ từ; lý do của từng đáp án sai phần ngữ pháp (912) và đọc hiểu (144) viết tay ở `data/explain/*.txt`, gắn vào JSON qua `data/tools/explain_notes.py` (build dừng nếu thiếu lý do). Thêm hoặc sửa đáp án thì phải sửa file này.
-- Tổng: 180 chủ đề, 885 bài, 7.090 thẻ từ (A1 910, A2 950, B1 986, B2 1.793, C1 1.698, C2 753). A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
+- **Phrasal verbs A1–C1** (19/12/2026) theo Cambridge EVP, có giọng đọc: danh sách ở `data/evp-phrasal-verbs.json` (chỉ giữ trên máy, đã .gitignore); B2 ở `data/content/b2-17.txt`, C1 ở `data/content/c1-18.txt`. Còn C2 chưa làm.
+- Tổng: 192 chủ đề, 936 bài, 7.488 thẻ từ (A1 914, A2 973, B1 1.096, B2 1.991, C1 1.761, C2 753). A1 gộp Chào hỏi, Con số, Thời gian & lịch, Màu sắc, Từ ngữ pháp thành một chủ đề **Từ cơ bản** (30 bài). Danh sách Oxford 3000/5000 đã dạy hết (A1 chỉ còn mục "a, an" là mạo từ, không làm thẻ).
 
 ### Đang dở
 - Không có việc nào dở dang trong code. Mọi thay đổi đã commit và đẩy lên `nmndht9999-prog/meolingo`.
